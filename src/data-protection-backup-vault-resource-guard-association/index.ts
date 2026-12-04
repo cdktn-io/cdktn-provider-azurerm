@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association
+// https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,15 +13,19 @@ import * as cdktn from 'cdktn';
 
 export interface DataProtectionBackupVaultResourceGuardAssociationConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association#data_protection_backup_vault_id DataProtectionBackupVaultResourceGuardAssociation#data_protection_backup_vault_id}
+  * The ID of the Data Protection Backup Vault.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association#data_protection_backup_vault_id DataProtectionBackupVaultResourceGuardAssociation#data_protection_backup_vault_id}
   */
   readonly dataProtectionBackupVaultId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association#data_protection_resource_guard_id DataProtectionBackupVaultResourceGuardAssociation#data_protection_resource_guard_id}
+  * The ID of the Data Protection Resource Guard.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association#data_protection_resource_guard_id DataProtectionBackupVaultResourceGuardAssociation#data_protection_resource_guard_id}
   */
   readonly dataProtectionResourceGuardId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association#id DataProtectionBackupVaultResourceGuardAssociation#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association#id DataProtectionBackupVaultResourceGuardAssociation#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -30,21 +34,21 @@ export interface DataProtectionBackupVaultResourceGuardAssociationConfig extends
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association#timeouts DataProtectionBackupVaultResourceGuardAssociation#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association#timeouts DataProtectionBackupVaultResourceGuardAssociation#timeouts}
   */
   readonly timeouts?: DataProtectionBackupVaultResourceGuardAssociationTimeouts;
 }
 export interface DataProtectionBackupVaultResourceGuardAssociationTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association#create DataProtectionBackupVaultResourceGuardAssociation#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association#create DataProtectionBackupVaultResourceGuardAssociation#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association#delete DataProtectionBackupVaultResourceGuardAssociation#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association#delete DataProtectionBackupVaultResourceGuardAssociation#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association#read DataProtectionBackupVaultResourceGuardAssociation#read}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association#read DataProtectionBackupVaultResourceGuardAssociation#read}
   */
   readonly read?: string;
 }
@@ -196,7 +200,7 @@ export class DataProtectionBackupVaultResourceGuardAssociationTimeoutsOutputRefe
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association}
 */
 export class DataProtectionBackupVaultResourceGuardAssociation extends cdktn.TerraformResource {
 
@@ -212,7 +216,7 @@ export class DataProtectionBackupVaultResourceGuardAssociation extends cdktn.Ter
   * Generates CDKTN code for importing a DataProtectionBackupVaultResourceGuardAssociation resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataProtectionBackupVaultResourceGuardAssociation to import
-  * @param importFromId The id of the existing DataProtectionBackupVaultResourceGuardAssociation that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataProtectionBackupVaultResourceGuardAssociation that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataProtectionBackupVaultResourceGuardAssociation to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -224,7 +228,7 @@ export class DataProtectionBackupVaultResourceGuardAssociation extends cdktn.Ter
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -235,7 +239,7 @@ export class DataProtectionBackupVaultResourceGuardAssociation extends cdktn.Ter
       terraformResourceType: 'azurerm_data_protection_backup_vault_resource_guard_association',
       terraformGeneratorMetadata: {
         providerName: 'azurerm',
-        providerVersion: '5.15.0',
+        providerVersion: '5.16.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,

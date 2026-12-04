@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment
+// https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,68 +13,90 @@ import * as cdktn from 'cdktn';
 
 export interface BlueprintAssignmentConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#id BlueprintAssignment#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#id BlueprintAssignment#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#location BlueprintAssignment#location}
+  * The Azure Region in which to provision the resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#location BlueprintAssignment#location}
   */
   readonly location: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#lock_exclude_actions BlueprintAssignment#lock_exclude_actions}
+  * A list of up to 200 actions that are permitted to bypass the locks applied by the Blueprint.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#lock_exclude_actions BlueprintAssignment#lock_exclude_actions}
   */
   readonly lockExcludeActions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#lock_exclude_principals BlueprintAssignment#lock_exclude_principals}
+  * A list of up to 5 Principal IDs that are permitted to bypass the locks applied by the Blueprint.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#lock_exclude_principals BlueprintAssignment#lock_exclude_principals}
   */
   readonly lockExcludePrincipals?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#lock_mode BlueprintAssignment#lock_mode}
+  * The locking mode of the Blueprint Assignment. One of `None` (Default), `AllResourcesReadOnly`, or `AllResourcesDoNotDelete`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#lock_mode BlueprintAssignment#lock_mode}
   */
   readonly lockMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#name BlueprintAssignment#name}
+  * The name of the Blueprint Assignment.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#name BlueprintAssignment#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#parameter_values BlueprintAssignment#parameter_values}
+  * A JSON string to supply Blueprint Assignment parameter values.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#parameter_values BlueprintAssignment#parameter_values}
   */
   readonly parameterValues?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#resource_groups BlueprintAssignment#resource_groups}
+  * A JSON string to supply the Blueprint Resource Group information.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#resource_groups BlueprintAssignment#resource_groups}
   */
   readonly resourceGroups?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#target_subscription_id BlueprintAssignment#target_subscription_id}
+  * The Subscription ID the Blueprint Published Version is to be applied to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#target_subscription_id BlueprintAssignment#target_subscription_id}
   */
   readonly targetSubscriptionId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#version_id BlueprintAssignment#version_id}
+  * The ID of the Published Version of the blueprint to be assigned.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#version_id BlueprintAssignment#version_id}
   */
   readonly versionId: string;
   /**
   * identity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#identity BlueprintAssignment#identity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#identity BlueprintAssignment#identity}
   */
   readonly identity: BlueprintAssignmentIdentity;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#timeouts BlueprintAssignment#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#timeouts BlueprintAssignment#timeouts}
   */
   readonly timeouts?: BlueprintAssignmentTimeouts;
 }
 export interface BlueprintAssignmentIdentity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#identity_ids BlueprintAssignment#identity_ids}
+  * A set of User Assigned Managed Identity IDs to assign to this resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#identity_ids BlueprintAssignment#identity_ids}
   */
   readonly identityIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#type BlueprintAssignment#type}
+  * The type of Managed Service Identity to configure on this resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#type BlueprintAssignment#type}
   */
   readonly type: string;
 }
@@ -194,19 +216,19 @@ export class BlueprintAssignmentIdentityOutputReference extends cdktn.ComplexObj
 }
 export interface BlueprintAssignmentTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#create BlueprintAssignment#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#create BlueprintAssignment#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#delete BlueprintAssignment#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#delete BlueprintAssignment#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#read BlueprintAssignment#read}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#read BlueprintAssignment#read}
   */
   readonly read?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#update BlueprintAssignment#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#update BlueprintAssignment#update}
   */
   readonly update?: string;
 }
@@ -387,7 +409,7 @@ export class BlueprintAssignmentTimeoutsOutputReference extends cdktn.ComplexObj
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment azurerm_blueprint_assignment}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment azurerm_blueprint_assignment}
 */
 export class BlueprintAssignment extends cdktn.TerraformResource {
 
@@ -403,7 +425,7 @@ export class BlueprintAssignment extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a BlueprintAssignment resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the BlueprintAssignment to import
-  * @param importFromId The id of the existing BlueprintAssignment that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing BlueprintAssignment that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the BlueprintAssignment to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -415,7 +437,7 @@ export class BlueprintAssignment extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/blueprint_assignment azurerm_blueprint_assignment} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/blueprint_assignment azurerm_blueprint_assignment} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -426,7 +448,7 @@ export class BlueprintAssignment extends cdktn.TerraformResource {
       terraformResourceType: 'azurerm_blueprint_assignment',
       terraformGeneratorMetadata: {
         providerName: 'azurerm',
-        providerVersion: '5.15.0',
+        providerVersion: '5.16.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,

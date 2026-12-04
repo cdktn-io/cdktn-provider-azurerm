@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory
+// https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,102 +13,136 @@ import * as cdktn from 'cdktn';
 
 export interface DataFactoryConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#customer_managed_key_id DataFactory#customer_managed_key_id}
+  * The Azure Key Vault Key ID to be used as the Customer Managed Key (CMK) for double encryption.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#customer_managed_key_id DataFactory#customer_managed_key_id}
   */
   readonly customerManagedKeyId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#customer_managed_key_identity_id DataFactory#customer_managed_key_identity_id}
+  * The ID of the User Assigned Identity associated with the Customer Managed Key. Can be left empty once factory is created to use the System Assigned Identity. See the [Microsoft documentation](https://learn.microsoft.com/azure/data-factory/enable-customer-managed-key) for more information.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#customer_managed_key_identity_id DataFactory#customer_managed_key_identity_id}
   */
   readonly customerManagedKeyIdentityId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#id DataFactory#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#id DataFactory#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#location DataFactory#location}
+  * The Azure Region in which to provision the resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#location DataFactory#location}
   */
   readonly location: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#managed_virtual_network_enabled DataFactory#managed_virtual_network_enabled}
+  * Whether Managed Virtual Network is enabled.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#managed_virtual_network_enabled DataFactory#managed_virtual_network_enabled}
   */
   readonly managedVirtualNetworkEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#name DataFactory#name}
+  * The name of the Data Factory. See the [Microsoft documentation](https://learn.microsoft.com/azure/data-factory/naming-rules) for all restrictions.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#name DataFactory#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#public_network_enabled DataFactory#public_network_enabled}
+  * Whether the Data Factory is visible to the public network.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#public_network_enabled DataFactory#public_network_enabled}
   */
   readonly publicNetworkEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#purview_id DataFactory#purview_id}
+  * The ID of the Purview Account resource associated with the Data Factory.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#purview_id DataFactory#purview_id}
   */
   readonly purviewId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#resource_group_name DataFactory#resource_group_name}
+  * The name of the resource group in which to create the resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#resource_group_name DataFactory#resource_group_name}
   */
   readonly resourceGroupName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#tags DataFactory#tags}
+  * A mapping of tags which should be assigned to the resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#tags DataFactory#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * github_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#github_configuration DataFactory#github_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#github_configuration DataFactory#github_configuration}
   */
   readonly githubConfiguration?: DataFactoryGithubConfiguration;
   /**
   * global_parameter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#global_parameter DataFactory#global_parameter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#global_parameter DataFactory#global_parameter}
   */
   readonly globalParameter?: DataFactoryGlobalParameter[] | cdktn.IResolvable;
   /**
   * identity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#identity DataFactory#identity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#identity DataFactory#identity}
   */
   readonly identity?: DataFactoryIdentity;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#timeouts DataFactory#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#timeouts DataFactory#timeouts}
   */
   readonly timeouts?: DataFactoryTimeouts;
   /**
   * vsts_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#vsts_configuration DataFactory#vsts_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#vsts_configuration DataFactory#vsts_configuration}
   */
   readonly vstsConfiguration?: DataFactoryVstsConfiguration;
 }
 export interface DataFactoryGithubConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#account_name DataFactory#account_name}
+  * The GitHub account name.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#account_name DataFactory#account_name}
   */
   readonly accountName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#branch_name DataFactory#branch_name}
+  * The branch of the repository to get code from.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#branch_name DataFactory#branch_name}
   */
   readonly branchName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#git_url DataFactory#git_url}
+  * The GitHub Enterprise host name. For example: `https://github.<mydomain>.com`. Use `https://github.com` for open source repositories.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#git_url DataFactory#git_url}
   */
   readonly gitUrl?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#publishing_enabled DataFactory#publishing_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#last_commit_id DataFactory#last_commit_id}
+  */
+  readonly lastCommitId?: string;
+  /**
+  * Whether automated publishing is enabled.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#publishing_enabled DataFactory#publishing_enabled}
   */
   readonly publishingEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#repository_name DataFactory#repository_name}
+  * The name of the git repository.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#repository_name DataFactory#repository_name}
   */
   readonly repositoryName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#root_folder DataFactory#root_folder}
+  * The root folder within the repository. Set to `/` for the top level.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#root_folder DataFactory#root_folder}
   */
   readonly rootFolder: string;
 }
@@ -122,6 +156,7 @@ export function dataFactoryGithubConfigurationToTerraform(struct?: DataFactoryGi
     account_name: cdktn.stringToTerraform(struct!.accountName),
     branch_name: cdktn.stringToTerraform(struct!.branchName),
     git_url: cdktn.stringToTerraform(struct!.gitUrl),
+    last_commit_id: cdktn.stringToTerraform(struct!.lastCommitId),
     publishing_enabled: cdktn.booleanToTerraform(struct!.publishingEnabled),
     repository_name: cdktn.stringToTerraform(struct!.repositoryName),
     root_folder: cdktn.stringToTerraform(struct!.rootFolder),
@@ -149,6 +184,12 @@ export function dataFactoryGithubConfigurationToHclTerraform(struct?: DataFactor
     },
     git_url: {
       value: cdktn.stringToHclTerraform(struct!.gitUrl),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    last_commit_id: {
+      value: cdktn.stringToHclTerraform(struct!.lastCommitId),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -203,6 +244,10 @@ export class DataFactoryGithubConfigurationOutputReference extends cdktn.Complex
       hasAnyValues = true;
       internalValueResult.gitUrl = this._gitUrl;
     }
+    if (this._lastCommitId !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.lastCommitId = this._lastCommitId;
+    }
     if (this._publishingEnabled !== undefined) {
       hasAnyValues = true;
       internalValueResult.publishingEnabled = this._publishingEnabled;
@@ -224,6 +269,7 @@ export class DataFactoryGithubConfigurationOutputReference extends cdktn.Complex
       this._accountName = undefined;
       this._branchName = undefined;
       this._gitUrl = undefined;
+      this._lastCommitId = undefined;
       this._publishingEnabled = undefined;
       this._repositoryName = undefined;
       this._rootFolder = undefined;
@@ -233,6 +279,7 @@ export class DataFactoryGithubConfigurationOutputReference extends cdktn.Complex
       this._accountName = value.accountName;
       this._branchName = value.branchName;
       this._gitUrl = value.gitUrl;
+      this._lastCommitId = value.lastCommitId;
       this._publishingEnabled = value.publishingEnabled;
       this._repositoryName = value.repositoryName;
       this._rootFolder = value.rootFolder;
@@ -281,6 +328,22 @@ export class DataFactoryGithubConfigurationOutputReference extends cdktn.Complex
     return this._gitUrl;
   }
 
+  // last_commit_id - computed: false, optional: true, required: false
+  private _lastCommitId?: string; 
+  public get lastCommitId() {
+    return this.getStringAttribute('last_commit_id');
+  }
+  public set lastCommitId(value: string) {
+    this._lastCommitId = value;
+  }
+  public resetLastCommitId() {
+    this._lastCommitId = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get lastCommitIdInput() {
+    return this._lastCommitId;
+  }
+
   // publishing_enabled - computed: false, optional: true, required: false
   private _publishingEnabled?: boolean | cdktn.IResolvable; 
   public get publishingEnabled() {
@@ -325,15 +388,21 @@ export class DataFactoryGithubConfigurationOutputReference extends cdktn.Complex
 }
 export interface DataFactoryGlobalParameter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#name DataFactory#name}
+  * The global parameter name.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#name DataFactory#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#type DataFactory#type}
+  * The global parameter type.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#type DataFactory#type}
   */
   readonly type: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#value DataFactory#value}
+  * The global parameter value.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#value DataFactory#value}
   */
   readonly value: string;
 }
@@ -498,11 +567,15 @@ export class DataFactoryGlobalParameterList extends cdktn.ComplexList {
 }
 export interface DataFactoryIdentity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#identity_ids DataFactory#identity_ids}
+  * A set of User Assigned Managed Identity IDs to assign to this resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#identity_ids DataFactory#identity_ids}
   */
   readonly identityIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#type DataFactory#type}
+  * The type of Managed Service Identity to configure on this resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#type DataFactory#type}
   */
   readonly type: string;
 }
@@ -622,19 +695,19 @@ export class DataFactoryIdentityOutputReference extends cdktn.ComplexObject {
 }
 export interface DataFactoryTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#create DataFactory#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#create DataFactory#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#delete DataFactory#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#delete DataFactory#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#read DataFactory#read}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#read DataFactory#read}
   */
   readonly read?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#update DataFactory#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#update DataFactory#update}
   */
   readonly update?: string;
 }
@@ -815,31 +888,45 @@ export class DataFactoryTimeoutsOutputReference extends cdktn.ComplexObject {
 }
 export interface DataFactoryVstsConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#account_name DataFactory#account_name}
+  * The VSTS account name.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#account_name DataFactory#account_name}
   */
   readonly accountName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#branch_name DataFactory#branch_name}
+  * The branch of the repository to get code from.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#branch_name DataFactory#branch_name}
   */
   readonly branchName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#project_name DataFactory#project_name}
+  * The name of the VSTS project.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#project_name DataFactory#project_name}
   */
   readonly projectName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#publishing_enabled DataFactory#publishing_enabled}
+  * Whether automated publishing is enabled.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#publishing_enabled DataFactory#publishing_enabled}
   */
   readonly publishingEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#repository_name DataFactory#repository_name}
+  * The name of the git repository.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#repository_name DataFactory#repository_name}
   */
   readonly repositoryName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#root_folder DataFactory#root_folder}
+  * The root folder within the repository. Set to `/` for the top level.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#root_folder DataFactory#root_folder}
   */
   readonly rootFolder: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#tenant_id DataFactory#tenant_id}
+  * The Tenant ID associated with the VSTS account.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#tenant_id DataFactory#tenant_id}
   */
   readonly tenantId: string;
 }
@@ -1079,7 +1166,7 @@ export class DataFactoryVstsConfigurationOutputReference extends cdktn.ComplexOb
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory azurerm_data_factory}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory azurerm_data_factory}
 */
 export class DataFactory extends cdktn.TerraformResource {
 
@@ -1095,7 +1182,7 @@ export class DataFactory extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a DataFactory resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataFactory to import
-  * @param importFromId The id of the existing DataFactory that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataFactory that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataFactory to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1107,7 +1194,7 @@ export class DataFactory extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory azurerm_data_factory} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory azurerm_data_factory} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1118,7 +1205,7 @@ export class DataFactory extends cdktn.TerraformResource {
       terraformResourceType: 'azurerm_data_factory',
       terraformGeneratorMetadata: {
         providerName: 'azurerm',
-        providerVersion: '5.15.0',
+        providerVersion: '5.16.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,
