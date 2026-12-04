@@ -571,6 +571,7 @@ Object.defineProperty(exports, 'machineLearningDatastoreBlobstorage', { get: fun
 Object.defineProperty(exports, 'machineLearningDatastoreDatalakeGen2', { get: function () { return require('./machine-learning-datastore-datalake-gen2'); } });
 Object.defineProperty(exports, 'machineLearningDatastoreFileshare', { get: function () { return require('./machine-learning-datastore-fileshare'); } });
 Object.defineProperty(exports, 'machineLearningInferenceCluster', { get: function () { return require('./machine-learning-inference-cluster'); } });
+Object.defineProperty(exports, 'machineLearningRegistry', { get: function () { return require('./machine-learning-registry'); } });
 Object.defineProperty(exports, 'machineLearningSynapseSpark', { get: function () { return require('./machine-learning-synapse-spark'); } });
 Object.defineProperty(exports, 'machineLearningWorkspace', { get: function () { return require('./machine-learning-workspace'); } });
 Object.defineProperty(exports, 'machineLearningWorkspaceNetworkOutboundRuleFqdn', { get: function () { return require('./machine-learning-workspace-network-outbound-rule-fqdn'); } });
@@ -1315,6 +1316,7 @@ Object.defineProperty(exports, 'dataAzurermLogAnalyticsWorkspaceTable', { get: f
 Object.defineProperty(exports, 'dataAzurermLogicAppIntegrationAccount', { get: function () { return require('./data-azurerm-logic-app-integration-account'); } });
 Object.defineProperty(exports, 'dataAzurermLogicAppStandard', { get: function () { return require('./data-azurerm-logic-app-standard'); } });
 Object.defineProperty(exports, 'dataAzurermLogicAppWorkflow', { get: function () { return require('./data-azurerm-logic-app-workflow'); } });
+Object.defineProperty(exports, 'dataAzurermMachineLearningRegistry', { get: function () { return require('./data-azurerm-machine-learning-registry'); } });
 Object.defineProperty(exports, 'dataAzurermMachineLearningWorkspace', { get: function () { return require('./data-azurerm-machine-learning-workspace'); } });
 Object.defineProperty(exports, 'dataAzurermMaintenanceConfiguration', { get: function () { return require('./data-azurerm-maintenance-configuration'); } });
 Object.defineProperty(exports, 'dataAzurermManagedApi', { get: function () { return require('./data-azurerm-managed-api'); } });
