@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic
+// https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,27 +15,27 @@ export interface ApiManagementDiagnosticConfig extends cdktn.TerraformMetaArgume
   /**
   * Always log errors. Send telemetry if there is an erroneous condition, regardless of sampling settings.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#always_log_errors ApiManagementDiagnostic#always_log_errors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#always_log_errors ApiManagementDiagnostic#always_log_errors}
   */
   readonly alwaysLogErrors?: boolean | cdktn.IResolvable;
   /**
   * The ID of the target API Management Logger where the API Management Diagnostic should be saved.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#api_management_logger_id ApiManagementDiagnostic#api_management_logger_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#api_management_logger_id ApiManagementDiagnostic#api_management_logger_id}
   */
   readonly apiManagementLoggerId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#api_management_name ApiManagementDiagnostic#api_management_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#api_management_name ApiManagementDiagnostic#api_management_name}
   */
   readonly apiManagementName: string;
   /**
   * The HTTP Correlation Protocol to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#http_correlation_protocol ApiManagementDiagnostic#http_correlation_protocol}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#http_correlation_protocol ApiManagementDiagnostic#http_correlation_protocol}
   */
   readonly httpCorrelationProtocol?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#id ApiManagementDiagnostic#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#id ApiManagementDiagnostic#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -44,71 +44,73 @@ export interface ApiManagementDiagnosticConfig extends cdktn.TerraformMetaArgume
   /**
   * The diagnostic identifier for the API Management Service. At this time the.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#identifier ApiManagementDiagnostic#identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#identifier ApiManagementDiagnostic#identifier}
   */
   readonly identifier: string;
   /**
   * Log client IP address.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#log_client_ip ApiManagementDiagnostic#log_client_ip}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#log_client_ip ApiManagementDiagnostic#log_client_ip}
   */
   readonly logClientIp?: boolean | cdktn.IResolvable;
   /**
   * Whether custom metrics emitted via the `emit-metric` policy are sent to Application Insights.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#metrics_enabled ApiManagementDiagnostic#metrics_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#metrics_enabled ApiManagementDiagnostic#metrics_enabled}
   */
   readonly metricsEnabled?: boolean | cdktn.IResolvable;
   /**
   * The format of the Operation Name for Application Insights telemetries.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#operation_name_format ApiManagementDiagnostic#operation_name_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#operation_name_format ApiManagementDiagnostic#operation_name_format}
   */
   readonly operationNameFormat?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#resource_group_name ApiManagementDiagnostic#resource_group_name}
+  * The name of the resource group in which to create the resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#resource_group_name ApiManagementDiagnostic#resource_group_name}
   */
   readonly resourceGroupName: string;
   /**
-  * Sampling (%). For high traffic APIs, please read this [documentation](https://learn.microsoft.com/azure/api-management/api-management-howto-app-insights#performance-implications-and-log-sampling) to understand performance implications and log sampling.
+  * Sampling (%). For high traffic APIs, read this [documentation](https://learn.microsoft.com/azure/api-management/api-management-howto-app-insights#performance-implications-and-log-sampling) to understand performance implications and log sampling.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#sampling_percentage ApiManagementDiagnostic#sampling_percentage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#sampling_percentage ApiManagementDiagnostic#sampling_percentage}
   */
   readonly samplingPercentage?: number;
   /**
   * Logging verbosity.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#verbosity ApiManagementDiagnostic#verbosity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#verbosity ApiManagementDiagnostic#verbosity}
   */
   readonly verbosity?: string;
   /**
   * backend_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#backend_request ApiManagementDiagnostic#backend_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#backend_request ApiManagementDiagnostic#backend_request}
   */
   readonly backendRequest?: ApiManagementDiagnosticBackendRequest;
   /**
   * backend_response block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#backend_response ApiManagementDiagnostic#backend_response}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#backend_response ApiManagementDiagnostic#backend_response}
   */
   readonly backendResponse?: ApiManagementDiagnosticBackendResponse;
   /**
   * frontend_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#frontend_request ApiManagementDiagnostic#frontend_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#frontend_request ApiManagementDiagnostic#frontend_request}
   */
   readonly frontendRequest?: ApiManagementDiagnosticFrontendRequest;
   /**
   * frontend_response block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#frontend_response ApiManagementDiagnostic#frontend_response}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#frontend_response ApiManagementDiagnostic#frontend_response}
   */
   readonly frontendResponse?: ApiManagementDiagnosticFrontendResponse;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#timeouts ApiManagementDiagnostic#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#timeouts ApiManagementDiagnostic#timeouts}
   */
   readonly timeouts?: ApiManagementDiagnosticTimeouts;
 }
@@ -116,13 +118,13 @@ export interface ApiManagementDiagnosticBackendRequestDataMaskingHeaders {
   /**
   * The data masking mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
   */
   readonly mode: string;
   /**
   * The name of the header or the query parameter to mask.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
   */
   readonly value: string;
 }
@@ -263,13 +265,13 @@ export interface ApiManagementDiagnosticBackendRequestDataMaskingQueryParams {
   /**
   * The data masking mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
   */
   readonly mode: string;
   /**
   * The name of the header or the query parameter to mask.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
   */
   readonly value: string;
 }
@@ -410,13 +412,13 @@ export interface ApiManagementDiagnosticBackendRequestDataMasking {
   /**
   * headers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#headers ApiManagementDiagnostic#headers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#headers ApiManagementDiagnostic#headers}
   */
   readonly headers?: ApiManagementDiagnosticBackendRequestDataMaskingHeaders[] | cdktn.IResolvable;
   /**
   * query_params block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#query_params ApiManagementDiagnostic#query_params}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#query_params ApiManagementDiagnostic#query_params}
   */
   readonly queryParams?: ApiManagementDiagnosticBackendRequestDataMaskingQueryParams[] | cdktn.IResolvable;
 }
@@ -531,19 +533,19 @@ export interface ApiManagementDiagnosticBackendRequest {
   /**
   * Number of payload bytes to log (up to 8192).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#body_bytes ApiManagementDiagnostic#body_bytes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#body_bytes ApiManagementDiagnostic#body_bytes}
   */
   readonly bodyBytes?: number;
   /**
   * A list of headers to log.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#headers_to_log ApiManagementDiagnostic#headers_to_log}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#headers_to_log ApiManagementDiagnostic#headers_to_log}
   */
   readonly headersToLog?: string[];
   /**
   * data_masking block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#data_masking ApiManagementDiagnostic#data_masking}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#data_masking ApiManagementDiagnostic#data_masking}
   */
   readonly dataMasking?: ApiManagementDiagnosticBackendRequestDataMasking;
 }
@@ -687,13 +689,13 @@ export interface ApiManagementDiagnosticBackendResponseDataMaskingHeaders {
   /**
   * The data masking mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
   */
   readonly mode: string;
   /**
   * The name of the header or the query parameter to mask.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
   */
   readonly value: string;
 }
@@ -834,13 +836,13 @@ export interface ApiManagementDiagnosticBackendResponseDataMaskingQueryParams {
   /**
   * The data masking mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
   */
   readonly mode: string;
   /**
   * The name of the header or the query parameter to mask.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
   */
   readonly value: string;
 }
@@ -981,13 +983,13 @@ export interface ApiManagementDiagnosticBackendResponseDataMasking {
   /**
   * headers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#headers ApiManagementDiagnostic#headers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#headers ApiManagementDiagnostic#headers}
   */
   readonly headers?: ApiManagementDiagnosticBackendResponseDataMaskingHeaders[] | cdktn.IResolvable;
   /**
   * query_params block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#query_params ApiManagementDiagnostic#query_params}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#query_params ApiManagementDiagnostic#query_params}
   */
   readonly queryParams?: ApiManagementDiagnosticBackendResponseDataMaskingQueryParams[] | cdktn.IResolvable;
 }
@@ -1102,19 +1104,19 @@ export interface ApiManagementDiagnosticBackendResponse {
   /**
   * Number of payload bytes to log (up to 8192).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#body_bytes ApiManagementDiagnostic#body_bytes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#body_bytes ApiManagementDiagnostic#body_bytes}
   */
   readonly bodyBytes?: number;
   /**
   * A list of headers to log.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#headers_to_log ApiManagementDiagnostic#headers_to_log}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#headers_to_log ApiManagementDiagnostic#headers_to_log}
   */
   readonly headersToLog?: string[];
   /**
   * data_masking block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#data_masking ApiManagementDiagnostic#data_masking}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#data_masking ApiManagementDiagnostic#data_masking}
   */
   readonly dataMasking?: ApiManagementDiagnosticBackendResponseDataMasking;
 }
@@ -1258,13 +1260,13 @@ export interface ApiManagementDiagnosticFrontendRequestDataMaskingHeaders {
   /**
   * The data masking mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
   */
   readonly mode: string;
   /**
   * The name of the header or the query parameter to mask.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
   */
   readonly value: string;
 }
@@ -1405,13 +1407,13 @@ export interface ApiManagementDiagnosticFrontendRequestDataMaskingQueryParams {
   /**
   * The data masking mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
   */
   readonly mode: string;
   /**
   * The name of the header or the query parameter to mask.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
   */
   readonly value: string;
 }
@@ -1552,13 +1554,13 @@ export interface ApiManagementDiagnosticFrontendRequestDataMasking {
   /**
   * headers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#headers ApiManagementDiagnostic#headers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#headers ApiManagementDiagnostic#headers}
   */
   readonly headers?: ApiManagementDiagnosticFrontendRequestDataMaskingHeaders[] | cdktn.IResolvable;
   /**
   * query_params block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#query_params ApiManagementDiagnostic#query_params}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#query_params ApiManagementDiagnostic#query_params}
   */
   readonly queryParams?: ApiManagementDiagnosticFrontendRequestDataMaskingQueryParams[] | cdktn.IResolvable;
 }
@@ -1673,19 +1675,19 @@ export interface ApiManagementDiagnosticFrontendRequest {
   /**
   * Number of payload bytes to log (up to 8192).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#body_bytes ApiManagementDiagnostic#body_bytes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#body_bytes ApiManagementDiagnostic#body_bytes}
   */
   readonly bodyBytes?: number;
   /**
   * A list of headers to log.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#headers_to_log ApiManagementDiagnostic#headers_to_log}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#headers_to_log ApiManagementDiagnostic#headers_to_log}
   */
   readonly headersToLog?: string[];
   /**
   * data_masking block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#data_masking ApiManagementDiagnostic#data_masking}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#data_masking ApiManagementDiagnostic#data_masking}
   */
   readonly dataMasking?: ApiManagementDiagnosticFrontendRequestDataMasking;
 }
@@ -1829,13 +1831,13 @@ export interface ApiManagementDiagnosticFrontendResponseDataMaskingHeaders {
   /**
   * The data masking mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
   */
   readonly mode: string;
   /**
   * The name of the header or the query parameter to mask.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
   */
   readonly value: string;
 }
@@ -1976,13 +1978,13 @@ export interface ApiManagementDiagnosticFrontendResponseDataMaskingQueryParams {
   /**
   * The data masking mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#mode ApiManagementDiagnostic#mode}
   */
   readonly mode: string;
   /**
   * The name of the header or the query parameter to mask.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#value ApiManagementDiagnostic#value}
   */
   readonly value: string;
 }
@@ -2123,13 +2125,13 @@ export interface ApiManagementDiagnosticFrontendResponseDataMasking {
   /**
   * headers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#headers ApiManagementDiagnostic#headers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#headers ApiManagementDiagnostic#headers}
   */
   readonly headers?: ApiManagementDiagnosticFrontendResponseDataMaskingHeaders[] | cdktn.IResolvable;
   /**
   * query_params block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#query_params ApiManagementDiagnostic#query_params}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#query_params ApiManagementDiagnostic#query_params}
   */
   readonly queryParams?: ApiManagementDiagnosticFrontendResponseDataMaskingQueryParams[] | cdktn.IResolvable;
 }
@@ -2244,19 +2246,19 @@ export interface ApiManagementDiagnosticFrontendResponse {
   /**
   * Number of payload bytes to log (up to 8192).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#body_bytes ApiManagementDiagnostic#body_bytes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#body_bytes ApiManagementDiagnostic#body_bytes}
   */
   readonly bodyBytes?: number;
   /**
   * A list of headers to log.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#headers_to_log ApiManagementDiagnostic#headers_to_log}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#headers_to_log ApiManagementDiagnostic#headers_to_log}
   */
   readonly headersToLog?: string[];
   /**
   * data_masking block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#data_masking ApiManagementDiagnostic#data_masking}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#data_masking ApiManagementDiagnostic#data_masking}
   */
   readonly dataMasking?: ApiManagementDiagnosticFrontendResponseDataMasking;
 }
@@ -2398,19 +2400,19 @@ export class ApiManagementDiagnosticFrontendResponseOutputReference extends cdkt
 }
 export interface ApiManagementDiagnosticTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#create ApiManagementDiagnostic#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#create ApiManagementDiagnostic#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#delete ApiManagementDiagnostic#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#delete ApiManagementDiagnostic#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#read ApiManagementDiagnostic#read}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#read ApiManagementDiagnostic#read}
   */
   readonly read?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#update ApiManagementDiagnostic#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#update ApiManagementDiagnostic#update}
   */
   readonly update?: string;
 }
@@ -2591,7 +2593,7 @@ export class ApiManagementDiagnosticTimeoutsOutputReference extends cdktn.Comple
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic azurerm_api_management_diagnostic}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic azurerm_api_management_diagnostic}
 */
 export class ApiManagementDiagnostic extends cdktn.TerraformResource {
 
@@ -2607,7 +2609,7 @@ export class ApiManagementDiagnostic extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ApiManagementDiagnostic resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ApiManagementDiagnostic to import
-  * @param importFromId The id of the existing ApiManagementDiagnostic that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ApiManagementDiagnostic that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ApiManagementDiagnostic to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2619,7 +2621,7 @@ export class ApiManagementDiagnostic extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_diagnostic azurerm_api_management_diagnostic} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_diagnostic azurerm_api_management_diagnostic} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2630,7 +2632,7 @@ export class ApiManagementDiagnostic extends cdktn.TerraformResource {
       terraformResourceType: 'azurerm_api_management_diagnostic',
       terraformGeneratorMetadata: {
         providerName: 'azurerm',
-        providerVersion: '5.15.0',
+        providerVersion: '5.16.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,
