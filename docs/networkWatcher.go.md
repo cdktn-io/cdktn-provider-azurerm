@@ -4,7 +4,7 @@
 
 ### NetworkWatcher <a name="NetworkWatcher" id="@cdktn/provider-azurerm.networkWatcher.NetworkWatcher"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher azurerm_network_watcher}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher azurerm_network_watcher}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkWatcher.NetworkWatcher.Initializer"></a>
 
@@ -523,7 +523,7 @@ The construct id used in the generated config for the NetworkWatcher to import.
 
 The id of the existing NetworkWatcher that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -885,11 +885,11 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/networkwatcher
 | <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#location NetworkWatcher#location}. |
-| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#name NetworkWatcher#name}. |
-| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#resource_group_name NetworkWatcher#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#id NetworkWatcher#id}. |
-| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#tags NetworkWatcher#tags}. |
+| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.location">Location</a></code> | <code>*string</code> | The Azure Region in which to provision the resource. |
+| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.name">Name</a></code> | <code>*string</code> | The name of the Network Watcher. |
+| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#id NetworkWatcher#id}. |
+| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherTimeouts">NetworkWatcherTimeouts</a></code> | timeouts block. |
 
 ---
@@ -972,7 +972,9 @@ Location *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#location NetworkWatcher#location}.
+The Azure Region in which to provision the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#location NetworkWatcher#location}
 
 ---
 
@@ -984,7 +986,9 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#name NetworkWatcher#name}.
+The name of the Network Watcher.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#name NetworkWatcher#name}
 
 ---
 
@@ -996,7 +1000,9 @@ ResourceGroupName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#resource_group_name NetworkWatcher#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#resource_group_name NetworkWatcher#resource_group_name}
 
 ---
 
@@ -1008,7 +1014,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#id NetworkWatcher#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#id NetworkWatcher#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1023,7 +1029,9 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#tags NetworkWatcher#tags}.
+A mapping of tags which should be assigned to the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#tags NetworkWatcher#tags}
 
 ---
 
@@ -1037,7 +1045,7 @@ Timeouts NetworkWatcherTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#timeouts NetworkWatcher#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#timeouts NetworkWatcher#timeouts}
 
 ---
 
@@ -1060,10 +1068,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/networkwatcher
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#create NetworkWatcher#create}. |
-| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#delete NetworkWatcher#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#read NetworkWatcher#read}. |
-| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#update NetworkWatcher#update}. |
+| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#create NetworkWatcher#create}. |
+| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#delete NetworkWatcher#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#read NetworkWatcher#read}. |
+| <code><a href="#@cdktn/provider-azurerm.networkWatcher.NetworkWatcherTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#update NetworkWatcher#update}. |
 
 ---
 
@@ -1075,7 +1083,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#create NetworkWatcher#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#create NetworkWatcher#create}.
 
 ---
 
@@ -1087,7 +1095,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#delete NetworkWatcher#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#delete NetworkWatcher#delete}.
 
 ---
 
@@ -1099,7 +1107,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#read NetworkWatcher#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#read NetworkWatcher#read}.
 
 ---
 
@@ -1111,7 +1119,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher#update NetworkWatcher#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher#update NetworkWatcher#update}.
 
 ---
 

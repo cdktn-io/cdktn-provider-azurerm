@@ -4,7 +4,7 @@
 
 ### AppServiceCertificateOrder <a name="AppServiceCertificateOrder" id="@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrder"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order azurerm_app_service_certificate_order}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order azurerm_app_service_certificate_order}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrder.Initializer"></a>
 
@@ -565,7 +565,7 @@ The construct id used in the generated config for the AppServiceCertificateOrder
 
 The id of the existing AppServiceCertificateOrder that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1177,18 +1177,18 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/appservicecert
 | <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#location AppServiceCertificateOrder#location}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#name AppServiceCertificateOrder#name}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#resource_group_name AppServiceCertificateOrder#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.autoRenew">AutoRenew</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#auto_renew AppServiceCertificateOrder#auto_renew}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.csr">Csr</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#csr AppServiceCertificateOrder#csr}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.distinguishedName">DistinguishedName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#distinguished_name AppServiceCertificateOrder#distinguished_name}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#id AppServiceCertificateOrder#id}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.keySize">KeySize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#key_size AppServiceCertificateOrder#key_size}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.productType">ProductType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#product_type AppServiceCertificateOrder#product_type}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#tags AppServiceCertificateOrder#tags}. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.location">Location</a></code> | <code>*string</code> | The Azure Region in which to provision the resource. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.name">Name</a></code> | <code>*string</code> | The name of the certificate. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.autoRenew">AutoRenew</a></code> | <code>interface{}</code> | True if the certificate should be automatically renewed when it expires; otherwise, false. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.csr">Csr</a></code> | <code>*string</code> | Last CSR that was created for this order. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.distinguishedName">DistinguishedName</a></code> | <code>*string</code> | The Distinguished Name for the App Service Certificate Order. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#id AppServiceCertificateOrder#id}. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.keySize">KeySize</a></code> | <code>*f64</code> | Certificate key size. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.productType">ProductType</a></code> | <code>*string</code> | Certificate product type, such as `Standard` or `WildCard`. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderTimeouts">AppServiceCertificateOrderTimeouts</a></code> | timeouts block. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.validityInYears">ValidityInYears</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#validity_in_years AppServiceCertificateOrder#validity_in_years}. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderConfig.property.validityInYears">ValidityInYears</a></code> | <code>*f64</code> | Duration in years (must be between `1` and `3`). |
 
 ---
 
@@ -1270,7 +1270,9 @@ Location *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#location AppServiceCertificateOrder#location}.
+The Azure Region in which to provision the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#location AppServiceCertificateOrder#location}
 
 ---
 
@@ -1282,7 +1284,9 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#name AppServiceCertificateOrder#name}.
+The name of the certificate.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#name AppServiceCertificateOrder#name}
 
 ---
 
@@ -1294,7 +1298,9 @@ ResourceGroupName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#resource_group_name AppServiceCertificateOrder#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#resource_group_name AppServiceCertificateOrder#resource_group_name}
 
 ---
 
@@ -1306,7 +1312,9 @@ AutoRenew interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#auto_renew AppServiceCertificateOrder#auto_renew}.
+True if the certificate should be automatically renewed when it expires; otherwise, false.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#auto_renew AppServiceCertificateOrder#auto_renew}
 
 ---
 
@@ -1318,7 +1326,9 @@ Csr *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#csr AppServiceCertificateOrder#csr}.
+Last CSR that was created for this order.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#csr AppServiceCertificateOrder#csr}
 
 ---
 
@@ -1330,7 +1340,9 @@ DistinguishedName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#distinguished_name AppServiceCertificateOrder#distinguished_name}.
+The Distinguished Name for the App Service Certificate Order.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#distinguished_name AppServiceCertificateOrder#distinguished_name}
 
 ---
 
@@ -1342,7 +1354,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#id AppServiceCertificateOrder#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#id AppServiceCertificateOrder#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1357,7 +1369,9 @@ KeySize *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#key_size AppServiceCertificateOrder#key_size}.
+Certificate key size.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#key_size AppServiceCertificateOrder#key_size}
 
 ---
 
@@ -1369,7 +1383,9 @@ ProductType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#product_type AppServiceCertificateOrder#product_type}.
+Certificate product type, such as `Standard` or `WildCard`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#product_type AppServiceCertificateOrder#product_type}
 
 ---
 
@@ -1381,7 +1397,9 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#tags AppServiceCertificateOrder#tags}.
+A mapping of tags which should be assigned to the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#tags AppServiceCertificateOrder#tags}
 
 ---
 
@@ -1395,7 +1413,7 @@ Timeouts AppServiceCertificateOrderTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#timeouts AppServiceCertificateOrder#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#timeouts AppServiceCertificateOrder#timeouts}
 
 ---
 
@@ -1407,7 +1425,9 @@ ValidityInYears *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#validity_in_years AppServiceCertificateOrder#validity_in_years}.
+Duration in years (must be between `1` and `3`).
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#validity_in_years AppServiceCertificateOrder#validity_in_years}
 
 ---
 
@@ -1430,10 +1450,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/appservicecert
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#create AppServiceCertificateOrder#create}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#delete AppServiceCertificateOrder#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#read AppServiceCertificateOrder#read}. |
-| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#update AppServiceCertificateOrder#update}. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#create AppServiceCertificateOrder#create}. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#delete AppServiceCertificateOrder#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#read AppServiceCertificateOrder#read}. |
+| <code><a href="#@cdktn/provider-azurerm.appServiceCertificateOrder.AppServiceCertificateOrderTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#update AppServiceCertificateOrder#update}. |
 
 ---
 
@@ -1445,7 +1465,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#create AppServiceCertificateOrder#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#create AppServiceCertificateOrder#create}.
 
 ---
 
@@ -1457,7 +1477,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#delete AppServiceCertificateOrder#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#delete AppServiceCertificateOrder#delete}.
 
 ---
 
@@ -1469,7 +1489,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#read AppServiceCertificateOrder#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#read AppServiceCertificateOrder#read}.
 
 ---
 
@@ -1481,7 +1501,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_certificate_order#update AppServiceCertificateOrder#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_certificate_order#update AppServiceCertificateOrder#update}.
 
 ---
 

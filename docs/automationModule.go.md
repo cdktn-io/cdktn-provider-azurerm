@@ -4,7 +4,7 @@
 
 ### AutomationModule <a name="AutomationModule" id="@cdktn/provider-azurerm.automationModule.AutomationModule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module azurerm_automation_module}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module azurerm_automation_module}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationModule.AutomationModule.Initializer"></a>
 
@@ -529,7 +529,7 @@ The construct id used in the generated config for the AutomationModule to import
 
 The id of the existing AutomationModule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -891,11 +891,11 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/automationmodu
 | <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.automationAccountName">AutomationAccountName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#automation_account_name AutomationModule#automation_account_name}. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.automationAccountName">AutomationAccountName</a></code> | <code>*string</code> | The name of the Automation Account in which the Module is created. |
 | <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.moduleLink">ModuleLink</a></code> | <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleModuleLink">AutomationModuleModuleLink</a></code> | module_link block. |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#name AutomationModule#name}. |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#resource_group_name AutomationModule#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#id AutomationModule#id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.name">Name</a></code> | <code>*string</code> | The name of the Module. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#id AutomationModule#id}. |
 | <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleTimeouts">AutomationModuleTimeouts</a></code> | timeouts block. |
 
 ---
@@ -978,7 +978,9 @@ AutomationAccountName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#automation_account_name AutomationModule#automation_account_name}.
+The name of the Automation Account in which the Module is created.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#automation_account_name AutomationModule#automation_account_name}
 
 ---
 
@@ -992,7 +994,7 @@ ModuleLink AutomationModuleModuleLink
 
 module_link block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#module_link AutomationModule#module_link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#module_link AutomationModule#module_link}
 
 ---
 
@@ -1004,7 +1006,9 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#name AutomationModule#name}.
+The name of the Module.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#name AutomationModule#name}
 
 ---
 
@@ -1016,7 +1020,9 @@ ResourceGroupName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#resource_group_name AutomationModule#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#resource_group_name AutomationModule#resource_group_name}
 
 ---
 
@@ -1028,7 +1034,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#id AutomationModule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#id AutomationModule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1045,7 +1051,7 @@ Timeouts AutomationModuleTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#timeouts AutomationModule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#timeouts AutomationModule#timeouts}
 
 ---
 
@@ -1066,7 +1072,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/automationmodu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleModuleLink.property.uri">Uri</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#uri AutomationModule#uri}. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleModuleLink.property.uri">Uri</a></code> | <code>*string</code> | The URI of the module content (zip or nupkg). |
 | <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleModuleLink.property.hash">Hash</a></code> | <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleModuleLinkHash">AutomationModuleModuleLinkHash</a></code> | hash block. |
 
 ---
@@ -1079,7 +1085,9 @@ Uri *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#uri AutomationModule#uri}.
+The URI of the module content (zip or nupkg).
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#uri AutomationModule#uri}
 
 ---
 
@@ -1093,7 +1101,7 @@ Hash AutomationModuleModuleLinkHash
 
 hash block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#hash AutomationModule#hash}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#hash AutomationModule#hash}
 
 ---
 
@@ -1114,8 +1122,8 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/automationmodu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleModuleLinkHash.property.algorithm">Algorithm</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#algorithm AutomationModule#algorithm}. |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleModuleLinkHash.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#value AutomationModule#value}. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleModuleLinkHash.property.algorithm">Algorithm</a></code> | <code>*string</code> | The algorithm used for the hash content. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleModuleLinkHash.property.value">Value</a></code> | <code>*string</code> | The hash value of the content. |
 
 ---
 
@@ -1127,7 +1135,9 @@ Algorithm *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#algorithm AutomationModule#algorithm}.
+The algorithm used for the hash content.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#algorithm AutomationModule#algorithm}
 
 ---
 
@@ -1139,7 +1149,9 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#value AutomationModule#value}.
+The hash value of the content.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#value AutomationModule#value}
 
 ---
 
@@ -1162,10 +1174,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/automationmodu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#create AutomationModule#create}. |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#delete AutomationModule#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#read AutomationModule#read}. |
-| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#update AutomationModule#update}. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#create AutomationModule#create}. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#delete AutomationModule#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#read AutomationModule#read}. |
+| <code><a href="#@cdktn/provider-azurerm.automationModule.AutomationModuleTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#update AutomationModule#update}. |
 
 ---
 
@@ -1177,7 +1189,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#create AutomationModule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#create AutomationModule#create}.
 
 ---
 
@@ -1189,7 +1201,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#delete AutomationModule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#delete AutomationModule#delete}.
 
 ---
 
@@ -1201,7 +1213,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#read AutomationModule#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#read AutomationModule#read}.
 
 ---
 
@@ -1213,7 +1225,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#update AutomationModule#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#update AutomationModule#update}.
 
 ---
 

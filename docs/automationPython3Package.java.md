@@ -4,7 +4,7 @@
 
 ### AutomationPython3Package <a name="AutomationPython3Package" id="@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package azurerm_automation_python3_package}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package azurerm_automation_python3_package}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer"></a>
 
@@ -43,15 +43,15 @@ AutomationPython3Package.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.automationAccountName">automationAccountName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#automation_account_name AutomationPython3Package#automation_account_name}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.contentUri">contentUri</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#content_uri AutomationPython3Package#content_uri}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#name AutomationPython3Package#name}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.resourceGroupName">resourceGroupName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#resource_group_name AutomationPython3Package#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.contentVersion">contentVersion</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#content_version AutomationPython3Package#content_version}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.hashAlgorithm">hashAlgorithm</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#hash_algorithm AutomationPython3Package#hash_algorithm}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.hashValue">hashValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#hash_value AutomationPython3Package#hash_value}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#id AutomationPython3Package#id}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#tags AutomationPython3Package#tags}. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.automationAccountName">automationAccountName</a></code> | <code>java.lang.String</code> | The name of the Automation Account in which the Python3 Package is created. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.contentUri">contentUri</a></code> | <code>java.lang.String</code> | The URL of the python package. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | The name which should be used for this Automation Python3 Package. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.resourceGroupName">resourceGroupName</a></code> | <code>java.lang.String</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.contentVersion">contentVersion</a></code> | <code>java.lang.String</code> | The version of the python3 package. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.hashAlgorithm">hashAlgorithm</a></code> | <code>java.lang.String</code> | The hash algorithm used to hash the content of the python3 package. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.hashValue">hashValue</a></code> | <code>java.lang.String</code> | The hash value of the content. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#id AutomationPython3Package#id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3Package.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts">AutomationPython3PackageTimeouts</a></code> | timeouts block. |
 
 ---
@@ -120,7 +120,9 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#automation_account_name AutomationPython3Package#automation_account_name}.
+The name of the Automation Account in which the Python3 Package is created.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#automation_account_name AutomationPython3Package#automation_account_name}
 
 ---
 
@@ -128,7 +130,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#content_uri AutomationPython3Package#content_uri}.
+The URL of the python package.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#content_uri AutomationPython3Package#content_uri}
 
 ---
 
@@ -136,7 +140,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#name AutomationPython3Package#name}.
+The name which should be used for this Automation Python3 Package.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#name AutomationPython3Package#name}
 
 ---
 
@@ -144,7 +150,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#resource_group_name AutomationPython3Package#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#resource_group_name AutomationPython3Package#resource_group_name}
 
 ---
 
@@ -152,7 +160,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#content_version AutomationPython3Package#content_version}.
+The version of the python3 package.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#content_version AutomationPython3Package#content_version}
 
 ---
 
@@ -160,7 +170,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#hash_algorithm AutomationPython3Package#hash_algorithm}.
+The hash algorithm used to hash the content of the python3 package.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#hash_algorithm AutomationPython3Package#hash_algorithm}
 
 ---
 
@@ -168,7 +180,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#hash_value AutomationPython3Package#hash_value}.
+The hash value of the content.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#hash_value AutomationPython3Package#hash_value}
 
 ---
 
@@ -176,7 +190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#id AutomationPython3Package#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#id AutomationPython3Package#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -187,7 +201,9 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.util.Map<java.lang.String, java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#tags AutomationPython3Package#tags}.
+A mapping of tags which should be assigned to the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#tags AutomationPython3Package#tags}
 
 ---
 
@@ -197,7 +213,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#timeouts AutomationPython3Package#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#timeouts AutomationPython3Package#timeouts}
 
 ---
 
@@ -701,7 +717,7 @@ The construct id used in the generated config for the AutomationPython3Package t
 
 The id of the existing AutomationPython3Package that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1155,15 +1171,15 @@ AutomationPython3PackageConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.automationAccountName">automationAccountName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#automation_account_name AutomationPython3Package#automation_account_name}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.contentUri">contentUri</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#content_uri AutomationPython3Package#content_uri}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#name AutomationPython3Package#name}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#resource_group_name AutomationPython3Package#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.contentVersion">contentVersion</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#content_version AutomationPython3Package#content_version}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.hashAlgorithm">hashAlgorithm</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#hash_algorithm AutomationPython3Package#hash_algorithm}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.hashValue">hashValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#hash_value AutomationPython3Package#hash_value}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#id AutomationPython3Package#id}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#tags AutomationPython3Package#tags}. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.automationAccountName">automationAccountName</a></code> | <code>java.lang.String</code> | The name of the Automation Account in which the Python3 Package is created. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.contentUri">contentUri</a></code> | <code>java.lang.String</code> | The URL of the python package. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.name">name</a></code> | <code>java.lang.String</code> | The name which should be used for this Automation Python3 Package. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>java.lang.String</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.contentVersion">contentVersion</a></code> | <code>java.lang.String</code> | The version of the python3 package. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.hashAlgorithm">hashAlgorithm</a></code> | <code>java.lang.String</code> | The hash algorithm used to hash the content of the python3 package. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.hashValue">hashValue</a></code> | <code>java.lang.String</code> | The hash value of the content. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#id AutomationPython3Package#id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts">AutomationPython3PackageTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1246,7 +1262,9 @@ public java.lang.String getAutomationAccountName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#automation_account_name AutomationPython3Package#automation_account_name}.
+The name of the Automation Account in which the Python3 Package is created.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#automation_account_name AutomationPython3Package#automation_account_name}
 
 ---
 
@@ -1258,7 +1276,9 @@ public java.lang.String getContentUri();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#content_uri AutomationPython3Package#content_uri}.
+The URL of the python package.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#content_uri AutomationPython3Package#content_uri}
 
 ---
 
@@ -1270,7 +1290,9 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#name AutomationPython3Package#name}.
+The name which should be used for this Automation Python3 Package.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#name AutomationPython3Package#name}
 
 ---
 
@@ -1282,7 +1304,9 @@ public java.lang.String getResourceGroupName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#resource_group_name AutomationPython3Package#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#resource_group_name AutomationPython3Package#resource_group_name}
 
 ---
 
@@ -1294,7 +1318,9 @@ public java.lang.String getContentVersion();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#content_version AutomationPython3Package#content_version}.
+The version of the python3 package.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#content_version AutomationPython3Package#content_version}
 
 ---
 
@@ -1306,7 +1332,9 @@ public java.lang.String getHashAlgorithm();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#hash_algorithm AutomationPython3Package#hash_algorithm}.
+The hash algorithm used to hash the content of the python3 package.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#hash_algorithm AutomationPython3Package#hash_algorithm}
 
 ---
 
@@ -1318,7 +1346,9 @@ public java.lang.String getHashValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#hash_value AutomationPython3Package#hash_value}.
+The hash value of the content.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#hash_value AutomationPython3Package#hash_value}
 
 ---
 
@@ -1330,7 +1360,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#id AutomationPython3Package#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#id AutomationPython3Package#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1345,7 +1375,9 @@ public java.util.Map<java.lang.String, java.lang.String> getTags();
 
 - *Type:* java.util.Map<java.lang.String, java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#tags AutomationPython3Package#tags}.
+A mapping of tags which should be assigned to the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#tags AutomationPython3Package#tags}
 
 ---
 
@@ -1359,7 +1391,7 @@ public AutomationPython3PackageTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#timeouts AutomationPython3Package#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#timeouts AutomationPython3Package#timeouts}
 
 ---
 
@@ -1382,10 +1414,10 @@ AutomationPython3PackageTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#create AutomationPython3Package#create}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#delete AutomationPython3Package#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#read AutomationPython3Package#read}. |
-| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#update AutomationPython3Package#update}. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#create AutomationPython3Package#create}. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#delete AutomationPython3Package#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#read AutomationPython3Package#read}. |
+| <code><a href="#@cdktn/provider-azurerm.automationPython3Package.AutomationPython3PackageTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#update AutomationPython3Package#update}. |
 
 ---
 
@@ -1397,7 +1429,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#create AutomationPython3Package#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#create AutomationPython3Package#create}.
 
 ---
 
@@ -1409,7 +1441,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#delete AutomationPython3Package#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#delete AutomationPython3Package#delete}.
 
 ---
 
@@ -1421,7 +1453,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#read AutomationPython3Package#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#read AutomationPython3Package#read}.
 
 ---
 
@@ -1433,7 +1465,7 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_python3_package#update AutomationPython3Package#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_python3_package#update AutomationPython3Package#update}.
 
 ---
 

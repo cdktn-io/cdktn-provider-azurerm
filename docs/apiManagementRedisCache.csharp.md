@@ -4,7 +4,7 @@
 
 ### ApiManagementRedisCache <a name="ApiManagementRedisCache" id="@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCache"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache azurerm_api_management_redis_cache}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache azurerm_api_management_redis_cache}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCache.Initializer"></a>
 
@@ -537,7 +537,7 @@ The construct id used in the generated config for the ApiManagementRedisCache to
 
 The id of the existing ApiManagementRedisCache that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -950,7 +950,7 @@ new ApiManagementRedisCacheConfig {
 | <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheConfig.property.name">Name</a></code> | <code>string</code> | The name which should be used for this API Management Redis Cache. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheConfig.property.cacheLocation">CacheLocation</a></code> | <code>string</code> | The location where to use cache from. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheConfig.property.description">Description</a></code> | <code>string</code> | The description of the API Management Redis Cache. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#id ApiManagementRedisCache#id}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#id ApiManagementRedisCache#id}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheConfig.property.redisCacheId">RedisCacheId</a></code> | <code>string</code> | The resource ID of the Cache for Redis. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheTimeouts">ApiManagementRedisCacheTimeouts</a></code> | timeouts block. |
 
@@ -1036,7 +1036,7 @@ public string ApiManagementId { get; set; }
 
 The resource ID of the API Management Service from which to create this external cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#api_management_id ApiManagementRedisCache#api_management_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#api_management_id ApiManagementRedisCache#api_management_id}
 
 ---
 
@@ -1050,7 +1050,7 @@ public string ConnectionString { get; set; }
 
 The connection string to the Cache for Redis.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#connection_string ApiManagementRedisCache#connection_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#connection_string ApiManagementRedisCache#connection_string}
 
 ---
 
@@ -1064,7 +1064,7 @@ public string Name { get; set; }
 
 The name which should be used for this API Management Redis Cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#name ApiManagementRedisCache#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#name ApiManagementRedisCache#name}
 
 ---
 
@@ -1078,7 +1078,7 @@ public string CacheLocation { get; set; }
 
 The location where to use cache from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#cache_location ApiManagementRedisCache#cache_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#cache_location ApiManagementRedisCache#cache_location}
 
 ---
 
@@ -1092,7 +1092,7 @@ public string Description { get; set; }
 
 The description of the API Management Redis Cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#description ApiManagementRedisCache#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#description ApiManagementRedisCache#description}
 
 ---
 
@@ -1104,7 +1104,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#id ApiManagementRedisCache#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#id ApiManagementRedisCache#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1121,7 +1121,7 @@ public string RedisCacheId { get; set; }
 
 The resource ID of the Cache for Redis.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#redis_cache_id ApiManagementRedisCache#redis_cache_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#redis_cache_id ApiManagementRedisCache#redis_cache_id}
 
 ---
 
@@ -1135,7 +1135,7 @@ public ApiManagementRedisCacheTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#timeouts ApiManagementRedisCache#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#timeouts ApiManagementRedisCache#timeouts}
 
 ---
 
@@ -1158,10 +1158,10 @@ new ApiManagementRedisCacheTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#create ApiManagementRedisCache#create}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#delete ApiManagementRedisCache#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#read ApiManagementRedisCache#read}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#update ApiManagementRedisCache#update}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#create ApiManagementRedisCache#create}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#delete ApiManagementRedisCache#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#read ApiManagementRedisCache#read}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementRedisCache.ApiManagementRedisCacheTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#update ApiManagementRedisCache#update}. |
 
 ---
 
@@ -1173,7 +1173,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#create ApiManagementRedisCache#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#create ApiManagementRedisCache#create}.
 
 ---
 
@@ -1185,7 +1185,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#delete ApiManagementRedisCache#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#delete ApiManagementRedisCache#delete}.
 
 ---
 
@@ -1197,7 +1197,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#read ApiManagementRedisCache#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#read ApiManagementRedisCache#read}.
 
 ---
 
@@ -1209,7 +1209,7 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_redis_cache#update ApiManagementRedisCache#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_redis_cache#update ApiManagementRedisCache#update}.
 
 ---
 
