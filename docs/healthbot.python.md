@@ -4,7 +4,7 @@
 
 ### Healthbot <a name="Healthbot" id="@cdktn/provider-azurerm.healthbot.Healthbot"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot azurerm_healthbot}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot azurerm_healthbot}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.healthbot.Healthbot.Initializer"></a>
 
@@ -42,12 +42,12 @@ healthbot.Healthbot(
 | <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#location Healthbot#location}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#name Healthbot#name}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.resourceGroupName">resource_group_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#resource_group_name Healthbot#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.skuName">sku_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#sku_name Healthbot#sku_name}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#id Healthbot#id}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.tags">tags</a></code> | <code>typing.Mapping[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#tags Healthbot#tags}. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.location">location</a></code> | <code>str</code> | The Azure Region in which to provision the resource. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.name">name</a></code> | <code>str</code> | The name of the Healthbot Service resource. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.skuName">sku_name</a></code> | <code>str</code> | The name which should be used for the SKU of the service. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#id Healthbot#id}. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.tags">tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.healthbot.Healthbot.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts">HealthbotTimeouts</a></code> | timeouts block. |
 
 ---
@@ -116,7 +116,9 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#location Healthbot#location}.
+The Azure Region in which to provision the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#location Healthbot#location}
 
 ---
 
@@ -124,7 +126,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#name Healthbot#name}.
+The name of the Healthbot Service resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#name Healthbot#name}
 
 ---
 
@@ -132,7 +136,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#resource_group_name Healthbot#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#resource_group_name Healthbot#resource_group_name}
 
 ---
 
@@ -140,7 +146,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#sku_name Healthbot#sku_name}.
+The name which should be used for the SKU of the service.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#sku_name Healthbot#sku_name}
 
 ---
 
@@ -148,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#id Healthbot#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#id Healthbot#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -159,7 +167,9 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* typing.Mapping[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#tags Healthbot#tags}.
+A mapping of tags which should be assigned to the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#tags Healthbot#tags}
 
 ---
 
@@ -169,7 +179,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#timeouts Healthbot#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#timeouts Healthbot#timeouts}
 
 ---
 
@@ -571,7 +581,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#create Healthbot#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#create Healthbot#create}.
 
 ---
 
@@ -579,7 +589,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#delete Healthbot#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#delete Healthbot#delete}.
 
 ---
 
@@ -587,7 +597,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#read Healthbot#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#read Healthbot#read}.
 
 ---
 
@@ -595,7 +605,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#update Healthbot#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#update Healthbot#update}.
 
 ---
 
@@ -731,7 +741,7 @@ The construct id used in the generated config for the Healthbot to import.
 
 The id of the existing Healthbot that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1127,12 +1137,12 @@ healthbot.HealthbotConfig(
 | <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#location Healthbot#location}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#name Healthbot#name}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.resourceGroupName">resource_group_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#resource_group_name Healthbot#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.skuName">sku_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#sku_name Healthbot#sku_name}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#id Healthbot#id}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.tags">tags</a></code> | <code>typing.Mapping[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#tags Healthbot#tags}. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.location">location</a></code> | <code>str</code> | The Azure Region in which to provision the resource. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.name">name</a></code> | <code>str</code> | The name of the Healthbot Service resource. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.skuName">sku_name</a></code> | <code>str</code> | The name which should be used for the SKU of the service. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#id Healthbot#id}. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.tags">tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts">HealthbotTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1215,7 +1225,9 @@ location: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#location Healthbot#location}.
+The Azure Region in which to provision the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#location Healthbot#location}
 
 ---
 
@@ -1227,7 +1239,9 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#name Healthbot#name}.
+The name of the Healthbot Service resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#name Healthbot#name}
 
 ---
 
@@ -1239,7 +1253,9 @@ resource_group_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#resource_group_name Healthbot#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#resource_group_name Healthbot#resource_group_name}
 
 ---
 
@@ -1251,7 +1267,9 @@ sku_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#sku_name Healthbot#sku_name}.
+The name which should be used for the SKU of the service.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#sku_name Healthbot#sku_name}
 
 ---
 
@@ -1263,7 +1281,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#id Healthbot#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#id Healthbot#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1278,7 +1296,9 @@ tags: typing.Mapping[str]
 
 - *Type:* typing.Mapping[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#tags Healthbot#tags}.
+A mapping of tags which should be assigned to the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#tags Healthbot#tags}
 
 ---
 
@@ -1292,7 +1312,7 @@ timeouts: HealthbotTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#timeouts Healthbot#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#timeouts Healthbot#timeouts}
 
 ---
 
@@ -1315,10 +1335,10 @@ healthbot.HealthbotTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#create Healthbot#create}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#delete Healthbot#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#read Healthbot#read}. |
-| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#update Healthbot#update}. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#create Healthbot#create}. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#delete Healthbot#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#read Healthbot#read}. |
+| <code><a href="#@cdktn/provider-azurerm.healthbot.HealthbotTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#update Healthbot#update}. |
 
 ---
 
@@ -1330,7 +1350,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#create Healthbot#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#create Healthbot#create}.
 
 ---
 
@@ -1342,7 +1362,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#delete Healthbot#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#delete Healthbot#delete}.
 
 ---
 
@@ -1354,7 +1374,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#read Healthbot#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#read Healthbot#read}.
 
 ---
 
@@ -1366,7 +1386,7 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthbot#update Healthbot#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthbot#update Healthbot#update}.
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### EventhubCluster <a name="EventhubCluster" id="@cdktn/provider-azurerm.eventhubCluster.EventhubCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster azurerm_eventhub_cluster}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster azurerm_eventhub_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.eventhubCluster.EventhubCluster.Initializer"></a>
 
@@ -523,7 +523,7 @@ The construct id used in the generated config for the EventhubCluster to import.
 
 The id of the existing EventhubCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -908,12 +908,12 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/eventhubcluste
 | <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#location EventhubCluster#location}. |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#name EventhubCluster#name}. |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#resource_group_name EventhubCluster#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.skuName">SkuName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#sku_name EventhubCluster#sku_name}. |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#id EventhubCluster#id}. |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#tags EventhubCluster#tags}. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.location">Location</a></code> | <code>*string</code> | The Azure Region in which to provision the resource. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.name">Name</a></code> | <code>*string</code> | The name of the EventHub Cluster resource. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.skuName">SkuName</a></code> | <code>*string</code> | The SKU name of the EventHub Cluster. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#id EventhubCluster#id}. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterTimeouts">EventhubClusterTimeouts</a></code> | timeouts block. |
 
 ---
@@ -996,7 +996,9 @@ Location *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#location EventhubCluster#location}.
+The Azure Region in which to provision the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#location EventhubCluster#location}
 
 ---
 
@@ -1008,7 +1010,9 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#name EventhubCluster#name}.
+The name of the EventHub Cluster resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#name EventhubCluster#name}
 
 ---
 
@@ -1020,7 +1024,9 @@ ResourceGroupName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#resource_group_name EventhubCluster#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#resource_group_name EventhubCluster#resource_group_name}
 
 ---
 
@@ -1032,7 +1038,9 @@ SkuName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#sku_name EventhubCluster#sku_name}.
+The SKU name of the EventHub Cluster.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#sku_name EventhubCluster#sku_name}
 
 ---
 
@@ -1044,7 +1052,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#id EventhubCluster#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#id EventhubCluster#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1059,7 +1067,9 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#tags EventhubCluster#tags}.
+A mapping of tags which should be assigned to the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#tags EventhubCluster#tags}
 
 ---
 
@@ -1073,7 +1083,7 @@ Timeouts EventhubClusterTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#timeouts EventhubCluster#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#timeouts EventhubCluster#timeouts}
 
 ---
 
@@ -1096,10 +1106,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/eventhubcluste
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#create EventhubCluster#create}. |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#delete EventhubCluster#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#read EventhubCluster#read}. |
-| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#update EventhubCluster#update}. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#create EventhubCluster#create}. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#delete EventhubCluster#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#read EventhubCluster#read}. |
+| <code><a href="#@cdktn/provider-azurerm.eventhubCluster.EventhubClusterTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#update EventhubCluster#update}. |
 
 ---
 
@@ -1111,7 +1121,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#create EventhubCluster#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#create EventhubCluster#create}.
 
 ---
 
@@ -1123,7 +1133,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#delete EventhubCluster#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#delete EventhubCluster#delete}.
 
 ---
 
@@ -1135,7 +1145,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#read EventhubCluster#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#read EventhubCluster#read}.
 
 ---
 
@@ -1147,7 +1157,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub_cluster#update EventhubCluster#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub_cluster#update EventhubCluster#update}.
 
 ---
 

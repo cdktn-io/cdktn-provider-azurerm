@@ -4,7 +4,7 @@
 
 ### BatchApplication <a name="BatchApplication" id="@cdktn/provider-azurerm.batchApplication.BatchApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application azurerm_batch_application}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application azurerm_batch_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchApplication.BatchApplication.Initializer"></a>
 
@@ -537,7 +537,7 @@ The construct id used in the generated config for the BatchApplication to import
 
 The id of the existing BatchApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -945,13 +945,13 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/batchapplicati
 | <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.accountName">AccountName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#account_name BatchApplication#account_name}. |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#name BatchApplication#name}. |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#resource_group_name BatchApplication#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.allowUpdates">AllowUpdates</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#allow_updates BatchApplication#allow_updates}. |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.defaultVersion">DefaultVersion</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#default_version BatchApplication#default_version}. |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.displayName">DisplayName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#display_name BatchApplication#display_name}. |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#id BatchApplication#id}. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.accountName">AccountName</a></code> | <code>*string</code> | The name of the Batch Account. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.name">Name</a></code> | <code>*string</code> | The name of the application. This must be unique within the account. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#resource_group_name BatchApplication#resource_group_name}. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.allowUpdates">AllowUpdates</a></code> | <code>interface{}</code> | A value indicating whether packages within the application may be overwritten using the same version string. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.defaultVersion">DefaultVersion</a></code> | <code>*string</code> | The package to use if a client requests the application but does not specify a version. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.displayName">DisplayName</a></code> | <code>*string</code> | The display name for the application. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#id BatchApplication#id}. |
 | <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationTimeouts">BatchApplicationTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1034,7 +1034,9 @@ AccountName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#account_name BatchApplication#account_name}.
+The name of the Batch Account.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#account_name BatchApplication#account_name}
 
 ---
 
@@ -1046,7 +1048,9 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#name BatchApplication#name}.
+The name of the application. This must be unique within the account.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#name BatchApplication#name}
 
 ---
 
@@ -1058,7 +1062,7 @@ ResourceGroupName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#resource_group_name BatchApplication#resource_group_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#resource_group_name BatchApplication#resource_group_name}.
 
 ---
 
@@ -1070,7 +1074,9 @@ AllowUpdates interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#allow_updates BatchApplication#allow_updates}.
+A value indicating whether packages within the application may be overwritten using the same version string.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#allow_updates BatchApplication#allow_updates}
 
 ---
 
@@ -1082,7 +1088,11 @@ DefaultVersion *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#default_version BatchApplication#default_version}.
+The package to use if a client requests the application but does not specify a version.
+
+This property can only be set to the name of an existing package.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#default_version BatchApplication#default_version}
 
 ---
 
@@ -1094,7 +1104,9 @@ DisplayName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#display_name BatchApplication#display_name}.
+The display name for the application.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#display_name BatchApplication#display_name}
 
 ---
 
@@ -1106,7 +1118,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#id BatchApplication#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#id BatchApplication#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1123,7 +1135,7 @@ Timeouts BatchApplicationTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#timeouts BatchApplication#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#timeouts BatchApplication#timeouts}
 
 ---
 
@@ -1146,10 +1158,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/batchapplicati
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#create BatchApplication#create}. |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#delete BatchApplication#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#read BatchApplication#read}. |
-| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#update BatchApplication#update}. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#create BatchApplication#create}. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#delete BatchApplication#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#read BatchApplication#read}. |
+| <code><a href="#@cdktn/provider-azurerm.batchApplication.BatchApplicationTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#update BatchApplication#update}. |
 
 ---
 
@@ -1161,7 +1173,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#create BatchApplication#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#create BatchApplication#create}.
 
 ---
 
@@ -1173,7 +1185,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#delete BatchApplication#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#delete BatchApplication#delete}.
 
 ---
 
@@ -1185,7 +1197,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#read BatchApplication#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#read BatchApplication#read}.
 
 ---
 
@@ -1197,7 +1209,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_application#update BatchApplication#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_application#update BatchApplication#update}.
 
 ---
 

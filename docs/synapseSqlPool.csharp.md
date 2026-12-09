@@ -4,7 +4,7 @@
 
 ### SynapseSqlPool <a name="SynapseSqlPool" id="@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPool"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool azurerm_synapse_sql_pool}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool azurerm_synapse_sql_pool}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPool.Initializer"></a>
 
@@ -578,7 +578,7 @@ The construct id used in the generated config for the SynapseSqlPool to import.
 
 The id of the existing SynapseSqlPool that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1101,18 +1101,18 @@ new SynapseSqlPoolConfig {
 | <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#name SynapseSqlPool#name}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.skuName">SkuName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#sku_name SynapseSqlPool#sku_name}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.storageAccountType">StorageAccountType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#storage_account_type SynapseSqlPool#storage_account_type}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.synapseWorkspaceId">SynapseWorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#synapse_workspace_id SynapseSqlPool#synapse_workspace_id}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.collation">Collation</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#collation SynapseSqlPool#collation}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.createMode">CreateMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#create_mode SynapseSqlPool#create_mode}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.dataEncrypted">DataEncrypted</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#data_encrypted SynapseSqlPool#data_encrypted}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.geoBackupPolicyEnabled">GeoBackupPolicyEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#geo_backup_policy_enabled SynapseSqlPool#geo_backup_policy_enabled}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#id SynapseSqlPool#id}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.recoveryDatabaseId">RecoveryDatabaseId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#recovery_database_id SynapseSqlPool#recovery_database_id}. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.name">Name</a></code> | <code>string</code> | The name which should be used for this Synapse SQL Pool. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.skuName">SkuName</a></code> | <code>string</code> | The SKU Name for this Synapse SQL Pool. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.storageAccountType">StorageAccountType</a></code> | <code>string</code> | The Storage Account type that will be used to store backups for this Synapse SQL Pool. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.synapseWorkspaceId">SynapseWorkspaceId</a></code> | <code>string</code> | The ID of the Synapse Workspace within which this SQL Pool should be created. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.collation">Collation</a></code> | <code>string</code> | The name of the collation to use with this pool, only applicable when `create_mode` is set to `Default`. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.createMode">CreateMode</a></code> | <code>string</code> | How to create the SQL Pool. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.dataEncrypted">DataEncrypted</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether transparent data encryption is enabled. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.geoBackupPolicyEnabled">GeoBackupPolicyEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether geo-backup policy is enabled. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#id SynapseSqlPool#id}. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.recoveryDatabaseId">RecoveryDatabaseId</a></code> | <code>string</code> | The ID of the Synapse SQL Pool or SQL Database which is to back up, only applicable when `create_mode` is set to `Recovery`. |
 | <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.restore">Restore</a></code> | <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolRestore">SynapseSqlPoolRestore</a></code> | restore block. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.tags">Tags</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#tags SynapseSqlPool#tags}. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.tags">Tags</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolTimeouts">SynapseSqlPoolTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1195,7 +1195,9 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#name SynapseSqlPool#name}.
+The name which should be used for this Synapse SQL Pool.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#name SynapseSqlPool#name}
 
 ---
 
@@ -1207,7 +1209,9 @@ public string SkuName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#sku_name SynapseSqlPool#sku_name}.
+The SKU Name for this Synapse SQL Pool.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#sku_name SynapseSqlPool#sku_name}
 
 ---
 
@@ -1219,7 +1223,9 @@ public string StorageAccountType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#storage_account_type SynapseSqlPool#storage_account_type}.
+The Storage Account type that will be used to store backups for this Synapse SQL Pool.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#storage_account_type SynapseSqlPool#storage_account_type}
 
 ---
 
@@ -1231,7 +1237,9 @@ public string SynapseWorkspaceId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#synapse_workspace_id SynapseSqlPool#synapse_workspace_id}.
+The ID of the Synapse Workspace within which this SQL Pool should be created.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#synapse_workspace_id SynapseSqlPool#synapse_workspace_id}
 
 ---
 
@@ -1243,7 +1251,11 @@ public string Collation { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#collation SynapseSqlPool#collation}.
+The name of the collation to use with this pool, only applicable when `create_mode` is set to `Default`.
+
+Azure default is `SQL_LATIN1_GENERAL_CP1_CI_AS`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#collation SynapseSqlPool#collation}
 
 ---
 
@@ -1255,7 +1267,9 @@ public string CreateMode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#create_mode SynapseSqlPool#create_mode}.
+How to create the SQL Pool.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#create_mode SynapseSqlPool#create_mode}
 
 ---
 
@@ -1267,7 +1281,9 @@ public bool|IResolvable DataEncrypted { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#data_encrypted SynapseSqlPool#data_encrypted}.
+Whether transparent data encryption is enabled.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#data_encrypted SynapseSqlPool#data_encrypted}
 
 ---
 
@@ -1279,7 +1295,9 @@ public bool|IResolvable GeoBackupPolicyEnabled { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#geo_backup_policy_enabled SynapseSqlPool#geo_backup_policy_enabled}.
+Whether geo-backup policy is enabled.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#geo_backup_policy_enabled SynapseSqlPool#geo_backup_policy_enabled}
 
 ---
 
@@ -1291,7 +1309,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#id SynapseSqlPool#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#id SynapseSqlPool#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1306,7 +1324,9 @@ public string RecoveryDatabaseId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#recovery_database_id SynapseSqlPool#recovery_database_id}.
+The ID of the Synapse SQL Pool or SQL Database which is to back up, only applicable when `create_mode` is set to `Recovery`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#recovery_database_id SynapseSqlPool#recovery_database_id}
 
 ---
 
@@ -1320,7 +1340,7 @@ public SynapseSqlPoolRestore Restore { get; set; }
 
 restore block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#restore SynapseSqlPool#restore}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#restore SynapseSqlPool#restore}
 
 ---
 
@@ -1332,7 +1352,9 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#tags SynapseSqlPool#tags}.
+A mapping of tags which should be assigned to the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#tags SynapseSqlPool#tags}
 
 ---
 
@@ -1346,7 +1368,7 @@ public SynapseSqlPoolTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#timeouts SynapseSqlPool#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#timeouts SynapseSqlPool#timeouts}
 
 ---
 
@@ -1367,8 +1389,8 @@ new SynapseSqlPoolRestore {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolRestore.property.pointInTime">PointInTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#point_in_time SynapseSqlPool#point_in_time}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolRestore.property.sourceDatabaseId">SourceDatabaseId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#source_database_id SynapseSqlPool#source_database_id}. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolRestore.property.pointInTime">PointInTime</a></code> | <code>string</code> | The Snapshot time to restore formatted as an RFC3339 date string. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolRestore.property.sourceDatabaseId">SourceDatabaseId</a></code> | <code>string</code> | The ID of the Synapse SQL Pool or SQL Database which is to restore. |
 
 ---
 
@@ -1380,7 +1402,9 @@ public string PointInTime { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#point_in_time SynapseSqlPool#point_in_time}.
+The Snapshot time to restore formatted as an RFC3339 date string.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#point_in_time SynapseSqlPool#point_in_time}
 
 ---
 
@@ -1392,7 +1416,9 @@ public string SourceDatabaseId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#source_database_id SynapseSqlPool#source_database_id}.
+The ID of the Synapse SQL Pool or SQL Database which is to restore.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#source_database_id SynapseSqlPool#source_database_id}
 
 ---
 
@@ -1415,10 +1441,10 @@ new SynapseSqlPoolTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#create SynapseSqlPool#create}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#delete SynapseSqlPool#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#read SynapseSqlPool#read}. |
-| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#update SynapseSqlPool#update}. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#create SynapseSqlPool#create}. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#delete SynapseSqlPool#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#read SynapseSqlPool#read}. |
+| <code><a href="#@cdktn/provider-azurerm.synapseSqlPool.SynapseSqlPoolTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#update SynapseSqlPool#update}. |
 
 ---
 
@@ -1430,7 +1456,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#create SynapseSqlPool#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#create SynapseSqlPool#create}.
 
 ---
 
@@ -1442,7 +1468,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#delete SynapseSqlPool#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#delete SynapseSqlPool#delete}.
 
 ---
 
@@ -1454,7 +1480,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#read SynapseSqlPool#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#read SynapseSqlPool#read}.
 
 ---
 
@@ -1466,7 +1492,7 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_sql_pool#update SynapseSqlPool#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_sql_pool#update SynapseSqlPool#update}.
 
 ---
 

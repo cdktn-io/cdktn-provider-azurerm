@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips
+// https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,32 +13,40 @@ import * as cdktn from 'cdktn';
 
 export interface DataAzurermPublicIpsConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#allocation_type DataAzurermPublicIps#allocation_type}
+  * The Allocation Type for the Public IP Address.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#allocation_type DataAzurermPublicIps#allocation_type}
   */
   readonly allocationType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#attachment_status DataAzurermPublicIps#attachment_status}
+  * Filter to include IP Addresses which are attached to a device, such as a VM/LB (`Attached`) or unattached (`Unattached`).
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#attachment_status DataAzurermPublicIps#attachment_status}
   */
   readonly attachmentStatus?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#id DataAzurermPublicIps#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#id DataAzurermPublicIps#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#name_prefix DataAzurermPublicIps#name_prefix}
+  * A prefix match used for the IP Addresses `name` field, case sensitive.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#name_prefix DataAzurermPublicIps#name_prefix}
   */
   readonly namePrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#resource_group_name DataAzurermPublicIps#resource_group_name}
+  * The name of the resource group in which the resource is located.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#resource_group_name DataAzurermPublicIps#resource_group_name}
   */
   readonly resourceGroupName: string;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#timeouts DataAzurermPublicIps#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#timeouts DataAzurermPublicIps#timeouts}
   */
   readonly timeouts?: DataAzurermPublicIpsTimeouts;
 }
@@ -139,7 +147,7 @@ export class DataAzurermPublicIpsPublicIpsList extends cdktn.ComplexList {
 }
 export interface DataAzurermPublicIpsTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#read DataAzurermPublicIps#read}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#read DataAzurermPublicIps#read}
   */
   readonly read?: string;
 }
@@ -233,7 +241,7 @@ export class DataAzurermPublicIpsTimeoutsOutputReference extends cdktn.ComplexOb
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips azurerm_public_ips}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips azurerm_public_ips}
 */
 export class DataAzurermPublicIps extends cdktn.TerraformDataSource {
 
@@ -249,7 +257,7 @@ export class DataAzurermPublicIps extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataAzurermPublicIps resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAzurermPublicIps to import
-  * @param importFromId The id of the existing DataAzurermPublicIps that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAzurermPublicIps that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAzurermPublicIps to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -261,7 +269,7 @@ export class DataAzurermPublicIps extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips azurerm_public_ips} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips azurerm_public_ips} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -272,7 +280,7 @@ export class DataAzurermPublicIps extends cdktn.TerraformDataSource {
       terraformResourceType: 'azurerm_public_ips',
       terraformGeneratorMetadata: {
         providerName: 'azurerm',
-        providerVersion: '5.15.0',
+        providerVersion: '5.16.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,

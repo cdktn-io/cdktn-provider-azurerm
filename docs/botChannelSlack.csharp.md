@@ -4,7 +4,7 @@
 
 ### BotChannelSlack <a name="BotChannelSlack" id="@cdktn/provider-azurerm.botChannelSlack.BotChannelSlack"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack azurerm_bot_channel_slack}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack azurerm_bot_channel_slack}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.botChannelSlack.BotChannelSlack.Initializer"></a>
 
@@ -530,7 +530,7 @@ The construct id used in the generated config for the BotChannelSlack to import.
 
 The id of the existing BotChannelSlack that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -984,15 +984,15 @@ new BotChannelSlackConfig {
 | <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.botName">BotName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#bot_name BotChannelSlack#bot_name}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.clientId">ClientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#client_id BotChannelSlack#client_id}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.clientSecret">ClientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#client_secret BotChannelSlack#client_secret}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.location">Location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#location BotChannelSlack#location}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#resource_group_name BotChannelSlack#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.verificationToken">VerificationToken</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#verification_token BotChannelSlack#verification_token}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#id BotChannelSlack#id}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.landingPageUrl">LandingPageUrl</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#landing_page_url BotChannelSlack#landing_page_url}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.signingSecret">SigningSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#signing_secret BotChannelSlack#signing_secret}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.botName">BotName</a></code> | <code>string</code> | The name of the Bot Resource this channel will be associated with. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.clientId">ClientId</a></code> | <code>string</code> | The Client ID that will be used to authenticate with Slack. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.clientSecret">ClientSecret</a></code> | <code>string</code> | The Client Secret that will be used to authenticate with Slack. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.location">Location</a></code> | <code>string</code> | The Azure Region in which to provision the resource. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>string</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.verificationToken">VerificationToken</a></code> | <code>string</code> | The Verification Token that will be used to authenticate with Slack. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#id BotChannelSlack#id}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.landingPageUrl">LandingPageUrl</a></code> | <code>string</code> | The Slack Landing Page URL. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.signingSecret">SigningSecret</a></code> | <code>string</code> | The Signing Secret that will be used to sign the requests. |
 | <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackTimeouts">BotChannelSlackTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1075,7 +1075,9 @@ public string BotName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#bot_name BotChannelSlack#bot_name}.
+The name of the Bot Resource this channel will be associated with.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#bot_name BotChannelSlack#bot_name}
 
 ---
 
@@ -1087,7 +1089,9 @@ public string ClientId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#client_id BotChannelSlack#client_id}.
+The Client ID that will be used to authenticate with Slack.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#client_id BotChannelSlack#client_id}
 
 ---
 
@@ -1099,7 +1103,9 @@ public string ClientSecret { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#client_secret BotChannelSlack#client_secret}.
+The Client Secret that will be used to authenticate with Slack.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#client_secret BotChannelSlack#client_secret}
 
 ---
 
@@ -1111,7 +1117,9 @@ public string Location { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#location BotChannelSlack#location}.
+The Azure Region in which to provision the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#location BotChannelSlack#location}
 
 ---
 
@@ -1123,7 +1131,9 @@ public string ResourceGroupName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#resource_group_name BotChannelSlack#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#resource_group_name BotChannelSlack#resource_group_name}
 
 ---
 
@@ -1135,7 +1145,9 @@ public string VerificationToken { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#verification_token BotChannelSlack#verification_token}.
+The Verification Token that will be used to authenticate with Slack.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#verification_token BotChannelSlack#verification_token}
 
 ---
 
@@ -1147,7 +1159,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#id BotChannelSlack#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#id BotChannelSlack#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1162,7 +1174,9 @@ public string LandingPageUrl { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#landing_page_url BotChannelSlack#landing_page_url}.
+The Slack Landing Page URL.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#landing_page_url BotChannelSlack#landing_page_url}
 
 ---
 
@@ -1174,7 +1188,9 @@ public string SigningSecret { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#signing_secret BotChannelSlack#signing_secret}.
+The Signing Secret that will be used to sign the requests.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#signing_secret BotChannelSlack#signing_secret}
 
 ---
 
@@ -1188,7 +1204,7 @@ public BotChannelSlackTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#timeouts BotChannelSlack#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#timeouts BotChannelSlack#timeouts}
 
 ---
 
@@ -1211,10 +1227,10 @@ new BotChannelSlackTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#create BotChannelSlack#create}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#delete BotChannelSlack#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#read BotChannelSlack#read}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#update BotChannelSlack#update}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#create BotChannelSlack#create}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#delete BotChannelSlack#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#read BotChannelSlack#read}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelSlack.BotChannelSlackTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#update BotChannelSlack#update}. |
 
 ---
 
@@ -1226,7 +1242,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#create BotChannelSlack#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#create BotChannelSlack#create}.
 
 ---
 
@@ -1238,7 +1254,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#delete BotChannelSlack#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#delete BotChannelSlack#delete}.
 
 ---
 
@@ -1250,7 +1266,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#read BotChannelSlack#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#read BotChannelSlack#read}.
 
 ---
 
@@ -1262,7 +1278,7 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_slack#update BotChannelSlack#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_slack#update BotChannelSlack#update}.
 
 ---
 

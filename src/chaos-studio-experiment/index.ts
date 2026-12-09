@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment
+// https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,56 +13,66 @@ import * as cdktn from 'cdktn';
 
 export interface ChaosStudioExperimentConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#id ChaosStudioExperiment#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#id ChaosStudioExperiment#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#location ChaosStudioExperiment#location}
+  * The Azure Region in which to provision the resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#location ChaosStudioExperiment#location}
   */
   readonly location: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}
+  * The name which should be used for this Chaos Studio Experiment.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#resource_group_name ChaosStudioExperiment#resource_group_name}
+  * The name of the resource group in which to create the resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#resource_group_name ChaosStudioExperiment#resource_group_name}
   */
   readonly resourceGroupName: string;
   /**
   * identity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#identity ChaosStudioExperiment#identity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#identity ChaosStudioExperiment#identity}
   */
   readonly identity?: ChaosStudioExperimentIdentity;
   /**
   * selectors block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#selectors ChaosStudioExperiment#selectors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#selectors ChaosStudioExperiment#selectors}
   */
   readonly selectors: ChaosStudioExperimentSelectors[] | cdktn.IResolvable;
   /**
   * steps block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#steps ChaosStudioExperiment#steps}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#steps ChaosStudioExperiment#steps}
   */
   readonly steps: ChaosStudioExperimentSteps[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#timeouts ChaosStudioExperiment#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#timeouts ChaosStudioExperiment#timeouts}
   */
   readonly timeouts?: ChaosStudioExperimentTimeouts;
 }
 export interface ChaosStudioExperimentIdentity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#identity_ids ChaosStudioExperiment#identity_ids}
+  * A set of User Assigned Managed Identity IDs to assign to this resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#identity_ids ChaosStudioExperiment#identity_ids}
   */
   readonly identityIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#type ChaosStudioExperiment#type}
+  * The type of Managed Service Identity to configure on this resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#type ChaosStudioExperiment#type}
   */
   readonly type: string;
 }
@@ -182,11 +192,15 @@ export class ChaosStudioExperimentIdentityOutputReference extends cdktn.ComplexO
 }
 export interface ChaosStudioExperimentSelectors {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#chaos_studio_target_ids ChaosStudioExperiment#chaos_studio_target_ids}
+  * A list of Chaos Studio Target IDs that should be part of this Selector.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#chaos_studio_target_ids ChaosStudioExperiment#chaos_studio_target_ids}
   */
   readonly chaosStudioTargetIds: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}
+  * The name of this Selector.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}
   */
   readonly name: string;
 }
@@ -325,23 +339,33 @@ export class ChaosStudioExperimentSelectorsList extends cdktn.ComplexList {
 }
 export interface ChaosStudioExperimentStepsBranchActions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#action_type ChaosStudioExperiment#action_type}
+  * The type of action that should be added to the experiment.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#action_type ChaosStudioExperiment#action_type}
   */
   readonly actionType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#duration ChaosStudioExperiment#duration}
+  * An ISO8601 formatted string specifying the duration for a `delay` or `continuous` action.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#duration ChaosStudioExperiment#duration}
   */
   readonly duration?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#parameters ChaosStudioExperiment#parameters}
+  * A key-value map of additional parameters to configure the action. The values that are accepted by this depend on the `urn` i.e. the capability/fault that is applied.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#parameters ChaosStudioExperiment#parameters}
   */
   readonly parameters?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#selector_name ChaosStudioExperiment#selector_name}
+  * The name of the Selector to which this action should apply to. This must be specified if the `action_type` is `continuous` or `discrete`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#selector_name ChaosStudioExperiment#selector_name}
   */
   readonly selectorName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#urn ChaosStudioExperiment#urn}
+  * The Unique Resource Name of the action, this value is provided by the `azurerm_chaos_studio_capability` resource e.g. `azurerm_chaos_studio_capability.example.urn`. This must be specified if the `action_type` is `continuous` or `discrete`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#urn ChaosStudioExperiment#urn}
   */
   readonly urn?: string;
 }
@@ -570,13 +594,15 @@ export class ChaosStudioExperimentStepsBranchActionsList extends cdktn.ComplexLi
 }
 export interface ChaosStudioExperimentStepsBranch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}
+  * The name of the branch.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}
   */
   readonly name: string;
   /**
   * actions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#actions ChaosStudioExperiment#actions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#actions ChaosStudioExperiment#actions}
   */
   readonly actions: ChaosStudioExperimentStepsBranchActions[] | cdktn.IResolvable;
 }
@@ -715,13 +741,15 @@ export class ChaosStudioExperimentStepsBranchList extends cdktn.ComplexList {
 }
 export interface ChaosStudioExperimentSteps {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}
+  * The name of the Step.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}
   */
   readonly name: string;
   /**
   * branch block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#branch ChaosStudioExperiment#branch}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#branch ChaosStudioExperiment#branch}
   */
   readonly branch: ChaosStudioExperimentStepsBranch[] | cdktn.IResolvable;
 }
@@ -860,19 +888,19 @@ export class ChaosStudioExperimentStepsList extends cdktn.ComplexList {
 }
 export interface ChaosStudioExperimentTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#create ChaosStudioExperiment#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#create ChaosStudioExperiment#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#delete ChaosStudioExperiment#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#delete ChaosStudioExperiment#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#read ChaosStudioExperiment#read}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#read ChaosStudioExperiment#read}
   */
   readonly read?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#update ChaosStudioExperiment#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#update ChaosStudioExperiment#update}
   */
   readonly update?: string;
 }
@@ -1053,7 +1081,7 @@ export class ChaosStudioExperimentTimeoutsOutputReference extends cdktn.ComplexO
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment azurerm_chaos_studio_experiment}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment azurerm_chaos_studio_experiment}
 */
 export class ChaosStudioExperiment extends cdktn.TerraformResource {
 
@@ -1069,7 +1097,7 @@ export class ChaosStudioExperiment extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ChaosStudioExperiment resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ChaosStudioExperiment to import
-  * @param importFromId The id of the existing ChaosStudioExperiment that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ChaosStudioExperiment that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ChaosStudioExperiment to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1081,7 +1109,7 @@ export class ChaosStudioExperiment extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment azurerm_chaos_studio_experiment} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment azurerm_chaos_studio_experiment} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1092,7 +1120,7 @@ export class ChaosStudioExperiment extends cdktn.TerraformResource {
       terraformResourceType: 'azurerm_chaos_studio_experiment',
       terraformGeneratorMetadata: {
         providerName: 'azurerm',
-        providerVersion: '5.15.0',
+        providerVersion: '5.16.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,

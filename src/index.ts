@@ -571,6 +571,7 @@ export * as machineLearningDatastoreBlobstorage from './machine-learning-datasto
 export * as machineLearningDatastoreDatalakeGen2 from './machine-learning-datastore-datalake-gen2/index';
 export * as machineLearningDatastoreFileshare from './machine-learning-datastore-fileshare/index';
 export * as machineLearningInferenceCluster from './machine-learning-inference-cluster/index';
+export * as machineLearningRegistry from './machine-learning-registry/index';
 export * as machineLearningSynapseSpark from './machine-learning-synapse-spark/index';
 export * as machineLearningWorkspace from './machine-learning-workspace/index';
 export * as machineLearningWorkspaceNetworkOutboundRuleFqdn from './machine-learning-workspace-network-outbound-rule-fqdn/index';
@@ -1315,6 +1316,7 @@ export * as dataAzurermLogAnalyticsWorkspaceTable from './data-azurerm-log-analy
 export * as dataAzurermLogicAppIntegrationAccount from './data-azurerm-logic-app-integration-account/index';
 export * as dataAzurermLogicAppStandard from './data-azurerm-logic-app-standard/index';
 export * as dataAzurermLogicAppWorkflow from './data-azurerm-logic-app-workflow/index';
+export * as dataAzurermMachineLearningRegistry from './data-azurerm-machine-learning-registry/index';
 export * as dataAzurermMachineLearningWorkspace from './data-azurerm-machine-learning-workspace/index';
 export * as dataAzurermMaintenanceConfiguration from './data-azurerm-maintenance-configuration/index';
 export * as dataAzurermManagedApi from './data-azurerm-managed-api/index';

@@ -4,7 +4,7 @@
 
 ### DataAzurermStorageContainers <a name="DataAzurermStorageContainers" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers azurerm_storage_containers}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers azurerm_storage_containers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers.Initializer"></a>
 
@@ -421,7 +421,7 @@ The construct id used in the generated config for the DataAzurermStorageContaine
 
 The id of the existing DataAzurermStorageContainers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -714,9 +714,9 @@ const dataAzurermStorageContainersConfig: dataAzurermStorageContainers.DataAzure
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.storageAccountId">storageAccountId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#storage_account_id DataAzurermStorageContainers#storage_account_id}. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#id DataAzurermStorageContainers#id}. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.namePrefix">namePrefix</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#name_prefix DataAzurermStorageContainers#name_prefix}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.storageAccountId">storageAccountId</a></code> | <code>string</code> | The ID of the Storage Account that the Storage Containers reside in. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id DataAzurermStorageContainers#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.namePrefix">namePrefix</a></code> | <code>string</code> | A prefix match used for the Storage Container `name` field. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersTimeouts">DataAzurermStorageContainersTimeouts</a></code> | timeouts block. |
 
 ---
@@ -799,7 +799,9 @@ public readonly storageAccountId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#storage_account_id DataAzurermStorageContainers#storage_account_id}.
+The ID of the Storage Account that the Storage Containers reside in.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#storage_account_id DataAzurermStorageContainers#storage_account_id}
 
 ---
 
@@ -811,7 +813,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#id DataAzurermStorageContainers#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id DataAzurermStorageContainers#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -826,7 +828,9 @@ public readonly namePrefix: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#name_prefix DataAzurermStorageContainers#name_prefix}.
+A prefix match used for the Storage Container `name` field.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#name_prefix DataAzurermStorageContainers#name_prefix}
 
 ---
 
@@ -840,7 +844,7 @@ public readonly timeouts: DataAzurermStorageContainersTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#timeouts DataAzurermStorageContainers#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#timeouts DataAzurermStorageContainers#timeouts}
 
 ---
 
@@ -869,7 +873,7 @@ const dataAzurermStorageContainersTimeouts: dataAzurermStorageContainers.DataAzu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#read DataAzurermStorageContainers#read}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#read DataAzurermStorageContainers#read}. |
 
 ---
 
@@ -881,7 +885,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_containers#read DataAzurermStorageContainers#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#read DataAzurermStorageContainers#read}.
 
 ---
 

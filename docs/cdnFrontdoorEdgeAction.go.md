@@ -4,7 +4,7 @@
 
 ### CdnFrontdoorEdgeAction <a name="CdnFrontdoorEdgeAction" id="@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeAction"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action azurerm_cdn_frontdoor_edge_action}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action azurerm_cdn_frontdoor_edge_action}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeAction.Initializer"></a>
 
@@ -523,7 +523,7 @@ The construct id used in the generated config for the CdnFrontdoorEdgeAction to 
 
 The id of the existing CdnFrontdoorEdgeAction that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -862,10 +862,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/cdnfrontdoored
 | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#name CdnFrontdoorEdgeAction#name}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#resource_group_name CdnFrontdoorEdgeAction#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#id CdnFrontdoorEdgeAction#id}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#tags CdnFrontdoorEdgeAction#tags}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.name">Name</a></code> | <code>*string</code> | The name which should be used for this Edge Action. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#id CdnFrontdoorEdgeAction#id}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionTimeouts">CdnFrontdoorEdgeActionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -948,7 +948,9 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#name CdnFrontdoorEdgeAction#name}.
+The name which should be used for this Edge Action.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#name CdnFrontdoorEdgeAction#name}
 
 ---
 
@@ -960,7 +962,9 @@ ResourceGroupName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#resource_group_name CdnFrontdoorEdgeAction#resource_group_name}.
+The name of the resource group in which to create the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#resource_group_name CdnFrontdoorEdgeAction#resource_group_name}
 
 ---
 
@@ -972,7 +976,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#id CdnFrontdoorEdgeAction#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#id CdnFrontdoorEdgeAction#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -987,7 +991,9 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#tags CdnFrontdoorEdgeAction#tags}.
+A mapping of tags which should be assigned to the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#tags CdnFrontdoorEdgeAction#tags}
 
 ---
 
@@ -1001,7 +1007,7 @@ Timeouts CdnFrontdoorEdgeActionTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#timeouts CdnFrontdoorEdgeAction#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#timeouts CdnFrontdoorEdgeAction#timeouts}
 
 ---
 
@@ -1024,10 +1030,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/cdnfrontdoored
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#create CdnFrontdoorEdgeAction#create}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#delete CdnFrontdoorEdgeAction#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#read CdnFrontdoorEdgeAction#read}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#update CdnFrontdoorEdgeAction#update}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#create CdnFrontdoorEdgeAction#create}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#delete CdnFrontdoorEdgeAction#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#read CdnFrontdoorEdgeAction#read}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorEdgeAction.CdnFrontdoorEdgeActionTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#update CdnFrontdoorEdgeAction#update}. |
 
 ---
 
@@ -1039,7 +1045,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#create CdnFrontdoorEdgeAction#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#create CdnFrontdoorEdgeAction#create}.
 
 ---
 
@@ -1051,7 +1057,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#delete CdnFrontdoorEdgeAction#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#delete CdnFrontdoorEdgeAction#delete}.
 
 ---
 
@@ -1063,7 +1069,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#read CdnFrontdoorEdgeAction#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#read CdnFrontdoorEdgeAction#read}.
 
 ---
 
@@ -1075,7 +1081,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action#update CdnFrontdoorEdgeAction#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action#update CdnFrontdoorEdgeAction#update}.
 
 ---
 

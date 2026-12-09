@@ -4,7 +4,7 @@
 
 ### HorizondbFirewallRule <a name="HorizondbFirewallRule" id="@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule azurerm_horizondb_firewall_rule}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule azurerm_horizondb_firewall_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer"></a>
 
@@ -41,11 +41,11 @@ horizondbFirewallRule.HorizondbFirewallRule(
 | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.endIpAddress">end_ip_address</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#end_ip_address HorizondbFirewallRule#end_ip_address}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.horizondbPoolId">horizondb_pool_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#horizondb_pool_id HorizondbFirewallRule#horizondb_pool_id}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#name HorizondbFirewallRule#name}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.startIpAddress">start_ip_address</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#start_ip_address HorizondbFirewallRule#start_ip_address}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#id HorizondbFirewallRule#id}. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.endIpAddress">end_ip_address</a></code> | <code>str</code> | The last IPv4 address in the allowed range. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.horizondbPoolId">horizondb_pool_id</a></code> | <code>str</code> | The ID of the HorizonDB Pool. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.name">name</a></code> | <code>str</code> | The name of the HorizonDB Firewall Rule. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.startIpAddress">start_ip_address</a></code> | <code>str</code> | The first IPv4 address in the allowed range. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#id HorizondbFirewallRule#id}. |
 | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRule.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts">HorizondbFirewallRuleTimeouts</a></code> | timeouts block. |
 
 ---
@@ -114,7 +114,9 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#end_ip_address HorizondbFirewallRule#end_ip_address}.
+The last IPv4 address in the allowed range.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#end_ip_address HorizondbFirewallRule#end_ip_address}
 
 ---
 
@@ -122,7 +124,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#horizondb_pool_id HorizondbFirewallRule#horizondb_pool_id}.
+The ID of the HorizonDB Pool.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#horizondb_pool_id HorizondbFirewallRule#horizondb_pool_id}
 
 ---
 
@@ -130,7 +134,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#name HorizondbFirewallRule#name}.
+The name of the HorizonDB Firewall Rule.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#name HorizondbFirewallRule#name}
 
 ---
 
@@ -138,7 +144,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#start_ip_address HorizondbFirewallRule#start_ip_address}.
+The first IPv4 address in the allowed range.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#start_ip_address HorizondbFirewallRule#start_ip_address}
 
 ---
 
@@ -146,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#id HorizondbFirewallRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#id HorizondbFirewallRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -159,7 +167,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#timeouts HorizondbFirewallRule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#timeouts HorizondbFirewallRule#timeouts}
 
 ---
 
@@ -560,7 +568,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#create HorizondbFirewallRule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#create HorizondbFirewallRule#create}.
 
 ---
 
@@ -568,7 +576,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#delete HorizondbFirewallRule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#delete HorizondbFirewallRule#delete}.
 
 ---
 
@@ -576,7 +584,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#read HorizondbFirewallRule#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#read HorizondbFirewallRule#read}.
 
 ---
 
@@ -584,7 +592,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#update HorizondbFirewallRule#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#update HorizondbFirewallRule#update}.
 
 ---
 
@@ -714,7 +722,7 @@ The construct id used in the generated config for the HorizondbFirewallRule to i
 
 The id of the existing HorizondbFirewallRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1076,11 +1084,11 @@ horizondbFirewallRule.HorizondbFirewallRuleConfig(
 | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.endIpAddress">end_ip_address</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#end_ip_address HorizondbFirewallRule#end_ip_address}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.horizondbPoolId">horizondb_pool_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#horizondb_pool_id HorizondbFirewallRule#horizondb_pool_id}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#name HorizondbFirewallRule#name}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.startIpAddress">start_ip_address</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#start_ip_address HorizondbFirewallRule#start_ip_address}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#id HorizondbFirewallRule#id}. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.endIpAddress">end_ip_address</a></code> | <code>str</code> | The last IPv4 address in the allowed range. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.horizondbPoolId">horizondb_pool_id</a></code> | <code>str</code> | The ID of the HorizonDB Pool. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.name">name</a></code> | <code>str</code> | The name of the HorizonDB Firewall Rule. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.startIpAddress">start_ip_address</a></code> | <code>str</code> | The first IPv4 address in the allowed range. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#id HorizondbFirewallRule#id}. |
 | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts">HorizondbFirewallRuleTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1163,7 +1171,9 @@ end_ip_address: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#end_ip_address HorizondbFirewallRule#end_ip_address}.
+The last IPv4 address in the allowed range.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#end_ip_address HorizondbFirewallRule#end_ip_address}
 
 ---
 
@@ -1175,7 +1185,9 @@ horizondb_pool_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#horizondb_pool_id HorizondbFirewallRule#horizondb_pool_id}.
+The ID of the HorizonDB Pool.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#horizondb_pool_id HorizondbFirewallRule#horizondb_pool_id}
 
 ---
 
@@ -1187,7 +1199,9 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#name HorizondbFirewallRule#name}.
+The name of the HorizonDB Firewall Rule.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#name HorizondbFirewallRule#name}
 
 ---
 
@@ -1199,7 +1213,9 @@ start_ip_address: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#start_ip_address HorizondbFirewallRule#start_ip_address}.
+The first IPv4 address in the allowed range.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#start_ip_address HorizondbFirewallRule#start_ip_address}
 
 ---
 
@@ -1211,7 +1227,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#id HorizondbFirewallRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#id HorizondbFirewallRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1228,7 +1244,7 @@ timeouts: HorizondbFirewallRuleTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#timeouts HorizondbFirewallRule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#timeouts HorizondbFirewallRule#timeouts}
 
 ---
 
@@ -1251,10 +1267,10 @@ horizondbFirewallRule.HorizondbFirewallRuleTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#create HorizondbFirewallRule#create}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#delete HorizondbFirewallRule#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#read HorizondbFirewallRule#read}. |
-| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#update HorizondbFirewallRule#update}. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#create HorizondbFirewallRule#create}. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#delete HorizondbFirewallRule#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#read HorizondbFirewallRule#read}. |
+| <code><a href="#@cdktn/provider-azurerm.horizondbFirewallRule.HorizondbFirewallRuleTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#update HorizondbFirewallRule#update}. |
 
 ---
 
@@ -1266,7 +1282,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#create HorizondbFirewallRule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#create HorizondbFirewallRule#create}.
 
 ---
 
@@ -1278,7 +1294,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#delete HorizondbFirewallRule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#delete HorizondbFirewallRule#delete}.
 
 ---
 
@@ -1290,7 +1306,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#read HorizondbFirewallRule#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#read HorizondbFirewallRule#read}.
 
 ---
 
@@ -1302,7 +1318,7 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule#update HorizondbFirewallRule#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule#update HorizondbFirewallRule#update}.
 
 ---
 

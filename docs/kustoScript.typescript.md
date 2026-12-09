@@ -4,7 +4,7 @@
 
 ### KustoScript <a name="KustoScript" id="@cdktn/provider-azurerm.kustoScript.KustoScript"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script azurerm_kusto_script}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script azurerm_kusto_script}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kustoScript.KustoScript.Initializer"></a>
 
@@ -565,7 +565,7 @@ The construct id used in the generated config for the KustoScript to import.
 
 The id of the existing KustoScript that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1023,17 +1023,17 @@ const kustoScriptConfig: kustoScript.KustoScriptConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.databaseId">databaseId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#database_id KustoScript#database_id}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#name KustoScript#name}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.continueOnErrorsEnabled">continueOnErrorsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#continue_on_errors_enabled KustoScript#continue_on_errors_enabled}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.forceAnUpdateWhenValueChanged">forceAnUpdateWhenValueChanged</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#force_an_update_when_value_changed KustoScript#force_an_update_when_value_changed}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#id KustoScript#id}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.principalPermissionsAction">principalPermissionsAction</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#principal_permissions_action KustoScript#principal_permissions_action}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.sasToken">sasToken</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#sas_token KustoScript#sas_token}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.scriptContent">scriptContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#script_content KustoScript#script_content}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.scriptLevel">scriptLevel</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#script_level KustoScript#script_level}. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.databaseId">databaseId</a></code> | <code>string</code> | The ID of the Kusto Database. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.name">name</a></code> | <code>string</code> | The name which should be used for this Kusto Script. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.continueOnErrorsEnabled">continueOnErrorsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Flag that indicates whether to continue if one of the command fails. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.forceAnUpdateWhenValueChanged">forceAnUpdateWhenValueChanged</a></code> | <code>string</code> | A unique string. If changed the script will be applied again. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#id KustoScript#id}. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.principalPermissionsAction">principalPermissionsAction</a></code> | <code>string</code> | Whether the script caller's permissions remain in effect after the script has finished running. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.sasToken">sasToken</a></code> | <code>string</code> | The SAS token used to access the script. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.scriptContent">scriptContent</a></code> | <code>string</code> | The script content. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.scriptLevel">scriptLevel</a></code> | <code>string</code> | The type of script commands. |
 | <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptTimeouts">KustoScriptTimeouts</a></code> | timeouts block. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.url">url</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#url KustoScript#url}. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptConfig.property.url">url</a></code> | <code>string</code> | The URL to the KQL script blob file. |
 
 ---
 
@@ -1115,7 +1115,9 @@ public readonly databaseId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#database_id KustoScript#database_id}.
+The ID of the Kusto Database.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#database_id KustoScript#database_id}
 
 ---
 
@@ -1127,7 +1129,9 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#name KustoScript#name}.
+The name which should be used for this Kusto Script.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#name KustoScript#name}
 
 ---
 
@@ -1139,7 +1143,9 @@ public readonly continueOnErrorsEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#continue_on_errors_enabled KustoScript#continue_on_errors_enabled}.
+Flag that indicates whether to continue if one of the command fails.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#continue_on_errors_enabled KustoScript#continue_on_errors_enabled}
 
 ---
 
@@ -1151,7 +1157,9 @@ public readonly forceAnUpdateWhenValueChanged: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#force_an_update_when_value_changed KustoScript#force_an_update_when_value_changed}.
+A unique string. If changed the script will be applied again.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#force_an_update_when_value_changed KustoScript#force_an_update_when_value_changed}
 
 ---
 
@@ -1163,7 +1171,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#id KustoScript#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#id KustoScript#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1178,7 +1186,9 @@ public readonly principalPermissionsAction: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#principal_permissions_action KustoScript#principal_permissions_action}.
+Whether the script caller's permissions remain in effect after the script has finished running.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#principal_permissions_action KustoScript#principal_permissions_action}
 
 ---
 
@@ -1190,7 +1200,9 @@ public readonly sasToken: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#sas_token KustoScript#sas_token}.
+The SAS token used to access the script.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#sas_token KustoScript#sas_token}
 
 ---
 
@@ -1202,7 +1214,11 @@ public readonly scriptContent: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#script_content KustoScript#script_content}.
+The script content.
+
+This property should be used when the script is provided inline and not through file in an SA. Must not be used together with `url` and `sas_token` properties.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#script_content KustoScript#script_content}
 
 ---
 
@@ -1214,7 +1230,9 @@ public readonly scriptLevel: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#script_level KustoScript#script_level}.
+The type of script commands.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#script_level KustoScript#script_level}
 
 ---
 
@@ -1228,7 +1246,7 @@ public readonly timeouts: KustoScriptTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#timeouts KustoScript#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#timeouts KustoScript#timeouts}
 
 ---
 
@@ -1240,7 +1258,11 @@ public readonly url: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#url KustoScript#url}.
+The URL to the KQL script blob file.
+
+Must not be used together with scriptContent property. Reference [this documentation](https://learn.microsoft.com/azure/data-explorer/database-script) that describes the commands that are allowed in the script.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#url KustoScript#url}
 
 ---
 
@@ -1258,10 +1280,10 @@ const kustoScriptTimeouts: kustoScript.KustoScriptTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#create KustoScript#create}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#delete KustoScript#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#read KustoScript#read}. |
-| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#update KustoScript#update}. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#create KustoScript#create}. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#delete KustoScript#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#read KustoScript#read}. |
+| <code><a href="#@cdktn/provider-azurerm.kustoScript.KustoScriptTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#update KustoScript#update}. |
 
 ---
 
@@ -1273,7 +1295,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#create KustoScript#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#create KustoScript#create}.
 
 ---
 
@@ -1285,7 +1307,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#delete KustoScript#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#delete KustoScript#delete}.
 
 ---
 
@@ -1297,7 +1319,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#read KustoScript#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#read KustoScript#read}.
 
 ---
 
@@ -1309,7 +1331,7 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#update KustoScript#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#update KustoScript#update}.
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### ChaosStudioTarget <a name="ChaosStudioTarget" id="@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTarget"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target azurerm_chaos_studio_target}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target azurerm_chaos_studio_target}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTarget.Initializer"></a>
 
@@ -516,7 +516,7 @@ The construct id used in the generated config for the ChaosStudioTarget to impor
 
 The id of the existing ChaosStudioTarget that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -842,10 +842,10 @@ const chaosStudioTargetConfig: chaosStudioTarget.ChaosStudioTargetConfig = { ...
 | <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#location ChaosStudioTarget#location}. |
-| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.targetResourceId">targetResourceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#target_resource_id ChaosStudioTarget#target_resource_id}. |
-| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.targetType">targetType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#target_type ChaosStudioTarget#target_type}. |
-| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#id ChaosStudioTarget#id}. |
+| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.location">location</a></code> | <code>string</code> | The Azure Region in which to provision the resource. |
+| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.targetResourceId">targetResourceId</a></code> | <code>string</code> | The Target Resource ID within which this Chaos Studio Target should exist. |
+| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.targetType">targetType</a></code> | <code>string</code> | The name of the Chaos Studio Target. |
+| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#id ChaosStudioTarget#id}. |
 | <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetTimeouts">ChaosStudioTargetTimeouts</a></code> | timeouts block. |
 
 ---
@@ -928,7 +928,9 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#location ChaosStudioTarget#location}.
+The Azure Region in which to provision the resource.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#location ChaosStudioTarget#location}
 
 ---
 
@@ -940,7 +942,9 @@ public readonly targetResourceId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#target_resource_id ChaosStudioTarget#target_resource_id}.
+The Target Resource ID within which this Chaos Studio Target should exist.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#target_resource_id ChaosStudioTarget#target_resource_id}
 
 ---
 
@@ -952,7 +956,11 @@ public readonly targetType: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#target_type ChaosStudioTarget#target_type}.
+The name of the Chaos Studio Target.
+
+This has the format of [publisher]-[targetType] e.g. `Microsoft-StorageAccount`. For supported values see this Target Type column in [this table](https://learn.microsoft.com/azure/chaos-studio/chaos-studio-fault-providers).
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#target_type ChaosStudioTarget#target_type}
 
 ---
 
@@ -964,7 +972,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#id ChaosStudioTarget#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#id ChaosStudioTarget#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -981,7 +989,7 @@ public readonly timeouts: ChaosStudioTargetTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#timeouts ChaosStudioTarget#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#timeouts ChaosStudioTarget#timeouts}
 
 ---
 
@@ -999,9 +1007,9 @@ const chaosStudioTargetTimeouts: chaosStudioTarget.ChaosStudioTargetTimeouts = {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#create ChaosStudioTarget#create}. |
-| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#delete ChaosStudioTarget#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#read ChaosStudioTarget#read}. |
+| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#create ChaosStudioTarget#create}. |
+| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#delete ChaosStudioTarget#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.chaosStudioTarget.ChaosStudioTargetTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#read ChaosStudioTarget#read}. |
 
 ---
 
@@ -1013,7 +1021,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#create ChaosStudioTarget#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#create ChaosStudioTarget#create}.
 
 ---
 
@@ -1025,7 +1033,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#delete ChaosStudioTarget#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#delete ChaosStudioTarget#delete}.
 
 ---
 
@@ -1037,7 +1045,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#read ChaosStudioTarget#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#read ChaosStudioTarget#read}.
 
 ---
 

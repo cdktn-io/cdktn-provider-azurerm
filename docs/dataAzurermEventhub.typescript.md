@@ -4,7 +4,7 @@
 
 ### DataAzurermEventhub <a name="DataAzurermEventhub" id="@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhub"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub azurerm_eventhub}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub azurerm_eventhub}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhub.Initializer"></a>
 
@@ -414,7 +414,7 @@ The construct id used in the generated config for the DataAzurermEventhub to imp
 
 The id of the existing DataAzurermEventhub that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -740,10 +740,10 @@ const dataAzurermEventhubConfig: dataAzurermEventhub.DataAzurermEventhubConfig =
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#name DataAzurermEventhub#name}. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.namespaceName">namespaceName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#namespace_name DataAzurermEventhub#namespace_name}. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#resource_group_name DataAzurermEventhub#resource_group_name}. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#id DataAzurermEventhub#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.name">name</a></code> | <code>string</code> | The name of this EventHub. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.namespaceName">namespaceName</a></code> | <code>string</code> | The name of the EventHub Namespace where the EventHub exists. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | The name of the resource group in which the resource is located. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub#id DataAzurermEventhub#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubTimeouts">DataAzurermEventhubTimeouts</a></code> | timeouts block. |
 
 ---
@@ -826,7 +826,9 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#name DataAzurermEventhub#name}.
+The name of this EventHub.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub#name DataAzurermEventhub#name}
 
 ---
 
@@ -838,7 +840,9 @@ public readonly namespaceName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#namespace_name DataAzurermEventhub#namespace_name}.
+The name of the EventHub Namespace where the EventHub exists.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub#namespace_name DataAzurermEventhub#namespace_name}
 
 ---
 
@@ -850,7 +854,9 @@ public readonly resourceGroupName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#resource_group_name DataAzurermEventhub#resource_group_name}.
+The name of the resource group in which the resource is located.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub#resource_group_name DataAzurermEventhub#resource_group_name}
 
 ---
 
@@ -862,7 +868,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#id DataAzurermEventhub#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub#id DataAzurermEventhub#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -879,7 +885,7 @@ public readonly timeouts: DataAzurermEventhubTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#timeouts DataAzurermEventhub#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub#timeouts DataAzurermEventhub#timeouts}
 
 ---
 
@@ -897,7 +903,7 @@ const dataAzurermEventhubTimeouts: dataAzurermEventhub.DataAzurermEventhubTimeou
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#read DataAzurermEventhub#read}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermEventhub.DataAzurermEventhubTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub#read DataAzurermEventhub#read}. |
 
 ---
 
@@ -909,7 +915,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub#read DataAzurermEventhub#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub#read DataAzurermEventhub#read}.
 
 ---
 
