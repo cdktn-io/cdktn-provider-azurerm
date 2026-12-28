@@ -4,7 +4,9 @@
 
 ### ResourceGroup <a name="ResourceGroup" id="@cdktn/provider-azurerm.resourceGroup.ResourceGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group azurerm_resource_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group | azurerm_resource_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.resourceGroup.ResourceGroup.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the ResourceGroup to import.
 
 The id of the existing ResourceGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -915,7 +917,7 @@ const resourceGroupConfig: resourceGroup.ResourceGroupConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupConfig.property.location">location</a></code> | <code>string</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupConfig.property.name">name</a></code> | <code>string</code> | The name of the resource group in which to create the resource. |
-| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#id ResourceGroup#id}. |
+| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#id \| ResourceGroup#id}. |
 | <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupConfig.property.managedBy">managedBy</a></code> | <code>string</code> | The ID of the resource or application that manages this Resource Group. |
 | <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeouts">ResourceGroupTimeouts</a></code> | timeouts block. |
@@ -1002,7 +1004,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#location ResourceGroup#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#location | ResourceGroup#location}
 
 ---
 
@@ -1016,7 +1018,7 @@ public readonly name: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#name ResourceGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#name | ResourceGroup#name}
 
 ---
 
@@ -1028,7 +1030,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#id ResourceGroup#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#id | ResourceGroup#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1045,7 +1047,7 @@ public readonly managedBy: string;
 
 The ID of the resource or application that manages this Resource Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#managed_by ResourceGroup#managed_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#managed_by | ResourceGroup#managed_by}
 
 ---
 
@@ -1059,7 +1061,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#tags ResourceGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#tags | ResourceGroup#tags}
 
 ---
 
@@ -1073,7 +1075,7 @@ public readonly timeouts: ResourceGroupTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#timeouts ResourceGroup#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#timeouts | ResourceGroup#timeouts}
 
 ---
 
@@ -1091,10 +1093,10 @@ const resourceGroupTimeouts: resourceGroup.ResourceGroupTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#create ResourceGroup#create}. |
-| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#delete ResourceGroup#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#read ResourceGroup#read}. |
-| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#update ResourceGroup#update}. |
+| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#create \| ResourceGroup#create}. |
+| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#delete \| ResourceGroup#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#read \| ResourceGroup#read}. |
+| <code><a href="#@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#update \| ResourceGroup#update}. |
 
 ---
 
@@ -1106,7 +1108,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#create ResourceGroup#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#create | ResourceGroup#create}.
 
 ---
 
@@ -1118,7 +1120,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#delete ResourceGroup#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#delete | ResourceGroup#delete}.
 
 ---
 
@@ -1130,7 +1132,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#read ResourceGroup#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#read | ResourceGroup#read}.
 
 ---
 
@@ -1142,13 +1144,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#update ResourceGroup#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_group#update | ResourceGroup#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ResourceGroupTimeoutsOutputReference <a name="ResourceGroupTimeoutsOutputReference" id="@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.resourceGroup.ResourceGroupTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### SubscriptionPolicyExemption <a name="SubscriptionPolicyExemption" id="@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemption"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption azurerm_subscription_policy_exemption}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption | azurerm_subscription_policy_exemption}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemption.Initializer"></a>
 
@@ -586,7 +588,7 @@ The construct id used in the generated config for the SubscriptionPolicyExemptio
 
 The id of the existing SubscriptionPolicyExemption that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1051,7 +1053,7 @@ const subscriptionPolicyExemptionConfig: subscriptionPolicyExemption.Subscriptio
 | <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionConfig.property.description">description</a></code> | <code>string</code> | A description to use for this Policy Exemption. |
 | <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionConfig.property.displayName">displayName</a></code> | <code>string</code> | A friendly display name to use for this Policy Exemption. |
 | <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionConfig.property.expiresOn">expiresOn</a></code> | <code>string</code> | The expiration date and time in UTC ISO 8601 format of this policy exemption. |
-| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#id SubscriptionPolicyExemption#id}. |
+| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#id \| SubscriptionPolicyExemption#id}. |
 | <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionConfig.property.metadata">metadata</a></code> | <code>string</code> | A JSON string representing additional metadata to include. |
 | <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionConfig.property.policyDefinitionReferenceIds">policyDefinitionReferenceIds</a></code> | <code>string[]</code> | The policy definition reference ID list when the associated policy assignment is an assignment of a Policy Set Definition. |
 | <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeouts">SubscriptionPolicyExemptionTimeouts</a></code> | timeouts block. |
@@ -1138,7 +1140,7 @@ public readonly exemptionCategory: string;
 
 The category of this policy exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#exemption_category SubscriptionPolicyExemption#exemption_category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#exemption_category | SubscriptionPolicyExemption#exemption_category}
 
 ---
 
@@ -1152,7 +1154,7 @@ public readonly name: string;
 
 The name of the Policy Exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#name SubscriptionPolicyExemption#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#name | SubscriptionPolicyExemption#name}
 
 ---
 
@@ -1166,7 +1168,7 @@ public readonly policyAssignmentId: string;
 
 The ID of the Policy Assignment to be exempted at the specified Scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#policy_assignment_id SubscriptionPolicyExemption#policy_assignment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#policy_assignment_id | SubscriptionPolicyExemption#policy_assignment_id}
 
 ---
 
@@ -1180,7 +1182,7 @@ public readonly subscriptionId: string;
 
 The Subscription ID where the Policy Exemption should be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#subscription_id SubscriptionPolicyExemption#subscription_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#subscription_id | SubscriptionPolicyExemption#subscription_id}
 
 ---
 
@@ -1194,7 +1196,7 @@ public readonly description: string;
 
 A description to use for this Policy Exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#description SubscriptionPolicyExemption#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#description | SubscriptionPolicyExemption#description}
 
 ---
 
@@ -1208,7 +1210,7 @@ public readonly displayName: string;
 
 A friendly display name to use for this Policy Exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#display_name SubscriptionPolicyExemption#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#display_name | SubscriptionPolicyExemption#display_name}
 
 ---
 
@@ -1222,7 +1224,7 @@ public readonly expiresOn: string;
 
 The expiration date and time in UTC ISO 8601 format of this policy exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#expires_on SubscriptionPolicyExemption#expires_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#expires_on | SubscriptionPolicyExemption#expires_on}
 
 ---
 
@@ -1234,7 +1236,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#id SubscriptionPolicyExemption#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#id | SubscriptionPolicyExemption#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1251,7 +1253,7 @@ public readonly metadata: string;
 
 A JSON string representing additional metadata to include.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#metadata SubscriptionPolicyExemption#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#metadata | SubscriptionPolicyExemption#metadata}
 
 ---
 
@@ -1265,7 +1267,7 @@ public readonly policyDefinitionReferenceIds: string[];
 
 The policy definition reference ID list when the associated policy assignment is an assignment of a Policy Set Definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#policy_definition_reference_ids SubscriptionPolicyExemption#policy_definition_reference_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#policy_definition_reference_ids | SubscriptionPolicyExemption#policy_definition_reference_ids}
 
 ---
 
@@ -1279,7 +1281,7 @@ public readonly timeouts: SubscriptionPolicyExemptionTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#timeouts SubscriptionPolicyExemption#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#timeouts | SubscriptionPolicyExemption#timeouts}
 
 ---
 
@@ -1297,10 +1299,10 @@ const subscriptionPolicyExemptionTimeouts: subscriptionPolicyExemption.Subscript
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#create SubscriptionPolicyExemption#create}. |
-| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#delete SubscriptionPolicyExemption#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#read SubscriptionPolicyExemption#read}. |
-| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#update SubscriptionPolicyExemption#update}. |
+| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#create \| SubscriptionPolicyExemption#create}. |
+| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#delete \| SubscriptionPolicyExemption#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#read \| SubscriptionPolicyExemption#read}. |
+| <code><a href="#@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#update \| SubscriptionPolicyExemption#update}. |
 
 ---
 
@@ -1312,7 +1314,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#create SubscriptionPolicyExemption#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#create | SubscriptionPolicyExemption#create}.
 
 ---
 
@@ -1324,7 +1326,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#delete SubscriptionPolicyExemption#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#delete | SubscriptionPolicyExemption#delete}.
 
 ---
 
@@ -1336,7 +1338,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#read SubscriptionPolicyExemption#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#read | SubscriptionPolicyExemption#read}.
 
 ---
 
@@ -1348,13 +1350,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#update SubscriptionPolicyExemption#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription_policy_exemption#update | SubscriptionPolicyExemption#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SubscriptionPolicyExemptionTimeoutsOutputReference <a name="SubscriptionPolicyExemptionTimeoutsOutputReference" id="@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.subscriptionPolicyExemption.SubscriptionPolicyExemptionTimeoutsOutputReference.Initializer"></a>
 

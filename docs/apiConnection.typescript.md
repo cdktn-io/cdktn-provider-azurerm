@@ -4,7 +4,9 @@
 
 ### ApiConnection <a name="ApiConnection" id="@cdktn/provider-azurerm.apiConnection.ApiConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection azurerm_api_connection}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection | azurerm_api_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiConnection.ApiConnection.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the ApiConnection to import.
 
 The id of the existing ApiConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -968,7 +970,7 @@ const apiConnectionConfig: apiConnection.ApiConnectionConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionConfig.property.name">name</a></code> | <code>string</code> | The name which should be used for this API Connection. |
 | <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionConfig.property.displayName">displayName</a></code> | <code>string</code> | A display name for this API Connection. |
-| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#id ApiConnection#id}. |
+| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#id \| ApiConnection#id}. |
 | <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionConfig.property.parameterValues">parameterValues</a></code> | <code>{[ key: string ]: string}</code> | A map of parameter values associated with this API Connection. |
 | <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeouts">ApiConnectionTimeouts</a></code> | timeouts block. |
@@ -1055,7 +1057,7 @@ public readonly managedApiId: string;
 
 The ID of the Managed API which this API Connection is linked to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#managed_api_id ApiConnection#managed_api_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#managed_api_id | ApiConnection#managed_api_id}
 
 ---
 
@@ -1069,7 +1071,7 @@ public readonly name: string;
 
 The name which should be used for this API Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#name ApiConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#name | ApiConnection#name}
 
 ---
 
@@ -1083,7 +1085,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#resource_group_name ApiConnection#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#resource_group_name | ApiConnection#resource_group_name}
 
 ---
 
@@ -1097,7 +1099,7 @@ public readonly displayName: string;
 
 A display name for this API Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#display_name ApiConnection#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#display_name | ApiConnection#display_name}
 
 ---
 
@@ -1109,7 +1111,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#id ApiConnection#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#id | ApiConnection#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1126,7 +1128,7 @@ public readonly parameterValues: {[ key: string ]: string};
 
 A map of parameter values associated with this API Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#parameter_values ApiConnection#parameter_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#parameter_values | ApiConnection#parameter_values}
 
 ---
 
@@ -1140,7 +1142,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#tags ApiConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#tags | ApiConnection#tags}
 
 ---
 
@@ -1154,7 +1156,7 @@ public readonly timeouts: ApiConnectionTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#timeouts ApiConnection#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#timeouts | ApiConnection#timeouts}
 
 ---
 
@@ -1172,10 +1174,10 @@ const apiConnectionTimeouts: apiConnection.ApiConnectionTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#create ApiConnection#create}. |
-| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#delete ApiConnection#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#read ApiConnection#read}. |
-| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#update ApiConnection#update}. |
+| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#create \| ApiConnection#create}. |
+| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#delete \| ApiConnection#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#read \| ApiConnection#read}. |
+| <code><a href="#@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#update \| ApiConnection#update}. |
 
 ---
 
@@ -1187,7 +1189,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#create ApiConnection#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#create | ApiConnection#create}.
 
 ---
 
@@ -1199,7 +1201,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#delete ApiConnection#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#delete | ApiConnection#delete}.
 
 ---
 
@@ -1211,7 +1213,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#read ApiConnection#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#read | ApiConnection#read}.
 
 ---
 
@@ -1223,13 +1225,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#update ApiConnection#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_connection#update | ApiConnection#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiConnectionTimeoutsOutputReference <a name="ApiConnectionTimeoutsOutputReference" id="@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiConnection.ApiConnectionTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### IothubFallbackRouteA <a name="IothubFallbackRouteA" id="@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteA"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route azurerm_iothub_fallback_route}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route | azurerm_iothub_fallback_route}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteA.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the IothubFallbackRouteA to im
 
 The id of the existing IothubFallbackRouteA that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -978,7 +980,7 @@ new IothubFallbackRouteAConfig {
 | <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteAConfig.property.iothubName">IothubName</a></code> | <code>string</code> | The name of the IoTHub to which this Fallback Route belongs. |
 | <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteAConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteAConfig.property.condition">Condition</a></code> | <code>string</code> | The condition that is evaluated to apply the routing rule. For grammar, see: <https://learn.microsoft.com/azure/iot-hub/iot-hub-devguide-query-language>. |
-| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteAConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#id IothubFallbackRouteA#id}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteAConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#id \| IothubFallbackRouteA#id}. |
 | <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteAConfig.property.source">Source</a></code> | <code>string</code> | The source that the routing rule is to be applied to. |
 | <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteAConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeouts">IothubFallbackRouteTimeouts</a></code> | timeouts block. |
 
@@ -1064,7 +1066,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Used to specify whether the fallback route is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#enabled IothubFallbackRouteA#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#enabled | IothubFallbackRouteA#enabled}
 
 ---
 
@@ -1078,7 +1080,7 @@ public string[] EndpointNames { get; set; }
 
 The endpoints to which messages that satisfy the condition are routed. Currently only 1 endpoint is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#endpoint_names IothubFallbackRouteA#endpoint_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#endpoint_names | IothubFallbackRouteA#endpoint_names}
 
 ---
 
@@ -1092,7 +1094,7 @@ public string IothubName { get; set; }
 
 The name of the IoTHub to which this Fallback Route belongs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#iothub_name IothubFallbackRouteA#iothub_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#iothub_name | IothubFallbackRouteA#iothub_name}
 
 ---
 
@@ -1106,7 +1108,7 @@ public string ResourceGroupName { get; set; }
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#resource_group_name IothubFallbackRouteA#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#resource_group_name | IothubFallbackRouteA#resource_group_name}
 
 ---
 
@@ -1120,7 +1122,7 @@ public string Condition { get; set; }
 
 The condition that is evaluated to apply the routing rule. For grammar, see: <https://learn.microsoft.com/azure/iot-hub/iot-hub-devguide-query-language>.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#condition IothubFallbackRouteA#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#condition | IothubFallbackRouteA#condition}
 
 ---
 
@@ -1132,7 +1134,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#id IothubFallbackRouteA#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#id | IothubFallbackRouteA#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1149,7 +1151,7 @@ public string Source { get; set; }
 
 The source that the routing rule is to be applied to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#source IothubFallbackRouteA#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#source | IothubFallbackRouteA#source}
 
 ---
 
@@ -1163,7 +1165,7 @@ public IothubFallbackRouteTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#timeouts IothubFallbackRouteA#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#timeouts | IothubFallbackRouteA#timeouts}
 
 ---
 
@@ -1186,10 +1188,10 @@ new IothubFallbackRouteTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#create IothubFallbackRouteA#create}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#delete IothubFallbackRouteA#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#read IothubFallbackRouteA#read}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#update IothubFallbackRouteA#update}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#create \| IothubFallbackRouteA#create}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#delete \| IothubFallbackRouteA#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#read \| IothubFallbackRouteA#read}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#update \| IothubFallbackRouteA#update}. |
 
 ---
 
@@ -1201,7 +1203,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#create IothubFallbackRouteA#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#create | IothubFallbackRouteA#create}.
 
 ---
 
@@ -1213,7 +1215,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#delete IothubFallbackRouteA#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#delete | IothubFallbackRouteA#delete}.
 
 ---
 
@@ -1225,7 +1227,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#read IothubFallbackRouteA#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#read | IothubFallbackRouteA#read}.
 
 ---
 
@@ -1237,13 +1239,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#update IothubFallbackRouteA#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_fallback_route#update | IothubFallbackRouteA#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IothubFallbackRouteTimeoutsOutputReference <a name="IothubFallbackRouteTimeoutsOutputReference" id="@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubFallbackRoute.IothubFallbackRouteTimeoutsOutputReference.Initializer"></a>
 

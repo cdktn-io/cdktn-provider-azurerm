@@ -4,7 +4,9 @@
 
 ### MssqlServerDnsAlias <a name="MssqlServerDnsAlias" id="@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAlias"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias azurerm_mssql_server_dns_alias}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias | azurerm_mssql_server_dns_alias}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAlias.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the MssqlServerDnsAlias to imp
 
 The id of the existing MssqlServerDnsAlias that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -880,7 +882,7 @@ new MssqlServerDnsAliasConfig {
 | <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasConfig.property.mssqlServerId">MssqlServerId</a></code> | <code>string</code> | The ID of the mssql server. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasConfig.property.name">Name</a></code> | <code>string</code> | The name which should be used for this MSSQL Server DNS Alias. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#id MssqlServerDnsAlias#id}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#id \| MssqlServerDnsAlias#id}. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasTimeouts">MssqlServerDnsAliasTimeouts</a></code> | timeouts block. |
 
 ---
@@ -965,7 +967,7 @@ public string MssqlServerId { get; set; }
 
 The ID of the mssql server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#mssql_server_id MssqlServerDnsAlias#mssql_server_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#mssql_server_id | MssqlServerDnsAlias#mssql_server_id}
 
 ---
 
@@ -979,7 +981,7 @@ public string Name { get; set; }
 
 The name which should be used for this MSSQL Server DNS Alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#name MssqlServerDnsAlias#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#name | MssqlServerDnsAlias#name}
 
 ---
 
@@ -991,7 +993,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#id MssqlServerDnsAlias#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#id | MssqlServerDnsAlias#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1008,7 +1010,7 @@ public MssqlServerDnsAliasTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#timeouts MssqlServerDnsAlias#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#timeouts | MssqlServerDnsAlias#timeouts}
 
 ---
 
@@ -1030,9 +1032,9 @@ new MssqlServerDnsAliasTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#create MssqlServerDnsAlias#create}. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#delete MssqlServerDnsAlias#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#read MssqlServerDnsAlias#read}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#create \| MssqlServerDnsAlias#create}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#delete \| MssqlServerDnsAlias#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#read \| MssqlServerDnsAlias#read}. |
 
 ---
 
@@ -1044,7 +1046,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#create MssqlServerDnsAlias#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#create | MssqlServerDnsAlias#create}.
 
 ---
 
@@ -1056,7 +1058,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#delete MssqlServerDnsAlias#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#delete | MssqlServerDnsAlias#delete}.
 
 ---
 
@@ -1068,13 +1070,15 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#read MssqlServerDnsAlias#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_server_dns_alias#read | MssqlServerDnsAlias#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MssqlServerDnsAliasTimeoutsOutputReference <a name="MssqlServerDnsAliasTimeoutsOutputReference" id="@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mssqlServerDnsAlias.MssqlServerDnsAliasTimeoutsOutputReference.Initializer"></a>
 

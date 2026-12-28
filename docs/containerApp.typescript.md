@@ -4,7 +4,9 @@
 
 ### ContainerApp <a name="ContainerApp" id="@cdktn/provider-azurerm.containerApp.ContainerApp"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app azurerm_container_app}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app | azurerm_container_app}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerApp.Initializer"></a>
 
@@ -685,7 +687,7 @@ The construct id used in the generated config for the ContainerApp to import.
 
 The id of the existing ContainerApp that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1292,7 +1294,7 @@ const containerAppConfig: containerApp.ContainerAppConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppConfig.property.revisionMode">revisionMode</a></code> | <code>string</code> | The revisions operational mode for the Container App. |
 | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppConfig.property.template">template</a></code> | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplate">ContainerAppTemplate</a></code> | template block. |
 | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppConfig.property.dapr">dapr</a></code> | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppDapr">ContainerAppDapr</a></code> | dapr block. |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#id ContainerApp#id}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#id \| ContainerApp#id}. |
 | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppConfig.property.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppIdentity">ContainerAppIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppConfig.property.ingress">ingress</a></code> | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppIngress">ContainerAppIngress</a></code> | ingress block. |
 | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppConfig.property.maxInactiveRevisions">maxInactiveRevisions</a></code> | <code>number</code> | The maximum of inactive revisions allowed for this Container App. |
@@ -1384,7 +1386,7 @@ public readonly containerAppEnvironmentId: string;
 
 The ID of the Container App Environment within which this Container App should exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#container_app_environment_id ContainerApp#container_app_environment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#container_app_environment_id | ContainerApp#container_app_environment_id}
 
 ---
 
@@ -1398,7 +1400,7 @@ public readonly name: string;
 
 The name for this Container App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -1412,7 +1414,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#resource_group_name ContainerApp#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#resource_group_name | ContainerApp#resource_group_name}
 
 ---
 
@@ -1428,7 +1430,7 @@ The revisions operational mode for the Container App.
 
 In `Single` mode, a single revision is in operation at any given time. In `Multiple` mode, more than one revision can be active at a time and can be configured with load distribution via the `traffic_weight` block in the `ingress` configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#revision_mode ContainerApp#revision_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#revision_mode | ContainerApp#revision_mode}
 
 ---
 
@@ -1442,7 +1444,7 @@ public readonly template: ContainerAppTemplate;
 
 template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#template ContainerApp#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#template | ContainerApp#template}
 
 ---
 
@@ -1456,7 +1458,7 @@ public readonly dapr: ContainerAppDapr;
 
 dapr block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#dapr ContainerApp#dapr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#dapr | ContainerApp#dapr}
 
 ---
 
@@ -1468,7 +1470,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#id ContainerApp#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#id | ContainerApp#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1485,7 +1487,7 @@ public readonly identity: ContainerAppIdentity;
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity ContainerApp#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity | ContainerApp#identity}
 
 ---
 
@@ -1499,7 +1501,7 @@ public readonly ingress: ContainerAppIngress;
 
 ingress block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#ingress ContainerApp#ingress}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#ingress | ContainerApp#ingress}
 
 ---
 
@@ -1513,7 +1515,7 @@ public readonly maxInactiveRevisions: number;
 
 The maximum of inactive revisions allowed for this Container App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#max_inactive_revisions ContainerApp#max_inactive_revisions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#max_inactive_revisions | ContainerApp#max_inactive_revisions}
 
 ---
 
@@ -1527,7 +1529,7 @@ public readonly registry: IResolvable | ContainerAppRegistry[];
 
 registry block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#registry ContainerApp#registry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#registry | ContainerApp#registry}
 
 ---
 
@@ -1541,7 +1543,7 @@ public readonly secret: IResolvable | ContainerAppSecret[];
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret ContainerApp#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret | ContainerApp#secret}
 
 ---
 
@@ -1555,7 +1557,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#tags ContainerApp#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#tags | ContainerApp#tags}
 
 ---
 
@@ -1569,7 +1571,7 @@ public readonly timeouts: ContainerAppTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#timeouts ContainerApp#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#timeouts | ContainerApp#timeouts}
 
 ---
 
@@ -1583,7 +1585,7 @@ public readonly workloadProfileName: string;
 
 The name of the Workload Profile in the Container App Environment to place this Container App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#workload_profile_name ContainerApp#workload_profile_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#workload_profile_name | ContainerApp#workload_profile_name}
 
 ---
 
@@ -1617,7 +1619,7 @@ public readonly appId: string;
 
 The Dapr Application Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#app_id ContainerApp#app_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#app_id | ContainerApp#app_id}
 
 ---
 
@@ -1631,7 +1633,7 @@ public readonly appPort: number;
 
 The port which the application is listening on. This is the same as the `ingress` port.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#app_port ContainerApp#app_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#app_port | ContainerApp#app_port}
 
 ---
 
@@ -1645,7 +1647,7 @@ public readonly appProtocol: string;
 
 The protocol for the app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#app_protocol ContainerApp#app_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#app_protocol | ContainerApp#app_protocol}
 
 ---
 
@@ -1678,7 +1680,7 @@ public readonly type: string;
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#type ContainerApp#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#type | ContainerApp#type}
 
 ---
 
@@ -1692,7 +1694,7 @@ public readonly identityIds: string[];
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity_ids ContainerApp#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity_ids | ContainerApp#identity_ids}
 
 ---
 
@@ -1733,7 +1735,7 @@ public readonly targetPort: number;
 
 The target port on the container for the Ingress traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#target_port ContainerApp#target_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#target_port | ContainerApp#target_port}
 
 ---
 
@@ -1747,7 +1749,7 @@ public readonly trafficWeight: IResolvable | ContainerAppIngressTrafficWeight[];
 
 traffic_weight block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#traffic_weight ContainerApp#traffic_weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#traffic_weight | ContainerApp#traffic_weight}
 
 ---
 
@@ -1761,7 +1763,7 @@ public readonly allowInsecureConnections: boolean | IResolvable;
 
 Whether this ingress should allow insecure connections.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allow_insecure_connections ContainerApp#allow_insecure_connections}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allow_insecure_connections | ContainerApp#allow_insecure_connections}
 
 ---
 
@@ -1775,7 +1777,7 @@ public readonly clientCertificateMode: string;
 
 The client certificate mode for the Ingress.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#client_certificate_mode ContainerApp#client_certificate_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#client_certificate_mode | ContainerApp#client_certificate_mode}
 
 ---
 
@@ -1789,7 +1791,7 @@ public readonly cors: ContainerAppIngressCors;
 
 cors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#cors ContainerApp#cors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#cors | ContainerApp#cors}
 
 ---
 
@@ -1803,7 +1805,7 @@ public readonly exposedPort: number;
 
 The exposed port on the container for the Ingress traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#exposed_port ContainerApp#exposed_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#exposed_port | ContainerApp#exposed_port}
 
 ---
 
@@ -1817,7 +1819,7 @@ public readonly externalEnabled: boolean | IResolvable;
 
 Whether connections to this Ingress from outside the Container App Environment are enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#external_enabled ContainerApp#external_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#external_enabled | ContainerApp#external_enabled}
 
 ---
 
@@ -1831,7 +1833,7 @@ public readonly ipSecurityRestriction: IResolvable | ContainerAppIngressIpSecuri
 
 ip_security_restriction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#ip_security_restriction ContainerApp#ip_security_restriction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#ip_security_restriction | ContainerApp#ip_security_restriction}
 
 ---
 
@@ -1845,7 +1847,7 @@ public readonly sessionAffinityEnabled: boolean | IResolvable;
 
 Whether session affinity is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#session_affinity_enabled ContainerApp#session_affinity_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#session_affinity_enabled | ContainerApp#session_affinity_enabled}
 
 ---
 
@@ -1859,7 +1861,7 @@ public readonly transport: string;
 
 The transport method for the Ingress.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#transport ContainerApp#transport}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#transport | ContainerApp#transport}
 
 ---
 
@@ -1896,7 +1898,7 @@ public readonly allowedOrigins: string[];
 
 The list of origins that are allowed to make cross-origin calls.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allowed_origins ContainerApp#allowed_origins}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allowed_origins | ContainerApp#allowed_origins}
 
 ---
 
@@ -1910,7 +1912,7 @@ public readonly allowCredentialsEnabled: boolean | IResolvable;
 
 Whether user credentials are allowed in the cross-origin request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allow_credentials_enabled ContainerApp#allow_credentials_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allow_credentials_enabled | ContainerApp#allow_credentials_enabled}
 
 ---
 
@@ -1924,7 +1926,7 @@ public readonly allowedHeaders: string[];
 
 The list of request headers that are permitted in the actual request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allowed_headers ContainerApp#allowed_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allowed_headers | ContainerApp#allowed_headers}
 
 ---
 
@@ -1938,7 +1940,7 @@ public readonly allowedMethods: string[];
 
 The list of HTTP methods that are allowed when accessing the resource in a cross-origin request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allowed_methods ContainerApp#allowed_methods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#allowed_methods | ContainerApp#allowed_methods}
 
 ---
 
@@ -1952,7 +1954,7 @@ public readonly exposedHeaders: string[];
 
 The list of headers exposed to the browser in the response to a cross-origin request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#exposed_headers ContainerApp#exposed_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#exposed_headers | ContainerApp#exposed_headers}
 
 ---
 
@@ -1966,7 +1968,7 @@ public readonly maxAgeInSeconds: number;
 
 The number of seconds that the browser can cache the results of a preflight request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#max_age_in_seconds ContainerApp#max_age_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#max_age_in_seconds | ContainerApp#max_age_in_seconds}
 
 ---
 
@@ -2012,7 +2014,7 @@ public readonly action: string;
 
 The IP-filter action. `Allow` or `Deny`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#action ContainerApp#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#action | ContainerApp#action}
 
 ---
 
@@ -2026,7 +2028,7 @@ public readonly ipAddressRange: string;
 
 The incoming IP address or range of IP addresses (in CIDR notation).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#ip_address_range ContainerApp#ip_address_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#ip_address_range | ContainerApp#ip_address_range}
 
 ---
 
@@ -2040,7 +2042,7 @@ public readonly name: string;
 
 Name for the IP restriction rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -2054,7 +2056,7 @@ public readonly description: string;
 
 Describe the IP restriction rule that is being sent to the container-app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#description ContainerApp#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#description | ContainerApp#description}
 
 ---
 
@@ -2089,7 +2091,7 @@ public readonly percentage: number;
 
 The percentage of traffic which should be sent this revision.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#percentage ContainerApp#percentage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#percentage | ContainerApp#percentage}
 
 ---
 
@@ -2103,7 +2105,7 @@ public readonly label: string;
 
 The label to apply to the revision as a name prefix for routing traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#label ContainerApp#label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#label | ContainerApp#label}
 
 ---
 
@@ -2119,7 +2121,7 @@ This traffic Weight applies to the latest stable Container Revision.
 
 At most only one `traffic_weight` block can have the `latest_revision` set to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#latest_revision ContainerApp#latest_revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#latest_revision | ContainerApp#latest_revision}
 
 ---
 
@@ -2133,7 +2135,7 @@ public readonly revisionSuffix: string;
 
 The suffix string to which this `traffic_weight` applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#revision_suffix ContainerApp#revision_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#revision_suffix | ContainerApp#revision_suffix}
 
 ---
 
@@ -2168,7 +2170,7 @@ public readonly server: string;
 
 The FQDN for the Container Registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#server ContainerApp#server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#server | ContainerApp#server}
 
 ---
 
@@ -2182,7 +2184,7 @@ public readonly identity: string;
 
 The ID of the Managed Identity to use when pulling from the Container Registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity ContainerApp#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity | ContainerApp#identity}
 
 ---
 
@@ -2196,7 +2198,7 @@ public readonly passwordSecretName: string;
 
 The name of the Secret Reference containing the password value for this user on the Container Registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#password_secret_name ContainerApp#password_secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#password_secret_name | ContainerApp#password_secret_name}
 
 ---
 
@@ -2210,7 +2212,7 @@ public readonly username: string;
 
 The username to use for this Container Registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#username ContainerApp#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#username | ContainerApp#username}
 
 ---
 
@@ -2245,7 +2247,7 @@ public readonly name: string;
 
 The Secret name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -2259,7 +2261,7 @@ public readonly identity: string;
 
 The identity to use for accessing Key Vault reference.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity ContainerApp#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity | ContainerApp#identity}
 
 ---
 
@@ -2273,7 +2275,7 @@ public readonly keyVaultSecretId: string;
 
 The Key Vault Secret ID. This can be a versioned or version-less ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#key_vault_secret_id ContainerApp#key_vault_secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#key_vault_secret_id | ContainerApp#key_vault_secret_id}
 
 ---
 
@@ -2287,7 +2289,7 @@ public readonly value: string;
 
 The value for this secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value ContainerApp#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value | ContainerApp#value}
 
 ---
 
@@ -2331,7 +2333,7 @@ public readonly container: IResolvable | ContainerAppTemplateContainer[];
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#container ContainerApp#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#container | ContainerApp#container}
 
 ---
 
@@ -2345,7 +2347,7 @@ public readonly azureQueueScaleRule: IResolvable | ContainerAppTemplateAzureQueu
 
 azure_queue_scale_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#azure_queue_scale_rule ContainerApp#azure_queue_scale_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#azure_queue_scale_rule | ContainerApp#azure_queue_scale_rule}
 
 ---
 
@@ -2359,7 +2361,7 @@ public readonly cooldownPeriodInSeconds: number;
 
 The number of seconds to wait before scaling down the number of instances again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#cooldown_period_in_seconds ContainerApp#cooldown_period_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#cooldown_period_in_seconds | ContainerApp#cooldown_period_in_seconds}
 
 ---
 
@@ -2373,7 +2375,7 @@ public readonly customScaleRule: IResolvable | ContainerAppTemplateCustomScaleRu
 
 custom_scale_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#custom_scale_rule ContainerApp#custom_scale_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#custom_scale_rule | ContainerApp#custom_scale_rule}
 
 ---
 
@@ -2387,7 +2389,7 @@ public readonly httpScaleRule: IResolvable | ContainerAppTemplateHttpScaleRule[]
 
 http_scale_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#http_scale_rule ContainerApp#http_scale_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#http_scale_rule | ContainerApp#http_scale_rule}
 
 ---
 
@@ -2401,7 +2403,7 @@ public readonly initContainer: IResolvable | ContainerAppTemplateInitContainer[]
 
 init_container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#init_container ContainerApp#init_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#init_container | ContainerApp#init_container}
 
 ---
 
@@ -2415,7 +2417,7 @@ public readonly maxReplicas: number;
 
 The maximum number of replicas for this container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#max_replicas ContainerApp#max_replicas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#max_replicas | ContainerApp#max_replicas}
 
 ---
 
@@ -2429,7 +2431,7 @@ public readonly minReplicas: number;
 
 The minimum number of replicas for this container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#min_replicas ContainerApp#min_replicas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#min_replicas | ContainerApp#min_replicas}
 
 ---
 
@@ -2443,7 +2445,7 @@ public readonly pollingIntervalInSeconds: number;
 
 The interval in seconds used for polling KEDA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#polling_interval_in_seconds ContainerApp#polling_interval_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#polling_interval_in_seconds | ContainerApp#polling_interval_in_seconds}
 
 ---
 
@@ -2459,7 +2461,7 @@ The suffix for the revision.
 
 This value must be unique for the lifetime of the Resource. If omitted the service will use a hash function to create one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#revision_suffix ContainerApp#revision_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#revision_suffix | ContainerApp#revision_suffix}
 
 ---
 
@@ -2473,7 +2475,7 @@ public readonly tcpScaleRule: IResolvable | ContainerAppTemplateTcpScaleRule[];
 
 tcp_scale_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#tcp_scale_rule ContainerApp#tcp_scale_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#tcp_scale_rule | ContainerApp#tcp_scale_rule}
 
 ---
 
@@ -2487,7 +2489,7 @@ public readonly terminationGracePeriodSeconds: number;
 
 The time in seconds after the container is sent the termination signal before the process is forcibly killed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#termination_grace_period_seconds ContainerApp#termination_grace_period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#termination_grace_period_seconds | ContainerApp#termination_grace_period_seconds}
 
 ---
 
@@ -2501,7 +2503,7 @@ public readonly volume: IResolvable | ContainerAppTemplateVolume[];
 
 volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#volume ContainerApp#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#volume | ContainerApp#volume}
 
 ---
 
@@ -2536,7 +2538,7 @@ public readonly authentication: IResolvable | ContainerAppTemplateAzureQueueScal
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#authentication ContainerApp#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#authentication | ContainerApp#authentication}
 
 ---
 
@@ -2550,7 +2552,7 @@ public readonly name: string;
 
 The name of the Scaling Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -2564,7 +2566,7 @@ public readonly queueLength: number;
 
 The value of the length of the queue to trigger scaling actions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#queue_length ContainerApp#queue_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#queue_length | ContainerApp#queue_length}
 
 ---
 
@@ -2578,7 +2580,7 @@ public readonly queueName: string;
 
 The name of the Azure Queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#queue_name ContainerApp#queue_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#queue_name | ContainerApp#queue_name}
 
 ---
 
@@ -2611,7 +2613,7 @@ public readonly secretName: string;
 
 The name of the Container App Secret to use for this Scale Rule Authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name ContainerApp#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name | ContainerApp#secret_name}
 
 ---
 
@@ -2625,7 +2627,7 @@ public readonly triggerParameter: string;
 
 The Trigger Parameter name to use to supply the value retrieved from the `secret_name`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter ContainerApp#trigger_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter | ContainerApp#trigger_parameter}
 
 ---
 
@@ -2667,7 +2669,7 @@ public readonly cpu: number;
 
 The amount of vCPU to allocate to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#cpu ContainerApp#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#cpu | ContainerApp#cpu}
 
 ---
 
@@ -2681,7 +2683,7 @@ public readonly image: string;
 
 The image to use to create the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#image ContainerApp#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#image | ContainerApp#image}
 
 ---
 
@@ -2695,7 +2697,7 @@ public readonly memory: string;
 
 The amount of memory to allocate to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#memory ContainerApp#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#memory | ContainerApp#memory}
 
 ---
 
@@ -2709,7 +2711,7 @@ public readonly name: string;
 
 The name of the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -2723,7 +2725,7 @@ public readonly args: string[];
 
 A list of extra arguments to pass to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#args ContainerApp#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#args | ContainerApp#args}
 
 ---
 
@@ -2739,7 +2741,7 @@ A command to pass to the container to override the default.
 
 This is provided as a list of command line elements without spaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#command ContainerApp#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#command | ContainerApp#command}
 
 ---
 
@@ -2753,7 +2755,7 @@ public readonly env: IResolvable | ContainerAppTemplateContainerEnv[];
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#env ContainerApp#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#env | ContainerApp#env}
 
 ---
 
@@ -2767,7 +2769,7 @@ public readonly livenessProbe: IResolvable | ContainerAppTemplateContainerLivene
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#liveness_probe ContainerApp#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#liveness_probe | ContainerApp#liveness_probe}
 
 ---
 
@@ -2781,7 +2783,7 @@ public readonly readinessProbe: IResolvable | ContainerAppTemplateContainerReadi
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#readiness_probe ContainerApp#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#readiness_probe | ContainerApp#readiness_probe}
 
 ---
 
@@ -2795,7 +2797,7 @@ public readonly startupProbe: IResolvable | ContainerAppTemplateContainerStartup
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#startup_probe ContainerApp#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#startup_probe | ContainerApp#startup_probe}
 
 ---
 
@@ -2809,7 +2811,7 @@ public readonly volumeMounts: IResolvable | ContainerAppTemplateContainerVolumeM
 
 volume_mounts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#volume_mounts ContainerApp#volume_mounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#volume_mounts | ContainerApp#volume_mounts}
 
 ---
 
@@ -2843,7 +2845,7 @@ public readonly name: string;
 
 The name of the environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -2857,7 +2859,7 @@ public readonly secretName: string;
 
 Name of the Container App secret from which to pull the environment variable value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name ContainerApp#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name | ContainerApp#secret_name}
 
 ---
 
@@ -2871,7 +2873,7 @@ public readonly value: string;
 
 The value for this environment variable. **NOTE:** This value is ignored if `secret_name` is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value ContainerApp#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value | ContainerApp#value}
 
 ---
 
@@ -2911,7 +2913,7 @@ public readonly port: number;
 
 The port number on which to connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#port ContainerApp#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#port | ContainerApp#port}
 
 ---
 
@@ -2925,7 +2927,7 @@ public readonly transport: string;
 
 Type of probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#transport ContainerApp#transport}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#transport | ContainerApp#transport}
 
 ---
 
@@ -2939,7 +2941,7 @@ public readonly failureCountThreshold: number;
 
 The number of consecutive failures required to consider this probe as failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#failure_count_threshold ContainerApp#failure_count_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#failure_count_threshold | ContainerApp#failure_count_threshold}
 
 ---
 
@@ -2953,7 +2955,7 @@ public readonly header: IResolvable | ContainerAppTemplateContainerLivenessProbe
 
 header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#header ContainerApp#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#header | ContainerApp#header}
 
 ---
 
@@ -2969,7 +2971,7 @@ The probe hostname.
 
 Setting a value for `Host` in `headers` can be used to override this for `HTTP` and `HTTPS` type probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#host ContainerApp#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#host | ContainerApp#host}
 
 ---
 
@@ -2983,7 +2985,7 @@ public readonly initialDelay: number;
 
 The time in seconds to wait after the container has started before the probe is started.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#initial_delay ContainerApp#initial_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#initial_delay | ContainerApp#initial_delay}
 
 ---
 
@@ -2997,7 +2999,7 @@ public readonly intervalSeconds: number;
 
 How often, in seconds, the probe should run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#interval_seconds ContainerApp#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#interval_seconds | ContainerApp#interval_seconds}
 
 ---
 
@@ -3011,7 +3013,7 @@ public readonly path: string;
 
 The URI to use with the `host` for HTTP type probes. Not valid for `TCP` type probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path ContainerApp#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path | ContainerApp#path}
 
 ---
 
@@ -3025,7 +3027,7 @@ public readonly timeout: number;
 
 Time in seconds after which the probe times out.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#timeout ContainerApp#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#timeout | ContainerApp#timeout}
 
 ---
 
@@ -3058,7 +3060,7 @@ public readonly name: string;
 
 The HTTP Header Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -3072,7 +3074,7 @@ public readonly value: string;
 
 The HTTP Header value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value ContainerApp#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value | ContainerApp#value}
 
 ---
 
@@ -3113,7 +3115,7 @@ public readonly port: number;
 
 The port number on which to connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#port ContainerApp#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#port | ContainerApp#port}
 
 ---
 
@@ -3127,7 +3129,7 @@ public readonly transport: string;
 
 Type of probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#transport ContainerApp#transport}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#transport | ContainerApp#transport}
 
 ---
 
@@ -3141,7 +3143,7 @@ public readonly failureCountThreshold: number;
 
 The number of consecutive failures required to consider this probe as failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#failure_count_threshold ContainerApp#failure_count_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#failure_count_threshold | ContainerApp#failure_count_threshold}
 
 ---
 
@@ -3155,7 +3157,7 @@ public readonly header: IResolvable | ContainerAppTemplateContainerReadinessProb
 
 header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#header ContainerApp#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#header | ContainerApp#header}
 
 ---
 
@@ -3171,7 +3173,7 @@ The probe hostname.
 
 Setting a value for `Host` in `headers` can be used to override this for `HTTP` and `HTTPS` type probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#host ContainerApp#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#host | ContainerApp#host}
 
 ---
 
@@ -3185,7 +3187,7 @@ public readonly initialDelay: number;
 
 The number of seconds elapsed after the container has started before the probe is initiated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#initial_delay ContainerApp#initial_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#initial_delay | ContainerApp#initial_delay}
 
 ---
 
@@ -3199,7 +3201,7 @@ public readonly intervalSeconds: number;
 
 How often, in seconds, the probe should run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#interval_seconds ContainerApp#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#interval_seconds | ContainerApp#interval_seconds}
 
 ---
 
@@ -3213,7 +3215,7 @@ public readonly path: string;
 
 The URI to use for HTTP type probes. Not valid for `TCP` type probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path ContainerApp#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path | ContainerApp#path}
 
 ---
 
@@ -3227,7 +3229,7 @@ public readonly successCountThreshold: number;
 
 The number of consecutive successful responses required to consider this probe as successful.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#success_count_threshold ContainerApp#success_count_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#success_count_threshold | ContainerApp#success_count_threshold}
 
 ---
 
@@ -3241,7 +3243,7 @@ public readonly timeout: number;
 
 Time in seconds after which the probe times out.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#timeout ContainerApp#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#timeout | ContainerApp#timeout}
 
 ---
 
@@ -3274,7 +3276,7 @@ public readonly name: string;
 
 The HTTP Header Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -3288,7 +3290,7 @@ public readonly value: string;
 
 The HTTP Header value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value ContainerApp#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value | ContainerApp#value}
 
 ---
 
@@ -3328,7 +3330,7 @@ public readonly port: number;
 
 The port number on which to connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#port ContainerApp#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#port | ContainerApp#port}
 
 ---
 
@@ -3342,7 +3344,7 @@ public readonly transport: string;
 
 Type of probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#transport ContainerApp#transport}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#transport | ContainerApp#transport}
 
 ---
 
@@ -3356,7 +3358,7 @@ public readonly failureCountThreshold: number;
 
 The number of consecutive failures required to consider this probe as failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#failure_count_threshold ContainerApp#failure_count_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#failure_count_threshold | ContainerApp#failure_count_threshold}
 
 ---
 
@@ -3370,7 +3372,7 @@ public readonly header: IResolvable | ContainerAppTemplateContainerStartupProbeH
 
 header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#header ContainerApp#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#header | ContainerApp#header}
 
 ---
 
@@ -3386,7 +3388,7 @@ The value for the host header which should be sent with this probe.
 
 If unspecified, the IP Address of the Pod is used as the host header. Setting a value for `Host` in `headers` can be used to override this for `HTTP` and `HTTPS` type probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#host ContainerApp#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#host | ContainerApp#host}
 
 ---
 
@@ -3400,7 +3402,7 @@ public readonly initialDelay: number;
 
 The number of seconds elapsed after the container has started before the probe is initiated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#initial_delay ContainerApp#initial_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#initial_delay | ContainerApp#initial_delay}
 
 ---
 
@@ -3414,7 +3416,7 @@ public readonly intervalSeconds: number;
 
 How often, in seconds, the probe should run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#interval_seconds ContainerApp#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#interval_seconds | ContainerApp#interval_seconds}
 
 ---
 
@@ -3428,7 +3430,7 @@ public readonly path: string;
 
 The URI to use with the `host` for HTTP type probes. Not valid for `TCP` type probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path ContainerApp#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path | ContainerApp#path}
 
 ---
 
@@ -3442,7 +3444,7 @@ public readonly timeout: number;
 
 Time in seconds after which the probe times out.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#timeout ContainerApp#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#timeout | ContainerApp#timeout}
 
 ---
 
@@ -3475,7 +3477,7 @@ public readonly name: string;
 
 The HTTP Header Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -3489,7 +3491,7 @@ public readonly value: string;
 
 The HTTP Header value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value ContainerApp#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value | ContainerApp#value}
 
 ---
 
@@ -3525,7 +3527,7 @@ The name of the volume to mount.
 
 This must match the name of a volume defined in the `volume` block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -3539,7 +3541,7 @@ public readonly path: string;
 
 The path within the container at which the volume should be mounted. Must not contain `:`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path ContainerApp#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path | ContainerApp#path}
 
 ---
 
@@ -3553,7 +3555,7 @@ public readonly subPath: string;
 
 The sub path of the volume to be mounted in the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#sub_path ContainerApp#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#sub_path | ContainerApp#sub_path}
 
 ---
 
@@ -3571,9 +3573,9 @@ const containerAppTemplateCustomScaleRule: containerApp.ContainerAppTemplateCust
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRule.property.customRuleType">customRuleType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#custom_rule_type ContainerApp#custom_rule_type}. |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRule.property.metadata">metadata</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#metadata ContainerApp#metadata}. |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRule.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRule.property.customRuleType">customRuleType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#custom_rule_type \| ContainerApp#custom_rule_type}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRule.property.metadata">metadata</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#metadata \| ContainerApp#metadata}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRule.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name \| ContainerApp#name}. |
 | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRule.property.authentication">authentication</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleAuthentication">ContainerAppTemplateCustomScaleRuleAuthentication</a>[]</code> | authentication block. |
 | <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRule.property.identityId">identityId</a></code> | <code>string</code> | The ID of the identity used to authenticate with the scale rule backend. |
 
@@ -3587,7 +3589,7 @@ public readonly customRuleType: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#custom_rule_type ContainerApp#custom_rule_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#custom_rule_type | ContainerApp#custom_rule_type}.
 
 ---
 
@@ -3599,7 +3601,7 @@ public readonly metadata: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#metadata ContainerApp#metadata}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#metadata | ContainerApp#metadata}.
 
 ---
 
@@ -3611,7 +3613,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}.
 
 ---
 
@@ -3625,7 +3627,7 @@ public readonly authentication: IResolvable | ContainerAppTemplateCustomScaleRul
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#authentication ContainerApp#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#authentication | ContainerApp#authentication}
 
 ---
 
@@ -3641,7 +3643,7 @@ The ID of the identity used to authenticate with the scale rule backend.
 
 This can either be the Resource ID of a User Assigned Identity, or `System` for the System Assigned Identity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity_id ContainerApp#identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#identity_id | ContainerApp#identity_id}
 
 ---
 
@@ -3659,8 +3661,8 @@ const containerAppTemplateCustomScaleRuleAuthentication: containerApp.ContainerA
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleAuthentication.property.secretName">secretName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name ContainerApp#secret_name}. |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleAuthentication.property.triggerParameter">triggerParameter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter ContainerApp#trigger_parameter}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleAuthentication.property.secretName">secretName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name \| ContainerApp#secret_name}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleAuthentication.property.triggerParameter">triggerParameter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter \| ContainerApp#trigger_parameter}. |
 
 ---
 
@@ -3672,7 +3674,7 @@ public readonly secretName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name ContainerApp#secret_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name | ContainerApp#secret_name}.
 
 ---
 
@@ -3684,7 +3686,7 @@ public readonly triggerParameter: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter ContainerApp#trigger_parameter}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter | ContainerApp#trigger_parameter}.
 
 ---
 
@@ -3718,7 +3720,7 @@ public readonly concurrentRequests: string;
 
 The number of concurrent requests to trigger scaling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#concurrent_requests ContainerApp#concurrent_requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#concurrent_requests | ContainerApp#concurrent_requests}
 
 ---
 
@@ -3732,7 +3734,7 @@ public readonly name: string;
 
 The name of the Scaling Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -3746,7 +3748,7 @@ public readonly authentication: IResolvable | ContainerAppTemplateHttpScaleRuleA
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#authentication ContainerApp#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#authentication | ContainerApp#authentication}
 
 ---
 
@@ -3779,7 +3781,7 @@ public readonly secretName: string;
 
 The name of the Container App Secret to use for this Scale Rule Authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name ContainerApp#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name | ContainerApp#secret_name}
 
 ---
 
@@ -3793,7 +3795,7 @@ public readonly triggerParameter: string;
 
 The Trigger Parameter name to supply the value retrieved from the `secret_name`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter ContainerApp#trigger_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter | ContainerApp#trigger_parameter}
 
 ---
 
@@ -3832,7 +3834,7 @@ public readonly image: string;
 
 The image to use to create the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#image ContainerApp#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#image | ContainerApp#image}
 
 ---
 
@@ -3846,7 +3848,7 @@ public readonly name: string;
 
 The name of the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -3860,7 +3862,7 @@ public readonly args: string[];
 
 A list of extra arguments to pass to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#args ContainerApp#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#args | ContainerApp#args}
 
 ---
 
@@ -3876,7 +3878,7 @@ A command to pass to the container to override the default.
 
 This is provided as a list of command line elements without spaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#command ContainerApp#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#command | ContainerApp#command}
 
 ---
 
@@ -3890,7 +3892,7 @@ public readonly cpu: number;
 
 The amount of vCPU to allocate to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#cpu ContainerApp#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#cpu | ContainerApp#cpu}
 
 ---
 
@@ -3904,7 +3906,7 @@ public readonly env: IResolvable | ContainerAppTemplateInitContainerEnv[];
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#env ContainerApp#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#env | ContainerApp#env}
 
 ---
 
@@ -3918,7 +3920,7 @@ public readonly memory: string;
 
 The amount of memory to allocate to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#memory ContainerApp#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#memory | ContainerApp#memory}
 
 ---
 
@@ -3932,7 +3934,7 @@ public readonly volumeMounts: IResolvable | ContainerAppTemplateInitContainerVol
 
 volume_mounts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#volume_mounts ContainerApp#volume_mounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#volume_mounts | ContainerApp#volume_mounts}
 
 ---
 
@@ -3966,7 +3968,7 @@ public readonly name: string;
 
 The name of the environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -3980,7 +3982,7 @@ public readonly secretName: string;
 
 Name of the Container App secret from which to pull the environment variable value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name ContainerApp#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name | ContainerApp#secret_name}
 
 ---
 
@@ -3994,7 +3996,7 @@ public readonly value: string;
 
 The value for this environment variable. **NOTE:** This value is ignored if `secret_name` is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value ContainerApp#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#value | ContainerApp#value}
 
 ---
 
@@ -4030,7 +4032,7 @@ The name of the volume to mount.
 
 This must match the name of a volume defined in the `volume` block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -4044,7 +4046,7 @@ public readonly path: string;
 
 The path within the container at which the volume should be mounted. Must not contain `:`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path ContainerApp#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path | ContainerApp#path}
 
 ---
 
@@ -4058,7 +4060,7 @@ public readonly subPath: string;
 
 The sub path of the volume to be mounted in the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#sub_path ContainerApp#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#sub_path | ContainerApp#sub_path}
 
 ---
 
@@ -4092,7 +4094,7 @@ public readonly concurrentRequests: string;
 
 The number of concurrent requests to trigger scaling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#concurrent_requests ContainerApp#concurrent_requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#concurrent_requests | ContainerApp#concurrent_requests}
 
 ---
 
@@ -4106,7 +4108,7 @@ public readonly name: string;
 
 The name of the Scaling Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -4120,7 +4122,7 @@ public readonly authentication: IResolvable | ContainerAppTemplateTcpScaleRuleAu
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#authentication ContainerApp#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#authentication | ContainerApp#authentication}
 
 ---
 
@@ -4153,7 +4155,7 @@ public readonly secretName: string;
 
 The name of the Container App Secret to use for this Scale Rule Authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name ContainerApp#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name | ContainerApp#secret_name}
 
 ---
 
@@ -4167,7 +4169,7 @@ public readonly triggerParameter: string;
 
 The Trigger Parameter name to supply the value retrieved from the `secret_name`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter ContainerApp#trigger_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter | ContainerApp#trigger_parameter}
 
 ---
 
@@ -4202,7 +4204,7 @@ public readonly name: string;
 
 The name of the volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name | ContainerApp#name}
 
 ---
 
@@ -4216,7 +4218,7 @@ public readonly mountOptions: string;
 
 Mount options used while mounting the AzureFile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#mount_options ContainerApp#mount_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#mount_options | ContainerApp#mount_options}
 
 ---
 
@@ -4230,7 +4232,7 @@ public readonly storageName: string;
 
 The name of the `AzureFile` storage. Required when `storage_type` is `AzureFile`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#storage_name ContainerApp#storage_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#storage_name | ContainerApp#storage_name}
 
 ---
 
@@ -4244,7 +4246,7 @@ public readonly storageType: string;
 
 The type of storage to use for the volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#storage_type ContainerApp#storage_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#storage_type | ContainerApp#storage_type}
 
 ---
 
@@ -4262,10 +4264,10 @@ const containerAppTimeouts: containerApp.ContainerAppTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#create ContainerApp#create}. |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#delete ContainerApp#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#read ContainerApp#read}. |
-| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#update ContainerApp#update}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#create \| ContainerApp#create}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#delete \| ContainerApp#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#read \| ContainerApp#read}. |
+| <code><a href="#@cdktn/provider-azurerm.containerApp.ContainerAppTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#update \| ContainerApp#update}. |
 
 ---
 
@@ -4277,7 +4279,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#create ContainerApp#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#create | ContainerApp#create}.
 
 ---
 
@@ -4289,7 +4291,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#delete ContainerApp#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#delete | ContainerApp#delete}.
 
 ---
 
@@ -4301,7 +4303,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#read ContainerApp#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#read | ContainerApp#read}.
 
 ---
 
@@ -4313,13 +4315,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#update ContainerApp#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#update | ContainerApp#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ContainerAppDaprOutputReference <a name="ContainerAppDaprOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppDaprOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppDaprOutputReference.Initializer"></a>
 
@@ -4650,6 +4654,8 @@ public readonly internalValue: ContainerAppDapr;
 
 ### ContainerAppIdentityOutputReference <a name="ContainerAppIdentityOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppIdentityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppIdentityOutputReference.Initializer"></a>
 
 ```typescript
@@ -4971,6 +4977,8 @@ public readonly internalValue: ContainerAppIdentity;
 
 
 ### ContainerAppIngressCorsOutputReference <a name="ContainerAppIngressCorsOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressCorsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressCorsOutputReference.Initializer"></a>
 
@@ -5388,6 +5396,8 @@ public readonly internalValue: ContainerAppIngressCors;
 
 ### ContainerAppIngressCustomDomainList <a name="ContainerAppIngressCustomDomainList" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressCustomDomainList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressCustomDomainList.Initializer"></a>
 
 ```typescript
@@ -5536,6 +5546,8 @@ public readonly fqn: string;
 
 
 ### ContainerAppIngressCustomDomainOutputReference <a name="ContainerAppIngressCustomDomainOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressCustomDomainOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressCustomDomainOutputReference.Initializer"></a>
 
@@ -5837,6 +5849,8 @@ public readonly internalValue: ContainerAppIngressCustomDomain;
 
 ### ContainerAppIngressIpSecurityRestrictionList <a name="ContainerAppIngressIpSecurityRestrictionList" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressIpSecurityRestrictionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressIpSecurityRestrictionList.Initializer"></a>
 
 ```typescript
@@ -5996,6 +6010,8 @@ public readonly internalValue: IResolvable | ContainerAppIngressIpSecurityRestri
 
 
 ### ContainerAppIngressIpSecurityRestrictionOutputReference <a name="ContainerAppIngressIpSecurityRestrictionOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressIpSecurityRestrictionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressIpSecurityRestrictionOutputReference.Initializer"></a>
 
@@ -6358,6 +6374,8 @@ public readonly internalValue: IResolvable | ContainerAppIngressIpSecurityRestri
 
 
 ### ContainerAppIngressOutputReference <a name="ContainerAppIngressOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressOutputReference.Initializer"></a>
 
@@ -6945,6 +6963,8 @@ public readonly internalValue: ContainerAppIngress;
 
 ### ContainerAppIngressTrafficWeightList <a name="ContainerAppIngressTrafficWeightList" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressTrafficWeightList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressTrafficWeightList.Initializer"></a>
 
 ```typescript
@@ -7104,6 +7124,8 @@ public readonly internalValue: IResolvable | ContainerAppIngressTrafficWeight[];
 
 
 ### ContainerAppIngressTrafficWeightOutputReference <a name="ContainerAppIngressTrafficWeightOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressTrafficWeightOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppIngressTrafficWeightOutputReference.Initializer"></a>
 
@@ -7481,6 +7503,8 @@ public readonly internalValue: IResolvable | ContainerAppIngressTrafficWeight;
 
 ### ContainerAppRegistryList <a name="ContainerAppRegistryList" id="@cdktn/provider-azurerm.containerApp.ContainerAppRegistryList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppRegistryList.Initializer"></a>
 
 ```typescript
@@ -7640,6 +7664,8 @@ public readonly internalValue: IResolvable | ContainerAppRegistry[];
 
 
 ### ContainerAppRegistryOutputReference <a name="ContainerAppRegistryOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppRegistryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppRegistryOutputReference.Initializer"></a>
 
@@ -8017,6 +8043,8 @@ public readonly internalValue: IResolvable | ContainerAppRegistry;
 
 ### ContainerAppSecretList <a name="ContainerAppSecretList" id="@cdktn/provider-azurerm.containerApp.ContainerAppSecretList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppSecretList.Initializer"></a>
 
 ```typescript
@@ -8176,6 +8204,8 @@ public readonly internalValue: IResolvable | ContainerAppSecret[];
 
 
 ### ContainerAppSecretOutputReference <a name="ContainerAppSecretOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppSecretOutputReference.Initializer"></a>
 
@@ -8553,6 +8583,8 @@ public readonly internalValue: IResolvable | ContainerAppSecret;
 
 ### ContainerAppTemplateAzureQueueScaleRuleAuthenticationList <a name="ContainerAppTemplateAzureQueueScaleRuleAuthenticationList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateAzureQueueScaleRuleAuthenticationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateAzureQueueScaleRuleAuthenticationList.Initializer"></a>
 
 ```typescript
@@ -8712,6 +8744,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateAzureQueueScale
 
 
 ### ContainerAppTemplateAzureQueueScaleRuleAuthenticationOutputReference <a name="ContainerAppTemplateAzureQueueScaleRuleAuthenticationOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateAzureQueueScaleRuleAuthenticationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateAzureQueueScaleRuleAuthenticationOutputReference.Initializer"></a>
 
@@ -9024,6 +9058,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateAzureQueueScale
 
 ### ContainerAppTemplateAzureQueueScaleRuleList <a name="ContainerAppTemplateAzureQueueScaleRuleList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateAzureQueueScaleRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateAzureQueueScaleRuleList.Initializer"></a>
 
 ```typescript
@@ -9183,6 +9219,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateAzureQueueScale
 
 
 ### ContainerAppTemplateAzureQueueScaleRuleOutputReference <a name="ContainerAppTemplateAzureQueueScaleRuleOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateAzureQueueScaleRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateAzureQueueScaleRuleOutputReference.Initializer"></a>
 
@@ -9552,6 +9590,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateAzureQueueScale
 
 ### ContainerAppTemplateContainerEnvList <a name="ContainerAppTemplateContainerEnvList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -9711,6 +9751,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerEnv[];
 
 
 ### ContainerAppTemplateContainerEnvOutputReference <a name="ContainerAppTemplateContainerEnvOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerEnvOutputReference.Initializer"></a>
 
@@ -10059,6 +10101,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerEnv;
 
 ### ContainerAppTemplateContainerList <a name="ContainerAppTemplateContainerList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerList.Initializer"></a>
 
 ```typescript
@@ -10219,6 +10263,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainer[];
 
 ### ContainerAppTemplateContainerLivenessProbeHeaderList <a name="ContainerAppTemplateContainerLivenessProbeHeaderList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerLivenessProbeHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerLivenessProbeHeaderList.Initializer"></a>
 
 ```typescript
@@ -10378,6 +10424,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerLivene
 
 
 ### ContainerAppTemplateContainerLivenessProbeHeaderOutputReference <a name="ContainerAppTemplateContainerLivenessProbeHeaderOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerLivenessProbeHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerLivenessProbeHeaderOutputReference.Initializer"></a>
 
@@ -10690,6 +10738,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerLivene
 
 ### ContainerAppTemplateContainerLivenessProbeList <a name="ContainerAppTemplateContainerLivenessProbeList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerLivenessProbeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerLivenessProbeList.Initializer"></a>
 
 ```typescript
@@ -10849,6 +10899,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerLivene
 
 
 ### ContainerAppTemplateContainerLivenessProbeOutputReference <a name="ContainerAppTemplateContainerLivenessProbeOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -11376,6 +11428,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerLivene
 
 
 ### ContainerAppTemplateContainerOutputReference <a name="ContainerAppTemplateContainerOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerOutputReference.Initializer"></a>
 
@@ -12011,6 +12065,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainer;
 
 ### ContainerAppTemplateContainerReadinessProbeHeaderList <a name="ContainerAppTemplateContainerReadinessProbeHeaderList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerReadinessProbeHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerReadinessProbeHeaderList.Initializer"></a>
 
 ```typescript
@@ -12170,6 +12226,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerReadin
 
 
 ### ContainerAppTemplateContainerReadinessProbeHeaderOutputReference <a name="ContainerAppTemplateContainerReadinessProbeHeaderOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerReadinessProbeHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerReadinessProbeHeaderOutputReference.Initializer"></a>
 
@@ -12482,6 +12540,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerReadin
 
 ### ContainerAppTemplateContainerReadinessProbeList <a name="ContainerAppTemplateContainerReadinessProbeList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerReadinessProbeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerReadinessProbeList.Initializer"></a>
 
 ```typescript
@@ -12641,6 +12701,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerReadin
 
 
 ### ContainerAppTemplateContainerReadinessProbeOutputReference <a name="ContainerAppTemplateContainerReadinessProbeOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -13198,6 +13260,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerReadin
 
 ### ContainerAppTemplateContainerStartupProbeHeaderList <a name="ContainerAppTemplateContainerStartupProbeHeaderList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerStartupProbeHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerStartupProbeHeaderList.Initializer"></a>
 
 ```typescript
@@ -13357,6 +13421,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerStartu
 
 
 ### ContainerAppTemplateContainerStartupProbeHeaderOutputReference <a name="ContainerAppTemplateContainerStartupProbeHeaderOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerStartupProbeHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerStartupProbeHeaderOutputReference.Initializer"></a>
 
@@ -13669,6 +13735,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerStartu
 
 ### ContainerAppTemplateContainerStartupProbeList <a name="ContainerAppTemplateContainerStartupProbeList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerStartupProbeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerStartupProbeList.Initializer"></a>
 
 ```typescript
@@ -13828,6 +13896,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerStartu
 
 
 ### ContainerAppTemplateContainerStartupProbeOutputReference <a name="ContainerAppTemplateContainerStartupProbeOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -14356,6 +14426,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerStartu
 
 ### ContainerAppTemplateContainerVolumeMountsList <a name="ContainerAppTemplateContainerVolumeMountsList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerVolumeMountsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerVolumeMountsList.Initializer"></a>
 
 ```typescript
@@ -14515,6 +14587,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerVolume
 
 
 ### ContainerAppTemplateContainerVolumeMountsOutputReference <a name="ContainerAppTemplateContainerVolumeMountsOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerVolumeMountsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateContainerVolumeMountsOutputReference.Initializer"></a>
 
@@ -14856,6 +14930,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateContainerVolume
 
 ### ContainerAppTemplateCustomScaleRuleAuthenticationList <a name="ContainerAppTemplateCustomScaleRuleAuthenticationList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleAuthenticationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleAuthenticationList.Initializer"></a>
 
 ```typescript
@@ -15015,6 +15091,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateCustomScaleRule
 
 
 ### ContainerAppTemplateCustomScaleRuleAuthenticationOutputReference <a name="ContainerAppTemplateCustomScaleRuleAuthenticationOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleAuthenticationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleAuthenticationOutputReference.Initializer"></a>
 
@@ -15327,6 +15405,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateCustomScaleRule
 
 ### ContainerAppTemplateCustomScaleRuleList <a name="ContainerAppTemplateCustomScaleRuleList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleList.Initializer"></a>
 
 ```typescript
@@ -15486,6 +15566,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateCustomScaleRule
 
 
 ### ContainerAppTemplateCustomScaleRuleOutputReference <a name="ContainerAppTemplateCustomScaleRuleOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateCustomScaleRuleOutputReference.Initializer"></a>
 
@@ -15891,6 +15973,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateCustomScaleRule
 
 ### ContainerAppTemplateHttpScaleRuleAuthenticationList <a name="ContainerAppTemplateHttpScaleRuleAuthenticationList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateHttpScaleRuleAuthenticationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateHttpScaleRuleAuthenticationList.Initializer"></a>
 
 ```typescript
@@ -16050,6 +16134,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateHttpScaleRuleAu
 
 
 ### ContainerAppTemplateHttpScaleRuleAuthenticationOutputReference <a name="ContainerAppTemplateHttpScaleRuleAuthenticationOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateHttpScaleRuleAuthenticationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateHttpScaleRuleAuthenticationOutputReference.Initializer"></a>
 
@@ -16369,6 +16455,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateHttpScaleRuleAu
 
 ### ContainerAppTemplateHttpScaleRuleList <a name="ContainerAppTemplateHttpScaleRuleList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateHttpScaleRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateHttpScaleRuleList.Initializer"></a>
 
 ```typescript
@@ -16528,6 +16616,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateHttpScaleRule[]
 
 
 ### ContainerAppTemplateHttpScaleRuleOutputReference <a name="ContainerAppTemplateHttpScaleRuleOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateHttpScaleRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateHttpScaleRuleOutputReference.Initializer"></a>
 
@@ -16882,6 +16972,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateHttpScaleRule;
 
 ### ContainerAppTemplateInitContainerEnvList <a name="ContainerAppTemplateInitContainerEnvList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -17041,6 +17133,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateInitContainerEn
 
 
 ### ContainerAppTemplateInitContainerEnvOutputReference <a name="ContainerAppTemplateInitContainerEnvOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerEnvOutputReference.Initializer"></a>
 
@@ -17389,6 +17483,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateInitContainerEn
 
 ### ContainerAppTemplateInitContainerList <a name="ContainerAppTemplateInitContainerList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerList.Initializer"></a>
 
 ```typescript
@@ -17548,6 +17644,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateInitContainer[]
 
 
 ### ContainerAppTemplateInitContainerOutputReference <a name="ContainerAppTemplateInitContainerOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerOutputReference.Initializer"></a>
 
@@ -18071,6 +18169,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateInitContainer;
 
 ### ContainerAppTemplateInitContainerVolumeMountsList <a name="ContainerAppTemplateInitContainerVolumeMountsList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerVolumeMountsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerVolumeMountsList.Initializer"></a>
 
 ```typescript
@@ -18230,6 +18330,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateInitContainerVo
 
 
 ### ContainerAppTemplateInitContainerVolumeMountsOutputReference <a name="ContainerAppTemplateInitContainerVolumeMountsOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerVolumeMountsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateInitContainerVolumeMountsOutputReference.Initializer"></a>
 
@@ -18570,6 +18672,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateInitContainerVo
 
 
 ### ContainerAppTemplateOutputReference <a name="ContainerAppTemplateOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateOutputReference.Initializer"></a>
 
@@ -19281,6 +19385,8 @@ public readonly internalValue: ContainerAppTemplate;
 
 ### ContainerAppTemplateTcpScaleRuleAuthenticationList <a name="ContainerAppTemplateTcpScaleRuleAuthenticationList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateTcpScaleRuleAuthenticationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateTcpScaleRuleAuthenticationList.Initializer"></a>
 
 ```typescript
@@ -19440,6 +19546,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateTcpScaleRuleAut
 
 
 ### ContainerAppTemplateTcpScaleRuleAuthenticationOutputReference <a name="ContainerAppTemplateTcpScaleRuleAuthenticationOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateTcpScaleRuleAuthenticationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateTcpScaleRuleAuthenticationOutputReference.Initializer"></a>
 
@@ -19759,6 +19867,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateTcpScaleRuleAut
 
 ### ContainerAppTemplateTcpScaleRuleList <a name="ContainerAppTemplateTcpScaleRuleList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateTcpScaleRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateTcpScaleRuleList.Initializer"></a>
 
 ```typescript
@@ -19918,6 +20028,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateTcpScaleRule[];
 
 
 ### ContainerAppTemplateTcpScaleRuleOutputReference <a name="ContainerAppTemplateTcpScaleRuleOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateTcpScaleRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateTcpScaleRuleOutputReference.Initializer"></a>
 
@@ -20272,6 +20384,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateTcpScaleRule;
 
 ### ContainerAppTemplateVolumeList <a name="ContainerAppTemplateVolumeList" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateVolumeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateVolumeList.Initializer"></a>
 
 ```typescript
@@ -20431,6 +20545,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateVolume[];
 
 
 ### ContainerAppTemplateVolumeOutputReference <a name="ContainerAppTemplateVolumeOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTemplateVolumeOutputReference.Initializer"></a>
 
@@ -20807,6 +20923,8 @@ public readonly internalValue: IResolvable | ContainerAppTemplateVolume;
 
 
 ### ContainerAppTimeoutsOutputReference <a name="ContainerAppTimeoutsOutputReference" id="@cdktn/provider-azurerm.containerApp.ContainerAppTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerApp.ContainerAppTimeoutsOutputReference.Initializer"></a>
 

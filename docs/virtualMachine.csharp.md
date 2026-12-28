@@ -4,7 +4,9 @@
 
 ### VirtualMachine <a name="VirtualMachine" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachine"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine azurerm_virtual_machine}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine | azurerm_virtual_machine}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachine.Initializer"></a>
 
@@ -820,7 +822,7 @@ The construct id used in the generated config for the VirtualMachine to import.
 
 The id of the existing VirtualMachine that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1617,7 +1619,7 @@ public bool|IResolvable UltraSsdEnabled { get; set; }
 
 Whether Ultra SSD disk should be enabled for this Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#ultra_ssd_enabled VirtualMachine#ultra_ssd_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#ultra_ssd_enabled | VirtualMachine#ultra_ssd_enabled}
 
 ---
 
@@ -1653,7 +1655,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether Boot Diagnostics should be enabled for this Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#enabled VirtualMachine#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#enabled | VirtualMachine#enabled}
 
 ---
 
@@ -1667,7 +1669,7 @@ public string StorageUri { get; set; }
 
 The Storage Account's Blob Endpoint which should hold the Virtual Machine's diagnostic files.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#storage_uri VirtualMachine#storage_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#storage_uri | VirtualMachine#storage_uri}
 
 ---
 
@@ -1737,7 +1739,7 @@ new VirtualMachineConfig {
 | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineConfig.property.bootDiagnostics">BootDiagnostics</a></code> | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineBootDiagnostics">VirtualMachineBootDiagnostics</a></code> | boot_diagnostics block. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineConfig.property.deleteDataDisksOnTermination">DeleteDataDisksOnTermination</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether the Data Disks (either the Managed Disks / VHD Blobs) should be deleted when the Virtual Machine is destroyed. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineConfig.property.deleteOsDiskOnTermination">DeleteOsDiskOnTermination</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether the OS Disk (either the Managed Disk / VHD Blob) should be deleted when the Virtual Machine is destroyed. |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#id VirtualMachine#id}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#id \| VirtualMachine#id}. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineConfig.property.identity">Identity</a></code> | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineIdentity">VirtualMachineIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineConfig.property.licenseType">LicenseType</a></code> | <code>string</code> | The BYOL Type for this Virtual Machine. This is only applicable to Windows Virtual Machines. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineConfig.property.osProfile">OsProfile</a></code> | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfile">VirtualMachineOsProfile</a></code> | os_profile block. |
@@ -1835,7 +1837,7 @@ public string Location { get; set; }
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#location VirtualMachine#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#location | VirtualMachine#location}
 
 ---
 
@@ -1849,7 +1851,7 @@ public string Name { get; set; }
 
 The name of the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#name VirtualMachine#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#name | VirtualMachine#name}
 
 ---
 
@@ -1863,7 +1865,7 @@ public string[] NetworkInterfaceIds { get; set; }
 
 A list of Network Interface IDs which should be associated with the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#network_interface_ids VirtualMachine#network_interface_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#network_interface_ids | VirtualMachine#network_interface_ids}
 
 ---
 
@@ -1877,7 +1879,7 @@ public string ResourceGroupName { get; set; }
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#resource_group_name VirtualMachine#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#resource_group_name | VirtualMachine#resource_group_name}
 
 ---
 
@@ -1891,7 +1893,7 @@ public VirtualMachineStorageOsDisk StorageOsDisk { get; set; }
 
 storage_os_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#storage_os_disk VirtualMachine#storage_os_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#storage_os_disk | VirtualMachine#storage_os_disk}
 
 ---
 
@@ -1905,7 +1907,7 @@ public string VmSize { get; set; }
 
 The [size of the Virtual Machine](https://learn.microsoft.com/azure/virtual-machines/sizes-general). See also [Azure VM Naming Conventions](https://learn.microsoft.com/azure/virtual-machines/vm-naming-conventions).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#vm_size VirtualMachine#vm_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#vm_size | VirtualMachine#vm_size}
 
 ---
 
@@ -1919,7 +1921,7 @@ public VirtualMachineAdditionalCapabilities AdditionalCapabilities { get; set; }
 
 additional_capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#additional_capabilities VirtualMachine#additional_capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#additional_capabilities | VirtualMachine#additional_capabilities}
 
 ---
 
@@ -1933,7 +1935,7 @@ public string AvailabilitySetId { get; set; }
 
 The ID of the Availability Set in which the Virtual Machine should exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#availability_set_id VirtualMachine#availability_set_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#availability_set_id | VirtualMachine#availability_set_id}
 
 ---
 
@@ -1947,7 +1949,7 @@ public VirtualMachineBootDiagnostics BootDiagnostics { get; set; }
 
 boot_diagnostics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#boot_diagnostics VirtualMachine#boot_diagnostics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#boot_diagnostics | VirtualMachine#boot_diagnostics}
 
 ---
 
@@ -1961,7 +1963,7 @@ public bool|IResolvable DeleteDataDisksOnTermination { get; set; }
 
 Whether the Data Disks (either the Managed Disks / VHD Blobs) should be deleted when the Virtual Machine is destroyed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#delete_data_disks_on_termination VirtualMachine#delete_data_disks_on_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#delete_data_disks_on_termination | VirtualMachine#delete_data_disks_on_termination}
 
 ---
 
@@ -1975,7 +1977,7 @@ public bool|IResolvable DeleteOsDiskOnTermination { get; set; }
 
 Whether the OS Disk (either the Managed Disk / VHD Blob) should be deleted when the Virtual Machine is destroyed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#delete_os_disk_on_termination VirtualMachine#delete_os_disk_on_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#delete_os_disk_on_termination | VirtualMachine#delete_os_disk_on_termination}
 
 ---
 
@@ -1987,7 +1989,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#id VirtualMachine#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#id | VirtualMachine#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2004,7 +2006,7 @@ public VirtualMachineIdentity Identity { get; set; }
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#identity VirtualMachine#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#identity | VirtualMachine#identity}
 
 ---
 
@@ -2018,7 +2020,7 @@ public string LicenseType { get; set; }
 
 The BYOL Type for this Virtual Machine. This is only applicable to Windows Virtual Machines.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#license_type VirtualMachine#license_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#license_type | VirtualMachine#license_type}
 
 ---
 
@@ -2032,7 +2034,7 @@ public VirtualMachineOsProfile OsProfile { get; set; }
 
 os_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_profile VirtualMachine#os_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_profile | VirtualMachine#os_profile}
 
 ---
 
@@ -2046,7 +2048,7 @@ public VirtualMachineOsProfileLinuxConfig OsProfileLinuxConfig { get; set; }
 
 os_profile_linux_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_profile_linux_config VirtualMachine#os_profile_linux_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_profile_linux_config | VirtualMachine#os_profile_linux_config}
 
 ---
 
@@ -2060,7 +2062,7 @@ public IResolvable|VirtualMachineOsProfileSecrets[] OsProfileSecrets { get; set;
 
 os_profile_secrets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_profile_secrets VirtualMachine#os_profile_secrets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_profile_secrets | VirtualMachine#os_profile_secrets}
 
 ---
 
@@ -2074,7 +2076,7 @@ public VirtualMachineOsProfileWindowsConfig OsProfileWindowsConfig { get; set; }
 
 os_profile_windows_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_profile_windows_config VirtualMachine#os_profile_windows_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_profile_windows_config | VirtualMachine#os_profile_windows_config}
 
 ---
 
@@ -2088,7 +2090,7 @@ public VirtualMachinePlan Plan { get; set; }
 
 plan block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#plan VirtualMachine#plan}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#plan | VirtualMachine#plan}
 
 ---
 
@@ -2102,7 +2104,7 @@ public string PrimaryNetworkInterfaceId { get; set; }
 
 The ID of the Network Interface (which must be attached to the Virtual Machine) which should be the Primary Network Interface for this Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#primary_network_interface_id VirtualMachine#primary_network_interface_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#primary_network_interface_id | VirtualMachine#primary_network_interface_id}
 
 ---
 
@@ -2116,7 +2118,7 @@ public string ProximityPlacementGroupId { get; set; }
 
 The ID of the Proximity Placement Group to which this Virtual Machine should be assigned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#proximity_placement_group_id VirtualMachine#proximity_placement_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#proximity_placement_group_id | VirtualMachine#proximity_placement_group_id}
 
 ---
 
@@ -2130,7 +2132,7 @@ public IResolvable|VirtualMachineStorageDataDisk[] StorageDataDisk { get; set; }
 
 storage_data_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#storage_data_disk VirtualMachine#storage_data_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#storage_data_disk | VirtualMachine#storage_data_disk}
 
 ---
 
@@ -2144,7 +2146,7 @@ public VirtualMachineStorageImageReference StorageImageReference { get; set; }
 
 storage_image_reference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#storage_image_reference VirtualMachine#storage_image_reference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#storage_image_reference | VirtualMachine#storage_image_reference}
 
 ---
 
@@ -2158,7 +2160,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#tags VirtualMachine#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#tags | VirtualMachine#tags}
 
 ---
 
@@ -2172,7 +2174,7 @@ public VirtualMachineTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#timeouts VirtualMachine#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#timeouts | VirtualMachine#timeouts}
 
 ---
 
@@ -2186,7 +2188,7 @@ public string[] Zones { get; set; }
 
 A list of a single item of the Availability Zone which the Virtual Machine should be allocated in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#zones VirtualMachine#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#zones | VirtualMachine#zones}
 
 ---
 
@@ -2222,7 +2224,7 @@ public string Type { get; set; }
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#type VirtualMachine#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#type | VirtualMachine#type}
 
 ---
 
@@ -2236,7 +2238,7 @@ public string[] IdentityIds { get; set; }
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#identity_ids VirtualMachine#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#identity_ids | VirtualMachine#identity_ids}
 
 ---
 
@@ -2276,7 +2278,7 @@ public string AdminUsername { get; set; }
 
 The name of the local administrator account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#admin_username VirtualMachine#admin_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#admin_username | VirtualMachine#admin_username}
 
 ---
 
@@ -2290,7 +2292,7 @@ public string ComputerName { get; set; }
 
 The name of the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#computer_name VirtualMachine#computer_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#computer_name | VirtualMachine#computer_name}
 
 ---
 
@@ -2304,7 +2306,7 @@ public string AdminPassword { get; set; }
 
 (Optional for Windows, Optional for Linux) The password associated with the local administrator account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#admin_password VirtualMachine#admin_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#admin_password | VirtualMachine#admin_password}
 
 ---
 
@@ -2320,7 +2322,7 @@ The custom data to supply to the machine.
 
 On Linux-based systems, this can be used as a cloud-init script. On other systems, this will be copied as a file on disk. Internally, Terraform will base64 encode this value before sending it to the API. The maximum length of the binary array is 65535 bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#custom_data VirtualMachine#custom_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#custom_data | VirtualMachine#custom_data}
 
 ---
 
@@ -2356,7 +2358,7 @@ public bool|IResolvable DisablePasswordAuthentication { get; set; }
 
 Whether password authentication should be disabled. If set to `false`, an `admin_password` must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#disable_password_authentication VirtualMachine#disable_password_authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#disable_password_authentication | VirtualMachine#disable_password_authentication}
 
 ---
 
@@ -2370,7 +2372,7 @@ public IResolvable|VirtualMachineOsProfileLinuxConfigSshKeys[] SshKeys { get; se
 
 ssh_keys block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#ssh_keys VirtualMachine#ssh_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#ssh_keys | VirtualMachine#ssh_keys}
 
 ---
 
@@ -2391,7 +2393,7 @@ new VirtualMachineOsProfileLinuxConfigSshKeys {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileLinuxConfigSshKeys.property.keyData">KeyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#key_data VirtualMachine#key_data}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileLinuxConfigSshKeys.property.keyData">KeyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#key_data \| VirtualMachine#key_data}. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileLinuxConfigSshKeys.property.path">Path</a></code> | <code>string</code> | The path of the destination file on the Virtual Machine. |
 
 ---
@@ -2404,7 +2406,7 @@ public string KeyData { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#key_data VirtualMachine#key_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#key_data | VirtualMachine#key_data}.
 
 ---
 
@@ -2418,7 +2420,7 @@ public string Path { get; set; }
 
 The path of the destination file on the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#path VirtualMachine#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#path | VirtualMachine#path}
 
 ---
 
@@ -2454,7 +2456,7 @@ public string SourceVaultId { get; set; }
 
 The ID of the Key Vault to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#source_vault_id VirtualMachine#source_vault_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#source_vault_id | VirtualMachine#source_vault_id}
 
 ---
 
@@ -2468,7 +2470,7 @@ public IResolvable|VirtualMachineOsProfileSecretsVaultCertificates[] VaultCertif
 
 vault_certificates block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#vault_certificates VirtualMachine#vault_certificates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#vault_certificates | VirtualMachine#vault_certificates}
 
 ---
 
@@ -2504,7 +2506,7 @@ public string CertificateUrl { get; set; }
 
 The ID of the Key Vault Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#certificate_url VirtualMachine#certificate_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#certificate_url | VirtualMachine#certificate_url}
 
 ---
 
@@ -2518,7 +2520,7 @@ public string CertificateStore { get; set; }
 
 The certificate store on the Virtual Machine where the certificate should be added to, such as `My`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#certificate_store VirtualMachine#certificate_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#certificate_store | VirtualMachine#certificate_store}
 
 ---
 
@@ -2560,7 +2562,7 @@ public IResolvable|VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfig[
 
 additional_unattend_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#additional_unattend_config VirtualMachine#additional_unattend_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#additional_unattend_config | VirtualMachine#additional_unattend_config}
 
 ---
 
@@ -2574,7 +2576,7 @@ public bool|IResolvable EnableAutomaticUpgrades { get; set; }
 
 Whether automatic updates are enabled on this Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#enable_automatic_upgrades VirtualMachine#enable_automatic_upgrades}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#enable_automatic_upgrades | VirtualMachine#enable_automatic_upgrades}
 
 ---
 
@@ -2588,7 +2590,7 @@ public bool|IResolvable ProvisionVmAgent { get; set; }
 
 Whether the Azure Virtual Machine Guest Agent should be installed on this Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#provision_vm_agent VirtualMachine#provision_vm_agent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#provision_vm_agent | VirtualMachine#provision_vm_agent}
 
 ---
 
@@ -2602,7 +2604,7 @@ public string Timezone { get; set; }
 
 The time zone of the Virtual Machine, [the possible values are defined here](https://jackstromberg.com/2017/01/list-of-time-zones-consumed-by-azure/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#timezone VirtualMachine#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#timezone | VirtualMachine#timezone}
 
 ---
 
@@ -2616,7 +2618,7 @@ public IResolvable|VirtualMachineOsProfileWindowsConfigWinrm[] Winrm { get; set;
 
 winrm block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#winrm VirtualMachine#winrm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#winrm | VirtualMachine#winrm}
 
 ---
 
@@ -2656,7 +2658,7 @@ public string Component { get; set; }
 
 The name of the component to configure with the added content. The only allowable value is `Microsoft-Windows-Shell-Setup`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#component VirtualMachine#component}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#component | VirtualMachine#component}
 
 ---
 
@@ -2670,7 +2672,7 @@ public string Content { get; set; }
 
 The base-64 encoded XML formatted content that is added to the unattend.xml file for the specified path and component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#content VirtualMachine#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#content | VirtualMachine#content}
 
 ---
 
@@ -2684,7 +2686,7 @@ public string Pass { get; set; }
 
 The name of the pass that the content applies to. The only allowable value is `oobeSystem`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#pass VirtualMachine#pass}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#pass | VirtualMachine#pass}
 
 ---
 
@@ -2698,7 +2700,7 @@ public string SettingName { get; set; }
 
 The name of the setting to which the content applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#setting_name VirtualMachine#setting_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#setting_name | VirtualMachine#setting_name}
 
 ---
 
@@ -2734,7 +2736,7 @@ public string Protocol { get; set; }
 
 The protocol of the listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#protocol VirtualMachine#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#protocol | VirtualMachine#protocol}
 
 ---
 
@@ -2750,7 +2752,7 @@ The ID of the Key Vault Secret which contains the encrypted Certificate which sh
 
 This certificate must also be specified in the `vault_certificates` block within the `os_profile_secrets` block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#certificate_url VirtualMachine#certificate_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#certificate_url | VirtualMachine#certificate_url}
 
 ---
 
@@ -2788,7 +2790,7 @@ public string Name { get; set; }
 
 The name of the image from the marketplace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#name VirtualMachine#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#name | VirtualMachine#name}
 
 ---
 
@@ -2802,7 +2804,7 @@ public string Product { get; set; }
 
 The product of the image from the marketplace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#product VirtualMachine#product}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#product | VirtualMachine#product}
 
 ---
 
@@ -2816,7 +2818,7 @@ public string Publisher { get; set; }
 
 The publisher of the image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#publisher VirtualMachine#publisher}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#publisher | VirtualMachine#publisher}
 
 ---
 
@@ -2866,7 +2868,7 @@ public string CreateOption { get; set; }
 
 How the data disk should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#create_option VirtualMachine#create_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#create_option | VirtualMachine#create_option}
 
 ---
 
@@ -2882,7 +2884,7 @@ The logical unit number of the data disk.
 
 This needs to be unique within all the Data Disks on the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#lun VirtualMachine#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#lun | VirtualMachine#lun}
 
 ---
 
@@ -2896,7 +2898,7 @@ public string Name { get; set; }
 
 The name of the Data Disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#name VirtualMachine#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#name | VirtualMachine#name}
 
 ---
 
@@ -2910,7 +2912,7 @@ public string Caching { get; set; }
 
 The caching requirements for the Data Disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#caching VirtualMachine#caching}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#caching | VirtualMachine#caching}
 
 ---
 
@@ -2924,7 +2926,7 @@ public double DiskSizeGb { get; set; }
 
 The size of the data disk in gigabytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#disk_size_gb VirtualMachine#disk_size_gb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#disk_size_gb | VirtualMachine#disk_size_gb}
 
 ---
 
@@ -2940,7 +2942,7 @@ The ID of an Existing Managed Disk which should be attached to this Virtual Mach
 
 When this field is set `create_option` must be set to `Attach`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#managed_disk_id VirtualMachine#managed_disk_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#managed_disk_id | VirtualMachine#managed_disk_id}
 
 ---
 
@@ -2954,7 +2956,7 @@ public string ManagedDiskType { get; set; }
 
 The type of Managed Disk to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#managed_disk_type VirtualMachine#managed_disk_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#managed_disk_type | VirtualMachine#managed_disk_type}
 
 ---
 
@@ -2968,7 +2970,7 @@ public string VhdUri { get; set; }
 
 The URI of the VHD file backing this Unmanaged Data Disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#vhd_uri VirtualMachine#vhd_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#vhd_uri | VirtualMachine#vhd_uri}
 
 ---
 
@@ -2984,7 +2986,7 @@ Whether Write Accelerator is enabled on the disk.
 
 This can only be enabled on `Premium_LRS` Managed Disks with no caching and [M-Series VMs](https://learn.microsoft.com/azure/virtual-machines/workloads/sap/how-to-enable-write-accelerator).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#write_accelerator_enabled VirtualMachine#write_accelerator_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#write_accelerator_enabled | VirtualMachine#write_accelerator_enabled}
 
 ---
 
@@ -3026,7 +3028,7 @@ public string Id { get; set; }
 
 The ID of the Custom Image which the Virtual Machine should be created from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#id VirtualMachine#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#id | VirtualMachine#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -3043,7 +3045,7 @@ public string Offer { get; set; }
 
 The offer of the image used to create the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#offer VirtualMachine#offer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#offer | VirtualMachine#offer}
 
 ---
 
@@ -3057,7 +3059,7 @@ public string Publisher { get; set; }
 
 The publisher of the image used to create the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#publisher VirtualMachine#publisher}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#publisher | VirtualMachine#publisher}
 
 ---
 
@@ -3071,7 +3073,7 @@ public string Sku { get; set; }
 
 The SKU of the image used to create the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#sku VirtualMachine#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#sku | VirtualMachine#sku}
 
 ---
 
@@ -3085,7 +3087,7 @@ public string Version { get; set; }
 
 The version of the image used to create the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#version VirtualMachine#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#version | VirtualMachine#version}
 
 ---
 
@@ -3137,7 +3139,7 @@ public string CreateOption { get; set; }
 
 How the OS Disk should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#create_option VirtualMachine#create_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#create_option | VirtualMachine#create_option}
 
 ---
 
@@ -3151,7 +3153,7 @@ public string Name { get; set; }
 
 The name of the OS Disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#name VirtualMachine#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#name | VirtualMachine#name}
 
 ---
 
@@ -3165,7 +3167,7 @@ public string Caching { get; set; }
 
 The caching requirements for the OS Disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#caching VirtualMachine#caching}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#caching | VirtualMachine#caching}
 
 ---
 
@@ -3179,7 +3181,7 @@ public double DiskSizeGb { get; set; }
 
 The size of the OS Disk in gigabytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#disk_size_gb VirtualMachine#disk_size_gb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#disk_size_gb | VirtualMachine#disk_size_gb}
 
 ---
 
@@ -3195,7 +3197,7 @@ The Image URI in the format `publisherName:offer:skus:version`.
 
 This field can also specify the [VHD URI](https://learn.microsoft.com/azure/virtual-machines/linux/tutorial-custom-images) of a custom VM image to clone. When cloning a Custom (Unmanaged) Disk Image the `os_type` field must be set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#image_uri VirtualMachine#image_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#image_uri | VirtualMachine#image_uri}
 
 ---
 
@@ -3211,7 +3213,7 @@ The ID of an existing Managed Disk which should be attached as the OS Disk of th
 
 If this is set then the `create_option` must be set to `Attach`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#managed_disk_id VirtualMachine#managed_disk_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#managed_disk_id | VirtualMachine#managed_disk_id}
 
 ---
 
@@ -3225,7 +3227,7 @@ public string ManagedDiskType { get; set; }
 
 The type of Managed Disk which should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#managed_disk_type VirtualMachine#managed_disk_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#managed_disk_type | VirtualMachine#managed_disk_type}
 
 ---
 
@@ -3239,7 +3241,7 @@ public string OsType { get; set; }
 
 The Operating System on the OS Disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_type VirtualMachine#os_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#os_type | VirtualMachine#os_type}
 
 ---
 
@@ -3253,7 +3255,7 @@ public string VhdUri { get; set; }
 
 The URI of the VHD file backing this Unmanaged OS Disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#vhd_uri VirtualMachine#vhd_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#vhd_uri | VirtualMachine#vhd_uri}
 
 ---
 
@@ -3269,7 +3271,7 @@ Whether Write Accelerator is enabled on the disk.
 
 This can only be enabled on `Premium_LRS` Managed Disks with no caching and [M-Series VMs](https://learn.microsoft.com/azure/virtual-machines/workloads/sap/how-to-enable-write-accelerator).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#write_accelerator_enabled VirtualMachine#write_accelerator_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#write_accelerator_enabled | VirtualMachine#write_accelerator_enabled}
 
 ---
 
@@ -3292,10 +3294,10 @@ new VirtualMachineTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#create VirtualMachine#create}. |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#delete VirtualMachine#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#read VirtualMachine#read}. |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#update VirtualMachine#update}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#create \| VirtualMachine#create}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#delete \| VirtualMachine#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#read \| VirtualMachine#read}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#update \| VirtualMachine#update}. |
 
 ---
 
@@ -3307,7 +3309,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#create VirtualMachine#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#create | VirtualMachine#create}.
 
 ---
 
@@ -3319,7 +3321,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#delete VirtualMachine#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#delete | VirtualMachine#delete}.
 
 ---
 
@@ -3331,7 +3333,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#read VirtualMachine#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#read | VirtualMachine#read}.
 
 ---
 
@@ -3343,13 +3345,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#update VirtualMachine#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine#update | VirtualMachine#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### VirtualMachineAdditionalCapabilitiesOutputReference <a name="VirtualMachineAdditionalCapabilitiesOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineAdditionalCapabilitiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineAdditionalCapabilitiesOutputReference.Initializer"></a>
 
@@ -3621,6 +3625,8 @@ public VirtualMachineAdditionalCapabilities InternalValue { get; }
 
 
 ### VirtualMachineBootDiagnosticsOutputReference <a name="VirtualMachineBootDiagnosticsOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineBootDiagnosticsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineBootDiagnosticsOutputReference.Initializer"></a>
 
@@ -3914,6 +3920,8 @@ public VirtualMachineBootDiagnostics InternalValue { get; }
 
 
 ### VirtualMachineIdentityOutputReference <a name="VirtualMachineIdentityOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineIdentityOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineIdentityOutputReference.Initializer"></a>
 
@@ -4237,6 +4245,8 @@ public VirtualMachineIdentity InternalValue { get; }
 
 ### VirtualMachineOsProfileLinuxConfigOutputReference <a name="VirtualMachineOsProfileLinuxConfigOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileLinuxConfigOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileLinuxConfigOutputReference.Initializer"></a>
 
 ```csharp
@@ -4550,6 +4560,8 @@ public VirtualMachineOsProfileLinuxConfig InternalValue { get; }
 
 ### VirtualMachineOsProfileLinuxConfigSshKeysList <a name="VirtualMachineOsProfileLinuxConfigSshKeysList" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileLinuxConfigSshKeysList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileLinuxConfigSshKeysList.Initializer"></a>
 
 ```csharp
@@ -4709,6 +4721,8 @@ public IResolvable|VirtualMachineOsProfileLinuxConfigSshKeys[] InternalValue { g
 
 
 ### VirtualMachineOsProfileLinuxConfigSshKeysOutputReference <a name="VirtualMachineOsProfileLinuxConfigSshKeysOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileLinuxConfigSshKeysOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileLinuxConfigSshKeysOutputReference.Initializer"></a>
 
@@ -5020,6 +5034,8 @@ public IResolvable|VirtualMachineOsProfileLinuxConfigSshKeys InternalValue { get
 
 
 ### VirtualMachineOsProfileOutputReference <a name="VirtualMachineOsProfileOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileOutputReference.Initializer"></a>
 
@@ -5372,6 +5388,8 @@ public VirtualMachineOsProfile InternalValue { get; }
 
 ### VirtualMachineOsProfileSecretsList <a name="VirtualMachineOsProfileSecretsList" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileSecretsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileSecretsList.Initializer"></a>
 
 ```csharp
@@ -5531,6 +5549,8 @@ public IResolvable|VirtualMachineOsProfileSecrets[] InternalValue { get; }
 
 
 ### VirtualMachineOsProfileSecretsOutputReference <a name="VirtualMachineOsProfileSecretsOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileSecretsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileSecretsOutputReference.Initializer"></a>
 
@@ -5863,6 +5883,8 @@ public IResolvable|VirtualMachineOsProfileSecrets InternalValue { get; }
 
 ### VirtualMachineOsProfileSecretsVaultCertificatesList <a name="VirtualMachineOsProfileSecretsVaultCertificatesList" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileSecretsVaultCertificatesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileSecretsVaultCertificatesList.Initializer"></a>
 
 ```csharp
@@ -6022,6 +6044,8 @@ public IResolvable|VirtualMachineOsProfileSecretsVaultCertificates[] InternalVal
 
 
 ### VirtualMachineOsProfileSecretsVaultCertificatesOutputReference <a name="VirtualMachineOsProfileSecretsVaultCertificatesOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileSecretsVaultCertificatesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileSecretsVaultCertificatesOutputReference.Initializer"></a>
 
@@ -6341,6 +6365,8 @@ public IResolvable|VirtualMachineOsProfileSecretsVaultCertificates InternalValue
 
 ### VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfigList <a name="VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfigList" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfigList.Initializer"></a>
 
 ```csharp
@@ -6500,6 +6526,8 @@ public IResolvable|VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfig[
 
 
 ### VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfigOutputReference <a name="VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfigOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfigOutputReference.Initializer"></a>
 
@@ -6855,6 +6883,8 @@ public IResolvable|VirtualMachineOsProfileWindowsConfigAdditionalUnattendConfig 
 
 
 ### VirtualMachineOsProfileWindowsConfigOutputReference <a name="VirtualMachineOsProfileWindowsConfigOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigOutputReference.Initializer"></a>
 
@@ -7276,6 +7306,8 @@ public VirtualMachineOsProfileWindowsConfig InternalValue { get; }
 
 ### VirtualMachineOsProfileWindowsConfigWinrmList <a name="VirtualMachineOsProfileWindowsConfigWinrmList" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigWinrmList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigWinrmList.Initializer"></a>
 
 ```csharp
@@ -7435,6 +7467,8 @@ public IResolvable|VirtualMachineOsProfileWindowsConfigWinrm[] InternalValue { g
 
 
 ### VirtualMachineOsProfileWindowsConfigWinrmOutputReference <a name="VirtualMachineOsProfileWindowsConfigWinrmOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigWinrmOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineOsProfileWindowsConfigWinrmOutputReference.Initializer"></a>
 
@@ -7754,6 +7788,8 @@ public IResolvable|VirtualMachineOsProfileWindowsConfigWinrm InternalValue { get
 
 ### VirtualMachinePlanOutputReference <a name="VirtualMachinePlanOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachinePlanOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachinePlanOutputReference.Initializer"></a>
 
 ```csharp
@@ -8069,6 +8105,8 @@ public VirtualMachinePlan InternalValue { get; }
 
 ### VirtualMachineStorageDataDiskList <a name="VirtualMachineStorageDataDiskList" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineStorageDataDiskList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineStorageDataDiskList.Initializer"></a>
 
 ```csharp
@@ -8228,6 +8266,8 @@ public IResolvable|VirtualMachineStorageDataDisk[] InternalValue { get; }
 
 
 ### VirtualMachineStorageDataDiskOutputReference <a name="VirtualMachineStorageDataDiskOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineStorageDataDiskOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineStorageDataDiskOutputReference.Initializer"></a>
 
@@ -8736,6 +8776,8 @@ public IResolvable|VirtualMachineStorageDataDisk InternalValue { get; }
 
 ### VirtualMachineStorageImageReferenceOutputReference <a name="VirtualMachineStorageImageReferenceOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineStorageImageReferenceOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineStorageImageReferenceOutputReference.Initializer"></a>
 
 ```csharp
@@ -9129,6 +9171,8 @@ public VirtualMachineStorageImageReference InternalValue { get; }
 
 
 ### VirtualMachineStorageOsDiskOutputReference <a name="VirtualMachineStorageOsDiskOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineStorageOsDiskOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineStorageOsDiskOutputReference.Initializer"></a>
 
@@ -9654,6 +9698,8 @@ public VirtualMachineStorageOsDisk InternalValue { get; }
 
 
 ### VirtualMachineTimeoutsOutputReference <a name="VirtualMachineTimeoutsOutputReference" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachine.VirtualMachineTimeoutsOutputReference.Initializer"></a>
 

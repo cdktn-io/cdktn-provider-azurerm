@@ -4,7 +4,9 @@
 
 ### ManagedDiskSasToken <a name="ManagedDiskSasToken" id="@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasToken"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token azurerm_managed_disk_sas_token}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token | azurerm_managed_disk_sas_token}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasToken.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the ManagedDiskSasToken to imp
 
 The id of the existing ManagedDiskSasToken that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -904,7 +906,7 @@ new ManagedDiskSasTokenConfig {
 | <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenConfig.property.accessLevel">AccessLevel</a></code> | <code>string</code> | The level of access required on the disk. Supported are Read, Write. |
 | <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenConfig.property.durationInSeconds">DurationInSeconds</a></code> | <code>double</code> | The duration for which the export should be allowed. |
 | <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenConfig.property.managedDiskId">ManagedDiskId</a></code> | <code>string</code> | The ID of an existing Managed Disk which should be exported. |
-| <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#id ManagedDiskSasToken#id}. |
+| <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#id \| ManagedDiskSasToken#id}. |
 | <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenTimeouts">ManagedDiskSasTokenTimeouts</a></code> | timeouts block. |
 
 ---
@@ -989,7 +991,7 @@ public string AccessLevel { get; set; }
 
 The level of access required on the disk. Supported are Read, Write.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#access_level ManagedDiskSasToken#access_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#access_level | ManagedDiskSasToken#access_level}
 
 ---
 
@@ -1003,7 +1005,7 @@ public double DurationInSeconds { get; set; }
 
 The duration for which the export should be allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#duration_in_seconds ManagedDiskSasToken#duration_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#duration_in_seconds | ManagedDiskSasToken#duration_in_seconds}
 
 ---
 
@@ -1017,7 +1019,7 @@ public string ManagedDiskId { get; set; }
 
 The ID of an existing Managed Disk which should be exported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#managed_disk_id ManagedDiskSasToken#managed_disk_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#managed_disk_id | ManagedDiskSasToken#managed_disk_id}
 
 ---
 
@@ -1029,7 +1031,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#id ManagedDiskSasToken#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#id | ManagedDiskSasToken#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1046,7 +1048,7 @@ public ManagedDiskSasTokenTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#timeouts ManagedDiskSasToken#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#timeouts | ManagedDiskSasToken#timeouts}
 
 ---
 
@@ -1068,9 +1070,9 @@ new ManagedDiskSasTokenTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#create ManagedDiskSasToken#create}. |
-| <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#delete ManagedDiskSasToken#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#read ManagedDiskSasToken#read}. |
+| <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#create \| ManagedDiskSasToken#create}. |
+| <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#delete \| ManagedDiskSasToken#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#read \| ManagedDiskSasToken#read}. |
 
 ---
 
@@ -1082,7 +1084,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#create ManagedDiskSasToken#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#create | ManagedDiskSasToken#create}.
 
 ---
 
@@ -1094,7 +1096,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#delete ManagedDiskSasToken#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#delete | ManagedDiskSasToken#delete}.
 
 ---
 
@@ -1106,13 +1108,15 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#read ManagedDiskSasToken#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk_sas_token#read | ManagedDiskSasToken#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ManagedDiskSasTokenTimeoutsOutputReference <a name="ManagedDiskSasTokenTimeoutsOutputReference" id="@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.managedDiskSasToken.ManagedDiskSasTokenTimeoutsOutputReference.Initializer"></a>
 

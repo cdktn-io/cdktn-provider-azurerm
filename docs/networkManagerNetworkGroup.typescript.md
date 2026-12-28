@@ -4,7 +4,9 @@
 
 ### NetworkManagerNetworkGroup <a name="NetworkManagerNetworkGroup" id="@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group azurerm_network_manager_network_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group | azurerm_network_manager_network_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroup.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the NetworkManagerNetworkGroup
 
 The id of the existing NetworkManagerNetworkGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -916,7 +918,7 @@ const networkManagerNetworkGroupConfig: networkManagerNetworkGroup.NetworkManage
 | <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupConfig.property.name">name</a></code> | <code>string</code> | The name which should be used for this Network Manager Network Group. |
 | <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupConfig.property.networkManagerId">networkManagerId</a></code> | <code>string</code> | The ID of the Network Manager. |
 | <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupConfig.property.description">description</a></code> | <code>string</code> | A description of the Network Manager Network Group. |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#id NetworkManagerNetworkGroup#id}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#id \| NetworkManagerNetworkGroup#id}. |
 | <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupConfig.property.memberType">memberType</a></code> | <code>string</code> | The member type for the network group. |
 | <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts">NetworkManagerNetworkGroupTimeouts</a></code> | timeouts block. |
 
@@ -1002,7 +1004,7 @@ public readonly name: string;
 
 The name which should be used for this Network Manager Network Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#name NetworkManagerNetworkGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#name | NetworkManagerNetworkGroup#name}
 
 ---
 
@@ -1016,7 +1018,7 @@ public readonly networkManagerId: string;
 
 The ID of the Network Manager.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#network_manager_id NetworkManagerNetworkGroup#network_manager_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#network_manager_id | NetworkManagerNetworkGroup#network_manager_id}
 
 ---
 
@@ -1030,7 +1032,7 @@ public readonly description: string;
 
 A description of the Network Manager Network Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#description NetworkManagerNetworkGroup#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#description | NetworkManagerNetworkGroup#description}
 
 ---
 
@@ -1042,7 +1044,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#id NetworkManagerNetworkGroup#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#id | NetworkManagerNetworkGroup#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1059,7 +1061,7 @@ public readonly memberType: string;
 
 The member type for the network group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#member_type NetworkManagerNetworkGroup#member_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#member_type | NetworkManagerNetworkGroup#member_type}
 
 ---
 
@@ -1073,7 +1075,7 @@ public readonly timeouts: NetworkManagerNetworkGroupTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#timeouts NetworkManagerNetworkGroup#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#timeouts | NetworkManagerNetworkGroup#timeouts}
 
 ---
 
@@ -1091,10 +1093,10 @@ const networkManagerNetworkGroupTimeouts: networkManagerNetworkGroup.NetworkMana
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#create NetworkManagerNetworkGroup#create}. |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#delete NetworkManagerNetworkGroup#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#read NetworkManagerNetworkGroup#read}. |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#update NetworkManagerNetworkGroup#update}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#create \| NetworkManagerNetworkGroup#create}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#delete \| NetworkManagerNetworkGroup#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#read \| NetworkManagerNetworkGroup#read}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#update \| NetworkManagerNetworkGroup#update}. |
 
 ---
 
@@ -1106,7 +1108,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#create NetworkManagerNetworkGroup#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#create | NetworkManagerNetworkGroup#create}.
 
 ---
 
@@ -1118,7 +1120,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#delete NetworkManagerNetworkGroup#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#delete | NetworkManagerNetworkGroup#delete}.
 
 ---
 
@@ -1130,7 +1132,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#read NetworkManagerNetworkGroup#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#read | NetworkManagerNetworkGroup#read}.
 
 ---
 
@@ -1142,13 +1144,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#update NetworkManagerNetworkGroup#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#update | NetworkManagerNetworkGroup#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkManagerNetworkGroupTimeoutsOutputReference <a name="NetworkManagerNetworkGroupTimeoutsOutputReference" id="@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeoutsOutputReference.Initializer"></a>
 

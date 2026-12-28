@@ -4,7 +4,9 @@
 
 ### Frontdoor <a name="Frontdoor" id="@cdktn/provider-azurerm.frontdoor.Frontdoor"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor azurerm_frontdoor}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor | azurerm_frontdoor}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.Frontdoor.Initializer"></a>
 
@@ -657,7 +659,7 @@ The construct id used in the generated config for the Frontdoor to import.
 
 The id of the existing Frontdoor that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1262,7 +1264,7 @@ public IResolvable|FrontdoorBackendPoolBackend[] Backend { get; set; }
 
 backend block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend Frontdoor#backend}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend | Frontdoor#backend}
 
 ---
 
@@ -1276,7 +1278,7 @@ public string HealthProbeName { get; set; }
 
 The name of the `backend_pool_health_probe` block within this resource to use for this `Backend Pool`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#health_probe_name Frontdoor#health_probe_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#health_probe_name | Frontdoor#health_probe_name}
 
 ---
 
@@ -1290,7 +1292,7 @@ public string LoadBalancingName { get; set; }
 
 The name of the `backend_pool_load_balancing` block within this resource to use for this `Backend Pool`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#load_balancing_name Frontdoor#load_balancing_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#load_balancing_name | Frontdoor#load_balancing_name}
 
 ---
 
@@ -1304,7 +1306,7 @@ public string Name { get; set; }
 
 The name of the Backend Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name Frontdoor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name | Frontdoor#name}
 
 ---
 
@@ -1350,7 +1352,7 @@ public string Address { get; set; }
 
 Location of the backend (IP address or FQDN).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#address Frontdoor#address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#address | Frontdoor#address}
 
 ---
 
@@ -1364,7 +1366,7 @@ public string HostHeader { get; set; }
 
 The value to use as the host header sent to the backend.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#host_header Frontdoor#host_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#host_header | Frontdoor#host_header}
 
 ---
 
@@ -1378,7 +1380,7 @@ public double HttpPort { get; set; }
 
 The HTTP TCP port number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#http_port Frontdoor#http_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#http_port | Frontdoor#http_port}
 
 ---
 
@@ -1392,7 +1394,7 @@ public double HttpsPort { get; set; }
 
 The HTTPS TCP port number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#https_port Frontdoor#https_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#https_port | Frontdoor#https_port}
 
 ---
 
@@ -1406,7 +1408,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether the backend is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#enabled Frontdoor#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#enabled | Frontdoor#enabled}
 
 ---
 
@@ -1422,7 +1424,7 @@ Priority to use for load balancing.
 
 Higher priorities will not be used for load balancing if any lower priority backend is healthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#priority Frontdoor#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#priority | Frontdoor#priority}
 
 ---
 
@@ -1436,7 +1438,7 @@ public double Weight { get; set; }
 
 Weight of this endpoint for load balancing purposes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#weight Frontdoor#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#weight | Frontdoor#weight}
 
 ---
 
@@ -1480,7 +1482,7 @@ public string Name { get; set; }
 
 The name of the Health Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name Frontdoor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name | Frontdoor#name}
 
 ---
 
@@ -1494,7 +1496,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether this health probe is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#enabled Frontdoor#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#enabled | Frontdoor#enabled}
 
 ---
 
@@ -1508,7 +1510,7 @@ public double IntervalInSeconds { get; set; }
 
 The number of seconds between each Health Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#interval_in_seconds Frontdoor#interval_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#interval_in_seconds | Frontdoor#interval_in_seconds}
 
 ---
 
@@ -1522,7 +1524,7 @@ public string Path { get; set; }
 
 The path to use for the Health Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#path Frontdoor#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#path | Frontdoor#path}
 
 ---
 
@@ -1536,7 +1538,7 @@ public string ProbeMethod { get; set; }
 
 The HTTP method the health probe uses when querying the backend pool instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#probe_method Frontdoor#probe_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#probe_method | Frontdoor#probe_method}
 
 ---
 
@@ -1550,7 +1552,7 @@ public string Protocol { get; set; }
 
 Protocol scheme to use for the Health Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#protocol Frontdoor#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#protocol | Frontdoor#protocol}
 
 ---
 
@@ -1590,7 +1592,7 @@ public string Name { get; set; }
 
 The name of the Load Balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name Frontdoor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name | Frontdoor#name}
 
 ---
 
@@ -1604,7 +1606,7 @@ public double AdditionalLatencyMilliseconds { get; set; }
 
 The additional latency in milliseconds for probes to fall into the lowest latency bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#additional_latency_milliseconds Frontdoor#additional_latency_milliseconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#additional_latency_milliseconds | Frontdoor#additional_latency_milliseconds}
 
 ---
 
@@ -1618,7 +1620,7 @@ public double SampleSize { get; set; }
 
 The number of samples to consider for load balancing decisions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#sample_size Frontdoor#sample_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#sample_size | Frontdoor#sample_size}
 
 ---
 
@@ -1632,7 +1634,7 @@ public double SuccessfulSamplesRequired { get; set; }
 
 The number of samples within the sample period that must succeed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#successful_samples_required Frontdoor#successful_samples_required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#successful_samples_required | Frontdoor#successful_samples_required}
 
 ---
 
@@ -1668,7 +1670,7 @@ public bool|IResolvable EnforceBackendPoolsCertificateNameCheck { get; set; }
 
 Enforce certificate name check on `HTTPS` requests to all backend pools, this setting will have no effect on `HTTP` requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#enforce_backend_pools_certificate_name_check Frontdoor#enforce_backend_pools_certificate_name_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#enforce_backend_pools_certificate_name_check | Frontdoor#enforce_backend_pools_certificate_name_check}
 
 ---
 
@@ -1684,7 +1686,7 @@ The send and receive timeout on forwarding request to the backend.
 
 When the timeout is reached, the request fails and returns.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pools_send_receive_timeout_seconds Frontdoor#backend_pools_send_receive_timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pools_send_receive_timeout_seconds | Frontdoor#backend_pools_send_receive_timeout_seconds}
 
 ---
 
@@ -1739,7 +1741,7 @@ new FrontdoorConfig {
 | <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorConfig.property.routingRule">RoutingRule</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorRoutingRule">FrontdoorRoutingRule</a>[]</code> | routing_rule block. |
 | <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorConfig.property.backendPoolSettings">BackendPoolSettings</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolSettings">FrontdoorBackendPoolSettings</a>[]</code> | backend_pool_settings block. |
 | <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorConfig.property.friendlyName">FriendlyName</a></code> | <code>string</code> | A friendly name for the Front Door service. |
-| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#id Frontdoor#id}. |
+| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#id \| Frontdoor#id}. |
 | <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorConfig.property.loadBalancerEnabled">LoadBalancerEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether the Front Door Load Balancer should be enabled. |
 | <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorConfig.property.tags">Tags</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorTimeouts">FrontdoorTimeouts</a></code> | timeouts block. |
@@ -1826,7 +1828,7 @@ public IResolvable|FrontdoorBackendPool[] BackendPool { get; set; }
 
 backend_pool block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool Frontdoor#backend_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool | Frontdoor#backend_pool}
 
 ---
 
@@ -1840,7 +1842,7 @@ public IResolvable|FrontdoorBackendPoolHealthProbe[] BackendPoolHealthProbe { ge
 
 backend_pool_health_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool_health_probe Frontdoor#backend_pool_health_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool_health_probe | Frontdoor#backend_pool_health_probe}
 
 ---
 
@@ -1854,7 +1856,7 @@ public IResolvable|FrontdoorBackendPoolLoadBalancing[] BackendPoolLoadBalancing 
 
 backend_pool_load_balancing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool_load_balancing Frontdoor#backend_pool_load_balancing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool_load_balancing | Frontdoor#backend_pool_load_balancing}
 
 ---
 
@@ -1868,7 +1870,7 @@ public IResolvable|FrontdoorFrontendEndpoint[] FrontendEndpoint { get; set; }
 
 frontend_endpoint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#frontend_endpoint Frontdoor#frontend_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#frontend_endpoint | Frontdoor#frontend_endpoint}
 
 ---
 
@@ -1882,7 +1884,7 @@ public string Name { get; set; }
 
 The name of the Front Door service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name Frontdoor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name | Frontdoor#name}
 
 ---
 
@@ -1896,7 +1898,7 @@ public string ResourceGroupName { get; set; }
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#resource_group_name Frontdoor#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#resource_group_name | Frontdoor#resource_group_name}
 
 ---
 
@@ -1910,7 +1912,7 @@ public IResolvable|FrontdoorRoutingRule[] RoutingRule { get; set; }
 
 routing_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#routing_rule Frontdoor#routing_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#routing_rule | Frontdoor#routing_rule}
 
 ---
 
@@ -1924,7 +1926,7 @@ public IResolvable|FrontdoorBackendPoolSettings[] BackendPoolSettings { get; set
 
 backend_pool_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool_settings Frontdoor#backend_pool_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool_settings | Frontdoor#backend_pool_settings}
 
 ---
 
@@ -1938,7 +1940,7 @@ public string FriendlyName { get; set; }
 
 A friendly name for the Front Door service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#friendly_name Frontdoor#friendly_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#friendly_name | Frontdoor#friendly_name}
 
 ---
 
@@ -1950,7 +1952,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#id Frontdoor#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#id | Frontdoor#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1967,7 +1969,7 @@ public bool|IResolvable LoadBalancerEnabled { get; set; }
 
 Whether the Front Door Load Balancer should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#load_balancer_enabled Frontdoor#load_balancer_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#load_balancer_enabled | Frontdoor#load_balancer_enabled}
 
 ---
 
@@ -1981,7 +1983,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#tags Frontdoor#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#tags | Frontdoor#tags}
 
 ---
 
@@ -1995,7 +1997,7 @@ public FrontdoorTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#timeouts Frontdoor#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#timeouts | Frontdoor#timeouts}
 
 ---
 
@@ -2052,7 +2054,7 @@ The host name of the `frontend_endpoint`.
 
 To use a name.azurefd.net domain, the name value must match the Front Door name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#host_name Frontdoor#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#host_name | Frontdoor#host_name}
 
 ---
 
@@ -2066,7 +2068,7 @@ public string Name { get; set; }
 
 The name of the `frontend_endpoint`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name Frontdoor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name | Frontdoor#name}
 
 ---
 
@@ -2080,7 +2082,7 @@ public bool|IResolvable SessionAffinityEnabled { get; set; }
 
 Whether to allow session affinity on this host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#session_affinity_enabled Frontdoor#session_affinity_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#session_affinity_enabled | Frontdoor#session_affinity_enabled}
 
 ---
 
@@ -2094,7 +2096,7 @@ public double SessionAffinityTtlSeconds { get; set; }
 
 The TTL to use in seconds for session affinity, if applicable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#session_affinity_ttl_seconds Frontdoor#session_affinity_ttl_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#session_affinity_ttl_seconds | Frontdoor#session_affinity_ttl_seconds}
 
 ---
 
@@ -2108,7 +2110,7 @@ public string WebApplicationFirewallPolicyLinkId { get; set; }
 
 The Web Application Firewall Policy `ID` for each host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#web_application_firewall_policy_link_id Frontdoor#web_application_firewall_policy_link_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#web_application_firewall_policy_link_id | Frontdoor#web_application_firewall_policy_link_id}
 
 ---
 
@@ -2154,7 +2156,7 @@ public string[] AcceptedProtocols { get; set; }
 
 Protocol schemes to match for the Backend Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#accepted_protocols Frontdoor#accepted_protocols}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#accepted_protocols | Frontdoor#accepted_protocols}
 
 ---
 
@@ -2168,7 +2170,7 @@ public string[] FrontendEndpoints { get; set; }
 
 The names of the `frontend_endpoint` blocks within this resource to associate with this `routing_rule`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#frontend_endpoints Frontdoor#frontend_endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#frontend_endpoints | Frontdoor#frontend_endpoints}
 
 ---
 
@@ -2182,7 +2184,7 @@ public string Name { get; set; }
 
 The name of the Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name Frontdoor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#name | Frontdoor#name}
 
 ---
 
@@ -2196,7 +2198,7 @@ public string[] PatternsToMatch { get; set; }
 
 The route patterns for the Backend Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#patterns_to_match Frontdoor#patterns_to_match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#patterns_to_match | Frontdoor#patterns_to_match}
 
 ---
 
@@ -2210,7 +2212,7 @@ public bool|IResolvable Enabled { get; set; }
 
 `Enable` or `Disable` use of this Backend Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#enabled Frontdoor#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#enabled | Frontdoor#enabled}
 
 ---
 
@@ -2224,7 +2226,7 @@ public FrontdoorRoutingRuleForwardingConfiguration ForwardingConfiguration { get
 
 forwarding_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#forwarding_configuration Frontdoor#forwarding_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#forwarding_configuration | Frontdoor#forwarding_configuration}
 
 ---
 
@@ -2238,7 +2240,7 @@ public FrontdoorRoutingRuleRedirectConfiguration RedirectConfiguration { get; se
 
 redirect_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#redirect_configuration Frontdoor#redirect_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#redirect_configuration | Frontdoor#redirect_configuration}
 
 ---
 
@@ -2286,7 +2288,7 @@ public string BackendPoolName { get; set; }
 
 The name of the Backend Pool to forward the incoming traffic to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool_name Frontdoor#backend_pool_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#backend_pool_name | Frontdoor#backend_pool_name}
 
 ---
 
@@ -2300,7 +2302,7 @@ public string CacheDuration { get; set; }
 
 The minimum caching duration (in ISO8601 notation e.g. `P1DT2H` for 1 day and 2 hours). Needs to be greater than 0 and smaller than 365 days. `cache_duration` works only in combination with `cache_enabled` set to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_duration Frontdoor#cache_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_duration | Frontdoor#cache_duration}
 
 ---
 
@@ -2314,7 +2316,7 @@ public bool|IResolvable CacheEnabled { get; set; }
 
 Whether to enable caching.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_enabled Frontdoor#cache_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_enabled | Frontdoor#cache_enabled}
 
 ---
 
@@ -2328,7 +2330,7 @@ public string[] CacheQueryParameters { get; set; }
 
 A list of query parameters. Works only in combination with `cache_query_parameter_strip_directive` set to `StripAllExcept` or `StripOnly`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_query_parameters Frontdoor#cache_query_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_query_parameters | Frontdoor#cache_query_parameters}
 
 ---
 
@@ -2342,7 +2344,7 @@ public string CacheQueryParameterStripDirective { get; set; }
 
 The cache behaviour in relation to query string parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_query_parameter_strip_directive Frontdoor#cache_query_parameter_strip_directive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_query_parameter_strip_directive | Frontdoor#cache_query_parameter_strip_directive}
 
 ---
 
@@ -2356,7 +2358,7 @@ public bool|IResolvable CacheUseDynamicCompression { get; set; }
 
 Whether to use dynamic compression when caching.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_use_dynamic_compression Frontdoor#cache_use_dynamic_compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#cache_use_dynamic_compression | Frontdoor#cache_use_dynamic_compression}
 
 ---
 
@@ -2370,7 +2372,7 @@ public string CustomForwardingPath { get; set; }
 
 Path to use when constructing the request to forward to the backend. This functions as a URL Rewrite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_forwarding_path Frontdoor#custom_forwarding_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_forwarding_path | Frontdoor#custom_forwarding_path}
 
 ---
 
@@ -2384,7 +2386,7 @@ public string ForwardingProtocol { get; set; }
 
 Protocol to use when redirecting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#forwarding_protocol Frontdoor#forwarding_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#forwarding_protocol | Frontdoor#forwarding_protocol}
 
 ---
 
@@ -2428,7 +2430,7 @@ public string RedirectProtocol { get; set; }
 
 Protocol to use when redirecting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#redirect_protocol Frontdoor#redirect_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#redirect_protocol | Frontdoor#redirect_protocol}
 
 ---
 
@@ -2442,7 +2444,7 @@ public string RedirectType { get; set; }
 
 Status code for the redirect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#redirect_type Frontdoor#redirect_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#redirect_type | Frontdoor#redirect_type}
 
 ---
 
@@ -2458,7 +2460,7 @@ The destination fragment in the portion of URL after `#`.
 
 Set this to add a fragment to the redirect URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_fragment Frontdoor#custom_fragment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_fragment | Frontdoor#custom_fragment}
 
 ---
 
@@ -2472,7 +2474,7 @@ public string CustomHost { get; set; }
 
 Set this to change the URL for the redirection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_host Frontdoor#custom_host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_host | Frontdoor#custom_host}
 
 ---
 
@@ -2486,7 +2488,7 @@ public string CustomPath { get; set; }
 
 The path to retain as per the incoming request, or update in the URL for the redirection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_path Frontdoor#custom_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_path | Frontdoor#custom_path}
 
 ---
 
@@ -2500,7 +2502,7 @@ public string CustomQueryString { get; set; }
 
 Replace any existing query string from the incoming request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_query_string Frontdoor#custom_query_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_query_string | Frontdoor#custom_query_string}
 
 ---
 
@@ -2523,10 +2525,10 @@ new FrontdoorTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#create Frontdoor#create}. |
-| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#delete Frontdoor#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#read Frontdoor#read}. |
-| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#update Frontdoor#update}. |
+| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#create \| Frontdoor#create}. |
+| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#delete \| Frontdoor#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#read \| Frontdoor#read}. |
+| <code><a href="#@cdktn/provider-azurerm.frontdoor.FrontdoorTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#update \| Frontdoor#update}. |
 
 ---
 
@@ -2538,7 +2540,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#create Frontdoor#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#create | Frontdoor#create}.
 
 ---
 
@@ -2550,7 +2552,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#delete Frontdoor#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#delete | Frontdoor#delete}.
 
 ---
 
@@ -2562,7 +2564,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#read Frontdoor#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#read | Frontdoor#read}.
 
 ---
 
@@ -2574,13 +2576,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#update Frontdoor#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#update | Frontdoor#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### FrontdoorBackendPoolBackendList <a name="FrontdoorBackendPoolBackendList" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolBackendList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolBackendList.Initializer"></a>
 
@@ -2741,6 +2745,8 @@ public IResolvable|FrontdoorBackendPoolBackend[] InternalValue { get; }
 
 
 ### FrontdoorBackendPoolBackendOutputReference <a name="FrontdoorBackendPoolBackendOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolBackendOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolBackendOutputReference.Initializer"></a>
 
@@ -3184,6 +3190,8 @@ public IResolvable|FrontdoorBackendPoolBackend InternalValue { get; }
 
 ### FrontdoorBackendPoolHealthProbeList <a name="FrontdoorBackendPoolHealthProbeList" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolHealthProbeList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolHealthProbeList.Initializer"></a>
 
 ```csharp
@@ -3343,6 +3351,8 @@ public IResolvable|FrontdoorBackendPoolHealthProbe[] InternalValue { get; }
 
 
 ### FrontdoorBackendPoolHealthProbeOutputReference <a name="FrontdoorBackendPoolHealthProbeOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolHealthProbeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolHealthProbeOutputReference.Initializer"></a>
 
@@ -3789,6 +3799,8 @@ public IResolvable|FrontdoorBackendPoolHealthProbe InternalValue { get; }
 
 ### FrontdoorBackendPoolList <a name="FrontdoorBackendPoolList" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolList.Initializer"></a>
 
 ```csharp
@@ -3949,6 +3961,8 @@ public IResolvable|FrontdoorBackendPool[] InternalValue { get; }
 
 ### FrontdoorBackendPoolLoadBalancingList <a name="FrontdoorBackendPoolLoadBalancingList" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolLoadBalancingList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolLoadBalancingList.Initializer"></a>
 
 ```csharp
@@ -4108,6 +4122,8 @@ public IResolvable|FrontdoorBackendPoolLoadBalancing[] InternalValue { get; }
 
 
 ### FrontdoorBackendPoolLoadBalancingOutputReference <a name="FrontdoorBackendPoolLoadBalancingOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolLoadBalancingOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolLoadBalancingOutputReference.Initializer"></a>
 
@@ -4496,6 +4512,8 @@ public IResolvable|FrontdoorBackendPoolLoadBalancing InternalValue { get; }
 
 ### FrontdoorBackendPoolOutputReference <a name="FrontdoorBackendPoolOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolOutputReference.Initializer"></a>
 
 ```csharp
@@ -4875,6 +4893,8 @@ public IResolvable|FrontdoorBackendPool InternalValue { get; }
 
 ### FrontdoorBackendPoolSettingsList <a name="FrontdoorBackendPoolSettingsList" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolSettingsList.Initializer"></a>
 
 ```csharp
@@ -5034,6 +5054,8 @@ public IResolvable|FrontdoorBackendPoolSettings[] InternalValue { get; }
 
 
 ### FrontdoorBackendPoolSettingsOutputReference <a name="FrontdoorBackendPoolSettingsOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorBackendPoolSettingsOutputReference.Initializer"></a>
 
@@ -5353,6 +5375,8 @@ public IResolvable|FrontdoorBackendPoolSettings InternalValue { get; }
 
 ### FrontdoorExplicitResourceOrderList <a name="FrontdoorExplicitResourceOrderList" id="@cdktn/provider-azurerm.frontdoor.FrontdoorExplicitResourceOrderList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorExplicitResourceOrderList.Initializer"></a>
 
 ```csharp
@@ -5501,6 +5525,8 @@ public string Fqn { get; }
 
 
 ### FrontdoorExplicitResourceOrderOutputReference <a name="FrontdoorExplicitResourceOrderOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorExplicitResourceOrderOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorExplicitResourceOrderOutputReference.Initializer"></a>
 
@@ -5824,6 +5850,8 @@ public FrontdoorExplicitResourceOrder InternalValue { get; }
 
 ### FrontdoorFrontendEndpointList <a name="FrontdoorFrontendEndpointList" id="@cdktn/provider-azurerm.frontdoor.FrontdoorFrontendEndpointList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorFrontendEndpointList.Initializer"></a>
 
 ```csharp
@@ -5983,6 +6011,8 @@ public IResolvable|FrontdoorFrontendEndpoint[] InternalValue { get; }
 
 
 ### FrontdoorFrontendEndpointOutputReference <a name="FrontdoorFrontendEndpointOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorFrontendEndpointOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorFrontendEndpointOutputReference.Initializer"></a>
 
@@ -6392,6 +6422,8 @@ public IResolvable|FrontdoorFrontendEndpoint InternalValue { get; }
 
 
 ### FrontdoorRoutingRuleForwardingConfigurationOutputReference <a name="FrontdoorRoutingRuleForwardingConfigurationOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorRoutingRuleForwardingConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorRoutingRuleForwardingConfigurationOutputReference.Initializer"></a>
 
@@ -6867,6 +6899,8 @@ public FrontdoorRoutingRuleForwardingConfiguration InternalValue { get; }
 
 ### FrontdoorRoutingRuleList <a name="FrontdoorRoutingRuleList" id="@cdktn/provider-azurerm.frontdoor.FrontdoorRoutingRuleList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorRoutingRuleList.Initializer"></a>
 
 ```csharp
@@ -7026,6 +7060,8 @@ public IResolvable|FrontdoorRoutingRule[] InternalValue { get; }
 
 
 ### FrontdoorRoutingRuleOutputReference <a name="FrontdoorRoutingRuleOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorRoutingRuleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorRoutingRuleOutputReference.Initializer"></a>
 
@@ -7506,6 +7542,8 @@ public IResolvable|FrontdoorRoutingRule InternalValue { get; }
 
 ### FrontdoorRoutingRuleRedirectConfigurationOutputReference <a name="FrontdoorRoutingRuleRedirectConfigurationOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorRoutingRuleRedirectConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorRoutingRuleRedirectConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -7914,6 +7952,8 @@ public FrontdoorRoutingRuleRedirectConfiguration InternalValue { get; }
 
 
 ### FrontdoorTimeoutsOutputReference <a name="FrontdoorTimeoutsOutputReference" id="@cdktn/provider-azurerm.frontdoor.FrontdoorTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.frontdoor.FrontdoorTimeoutsOutputReference.Initializer"></a>
 

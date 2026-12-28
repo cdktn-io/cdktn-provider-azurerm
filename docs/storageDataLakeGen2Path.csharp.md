@@ -4,7 +4,9 @@
 
 ### StorageDataLakeGen2Path <a name="StorageDataLakeGen2Path" id="@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2Path"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path azurerm_storage_data_lake_gen2_path}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path | azurerm_storage_data_lake_gen2_path}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2Path.Initializer"></a>
 
@@ -585,7 +587,7 @@ The construct id used in the generated config for the StorageDataLakeGen2Path to
 
 The id of the existing StorageDataLakeGen2Path that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1016,7 +1018,7 @@ The permissions for the entry in `rwx` form.
 
 For example, `rwx` gives full permissions but `r--` only gives read permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#permissions StorageDataLakeGen2Path#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#permissions | StorageDataLakeGen2Path#permissions}
 
 ---
 
@@ -1030,7 +1032,7 @@ public string Type { get; set; }
 
 The type of entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#type StorageDataLakeGen2Path#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#type | StorageDataLakeGen2Path#type}
 
 ---
 
@@ -1046,7 +1048,7 @@ The Object ID of the Azure Active Directory User or Group that the entry relates
 
 Only valid for `user` or `group` entries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#id StorageDataLakeGen2Path#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#id | StorageDataLakeGen2Path#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1063,7 +1065,7 @@ public string Scope { get; set; }
 
 Whether the ACE represents an `access` entry or a `default` entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#scope StorageDataLakeGen2Path#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#scope | StorageDataLakeGen2Path#scope}
 
 ---
 
@@ -1111,7 +1113,7 @@ new StorageDataLakeGen2PathConfig {
 | <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathConfig.property.storageAccountId">StorageAccountId</a></code> | <code>string</code> | The ID of the Storage Account in which the Data Lake Gen2 File System should exist. |
 | <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathConfig.property.ace">Ace</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathAce">StorageDataLakeGen2PathAce</a>[]</code> | ace block. |
 | <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathConfig.property.group">Group</a></code> | <code>string</code> | The Object ID of the Azure Active Directory Group to make the owning group. |
-| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#id StorageDataLakeGen2Path#id}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#id \| StorageDataLakeGen2Path#id}. |
 | <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathConfig.property.owner">Owner</a></code> | <code>string</code> | The Object ID of the Azure Active Directory User to make the owning user. |
 | <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts">StorageDataLakeGen2PathTimeouts</a></code> | timeouts block. |
 
@@ -1197,7 +1199,7 @@ public string FilesystemName { get; set; }
 
 The name of the Data Lake Gen2 File System which should be created within the Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#filesystem_name StorageDataLakeGen2Path#filesystem_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#filesystem_name | StorageDataLakeGen2Path#filesystem_name}
 
 ---
 
@@ -1211,7 +1213,7 @@ public string Path { get; set; }
 
 The path which should be created within the Data Lake Gen2 File System in the Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#path StorageDataLakeGen2Path#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#path | StorageDataLakeGen2Path#path}
 
 ---
 
@@ -1225,7 +1227,7 @@ public string Resource { get; set; }
 
 The type for path to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#resource StorageDataLakeGen2Path#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#resource | StorageDataLakeGen2Path#resource}
 
 ---
 
@@ -1239,7 +1241,7 @@ public string StorageAccountId { get; set; }
 
 The ID of the Storage Account in which the Data Lake Gen2 File System should exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#storage_account_id StorageDataLakeGen2Path#storage_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#storage_account_id | StorageDataLakeGen2Path#storage_account_id}
 
 ---
 
@@ -1253,7 +1255,7 @@ public IResolvable|StorageDataLakeGen2PathAce[] Ace { get; set; }
 
 ace block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#ace StorageDataLakeGen2Path#ace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#ace | StorageDataLakeGen2Path#ace}
 
 ---
 
@@ -1267,7 +1269,7 @@ public string Group { get; set; }
 
 The Object ID of the Azure Active Directory Group to make the owning group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#group StorageDataLakeGen2Path#group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#group | StorageDataLakeGen2Path#group}
 
 ---
 
@@ -1279,7 +1281,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#id StorageDataLakeGen2Path#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#id | StorageDataLakeGen2Path#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1296,7 +1298,7 @@ public string Owner { get; set; }
 
 The Object ID of the Azure Active Directory User to make the owning user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#owner StorageDataLakeGen2Path#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#owner | StorageDataLakeGen2Path#owner}
 
 ---
 
@@ -1310,7 +1312,7 @@ public StorageDataLakeGen2PathTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#timeouts StorageDataLakeGen2Path#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#timeouts | StorageDataLakeGen2Path#timeouts}
 
 ---
 
@@ -1333,10 +1335,10 @@ new StorageDataLakeGen2PathTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#create StorageDataLakeGen2Path#create}. |
-| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#delete StorageDataLakeGen2Path#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#read StorageDataLakeGen2Path#read}. |
-| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#update StorageDataLakeGen2Path#update}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#create \| StorageDataLakeGen2Path#create}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#delete \| StorageDataLakeGen2Path#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#read \| StorageDataLakeGen2Path#read}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#update \| StorageDataLakeGen2Path#update}. |
 
 ---
 
@@ -1348,7 +1350,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#create StorageDataLakeGen2Path#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#create | StorageDataLakeGen2Path#create}.
 
 ---
 
@@ -1360,7 +1362,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#delete StorageDataLakeGen2Path#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#delete | StorageDataLakeGen2Path#delete}.
 
 ---
 
@@ -1372,7 +1374,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#read StorageDataLakeGen2Path#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#read | StorageDataLakeGen2Path#read}.
 
 ---
 
@@ -1384,13 +1386,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#update StorageDataLakeGen2Path#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#update | StorageDataLakeGen2Path#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StorageDataLakeGen2PathAceList <a name="StorageDataLakeGen2PathAceList" id="@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathAceList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathAceList.Initializer"></a>
 
@@ -1551,6 +1555,8 @@ public IResolvable|StorageDataLakeGen2PathAce[] InternalValue { get; }
 
 
 ### StorageDataLakeGen2PathAceOutputReference <a name="StorageDataLakeGen2PathAceOutputReference" id="@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathAceOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathAceOutputReference.Initializer"></a>
 
@@ -1920,6 +1926,8 @@ public IResolvable|StorageDataLakeGen2PathAce InternalValue { get; }
 
 
 ### StorageDataLakeGen2PathTimeoutsOutputReference <a name="StorageDataLakeGen2PathTimeoutsOutputReference" id="@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeoutsOutputReference.Initializer"></a>
 

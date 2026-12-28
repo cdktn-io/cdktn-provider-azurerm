@@ -4,7 +4,9 @@
 
 ### AutomationWatcher <a name="AutomationWatcher" id="@cdktn/provider-azurerm.automationWatcher.AutomationWatcher"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher azurerm_automation_watcher}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher | azurerm_automation_watcher}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationWatcher.AutomationWatcher.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the AutomationWatcher to impor
 
 The id of the existing AutomationWatcher that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1098,7 +1100,7 @@ new AutomationWatcherConfig {
 | <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherConfig.property.scriptRunOn">ScriptRunOn</a></code> | <code>string</code> | The name of the Hybrid work group the watcher will run on. |
 | <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherConfig.property.description">Description</a></code> | <code>string</code> | A description of this Automation Watcher. |
 | <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherConfig.property.etag">Etag</a></code> | <code>string</code> | A string of etag assigned to this Automation Watcher. |
-| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#id AutomationWatcher#id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#id \| AutomationWatcher#id}. |
 | <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherConfig.property.scriptParameters">ScriptParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | A list of key-value parameters. |
 | <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherConfig.property.tags">Tags</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeouts">AutomationWatcherTimeouts</a></code> | timeouts block. |
@@ -1185,7 +1187,7 @@ public string AutomationAccountId { get; set; }
 
 The ID of Automation Account to manage this Watcher.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#automation_account_id AutomationWatcher#automation_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#automation_account_id | AutomationWatcher#automation_account_id}
 
 ---
 
@@ -1199,7 +1201,7 @@ public double ExecutionFrequencyInSeconds { get; set; }
 
 The frequency at which the watcher is invoked.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#execution_frequency_in_seconds AutomationWatcher#execution_frequency_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#execution_frequency_in_seconds | AutomationWatcher#execution_frequency_in_seconds}
 
 ---
 
@@ -1213,7 +1215,7 @@ public string Location { get; set; }
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#location AutomationWatcher#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#location | AutomationWatcher#location}
 
 ---
 
@@ -1227,7 +1229,7 @@ public string Name { get; set; }
 
 The name which should be used for this Automation Watcher.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#name AutomationWatcher#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#name | AutomationWatcher#name}
 
 ---
 
@@ -1241,7 +1243,7 @@ public string ScriptName { get; set; }
 
 The name of an existing runbook this watcher is attached to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#script_name AutomationWatcher#script_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#script_name | AutomationWatcher#script_name}
 
 ---
 
@@ -1255,7 +1257,7 @@ public string ScriptRunOn { get; set; }
 
 The name of the Hybrid work group the watcher will run on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#script_run_on AutomationWatcher#script_run_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#script_run_on | AutomationWatcher#script_run_on}
 
 ---
 
@@ -1269,7 +1271,7 @@ public string Description { get; set; }
 
 A description of this Automation Watcher.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#description AutomationWatcher#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#description | AutomationWatcher#description}
 
 ---
 
@@ -1283,7 +1285,7 @@ public string Etag { get; set; }
 
 A string of etag assigned to this Automation Watcher.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#etag AutomationWatcher#etag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#etag | AutomationWatcher#etag}
 
 ---
 
@@ -1295,7 +1297,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#id AutomationWatcher#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#id | AutomationWatcher#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1312,7 +1314,7 @@ public System.Collections.Generic.IDictionary<string, string> ScriptParameters {
 
 A list of key-value parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#script_parameters AutomationWatcher#script_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#script_parameters | AutomationWatcher#script_parameters}
 
 ---
 
@@ -1326,7 +1328,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#tags AutomationWatcher#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#tags | AutomationWatcher#tags}
 
 ---
 
@@ -1340,7 +1342,7 @@ public AutomationWatcherTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#timeouts AutomationWatcher#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#timeouts | AutomationWatcher#timeouts}
 
 ---
 
@@ -1363,10 +1365,10 @@ new AutomationWatcherTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#create AutomationWatcher#create}. |
-| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#delete AutomationWatcher#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#read AutomationWatcher#read}. |
-| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#update AutomationWatcher#update}. |
+| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#create \| AutomationWatcher#create}. |
+| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#delete \| AutomationWatcher#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#read \| AutomationWatcher#read}. |
+| <code><a href="#@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#update \| AutomationWatcher#update}. |
 
 ---
 
@@ -1378,7 +1380,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#create AutomationWatcher#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#create | AutomationWatcher#create}.
 
 ---
 
@@ -1390,7 +1392,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#delete AutomationWatcher#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#delete | AutomationWatcher#delete}.
 
 ---
 
@@ -1402,7 +1404,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#read AutomationWatcher#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#read | AutomationWatcher#read}.
 
 ---
 
@@ -1414,13 +1416,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#update AutomationWatcher#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#update | AutomationWatcher#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AutomationWatcherTimeoutsOutputReference <a name="AutomationWatcherTimeoutsOutputReference" id="@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationWatcher.AutomationWatcherTimeoutsOutputReference.Initializer"></a>
 

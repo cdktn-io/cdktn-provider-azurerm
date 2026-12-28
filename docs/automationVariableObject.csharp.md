@@ -4,7 +4,9 @@
 
 ### AutomationVariableObject <a name="AutomationVariableObject" id="@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObject"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object azurerm_automation_variable_object}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object | azurerm_automation_variable_object}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObject.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the AutomationVariableObject t
 
 The id of the existing AutomationVariableObject that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -980,14 +982,14 @@ new AutomationVariableObjectConfig {
 | <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.automationAccountName">AutomationAccountName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#automation_account_name AutomationVariableObject#automation_account_name}. |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#name AutomationVariableObject#name}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.automationAccountName">AutomationAccountName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#automation_account_name \| AutomationVariableObject#automation_account_name}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#name \| AutomationVariableObject#name}. |
 | <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>string</code> | The name of the resource group in which to create the resource. |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#description AutomationVariableObject#description}. |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.encrypted">Encrypted</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#encrypted AutomationVariableObject#encrypted}. |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#id AutomationVariableObject#id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#description \| AutomationVariableObject#description}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.encrypted">Encrypted</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#encrypted \| AutomationVariableObject#encrypted}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#id \| AutomationVariableObject#id}. |
 | <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeouts">AutomationVariableObjectTimeouts</a></code> | timeouts block. |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#value AutomationVariableObject#value}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectConfig.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#value \| AutomationVariableObject#value}. |
 
 ---
 
@@ -1069,7 +1071,7 @@ public string AutomationAccountName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#automation_account_name AutomationVariableObject#automation_account_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#automation_account_name | AutomationVariableObject#automation_account_name}.
 
 ---
 
@@ -1081,7 +1083,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#name AutomationVariableObject#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#name | AutomationVariableObject#name}.
 
 ---
 
@@ -1095,7 +1097,7 @@ public string ResourceGroupName { get; set; }
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#resource_group_name AutomationVariableObject#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#resource_group_name | AutomationVariableObject#resource_group_name}
 
 ---
 
@@ -1107,7 +1109,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#description AutomationVariableObject#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#description | AutomationVariableObject#description}.
 
 ---
 
@@ -1119,7 +1121,7 @@ public bool|IResolvable Encrypted { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#encrypted AutomationVariableObject#encrypted}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#encrypted | AutomationVariableObject#encrypted}.
 
 ---
 
@@ -1131,7 +1133,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#id AutomationVariableObject#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#id | AutomationVariableObject#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1148,7 +1150,7 @@ public AutomationVariableObjectTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#timeouts AutomationVariableObject#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#timeouts | AutomationVariableObject#timeouts}
 
 ---
 
@@ -1160,7 +1162,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#value AutomationVariableObject#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#value | AutomationVariableObject#value}.
 
 ---
 
@@ -1183,10 +1185,10 @@ new AutomationVariableObjectTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#create AutomationVariableObject#create}. |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#delete AutomationVariableObject#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#read AutomationVariableObject#read}. |
-| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#update AutomationVariableObject#update}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#create \| AutomationVariableObject#create}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#delete \| AutomationVariableObject#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#read \| AutomationVariableObject#read}. |
+| <code><a href="#@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#update \| AutomationVariableObject#update}. |
 
 ---
 
@@ -1198,7 +1200,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#create AutomationVariableObject#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#create | AutomationVariableObject#create}.
 
 ---
 
@@ -1210,7 +1212,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#delete AutomationVariableObject#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#delete | AutomationVariableObject#delete}.
 
 ---
 
@@ -1222,7 +1224,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#read AutomationVariableObject#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#read | AutomationVariableObject#read}.
 
 ---
 
@@ -1234,13 +1236,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#update AutomationVariableObject#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_variable_object#update | AutomationVariableObject#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AutomationVariableObjectTimeoutsOutputReference <a name="AutomationVariableObjectTimeoutsOutputReference" id="@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationVariableObject.AutomationVariableObjectTimeoutsOutputReference.Initializer"></a>
 

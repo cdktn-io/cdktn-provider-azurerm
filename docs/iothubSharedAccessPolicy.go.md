@@ -4,7 +4,9 @@
 
 ### IothubSharedAccessPolicyA <a name="IothubSharedAccessPolicyA" id="@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyA"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy azurerm_iothub_shared_access_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy | azurerm_iothub_shared_access_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyA.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the IothubSharedAccessPolicyA 
 
 The id of the existing IothubSharedAccessPolicyA that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1058,7 +1060,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/iothubsharedac
 | <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyAConfig.property.name">Name</a></code> | <code>*string</code> | The name of the IotHub Shared Access Policy resource. |
 | <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyAConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyAConfig.property.deviceConnect">DeviceConnect</a></code> | <code>interface{}</code> | Adds `DeviceConnect` permission to this Shared Access Account. It allows sending and receiving on the device-side endpoints. |
-| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyAConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#id IothubSharedAccessPolicyA#id}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyAConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#id \| IothubSharedAccessPolicyA#id}. |
 | <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyAConfig.property.registryRead">RegistryRead</a></code> | <code>interface{}</code> | Adds `RegistryRead` permission to this Shared Access Account. It allows read access to the identity registry. |
 | <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyAConfig.property.registryWrite">RegistryWrite</a></code> | <code>interface{}</code> | Adds `RegistryWrite` permission to this Shared Access Account. It allows write access to the identity registry. |
 | <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyAConfig.property.serviceConnect">ServiceConnect</a></code> | <code>interface{}</code> | Adds `ServiceConnect` permission to this Shared Access Account. It allows sending and receiving on the cloud-side endpoints. |
@@ -1146,7 +1148,7 @@ IothubName *string
 
 The name of the IoTHub to which this Shared Access Policy belongs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#iothub_name IothubSharedAccessPolicyA#iothub_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#iothub_name | IothubSharedAccessPolicyA#iothub_name}
 
 ---
 
@@ -1160,7 +1162,7 @@ Name *string
 
 The name of the IotHub Shared Access Policy resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#name IothubSharedAccessPolicyA#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#name | IothubSharedAccessPolicyA#name}
 
 ---
 
@@ -1174,7 +1176,7 @@ ResourceGroupName *string
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#resource_group_name IothubSharedAccessPolicyA#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#resource_group_name | IothubSharedAccessPolicyA#resource_group_name}
 
 ---
 
@@ -1188,7 +1190,7 @@ DeviceConnect interface{}
 
 Adds `DeviceConnect` permission to this Shared Access Account. It allows sending and receiving on the device-side endpoints.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#device_connect IothubSharedAccessPolicyA#device_connect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#device_connect | IothubSharedAccessPolicyA#device_connect}
 
 ---
 
@@ -1200,7 +1202,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#id IothubSharedAccessPolicyA#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#id | IothubSharedAccessPolicyA#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1217,7 +1219,7 @@ RegistryRead interface{}
 
 Adds `RegistryRead` permission to this Shared Access Account. It allows read access to the identity registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#registry_read IothubSharedAccessPolicyA#registry_read}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#registry_read | IothubSharedAccessPolicyA#registry_read}
 
 ---
 
@@ -1231,7 +1233,7 @@ RegistryWrite interface{}
 
 Adds `RegistryWrite` permission to this Shared Access Account. It allows write access to the identity registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#registry_write IothubSharedAccessPolicyA#registry_write}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#registry_write | IothubSharedAccessPolicyA#registry_write}
 
 ---
 
@@ -1245,7 +1247,7 @@ ServiceConnect interface{}
 
 Adds `ServiceConnect` permission to this Shared Access Account. It allows sending and receiving on the cloud-side endpoints.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#service_connect IothubSharedAccessPolicyA#service_connect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#service_connect | IothubSharedAccessPolicyA#service_connect}
 
 ---
 
@@ -1259,7 +1261,7 @@ Timeouts IothubSharedAccessPolicyTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#timeouts IothubSharedAccessPolicyA#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#timeouts | IothubSharedAccessPolicyA#timeouts}
 
 ---
 
@@ -1282,10 +1284,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/iothubsharedac
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#create IothubSharedAccessPolicyA#create}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#delete IothubSharedAccessPolicyA#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#read IothubSharedAccessPolicyA#read}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#update IothubSharedAccessPolicyA#update}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#create \| IothubSharedAccessPolicyA#create}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#delete \| IothubSharedAccessPolicyA#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#read \| IothubSharedAccessPolicyA#read}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#update \| IothubSharedAccessPolicyA#update}. |
 
 ---
 
@@ -1297,7 +1299,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#create IothubSharedAccessPolicyA#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#create | IothubSharedAccessPolicyA#create}.
 
 ---
 
@@ -1309,7 +1311,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#delete IothubSharedAccessPolicyA#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#delete | IothubSharedAccessPolicyA#delete}.
 
 ---
 
@@ -1321,7 +1323,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#read IothubSharedAccessPolicyA#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#read | IothubSharedAccessPolicyA#read}.
 
 ---
 
@@ -1333,13 +1335,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#update IothubSharedAccessPolicyA#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_shared_access_policy#update | IothubSharedAccessPolicyA#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IothubSharedAccessPolicyTimeoutsOutputReference <a name="IothubSharedAccessPolicyTimeoutsOutputReference" id="@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubSharedAccessPolicy.IothubSharedAccessPolicyTimeoutsOutputReference.Initializer"></a>
 

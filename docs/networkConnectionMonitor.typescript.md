@@ -4,7 +4,9 @@
 
 ### NetworkConnectionMonitor <a name="NetworkConnectionMonitor" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitor"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor azurerm_network_connection_monitor}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor | azurerm_network_connection_monitor}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitor.Initializer"></a>
 
@@ -611,7 +613,7 @@ The construct id used in the generated config for the NetworkConnectionMonitor t
 
 The id of the existing NetworkConnectionMonitor that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1075,7 +1077,7 @@ const networkConnectionMonitorConfig: networkConnectionMonitor.NetworkConnection
 | <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorConfig.property.networkWatcherId">networkWatcherId</a></code> | <code>string</code> | The ID of the Network Watcher. |
 | <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorConfig.property.testConfiguration">testConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfiguration">NetworkConnectionMonitorTestConfiguration</a>[]</code> | test_configuration block. |
 | <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorConfig.property.testGroup">testGroup</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestGroup">NetworkConnectionMonitorTestGroup</a>[]</code> | test_group block. |
-| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#id NetworkConnectionMonitor#id}. |
+| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#id \| NetworkConnectionMonitor#id}. |
 | <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorConfig.property.notes">notes</a></code> | <code>string</code> | The description of the Network Connection Monitor. |
 | <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorConfig.property.outputWorkspaceResourceIds">outputWorkspaceResourceIds</a></code> | <code>string[]</code> | A list of IDs of the Log Analytics Workspace which will accept the output from the Network Connection Monitor. |
 | <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
@@ -1163,7 +1165,7 @@ public readonly endpoint: IResolvable | NetworkConnectionMonitorEndpoint[];
 
 endpoint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#endpoint NetworkConnectionMonitor#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#endpoint | NetworkConnectionMonitor#endpoint}
 
 ---
 
@@ -1177,7 +1179,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#location NetworkConnectionMonitor#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#location | NetworkConnectionMonitor#location}
 
 ---
 
@@ -1191,7 +1193,7 @@ public readonly name: string;
 
 The name which should be used for this Network Connection Monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name NetworkConnectionMonitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name | NetworkConnectionMonitor#name}
 
 ---
 
@@ -1205,7 +1207,7 @@ public readonly networkWatcherId: string;
 
 The ID of the Network Watcher.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#network_watcher_id NetworkConnectionMonitor#network_watcher_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#network_watcher_id | NetworkConnectionMonitor#network_watcher_id}
 
 ---
 
@@ -1219,7 +1221,7 @@ public readonly testConfiguration: IResolvable | NetworkConnectionMonitorTestCon
 
 test_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#test_configuration NetworkConnectionMonitor#test_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#test_configuration | NetworkConnectionMonitor#test_configuration}
 
 ---
 
@@ -1233,7 +1235,7 @@ public readonly testGroup: IResolvable | NetworkConnectionMonitorTestGroup[];
 
 test_group block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#test_group NetworkConnectionMonitor#test_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#test_group | NetworkConnectionMonitor#test_group}
 
 ---
 
@@ -1245,7 +1247,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#id NetworkConnectionMonitor#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#id | NetworkConnectionMonitor#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1262,7 +1264,7 @@ public readonly notes: string;
 
 The description of the Network Connection Monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#notes NetworkConnectionMonitor#notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#notes | NetworkConnectionMonitor#notes}
 
 ---
 
@@ -1276,7 +1278,7 @@ public readonly outputWorkspaceResourceIds: string[];
 
 A list of IDs of the Log Analytics Workspace which will accept the output from the Network Connection Monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#output_workspace_resource_ids NetworkConnectionMonitor#output_workspace_resource_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#output_workspace_resource_ids | NetworkConnectionMonitor#output_workspace_resource_ids}
 
 ---
 
@@ -1290,7 +1292,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#tags NetworkConnectionMonitor#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#tags | NetworkConnectionMonitor#tags}
 
 ---
 
@@ -1304,7 +1306,7 @@ public readonly timeouts: NetworkConnectionMonitorTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#timeouts NetworkConnectionMonitor#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#timeouts | NetworkConnectionMonitor#timeouts}
 
 ---
 
@@ -1343,7 +1345,7 @@ public readonly name: string;
 
 The name of the endpoint for the Network Connection Monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name NetworkConnectionMonitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name | NetworkConnectionMonitor#name}
 
 ---
 
@@ -1357,7 +1359,7 @@ public readonly address: string;
 
 The IP address or domain name of the Network Connection Monitor endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#address NetworkConnectionMonitor#address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#address | NetworkConnectionMonitor#address}
 
 ---
 
@@ -1371,7 +1373,7 @@ public readonly coverageLevel: string;
 
 The test coverage for the Network Connection Monitor endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#coverage_level NetworkConnectionMonitor#coverage_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#coverage_level | NetworkConnectionMonitor#coverage_level}
 
 ---
 
@@ -1385,7 +1387,7 @@ public readonly excludedIpAddresses: string[];
 
 A list of IPv4/IPv6 subnet masks or IPv4/IPv6 IP addresses to be excluded to the Network Connection Monitor endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#excluded_ip_addresses NetworkConnectionMonitor#excluded_ip_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#excluded_ip_addresses | NetworkConnectionMonitor#excluded_ip_addresses}
 
 ---
 
@@ -1399,7 +1401,7 @@ public readonly filter: NetworkConnectionMonitorEndpointFilter;
 
 filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#filter NetworkConnectionMonitor#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#filter | NetworkConnectionMonitor#filter}
 
 ---
 
@@ -1413,7 +1415,7 @@ public readonly includedIpAddresses: string[];
 
 A list of IPv4/IPv6 subnet masks or IPv4/IPv6 IP addresses to be included to the Network Connection Monitor endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#included_ip_addresses NetworkConnectionMonitor#included_ip_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#included_ip_addresses | NetworkConnectionMonitor#included_ip_addresses}
 
 ---
 
@@ -1427,7 +1429,7 @@ public readonly targetResourceId: string;
 
 The resource ID which is used as the endpoint by the Network Connection Monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#target_resource_id NetworkConnectionMonitor#target_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#target_resource_id | NetworkConnectionMonitor#target_resource_id}
 
 ---
 
@@ -1441,7 +1443,7 @@ public readonly targetResourceType: string;
 
 The endpoint type of the Network Connection Monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#target_resource_type NetworkConnectionMonitor#target_resource_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#target_resource_type | NetworkConnectionMonitor#target_resource_type}
 
 ---
 
@@ -1474,7 +1476,7 @@ public readonly item: IResolvable | NetworkConnectionMonitorEndpointFilterItem[]
 
 item block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#item NetworkConnectionMonitor#item}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#item | NetworkConnectionMonitor#item}
 
 ---
 
@@ -1488,7 +1490,7 @@ public readonly type: string;
 
 The behaviour type of this endpoint filter. Currently the only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#type NetworkConnectionMonitor#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#type | NetworkConnectionMonitor#type}
 
 ---
 
@@ -1521,7 +1523,7 @@ public readonly address: string;
 
 The address of the filter item.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#address NetworkConnectionMonitor#address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#address | NetworkConnectionMonitor#address}
 
 ---
 
@@ -1535,7 +1537,7 @@ public readonly type: string;
 
 The type of items included in the filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#type NetworkConnectionMonitor#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#type | NetworkConnectionMonitor#type}
 
 ---
 
@@ -1574,7 +1576,7 @@ public readonly name: string;
 
 The name of test configuration for the Network Connection Monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name NetworkConnectionMonitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name | NetworkConnectionMonitor#name}
 
 ---
 
@@ -1588,7 +1590,7 @@ public readonly protocol: string;
 
 The protocol used to evaluate tests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#protocol NetworkConnectionMonitor#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#protocol | NetworkConnectionMonitor#protocol}
 
 ---
 
@@ -1602,7 +1604,7 @@ public readonly httpConfiguration: NetworkConnectionMonitorTestConfigurationHttp
 
 http_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#http_configuration NetworkConnectionMonitor#http_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#http_configuration | NetworkConnectionMonitor#http_configuration}
 
 ---
 
@@ -1616,7 +1618,7 @@ public readonly icmpConfiguration: NetworkConnectionMonitorTestConfigurationIcmp
 
 icmp_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#icmp_configuration NetworkConnectionMonitor#icmp_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#icmp_configuration | NetworkConnectionMonitor#icmp_configuration}
 
 ---
 
@@ -1630,7 +1632,7 @@ public readonly preferredIpVersion: string;
 
 The preferred IP version which is used in the test evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#preferred_ip_version NetworkConnectionMonitor#preferred_ip_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#preferred_ip_version | NetworkConnectionMonitor#preferred_ip_version}
 
 ---
 
@@ -1644,7 +1646,7 @@ public readonly successThreshold: NetworkConnectionMonitorTestConfigurationSucce
 
 success_threshold block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#success_threshold NetworkConnectionMonitor#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#success_threshold | NetworkConnectionMonitor#success_threshold}
 
 ---
 
@@ -1658,7 +1660,7 @@ public readonly tcpConfiguration: NetworkConnectionMonitorTestConfigurationTcpCo
 
 tcp_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#tcp_configuration NetworkConnectionMonitor#tcp_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#tcp_configuration | NetworkConnectionMonitor#tcp_configuration}
 
 ---
 
@@ -1672,7 +1674,7 @@ public readonly testFrequencyInSeconds: number;
 
 The time interval in seconds at which the test evaluation will happen.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#test_frequency_in_seconds NetworkConnectionMonitor#test_frequency_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#test_frequency_in_seconds | NetworkConnectionMonitor#test_frequency_in_seconds}
 
 ---
 
@@ -1709,7 +1711,7 @@ public readonly method: string;
 
 The HTTP method for the HTTP request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#method NetworkConnectionMonitor#method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#method | NetworkConnectionMonitor#method}
 
 ---
 
@@ -1723,7 +1725,7 @@ public readonly path: string;
 
 The path component of the URI. It only accepts the absolute path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#path NetworkConnectionMonitor#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#path | NetworkConnectionMonitor#path}
 
 ---
 
@@ -1737,7 +1739,7 @@ public readonly port: number;
 
 The port for the HTTP connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#port NetworkConnectionMonitor#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#port | NetworkConnectionMonitor#port}
 
 ---
 
@@ -1751,7 +1753,7 @@ public readonly preferHttps: boolean | IResolvable;
 
 Whether HTTPS should be preferred over HTTP in cases where the choice is not explicit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#prefer_https NetworkConnectionMonitor#prefer_https}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#prefer_https | NetworkConnectionMonitor#prefer_https}
 
 ---
 
@@ -1765,7 +1767,7 @@ public readonly requestHeader: IResolvable | NetworkConnectionMonitorTestConfigu
 
 request_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#request_header NetworkConnectionMonitor#request_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#request_header | NetworkConnectionMonitor#request_header}
 
 ---
 
@@ -1779,7 +1781,7 @@ public readonly validStatusCodeRanges: string[];
 
 The HTTP status codes to consider successful. For instance, `2xx`, `301-304` and `418`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#valid_status_code_ranges NetworkConnectionMonitor#valid_status_code_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#valid_status_code_ranges | NetworkConnectionMonitor#valid_status_code_ranges}
 
 ---
 
@@ -1812,7 +1814,7 @@ public readonly name: string;
 
 The name of the HTTP header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name NetworkConnectionMonitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name | NetworkConnectionMonitor#name}
 
 ---
 
@@ -1826,7 +1828,7 @@ public readonly value: string;
 
 The value of the HTTP header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#value NetworkConnectionMonitor#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#value | NetworkConnectionMonitor#value}
 
 ---
 
@@ -1858,7 +1860,7 @@ public readonly traceRouteEnabled: boolean | IResolvable;
 
 Whether path evaluation with trace route should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#trace_route_enabled NetworkConnectionMonitor#trace_route_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#trace_route_enabled | NetworkConnectionMonitor#trace_route_enabled}
 
 ---
 
@@ -1891,7 +1893,7 @@ public readonly checksFailedPercent: number;
 
 The maximum percentage of failed checks permitted for a test to be successful.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#checks_failed_percent NetworkConnectionMonitor#checks_failed_percent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#checks_failed_percent | NetworkConnectionMonitor#checks_failed_percent}
 
 ---
 
@@ -1905,7 +1907,7 @@ public readonly roundTripTimeMs: number;
 
 The maximum round-trip time in milliseconds permitted for a test to be successful.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#round_trip_time_ms NetworkConnectionMonitor#round_trip_time_ms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#round_trip_time_ms | NetworkConnectionMonitor#round_trip_time_ms}
 
 ---
 
@@ -1939,7 +1941,7 @@ public readonly port: number;
 
 The port for the TCP connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#port NetworkConnectionMonitor#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#port | NetworkConnectionMonitor#port}
 
 ---
 
@@ -1953,7 +1955,7 @@ public readonly destinationPortBehavior: string;
 
 The destination port behaviour for the TCP connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#destination_port_behavior NetworkConnectionMonitor#destination_port_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#destination_port_behavior | NetworkConnectionMonitor#destination_port_behavior}
 
 ---
 
@@ -1967,7 +1969,7 @@ public readonly traceRouteEnabled: boolean | IResolvable;
 
 Whether path evaluation with trace route should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#trace_route_enabled NetworkConnectionMonitor#trace_route_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#trace_route_enabled | NetworkConnectionMonitor#trace_route_enabled}
 
 ---
 
@@ -2003,7 +2005,7 @@ public readonly destinationEndpoints: string[];
 
 A list of destination endpoint names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#destination_endpoints NetworkConnectionMonitor#destination_endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#destination_endpoints | NetworkConnectionMonitor#destination_endpoints}
 
 ---
 
@@ -2017,7 +2019,7 @@ public readonly name: string;
 
 The name of the test group for the Network Connection Monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name NetworkConnectionMonitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name | NetworkConnectionMonitor#name}
 
 ---
 
@@ -2031,7 +2033,7 @@ public readonly sourceEndpoints: string[];
 
 A list of source endpoint names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#source_endpoints NetworkConnectionMonitor#source_endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#source_endpoints | NetworkConnectionMonitor#source_endpoints}
 
 ---
 
@@ -2045,7 +2047,7 @@ public readonly testConfigurationNames: string[];
 
 A list of test configuration names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#test_configuration_names NetworkConnectionMonitor#test_configuration_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#test_configuration_names | NetworkConnectionMonitor#test_configuration_names}
 
 ---
 
@@ -2059,7 +2061,7 @@ public readonly enabled: boolean | IResolvable;
 
 Whether the test group should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#enabled NetworkConnectionMonitor#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#enabled | NetworkConnectionMonitor#enabled}
 
 ---
 
@@ -2077,10 +2079,10 @@ const networkConnectionMonitorTimeouts: networkConnectionMonitor.NetworkConnecti
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#create NetworkConnectionMonitor#create}. |
-| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#delete NetworkConnectionMonitor#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#read NetworkConnectionMonitor#read}. |
-| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#update NetworkConnectionMonitor#update}. |
+| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#create \| NetworkConnectionMonitor#create}. |
+| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#delete \| NetworkConnectionMonitor#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#read \| NetworkConnectionMonitor#read}. |
+| <code><a href="#@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#update \| NetworkConnectionMonitor#update}. |
 
 ---
 
@@ -2092,7 +2094,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#create NetworkConnectionMonitor#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#create | NetworkConnectionMonitor#create}.
 
 ---
 
@@ -2104,7 +2106,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#delete NetworkConnectionMonitor#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#delete | NetworkConnectionMonitor#delete}.
 
 ---
 
@@ -2116,7 +2118,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#read NetworkConnectionMonitor#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#read | NetworkConnectionMonitor#read}.
 
 ---
 
@@ -2128,13 +2130,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#update NetworkConnectionMonitor#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#update | NetworkConnectionMonitor#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkConnectionMonitorEndpointFilterItemList <a name="NetworkConnectionMonitorEndpointFilterItemList" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointFilterItemList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointFilterItemList.Initializer"></a>
 
@@ -2295,6 +2299,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorEndpointFil
 
 
 ### NetworkConnectionMonitorEndpointFilterItemOutputReference <a name="NetworkConnectionMonitorEndpointFilterItemOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointFilterItemOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointFilterItemOutputReference.Initializer"></a>
 
@@ -2621,6 +2627,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorEndpointFil
 
 ### NetworkConnectionMonitorEndpointFilterOutputReference <a name="NetworkConnectionMonitorEndpointFilterOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointFilterOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointFilterOutputReference.Initializer"></a>
 
 ```typescript
@@ -2941,6 +2949,8 @@ public readonly internalValue: NetworkConnectionMonitorEndpointFilter;
 
 ### NetworkConnectionMonitorEndpointList <a name="NetworkConnectionMonitorEndpointList" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointList.Initializer"></a>
 
 ```typescript
@@ -3100,6 +3110,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorEndpoint[];
 
 
 ### NetworkConnectionMonitorEndpointOutputReference <a name="NetworkConnectionMonitorEndpointOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorEndpointOutputReference.Initializer"></a>
 
@@ -3606,6 +3618,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorEndpoint;
 
 ### NetworkConnectionMonitorTestConfigurationHttpConfigurationOutputReference <a name="NetworkConnectionMonitorTestConfigurationHttpConfigurationOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationHttpConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationHttpConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -4042,6 +4056,8 @@ public readonly internalValue: NetworkConnectionMonitorTestConfigurationHttpConf
 
 ### NetworkConnectionMonitorTestConfigurationHttpConfigurationRequestHeaderList <a name="NetworkConnectionMonitorTestConfigurationHttpConfigurationRequestHeaderList" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationHttpConfigurationRequestHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationHttpConfigurationRequestHeaderList.Initializer"></a>
 
 ```typescript
@@ -4201,6 +4217,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorTestConfigu
 
 
 ### NetworkConnectionMonitorTestConfigurationHttpConfigurationRequestHeaderOutputReference <a name="NetworkConnectionMonitorTestConfigurationHttpConfigurationRequestHeaderOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationHttpConfigurationRequestHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationHttpConfigurationRequestHeaderOutputReference.Initializer"></a>
 
@@ -4513,6 +4531,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorTestConfigu
 
 ### NetworkConnectionMonitorTestConfigurationIcmpConfigurationOutputReference <a name="NetworkConnectionMonitorTestConfigurationIcmpConfigurationOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationIcmpConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationIcmpConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -4791,6 +4811,8 @@ public readonly internalValue: NetworkConnectionMonitorTestConfigurationIcmpConf
 
 ### NetworkConnectionMonitorTestConfigurationList <a name="NetworkConnectionMonitorTestConfigurationList" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationList.Initializer"></a>
 
 ```typescript
@@ -4950,6 +4972,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorTestConfigu
 
 
 ### NetworkConnectionMonitorTestConfigurationOutputReference <a name="NetworkConnectionMonitorTestConfigurationOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationOutputReference.Initializer"></a>
 
@@ -5488,6 +5512,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorTestConfigu
 
 ### NetworkConnectionMonitorTestConfigurationSuccessThresholdOutputReference <a name="NetworkConnectionMonitorTestConfigurationSuccessThresholdOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationSuccessThresholdOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationSuccessThresholdOutputReference.Initializer"></a>
 
 ```typescript
@@ -5794,6 +5820,8 @@ public readonly internalValue: NetworkConnectionMonitorTestConfigurationSuccessT
 
 
 ### NetworkConnectionMonitorTestConfigurationTcpConfigurationOutputReference <a name="NetworkConnectionMonitorTestConfigurationTcpConfigurationOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationTcpConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestConfigurationTcpConfigurationOutputReference.Initializer"></a>
 
@@ -6124,6 +6152,8 @@ public readonly internalValue: NetworkConnectionMonitorTestConfigurationTcpConfi
 
 ### NetworkConnectionMonitorTestGroupList <a name="NetworkConnectionMonitorTestGroupList" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestGroupList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestGroupList.Initializer"></a>
 
 ```typescript
@@ -6283,6 +6313,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorTestGroup[]
 
 
 ### NetworkConnectionMonitorTestGroupOutputReference <a name="NetworkConnectionMonitorTestGroupOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestGroupOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTestGroupOutputReference.Initializer"></a>
 
@@ -6667,6 +6699,8 @@ public readonly internalValue: IResolvable | NetworkConnectionMonitorTestGroup;
 
 
 ### NetworkConnectionMonitorTimeoutsOutputReference <a name="NetworkConnectionMonitorTimeoutsOutputReference" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkConnectionMonitor.NetworkConnectionMonitorTimeoutsOutputReference.Initializer"></a>
 

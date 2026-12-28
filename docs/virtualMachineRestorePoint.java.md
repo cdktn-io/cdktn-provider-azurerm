@@ -4,7 +4,9 @@
 
 ### VirtualMachineRestorePoint <a name="VirtualMachineRestorePoint" id="@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point azurerm_virtual_machine_restore_point}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point | azurerm_virtual_machine_restore_point}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePoint.Initializer"></a>
 
@@ -43,7 +45,7 @@ VirtualMachineRestorePoint.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePoint.Initializer.parameter.virtualMachineRestorePointCollectionId">virtualMachineRestorePointCollectionId</a></code> | <code>java.lang.String</code> | The ID of the Virtual Machine Restore Point Collection the Virtual Machine Restore Point will be associated with. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePoint.Initializer.parameter.crashConsistencyModeEnabled">crashConsistencyModeEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether the Consistency Mode of the Virtual Machine Restore Point is set to `CrashConsistent`. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePoint.Initializer.parameter.excludedDisks">excludedDisks</a></code> | <code>java.util.List<java.lang.String></code> | A list of disks that will be excluded from the Virtual Machine Restore Point. |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePoint.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#id VirtualMachineRestorePoint#id}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePoint.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#id \| VirtualMachineRestorePoint#id}. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePoint.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeouts">VirtualMachineRestorePointTimeouts</a></code> | timeouts block. |
 
 ---
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the Virtual Machine Restore Point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#name VirtualMachineRestorePoint#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#name | VirtualMachineRestorePoint#name}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the Virtual Machine Restore Point Collection the Virtual Machine Restore Point will be associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#virtual_machine_restore_point_collection_id VirtualMachineRestorePoint#virtual_machine_restore_point_collection_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#virtual_machine_restore_point_collection_id | VirtualMachineRestorePoint#virtual_machine_restore_point_collection_id}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Whether the Consistency Mode of the Virtual Machine Restore Point is set to `CrashConsistent`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#crash_consistency_mode_enabled VirtualMachineRestorePoint#crash_consistency_mode_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#crash_consistency_mode_enabled | VirtualMachineRestorePoint#crash_consistency_mode_enabled}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of disks that will be excluded from the Virtual Machine Restore Point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#excluded_disks VirtualMachineRestorePoint#excluded_disks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#excluded_disks | VirtualMachineRestorePoint#excluded_disks}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#id VirtualMachineRestorePoint#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#id | VirtualMachineRestorePoint#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -165,7 +167,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#timeouts VirtualMachineRestorePoint#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#timeouts | VirtualMachineRestorePoint#timeouts}
 
 ---
 
@@ -690,7 +692,7 @@ The construct id used in the generated config for the VirtualMachineRestorePoint
 
 The id of the existing VirtualMachineRestorePoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1056,7 +1058,7 @@ VirtualMachineRestorePointConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointConfig.property.virtualMachineRestorePointCollectionId">virtualMachineRestorePointCollectionId</a></code> | <code>java.lang.String</code> | The ID of the Virtual Machine Restore Point Collection the Virtual Machine Restore Point will be associated with. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointConfig.property.crashConsistencyModeEnabled">crashConsistencyModeEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether the Consistency Mode of the Virtual Machine Restore Point is set to `CrashConsistent`. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointConfig.property.excludedDisks">excludedDisks</a></code> | <code>java.util.List<java.lang.String></code> | A list of disks that will be excluded from the Virtual Machine Restore Point. |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#id VirtualMachineRestorePoint#id}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#id \| VirtualMachineRestorePoint#id}. |
 | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeouts">VirtualMachineRestorePointTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1141,7 +1143,7 @@ public java.lang.String getName();
 
 The name of the Virtual Machine Restore Point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#name VirtualMachineRestorePoint#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#name | VirtualMachineRestorePoint#name}
 
 ---
 
@@ -1155,7 +1157,7 @@ public java.lang.String getVirtualMachineRestorePointCollectionId();
 
 The ID of the Virtual Machine Restore Point Collection the Virtual Machine Restore Point will be associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#virtual_machine_restore_point_collection_id VirtualMachineRestorePoint#virtual_machine_restore_point_collection_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#virtual_machine_restore_point_collection_id | VirtualMachineRestorePoint#virtual_machine_restore_point_collection_id}
 
 ---
 
@@ -1169,7 +1171,7 @@ public java.lang.Boolean|IResolvable getCrashConsistencyModeEnabled();
 
 Whether the Consistency Mode of the Virtual Machine Restore Point is set to `CrashConsistent`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#crash_consistency_mode_enabled VirtualMachineRestorePoint#crash_consistency_mode_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#crash_consistency_mode_enabled | VirtualMachineRestorePoint#crash_consistency_mode_enabled}
 
 ---
 
@@ -1183,7 +1185,7 @@ public java.util.List<java.lang.String> getExcludedDisks();
 
 A list of disks that will be excluded from the Virtual Machine Restore Point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#excluded_disks VirtualMachineRestorePoint#excluded_disks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#excluded_disks | VirtualMachineRestorePoint#excluded_disks}
 
 ---
 
@@ -1195,7 +1197,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#id VirtualMachineRestorePoint#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#id | VirtualMachineRestorePoint#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1212,7 +1214,7 @@ public VirtualMachineRestorePointTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#timeouts VirtualMachineRestorePoint#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#timeouts | VirtualMachineRestorePoint#timeouts}
 
 ---
 
@@ -1234,9 +1236,9 @@ VirtualMachineRestorePointTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#create VirtualMachineRestorePoint#create}. |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#delete VirtualMachineRestorePoint#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#read VirtualMachineRestorePoint#read}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#create \| VirtualMachineRestorePoint#create}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#delete \| VirtualMachineRestorePoint#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#read \| VirtualMachineRestorePoint#read}. |
 
 ---
 
@@ -1248,7 +1250,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#create VirtualMachineRestorePoint#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#create | VirtualMachineRestorePoint#create}.
 
 ---
 
@@ -1260,7 +1262,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#delete VirtualMachineRestorePoint#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#delete | VirtualMachineRestorePoint#delete}.
 
 ---
 
@@ -1272,13 +1274,15 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#read VirtualMachineRestorePoint#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_restore_point#read | VirtualMachineRestorePoint#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### VirtualMachineRestorePointTimeoutsOutputReference <a name="VirtualMachineRestorePointTimeoutsOutputReference" id="@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualMachineRestorePoint.VirtualMachineRestorePointTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### BatchPool <a name="BatchPool" id="@cdktn/provider-azurerm.batchPool.BatchPool"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool azurerm_batch_pool}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool | azurerm_batch_pool}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPool.Initializer"></a>
 
@@ -77,7 +79,7 @@ BatchPool.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPool.Initializer.parameter.displayName">displayName</a></code> | <code>java.lang.String</code> | The display name of the Batch pool. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPool.Initializer.parameter.extensions">extensions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.batchPool.BatchPoolExtensions">BatchPoolExtensions</a>></code> | extensions block. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPool.Initializer.parameter.fixedScale">fixedScale</a></code> | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolFixedScale">BatchPoolFixedScale</a></code> | fixed_scale block. |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPool.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id BatchPool#id}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPool.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id \| BatchPool#id}. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPool.Initializer.parameter.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolIdentity">BatchPoolIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPool.Initializer.parameter.interNodeCommunication">interNodeCommunication</a></code> | <code>java.lang.String</code> | Whether the pool permits direct communication between nodes. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPool.Initializer.parameter.licenseType">licenseType</a></code> | <code>java.lang.String</code> | The type of on-premises license to be used when deploying the operating system. |
@@ -164,7 +166,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the Batch Account in which the pool will be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_name BatchPool#account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_name | BatchPool#account_name}
 
 ---
 
@@ -174,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name BatchPool#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name | BatchPool#name}
 
 ---
 
@@ -184,7 +186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The SKU of the node agents that will be created in the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_agent_sku_id BatchPool#node_agent_sku_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_agent_sku_id | BatchPool#node_agent_sku_id}
 
 ---
 
@@ -194,7 +196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#resource_group_name BatchPool#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#resource_group_name | BatchPool#resource_group_name}
 
 ---
 
@@ -204,7 +206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 storage_image_reference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#storage_image_reference BatchPool#storage_image_reference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#storage_image_reference | BatchPool#storage_image_reference}
 
 ---
 
@@ -214,7 +216,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The size of the VM created in the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#vm_size BatchPool#vm_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#vm_size | BatchPool#vm_size}
 
 ---
 
@@ -224,7 +226,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 auto_scale block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_scale BatchPool#auto_scale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_scale | BatchPool#auto_scale}
 
 ---
 
@@ -234,7 +236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 container_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_configuration BatchPool#container_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_configuration | BatchPool#container_configuration}
 
 ---
 
@@ -244,7 +246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 data_disks block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#data_disks BatchPool#data_disks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#data_disks | BatchPool#data_disks}
 
 ---
 
@@ -254,7 +256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 disk_encryption block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#disk_encryption BatchPool#disk_encryption}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#disk_encryption | BatchPool#disk_encryption}
 
 ---
 
@@ -264,7 +266,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The display name of the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#display_name BatchPool#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#display_name | BatchPool#display_name}
 
 ---
 
@@ -274,7 +276,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 extensions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#extensions BatchPool#extensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#extensions | BatchPool#extensions}
 
 ---
 
@@ -284,7 +286,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 fixed_scale block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#fixed_scale BatchPool#fixed_scale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#fixed_scale | BatchPool#fixed_scale}
 
 ---
 
@@ -292,7 +294,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id BatchPool#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id | BatchPool#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -305,7 +307,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#identity BatchPool#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#identity | BatchPool#identity}
 
 ---
 
@@ -317,7 +319,7 @@ Whether the pool permits direct communication between nodes.
 
 This imposes restrictions on which nodes can be assigned to the pool. Enabling this value can reduce the chance of the requested number of nodes to be allocated in the pool. Values allowed are `Disabled` and `Enabled`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#inter_node_communication BatchPool#inter_node_communication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#inter_node_communication | BatchPool#inter_node_communication}
 
 ---
 
@@ -329,7 +331,7 @@ The type of on-premises license to be used when deploying the operating system.
 
 This only applies to images that contain the Windows operating system, and should only be used when you hold valid on-premises licenses for the nodes which will be deployed. If omitted, no on-premises licensing discount is applied. Values are: `Windows_Server` - The on-premises license is for Windows Server. `Windows_Client` - The on-premises license is for Windows Client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#license_type BatchPool#license_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#license_type | BatchPool#license_type}
 
 ---
 
@@ -339,7 +341,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The maximum number of tasks that can run concurrently on a single compute node in the pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#max_tasks_per_node BatchPool#max_tasks_per_node}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#max_tasks_per_node | BatchPool#max_tasks_per_node}
 
 ---
 
@@ -349,7 +351,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A map of custom batch pool metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#metadata BatchPool#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#metadata | BatchPool#metadata}
 
 ---
 
@@ -359,7 +361,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount BatchPool#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount | BatchPool#mount}
 
 ---
 
@@ -369,7 +371,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 network_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#network_configuration BatchPool#network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#network_configuration | BatchPool#network_configuration}
 
 ---
 
@@ -379,7 +381,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 node_placement block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_placement BatchPool#node_placement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_placement | BatchPool#node_placement}
 
 ---
 
@@ -391,7 +393,7 @@ The ephemeral disk placement for operating system disk for all VMs in the pool.
 
 This property can be used by user in the request to choose which location the operating system should be in. e.g., cache disk space for Ephemeral OS disk provisioning. For more information on Ephemeral OS disk size requirements, refer to Ephemeral OS disk size requirements for Windows VMs at [https://learn.microsoft.com/azure/virtual-machines/windows/ephemeral-os-disks#size-requirements](https://learn.microsoft.com/azure/virtual-machines/windows/ephemeral-os-disks#size-requirements) and Linux VMs at [https://learn.microsoft.com/azure/virtual-machines/linux/ephemeral-os-disks#size-requirements](https://learn.microsoft.com/azure/virtual-machines/linux/ephemeral-os-disks#size-requirements).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#os_disk_placement BatchPool#os_disk_placement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#os_disk_placement | BatchPool#os_disk_placement}
 
 ---
 
@@ -401,7 +403,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 security_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#security_profile BatchPool#security_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#security_profile | BatchPool#security_profile}
 
 ---
 
@@ -411,7 +413,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 start_task block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#start_task BatchPool#start_task}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#start_task | BatchPool#start_task}
 
 ---
 
@@ -421,7 +423,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Whether to stop if there is a pending resize operation on this pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#stop_pending_resize_operation BatchPool#stop_pending_resize_operation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#stop_pending_resize_operation | BatchPool#stop_pending_resize_operation}
 
 ---
 
@@ -431,7 +433,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The desired node communication mode for the pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#target_node_communication_mode BatchPool#target_node_communication_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#target_node_communication_mode | BatchPool#target_node_communication_mode}
 
 ---
 
@@ -441,7 +443,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 task_scheduling_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#task_scheduling_policy BatchPool#task_scheduling_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#task_scheduling_policy | BatchPool#task_scheduling_policy}
 
 ---
 
@@ -451,7 +453,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#timeouts BatchPool#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#timeouts | BatchPool#timeouts}
 
 ---
 
@@ -461,7 +463,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 user_accounts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_accounts BatchPool#user_accounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_accounts | BatchPool#user_accounts}
 
 ---
 
@@ -471,7 +473,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 windows block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#windows BatchPool#windows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#windows | BatchPool#windows}
 
 ---
 
@@ -1351,7 +1353,7 @@ The construct id used in the generated config for the BatchPool to import.
 
 The id of the existing BatchPool that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2260,7 +2262,7 @@ public java.lang.String getFormula();
 
 The autoscale formula that needs to be used for scaling the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#formula BatchPool#formula}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#formula | BatchPool#formula}
 
 ---
 
@@ -2274,7 +2276,7 @@ public java.lang.String getEvaluationInterval();
 
 The interval to wait before evaluating if the pool needs to be scaled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#evaluation_interval BatchPool#evaluation_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#evaluation_interval | BatchPool#evaluation_interval}
 
 ---
 
@@ -2351,7 +2353,7 @@ BatchPoolConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolConfig.property.displayName">displayName</a></code> | <code>java.lang.String</code> | The display name of the Batch pool. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolConfig.property.extensions">extensions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.batchPool.BatchPoolExtensions">BatchPoolExtensions</a>></code> | extensions block. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolConfig.property.fixedScale">fixedScale</a></code> | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolFixedScale">BatchPoolFixedScale</a></code> | fixed_scale block. |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id BatchPool#id}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id \| BatchPool#id}. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolConfig.property.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolIdentity">BatchPoolIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolConfig.property.interNodeCommunication">interNodeCommunication</a></code> | <code>java.lang.String</code> | Whether the pool permits direct communication between nodes. |
 | <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolConfig.property.licenseType">licenseType</a></code> | <code>java.lang.String</code> | The type of on-premises license to be used when deploying the operating system. |
@@ -2452,7 +2454,7 @@ public java.lang.String getAccountName();
 
 The name of the Batch Account in which the pool will be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_name BatchPool#account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_name | BatchPool#account_name}
 
 ---
 
@@ -2466,7 +2468,7 @@ public java.lang.String getName();
 
 The name of the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name BatchPool#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name | BatchPool#name}
 
 ---
 
@@ -2480,7 +2482,7 @@ public java.lang.String getNodeAgentSkuId();
 
 The SKU of the node agents that will be created in the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_agent_sku_id BatchPool#node_agent_sku_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_agent_sku_id | BatchPool#node_agent_sku_id}
 
 ---
 
@@ -2494,7 +2496,7 @@ public java.lang.String getResourceGroupName();
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#resource_group_name BatchPool#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#resource_group_name | BatchPool#resource_group_name}
 
 ---
 
@@ -2508,7 +2510,7 @@ public BatchPoolStorageImageReference getStorageImageReference();
 
 storage_image_reference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#storage_image_reference BatchPool#storage_image_reference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#storage_image_reference | BatchPool#storage_image_reference}
 
 ---
 
@@ -2522,7 +2524,7 @@ public java.lang.String getVmSize();
 
 The size of the VM created in the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#vm_size BatchPool#vm_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#vm_size | BatchPool#vm_size}
 
 ---
 
@@ -2536,7 +2538,7 @@ public BatchPoolAutoScale getAutoScale();
 
 auto_scale block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_scale BatchPool#auto_scale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_scale | BatchPool#auto_scale}
 
 ---
 
@@ -2550,7 +2552,7 @@ public BatchPoolContainerConfiguration getContainerConfiguration();
 
 container_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_configuration BatchPool#container_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_configuration | BatchPool#container_configuration}
 
 ---
 
@@ -2564,7 +2566,7 @@ public IResolvable|java.util.List<BatchPoolDataDisks> getDataDisks();
 
 data_disks block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#data_disks BatchPool#data_disks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#data_disks | BatchPool#data_disks}
 
 ---
 
@@ -2578,7 +2580,7 @@ public IResolvable|java.util.List<BatchPoolDiskEncryption> getDiskEncryption();
 
 disk_encryption block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#disk_encryption BatchPool#disk_encryption}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#disk_encryption | BatchPool#disk_encryption}
 
 ---
 
@@ -2592,7 +2594,7 @@ public java.lang.String getDisplayName();
 
 The display name of the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#display_name BatchPool#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#display_name | BatchPool#display_name}
 
 ---
 
@@ -2606,7 +2608,7 @@ public IResolvable|java.util.List<BatchPoolExtensions> getExtensions();
 
 extensions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#extensions BatchPool#extensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#extensions | BatchPool#extensions}
 
 ---
 
@@ -2620,7 +2622,7 @@ public BatchPoolFixedScale getFixedScale();
 
 fixed_scale block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#fixed_scale BatchPool#fixed_scale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#fixed_scale | BatchPool#fixed_scale}
 
 ---
 
@@ -2632,7 +2634,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id BatchPool#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id | BatchPool#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2649,7 +2651,7 @@ public BatchPoolIdentity getIdentity();
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#identity BatchPool#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#identity | BatchPool#identity}
 
 ---
 
@@ -2665,7 +2667,7 @@ Whether the pool permits direct communication between nodes.
 
 This imposes restrictions on which nodes can be assigned to the pool. Enabling this value can reduce the chance of the requested number of nodes to be allocated in the pool. Values allowed are `Disabled` and `Enabled`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#inter_node_communication BatchPool#inter_node_communication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#inter_node_communication | BatchPool#inter_node_communication}
 
 ---
 
@@ -2681,7 +2683,7 @@ The type of on-premises license to be used when deploying the operating system.
 
 This only applies to images that contain the Windows operating system, and should only be used when you hold valid on-premises licenses for the nodes which will be deployed. If omitted, no on-premises licensing discount is applied. Values are: `Windows_Server` - The on-premises license is for Windows Server. `Windows_Client` - The on-premises license is for Windows Client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#license_type BatchPool#license_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#license_type | BatchPool#license_type}
 
 ---
 
@@ -2695,7 +2697,7 @@ public java.lang.Number getMaxTasksPerNode();
 
 The maximum number of tasks that can run concurrently on a single compute node in the pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#max_tasks_per_node BatchPool#max_tasks_per_node}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#max_tasks_per_node | BatchPool#max_tasks_per_node}
 
 ---
 
@@ -2709,7 +2711,7 @@ public java.util.Map<java.lang.String, java.lang.String> getMetadata();
 
 A map of custom batch pool metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#metadata BatchPool#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#metadata | BatchPool#metadata}
 
 ---
 
@@ -2723,7 +2725,7 @@ public IResolvable|java.util.List<BatchPoolMount> getMount();
 
 mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount BatchPool#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount | BatchPool#mount}
 
 ---
 
@@ -2737,7 +2739,7 @@ public BatchPoolNetworkConfiguration getNetworkConfiguration();
 
 network_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#network_configuration BatchPool#network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#network_configuration | BatchPool#network_configuration}
 
 ---
 
@@ -2751,7 +2753,7 @@ public IResolvable|java.util.List<BatchPoolNodePlacement> getNodePlacement();
 
 node_placement block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_placement BatchPool#node_placement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_placement | BatchPool#node_placement}
 
 ---
 
@@ -2767,7 +2769,7 @@ The ephemeral disk placement for operating system disk for all VMs in the pool.
 
 This property can be used by user in the request to choose which location the operating system should be in. e.g., cache disk space for Ephemeral OS disk provisioning. For more information on Ephemeral OS disk size requirements, refer to Ephemeral OS disk size requirements for Windows VMs at [https://learn.microsoft.com/azure/virtual-machines/windows/ephemeral-os-disks#size-requirements](https://learn.microsoft.com/azure/virtual-machines/windows/ephemeral-os-disks#size-requirements) and Linux VMs at [https://learn.microsoft.com/azure/virtual-machines/linux/ephemeral-os-disks#size-requirements](https://learn.microsoft.com/azure/virtual-machines/linux/ephemeral-os-disks#size-requirements).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#os_disk_placement BatchPool#os_disk_placement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#os_disk_placement | BatchPool#os_disk_placement}
 
 ---
 
@@ -2781,7 +2783,7 @@ public BatchPoolSecurityProfile getSecurityProfile();
 
 security_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#security_profile BatchPool#security_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#security_profile | BatchPool#security_profile}
 
 ---
 
@@ -2795,7 +2797,7 @@ public BatchPoolStartTask getStartTask();
 
 start_task block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#start_task BatchPool#start_task}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#start_task | BatchPool#start_task}
 
 ---
 
@@ -2809,7 +2811,7 @@ public java.lang.Boolean|IResolvable getStopPendingResizeOperation();
 
 Whether to stop if there is a pending resize operation on this pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#stop_pending_resize_operation BatchPool#stop_pending_resize_operation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#stop_pending_resize_operation | BatchPool#stop_pending_resize_operation}
 
 ---
 
@@ -2823,7 +2825,7 @@ public java.lang.String getTargetNodeCommunicationMode();
 
 The desired node communication mode for the pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#target_node_communication_mode BatchPool#target_node_communication_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#target_node_communication_mode | BatchPool#target_node_communication_mode}
 
 ---
 
@@ -2837,7 +2839,7 @@ public IResolvable|java.util.List<BatchPoolTaskSchedulingPolicy> getTaskScheduli
 
 task_scheduling_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#task_scheduling_policy BatchPool#task_scheduling_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#task_scheduling_policy | BatchPool#task_scheduling_policy}
 
 ---
 
@@ -2851,7 +2853,7 @@ public BatchPoolTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#timeouts BatchPool#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#timeouts | BatchPool#timeouts}
 
 ---
 
@@ -2865,7 +2867,7 @@ public IResolvable|java.util.List<BatchPoolUserAccounts> getUserAccounts();
 
 user_accounts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_accounts BatchPool#user_accounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_accounts | BatchPool#user_accounts}
 
 ---
 
@@ -2879,7 +2881,7 @@ public IResolvable|java.util.List<BatchPoolWindows> getWindows();
 
 windows block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#windows BatchPool#windows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#windows | BatchPool#windows}
 
 ---
 
@@ -2917,7 +2919,7 @@ public java.util.List<java.lang.String> getContainerImageNames();
 
 A list of container image names to use, as would be specified by `docker pull`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_image_names BatchPool#container_image_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_image_names | BatchPool#container_image_names}
 
 ---
 
@@ -2931,7 +2933,7 @@ public IResolvable|java.util.List<BatchPoolContainerConfigurationContainerRegist
 
 Additional container registries from which container images can be pulled by the pool's VMs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_registries BatchPool#container_registries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_registries | BatchPool#container_registries}
 
 ---
 
@@ -2945,7 +2947,7 @@ public java.lang.String getType();
 
 The type of container configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#type BatchPool#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#type | BatchPool#type}
 
 ---
 
@@ -2968,10 +2970,10 @@ BatchPoolContainerConfigurationContainerRegistries.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistries.property.password">password</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password BatchPool#password}. |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistries.property.registryServer">registryServer</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry_server BatchPool#registry_server}. |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistries.property.userAssignedIdentityId">userAssignedIdentityId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id BatchPool#user_assigned_identity_id}. |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistries.property.userName">userName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name BatchPool#user_name}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistries.property.password">password</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password \| BatchPool#password}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistries.property.registryServer">registryServer</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry_server \| BatchPool#registry_server}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistries.property.userAssignedIdentityId">userAssignedIdentityId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id \| BatchPool#user_assigned_identity_id}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistries.property.userName">userName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name \| BatchPool#user_name}. |
 
 ---
 
@@ -2983,7 +2985,7 @@ public java.lang.String getPassword();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password BatchPool#password}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password | BatchPool#password}.
 
 ---
 
@@ -2995,7 +2997,7 @@ public java.lang.String getRegistryServer();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry_server BatchPool#registry_server}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry_server | BatchPool#registry_server}.
 
 ---
 
@@ -3007,7 +3009,7 @@ public java.lang.String getUserAssignedIdentityId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id BatchPool#user_assigned_identity_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id | BatchPool#user_assigned_identity_id}.
 
 ---
 
@@ -3019,7 +3021,7 @@ public java.lang.String getUserName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name BatchPool#user_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name | BatchPool#user_name}.
 
 ---
 
@@ -3059,7 +3061,7 @@ public java.lang.Number getDiskSizeGb();
 
 The initial disk size in GB when creating new data disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#disk_size_gb BatchPool#disk_size_gb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#disk_size_gb | BatchPool#disk_size_gb}
 
 ---
 
@@ -3075,7 +3077,7 @@ The LUN is used to uniquely identify each data disk.
 
 If attaching multiple disks, each should have a distinct LUN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#lun BatchPool#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#lun | BatchPool#lun}
 
 ---
 
@@ -3091,7 +3093,7 @@ The caching mode of the data disk.
 
 `none` - The caching mode for the disk is not enabled. `readOnly` - The caching mode for the disk is read only. `readWrite` - The caching mode for the disk is read and write. For information about the caching options see: [https://blogs.msdn.microsoft.com/windowsazurestorage/2012/06/27/exploring-windows-azure-drives-disks-and-images/](https://blogs.msdn.microsoft.com/windowsazurestorage/2012/06/27/exploring-windows-azure-drives-disks-and-images/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#caching BatchPool#caching}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#caching | BatchPool#caching}
 
 ---
 
@@ -3105,7 +3107,7 @@ public java.lang.String getStorageAccountType();
 
 The Storage Account type to be used for the data disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#storage_account_type BatchPool#storage_account_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#storage_account_type | BatchPool#storage_account_type}
 
 ---
 
@@ -3139,7 +3141,7 @@ public java.lang.String getDiskEncryptionTarget();
 
 On Linux pool, only `TemporaryDisk` is supported; on Windows pool, `OsDisk` and `TemporaryDisk` must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#disk_encryption_target BatchPool#disk_encryption_target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#disk_encryption_target | BatchPool#disk_encryption_target}
 
 ---
 
@@ -3189,7 +3191,7 @@ public java.lang.String getName();
 
 The name of the Virtual Machine Extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name BatchPool#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name | BatchPool#name}
 
 ---
 
@@ -3203,7 +3205,7 @@ public java.lang.String getPublisher();
 
 The name of the extension handler publisher.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#publisher BatchPool#publisher}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#publisher | BatchPool#publisher}
 
 ---
 
@@ -3217,7 +3219,7 @@ public java.lang.String getType();
 
 The type of the extensions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#type BatchPool#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#type | BatchPool#type}
 
 ---
 
@@ -3231,7 +3233,7 @@ public java.lang.Boolean|IResolvable getAutomaticUpgradeEnabled();
 
 Whether the extension should be automatically upgraded by the platform if there is a newer version available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#automatic_upgrade_enabled BatchPool#automatic_upgrade_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#automatic_upgrade_enabled | BatchPool#automatic_upgrade_enabled}
 
 ---
 
@@ -3247,7 +3249,7 @@ Whether the extension should use a newer minor version if one is available at de
 
 Once deployed, however, the extension will not upgrade minor versions unless redeployed, even with this property set to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_upgrade_minor_version BatchPool#auto_upgrade_minor_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_upgrade_minor_version | BatchPool#auto_upgrade_minor_version}
 
 ---
 
@@ -3261,7 +3263,7 @@ public java.lang.String getProtectedSettings();
 
 JSON formatted protected settings for the extension, the value should be encoded with [`jsonencode`](https://developer.hashicorp.com/terraform/language/functions/jsonencode) function. The extension can contain either `protected_settings` or `provision_after_extensions` or no protected settings at all.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#protected_settings BatchPool#protected_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#protected_settings | BatchPool#protected_settings}
 
 ---
 
@@ -3275,7 +3277,7 @@ public java.util.List<java.lang.String> getProvisionAfterExtensions();
 
 The collection of extension names. Collection of extension names after which this extension needs to be provisioned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#provision_after_extensions BatchPool#provision_after_extensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#provision_after_extensions | BatchPool#provision_after_extensions}
 
 ---
 
@@ -3289,7 +3291,7 @@ public java.lang.String getSettingsJson();
 
 JSON formatted public settings for the extension, the value should be encoded with [`jsonencode`](https://developer.hashicorp.com/terraform/language/functions/jsonencode) function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#settings_json BatchPool#settings_json}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#settings_json | BatchPool#settings_json}
 
 ---
 
@@ -3303,7 +3305,7 @@ public java.lang.String getTypeHandlerVersion();
 
 The version of script handler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#type_handler_version BatchPool#type_handler_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#type_handler_version | BatchPool#type_handler_version}
 
 ---
 
@@ -3343,7 +3345,7 @@ public java.lang.String getNodeDeallocationMethod();
 
 It determines what to do with a node and its running task(s) if the pool size is decreasing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_deallocation_method BatchPool#node_deallocation_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_deallocation_method | BatchPool#node_deallocation_method}
 
 ---
 
@@ -3357,7 +3359,7 @@ public java.lang.String getResizeTimeout();
 
 The timeout for resize operations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#resize_timeout BatchPool#resize_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#resize_timeout | BatchPool#resize_timeout}
 
 ---
 
@@ -3371,7 +3373,7 @@ public java.lang.Number getTargetDedicatedNodes();
 
 The number of nodes in the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#target_dedicated_nodes BatchPool#target_dedicated_nodes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#target_dedicated_nodes | BatchPool#target_dedicated_nodes}
 
 ---
 
@@ -3385,7 +3387,7 @@ public java.lang.Number getTargetLowPriorityNodes();
 
 The number of low priority nodes in the Batch pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#target_low_priority_nodes BatchPool#target_low_priority_nodes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#target_low_priority_nodes | BatchPool#target_low_priority_nodes}
 
 ---
 
@@ -3421,7 +3423,7 @@ public java.util.List<java.lang.String> getIdentityIds();
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#identity_ids BatchPool#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#identity_ids | BatchPool#identity_ids}
 
 ---
 
@@ -3435,7 +3437,7 @@ public java.lang.String getType();
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#type BatchPool#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#type | BatchPool#type}
 
 ---
 
@@ -3475,7 +3477,7 @@ public BatchPoolMountAzureBlobFileSystem getAzureBlobFileSystem();
 
 azure_blob_file_system block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#azure_blob_file_system BatchPool#azure_blob_file_system}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#azure_blob_file_system | BatchPool#azure_blob_file_system}
 
 ---
 
@@ -3489,7 +3491,7 @@ public IResolvable|java.util.List<BatchPoolMountAzureFileShare> getAzureFileShar
 
 azure_file_share block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#azure_file_share BatchPool#azure_file_share}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#azure_file_share | BatchPool#azure_file_share}
 
 ---
 
@@ -3503,7 +3505,7 @@ public IResolvable|java.util.List<BatchPoolMountCifsMount> getCifsMount();
 
 cifs_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#cifs_mount BatchPool#cifs_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#cifs_mount | BatchPool#cifs_mount}
 
 ---
 
@@ -3517,7 +3519,7 @@ public IResolvable|java.util.List<BatchPoolMountNfsMount> getNfsMount();
 
 nfs_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#nfs_mount BatchPool#nfs_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#nfs_mount | BatchPool#nfs_mount}
 
 ---
 
@@ -3563,7 +3565,7 @@ public java.lang.String getAccountName();
 
 The Azure Storage Account name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_name BatchPool#account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_name | BatchPool#account_name}
 
 ---
 
@@ -3577,7 +3579,7 @@ public java.lang.String getContainerName();
 
 The Azure Blob Storage Container name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_name BatchPool#container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container_name | BatchPool#container_name}
 
 ---
 
@@ -3593,7 +3595,7 @@ The relative path on compute node where the file system will be mounted.
 
 All file systems are mounted relative to the Batch mounts directory, accessible via the `AZ_BATCH_NODE_MOUNTS_DIR` environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#relative_mount_path BatchPool#relative_mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#relative_mount_path | BatchPool#relative_mount_path}
 
 ---
 
@@ -3607,7 +3609,7 @@ public java.lang.String getAccountKey();
 
 The Azure Storage Account key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_key BatchPool#account_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_key | BatchPool#account_key}
 
 ---
 
@@ -3623,7 +3625,7 @@ Additional command line options to pass to the mount command.
 
 These are `net use` options in Windows and `mount` options in Linux.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#blobfuse_options BatchPool#blobfuse_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#blobfuse_options | BatchPool#blobfuse_options}
 
 ---
 
@@ -3637,7 +3639,7 @@ public java.lang.String getIdentityId();
 
 The ARM resource ID of the User Assigned Identity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#identity_id BatchPool#identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#identity_id | BatchPool#identity_id}
 
 ---
 
@@ -3651,7 +3653,7 @@ public java.lang.String getSasKey();
 
 The Azure Storage SAS token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#sas_key BatchPool#sas_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#sas_key | BatchPool#sas_key}
 
 ---
 
@@ -3693,7 +3695,7 @@ public java.lang.String getAccountKey();
 
 The Azure Storage Account key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_key BatchPool#account_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_key | BatchPool#account_key}
 
 ---
 
@@ -3707,7 +3709,7 @@ public java.lang.String getAccountName();
 
 The Azure Storage Account name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_name BatchPool#account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#account_name | BatchPool#account_name}
 
 ---
 
@@ -3721,7 +3723,7 @@ public java.lang.String getAzureFileUrl();
 
 The Azure Files URL. This is of the form `https://{account}.file.core.windows.net/`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#azure_file_url BatchPool#azure_file_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#azure_file_url | BatchPool#azure_file_url}
 
 ---
 
@@ -3737,7 +3739,7 @@ The relative path on compute node where the file system will be mounted.
 
 All file systems are mounted relative to the Batch mounts directory, accessible via the `AZ_BATCH_NODE_MOUNTS_DIR` environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#relative_mount_path BatchPool#relative_mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#relative_mount_path | BatchPool#relative_mount_path}
 
 ---
 
@@ -3753,7 +3755,7 @@ Additional command line options to pass to the mount command.
 
 These are `net use` options in Windows and `mount` options in Linux.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount_options BatchPool#mount_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount_options | BatchPool#mount_options}
 
 ---
 
@@ -3795,7 +3797,7 @@ public java.lang.String getPassword();
 
 The password to use for authentication against the CIFS file system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password BatchPool#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password | BatchPool#password}
 
 ---
 
@@ -3811,7 +3813,7 @@ The relative path on compute node where the file system will be mounted.
 
 All file systems are mounted relative to the Batch mounts directory, accessible via the `AZ_BATCH_NODE_MOUNTS_DIR` environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#relative_mount_path BatchPool#relative_mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#relative_mount_path | BatchPool#relative_mount_path}
 
 ---
 
@@ -3825,7 +3827,7 @@ public java.lang.String getSource();
 
 The URI of the file system to mount.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#source BatchPool#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#source | BatchPool#source}
 
 ---
 
@@ -3839,7 +3841,7 @@ public java.lang.String getUserName();
 
 The user to use for authentication against the CIFS file system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name BatchPool#user_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name | BatchPool#user_name}
 
 ---
 
@@ -3855,7 +3857,7 @@ Additional command line options to pass to the mount command.
 
 These are `net use` options in Windows and `mount` options in Linux.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount_options BatchPool#mount_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount_options | BatchPool#mount_options}
 
 ---
 
@@ -3895,7 +3897,7 @@ The relative path on compute node where the file system will be mounted.
 
 All file systems are mounted relative to the Batch mounts directory, accessible via the `AZ_BATCH_NODE_MOUNTS_DIR` environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#relative_mount_path BatchPool#relative_mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#relative_mount_path | BatchPool#relative_mount_path}
 
 ---
 
@@ -3909,7 +3911,7 @@ public java.lang.String getSource();
 
 The URI of the file system to mount.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#source BatchPool#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#source | BatchPool#source}
 
 ---
 
@@ -3925,7 +3927,7 @@ Additional command line options to pass to the mount command.
 
 These are `net use` options in Windows and `mount` options in Linux.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount_options BatchPool#mount_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#mount_options | BatchPool#mount_options}
 
 ---
 
@@ -3969,7 +3971,7 @@ public java.lang.Boolean|IResolvable getAcceleratedNetworkingEnabled();
 
 Whether to enable accelerated networking.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#accelerated_networking_enabled BatchPool#accelerated_networking_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#accelerated_networking_enabled | BatchPool#accelerated_networking_enabled}
 
 ---
 
@@ -3983,7 +3985,7 @@ public java.lang.String getDynamicVnetAssignmentScope();
 
 The scope of dynamic VNet assignment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#dynamic_vnet_assignment_scope BatchPool#dynamic_vnet_assignment_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#dynamic_vnet_assignment_scope | BatchPool#dynamic_vnet_assignment_scope}
 
 ---
 
@@ -3997,7 +3999,7 @@ public IResolvable|java.util.List<BatchPoolNetworkConfigurationEndpointConfigura
 
 endpoint_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#endpoint_configuration BatchPool#endpoint_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#endpoint_configuration | BatchPool#endpoint_configuration}
 
 ---
 
@@ -4011,7 +4013,7 @@ public java.lang.String getPublicAddressProvisioningType();
 
 Type of public IP address provisioning.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#public_address_provisioning_type BatchPool#public_address_provisioning_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#public_address_provisioning_type | BatchPool#public_address_provisioning_type}
 
 ---
 
@@ -4025,7 +4027,7 @@ public java.util.List<java.lang.String> getPublicIps();
 
 A list of public IP IDs that will be allocated to nodes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#public_ips BatchPool#public_ips}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#public_ips | BatchPool#public_ips}
 
 ---
 
@@ -4039,7 +4041,7 @@ public java.lang.String getSubnetId();
 
 The ARM resource identifier of the Virtual Network subnet which the compute nodes of the pool will join.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#subnet_id BatchPool#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#subnet_id | BatchPool#subnet_id}
 
 ---
 
@@ -4083,7 +4085,7 @@ The port number on the compute node.
 
 Acceptable values are between `1` and `65535` except for `29876`, `29877` as these are reserved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#backend_port BatchPool#backend_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#backend_port | BatchPool#backend_port}
 
 ---
 
@@ -4099,7 +4101,7 @@ The range of external ports that will be used to provide inbound access to the b
 
 Acceptable values range between `1` and `65534` except ports from `50000` to `55000` which are reserved by the Batch service. All ranges within a pool must be distinct and cannot overlap.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#frontend_port_range BatchPool#frontend_port_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#frontend_port_range | BatchPool#frontend_port_range}
 
 ---
 
@@ -4115,7 +4117,7 @@ The name of the endpoint.
 
 The name must be unique within a Batch pool, can contain letters, numbers, underscores, periods, and hyphens. Names must start with a letter or number, must end with a letter, number, or underscore, and cannot exceed 77 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name BatchPool#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name | BatchPool#name}
 
 ---
 
@@ -4129,7 +4131,7 @@ public java.lang.String getProtocol();
 
 The protocol of the endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#protocol BatchPool#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#protocol | BatchPool#protocol}
 
 ---
 
@@ -4143,7 +4145,7 @@ public IResolvable|java.util.List<BatchPoolNetworkConfigurationEndpointConfigura
 
 network_security_group_rules block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#network_security_group_rules BatchPool#network_security_group_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#network_security_group_rules | BatchPool#network_security_group_rules}
 
 ---
 
@@ -4183,7 +4185,7 @@ public java.lang.String getAccess();
 
 The action that should be taken for a specified IP address, subnet range or tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#access BatchPool#access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#access | BatchPool#access}
 
 ---
 
@@ -4197,7 +4199,7 @@ public java.lang.Number getPriority();
 
 The priority for this rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#priority BatchPool#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#priority | BatchPool#priority}
 
 ---
 
@@ -4211,7 +4213,7 @@ public java.lang.String getSourceAddressPrefix();
 
 The source address prefix or tag to match for the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#source_address_prefix BatchPool#source_address_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#source_address_prefix | BatchPool#source_address_prefix}
 
 ---
 
@@ -4227,7 +4229,7 @@ The source port ranges to match for the rule.
 
 Valid values `*` (for all ports 0 - 65535) or arrays of ports or port ranges (i.e. `100-200`). The ports should in the range of 0 to 65535 and the port ranges or ports can't overlap. If any other values are provided the request fails with HTTP status code 400.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#source_port_ranges BatchPool#source_port_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#source_port_ranges | BatchPool#source_port_ranges}
 
 ---
 
@@ -4263,7 +4265,7 @@ The placement policy for allocating nodes in the pool.
 
 `Regional`: All nodes in the pool will be allocated in the same region; `Zonal`: Nodes in the pool will be spread across different zones with the best effort balancing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#policy BatchPool#policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#policy | BatchPool#policy}
 
 ---
 
@@ -4305,7 +4307,7 @@ Whether to enable host encryption for the Virtual Machine or Virtual Machine Sca
 
 This will enable the encryption for all the disks including Resource/Temp disk at host itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#host_encryption_enabled BatchPool#host_encryption_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#host_encryption_enabled | BatchPool#host_encryption_enabled}
 
 ---
 
@@ -4319,7 +4321,7 @@ public java.lang.Boolean|IResolvable getSecureBootEnabled();
 
 Whether to enable secure boot for the Virtual Machine or Virtual Machine Scale Set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#secure_boot_enabled BatchPool#secure_boot_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#secure_boot_enabled | BatchPool#secure_boot_enabled}
 
 ---
 
@@ -4333,7 +4335,7 @@ public java.lang.String getSecurityType();
 
 The security type of the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#security_type BatchPool#security_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#security_type | BatchPool#security_type}
 
 ---
 
@@ -4347,7 +4349,7 @@ public java.lang.Boolean|IResolvable getVtpmEnabled();
 
 Whether to enable virtual trusted platform module (vTPM) for the Virtual Machine or Virtual Machine Scale Set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#vtpm_enabled BatchPool#vtpm_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#vtpm_enabled | BatchPool#vtpm_enabled}
 
 ---
 
@@ -4393,7 +4395,7 @@ public java.lang.String getCommandLine();
 
 The command line executed by the start task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#command_line BatchPool#command_line}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#command_line | BatchPool#command_line}
 
 ---
 
@@ -4407,7 +4409,7 @@ public BatchPoolStartTaskUserIdentity getUserIdentity();
 
 user_identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_identity BatchPool#user_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_identity | BatchPool#user_identity}
 
 ---
 
@@ -4421,7 +4423,7 @@ public java.util.Map<java.lang.String, java.lang.String> getCommonEnvironmentPro
 
 A map of strings (key, value) that represents the environment variables to set in the start task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#common_environment_properties BatchPool#common_environment_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#common_environment_properties | BatchPool#common_environment_properties}
 
 ---
 
@@ -4435,7 +4437,7 @@ public IResolvable|java.util.List<BatchPoolStartTaskContainer> getContainer();
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container BatchPool#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#container | BatchPool#container}
 
 ---
 
@@ -4449,7 +4451,7 @@ public IResolvable|java.util.List<BatchPoolStartTaskResourceFile> getResourceFil
 
 resource_file block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#resource_file BatchPool#resource_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#resource_file | BatchPool#resource_file}
 
 ---
 
@@ -4465,7 +4467,7 @@ The number of retries.
 
 If this is set to `0`, the Batch service does not retry Tasks. If this is set to `-1`, the Batch service retries Batch Tasks without limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#task_retry_maximum BatchPool#task_retry_maximum}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#task_retry_maximum | BatchPool#task_retry_maximum}
 
 ---
 
@@ -4479,7 +4481,7 @@ public java.lang.Boolean|IResolvable getWaitForSuccess();
 
 A flag that indicates if the Batch pool should wait for the start task to be completed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#wait_for_success BatchPool#wait_for_success}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#wait_for_success | BatchPool#wait_for_success}
 
 ---
 
@@ -4521,7 +4523,7 @@ The image to use to create the container in which the task will run.
 
 This is the full image reference, as would be specified to `docker pull`. If no tag is provided as part of the image name, the tag `:latest` is used as a default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#image_name BatchPool#image_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#image_name | BatchPool#image_name}
 
 ---
 
@@ -4535,7 +4537,7 @@ public IResolvable|java.util.List<BatchPoolStartTaskContainerRegistry> getRegist
 
 registry block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry BatchPool#registry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry | BatchPool#registry}
 
 ---
 
@@ -4551,7 +4553,7 @@ Additional options to the container create command.
 
 These additional options are supplied as arguments to the "docker create" command, in addition to those controlled by the Batch Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#run_options BatchPool#run_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#run_options | BatchPool#run_options}
 
 ---
 
@@ -4565,7 +4567,7 @@ public java.lang.String getWorkingDirectory();
 
 A flag to indicate where the container task working directory is.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#working_directory BatchPool#working_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#working_directory | BatchPool#working_directory}
 
 ---
 
@@ -4605,7 +4607,7 @@ public java.lang.String getRegistryServer();
 
 The container registry URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry_server BatchPool#registry_server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry_server | BatchPool#registry_server}
 
 ---
 
@@ -4619,7 +4621,7 @@ public java.lang.String getPassword();
 
 The password to log into the registry server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password BatchPool#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password | BatchPool#password}
 
 ---
 
@@ -4633,7 +4635,7 @@ public java.lang.String getUserAssignedIdentityId();
 
 The reference to the User Assigned Identity to use to access an Azure Container Registry instead of username and password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id BatchPool#user_assigned_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id | BatchPool#user_assigned_identity_id}
 
 ---
 
@@ -4647,7 +4649,7 @@ public java.lang.String getUserName();
 
 The user name to log into the registry server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name BatchPool#user_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name | BatchPool#user_name}
 
 ---
 
@@ -4693,7 +4695,7 @@ public java.lang.String getAutoStorageContainerName();
 
 The Storage Container name in the auto Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_storage_container_name BatchPool#auto_storage_container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_storage_container_name | BatchPool#auto_storage_container_name}
 
 ---
 
@@ -4709,7 +4711,7 @@ The blob prefix to use when downloading blobs from an Azure Storage Container.
 
 Only the blobs whose names begin with the specified prefix will be downloaded. The property is valid only when `auto_storage_container_name` or `storage_container_url` is used. This prefix can be a partial filename or a subdirectory. If a prefix is not specified, all the files in the container will be downloaded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#blob_prefix BatchPool#blob_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#blob_prefix | BatchPool#blob_prefix}
 
 ---
 
@@ -4723,7 +4725,7 @@ public java.lang.String getFileMode();
 
 The file permission mode represented as a string in octal format (e.g. `"0644"`). This property applies only to files being downloaded to Linux compute nodes. It will be ignored if it is specified for a `resource_file` which will be downloaded to a Windows node. If this property is not specified for a Linux node, then a default value of 0770 is applied to the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#file_mode BatchPool#file_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#file_mode | BatchPool#file_mode}
 
 ---
 
@@ -4739,7 +4741,7 @@ The location on the compute node to which to download the file, relative to the 
 
 If the `http_url` property is specified, the `file_path` is required and describes the path which the file will be downloaded to, including the filename. Otherwise, if the `auto_storage_container_name` or `storage_container_url` property is specified, `file_path` is optional and is the directory to download the files to. In the case where `file_path` is used as a directory, any directory structure already associated with the input data will be retained in full and appended to the specified filePath directory. The specified relative path cannot break out of the task's working directory (for example by using `.`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#file_path BatchPool#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#file_path | BatchPool#file_path}
 
 ---
 
@@ -4755,7 +4757,7 @@ The URL of the file to download.
 
 If the URL is Azure Blob Storage, it must be readable using anonymous access; that is, the Batch service does not present any credentials when downloading the blob. There are two ways to get such a URL for a blob in Azure storage: include a Shared Access Signature (SAS) granting read permissions on the blob, or set the ACL for the blob or its container to allow public access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#http_url BatchPool#http_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#http_url | BatchPool#http_url}
 
 ---
 
@@ -4771,7 +4773,7 @@ The URL of the blob container within Azure Blob Storage.
 
 This URL must be readable and listable using anonymous access; that is, the Batch service does not present any credentials when downloading the blob. There are two ways to get such a URL for a blob in Azure storage: include a Shared Access Signature (SAS) granting read and list permissions on the blob, or set the ACL for the blob or its container to allow public access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#storage_container_url BatchPool#storage_container_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#storage_container_url | BatchPool#storage_container_url}
 
 ---
 
@@ -4785,7 +4787,7 @@ public java.lang.String getUserAssignedIdentityId();
 
 An identity reference from pool's User Assigned Managed Identity list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id BatchPool#user_assigned_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id | BatchPool#user_assigned_identity_id}
 
 ---
 
@@ -4821,7 +4823,7 @@ public BatchPoolStartTaskUserIdentityAutoUser getAutoUser();
 
 auto_user block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_user BatchPool#auto_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#auto_user | BatchPool#auto_user}
 
 ---
 
@@ -4835,7 +4837,7 @@ public java.lang.String getUserName();
 
 The username to be used by the Batch pool start task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name BatchPool#user_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name | BatchPool#user_name}
 
 ---
 
@@ -4871,7 +4873,7 @@ public java.lang.String getElevationLevel();
 
 The elevation level of the user identity under which the start task runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#elevation_level BatchPool#elevation_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#elevation_level | BatchPool#elevation_level}
 
 ---
 
@@ -4885,7 +4887,7 @@ public java.lang.String getScope();
 
 The scope of the user identity under which the start task runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#scope BatchPool#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#scope | BatchPool#scope}
 
 ---
 
@@ -4929,7 +4931,7 @@ The ID of the Custom Image which the Virtual Machines should be created from.
 
 See [official documentation](https://learn.microsoft.com/azure/batch/batch-custom-images) for more details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id BatchPool#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#id | BatchPool#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -4946,7 +4948,7 @@ public java.lang.String getOffer();
 
 The offer of the image used to create the Virtual Machines.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#offer BatchPool#offer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#offer | BatchPool#offer}
 
 ---
 
@@ -4960,7 +4962,7 @@ public java.lang.String getPublisher();
 
 The publisher of the image used to create the Virtual Machines.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#publisher BatchPool#publisher}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#publisher | BatchPool#publisher}
 
 ---
 
@@ -4974,7 +4976,7 @@ public java.lang.String getSku();
 
 The SKU of the image used to create the Virtual Machines.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#sku BatchPool#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#sku | BatchPool#sku}
 
 ---
 
@@ -4988,7 +4990,7 @@ public java.lang.String getVersion();
 
 The version of the image used to create the Virtual Machines.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#version BatchPool#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#version | BatchPool#version}
 
 ---
 
@@ -5024,7 +5026,7 @@ public java.lang.String getNodeFillType();
 
 `Spread` means that tasks should be assigned evenly across all nodes in the pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_fill_type BatchPool#node_fill_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_fill_type | BatchPool#node_fill_type}
 
 ---
 
@@ -5047,10 +5049,10 @@ BatchPoolTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#create BatchPool#create}. |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#delete BatchPool#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#read BatchPool#read}. |
-| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#update BatchPool#update}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#create \| BatchPool#create}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#delete \| BatchPool#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#read \| BatchPool#read}. |
+| <code><a href="#@cdktn/provider-azurerm.batchPool.BatchPoolTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#update \| BatchPool#update}. |
 
 ---
 
@@ -5062,7 +5064,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#create BatchPool#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#create | BatchPool#create}.
 
 ---
 
@@ -5074,7 +5076,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#delete BatchPool#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#delete | BatchPool#delete}.
 
 ---
 
@@ -5086,7 +5088,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#read BatchPool#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#read | BatchPool#read}.
 
 ---
 
@@ -5098,7 +5100,7 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#update BatchPool#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#update | BatchPool#update}.
 
 ---
 
@@ -5142,7 +5144,7 @@ The elevation level of the user account.
 
 `NonAdmin` - The auto user is a standard user without elevated access. `Admin` - The auto user is a user with elevated access and operates with full Administrator permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#elevation_level BatchPool#elevation_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#elevation_level | BatchPool#elevation_level}
 
 ---
 
@@ -5156,7 +5158,7 @@ public java.lang.String getName();
 
 The name of the user account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name BatchPool#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name | BatchPool#name}
 
 ---
 
@@ -5170,7 +5172,7 @@ public java.lang.String getPassword();
 
 The password for the user account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password BatchPool#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password | BatchPool#password}
 
 ---
 
@@ -5184,7 +5186,7 @@ public IResolvable|java.util.List<BatchPoolUserAccountsLinuxUserConfiguration> g
 
 linux_user_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#linux_user_configuration BatchPool#linux_user_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#linux_user_configuration | BatchPool#linux_user_configuration}
 
 ---
 
@@ -5198,7 +5200,7 @@ public IResolvable|java.util.List<BatchPoolUserAccountsWindowsUserConfiguration>
 
 windows_user_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#windows_user_configuration BatchPool#windows_user_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#windows_user_configuration | BatchPool#windows_user_configuration}
 
 ---
 
@@ -5238,7 +5240,7 @@ The user ID of the user account.
 
 The `uid` and `gid` properties must be specified together or not at all. If not specified the underlying operating system picks the uid.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#gid BatchPool#gid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#gid | BatchPool#gid}
 
 ---
 
@@ -5254,7 +5256,7 @@ The SSH private key for the user account.
 
 The private key must not be password protected. The private key is used to automatically configure asymmetric-key based authentication for SSH between nodes in a Linux pool when the pool's enableInterNodeCommunication property is true (it is ignored if enableInterNodeCommunication is false). It does this by placing the key pair into the user's .ssh directory. If not specified, password-less SSH is not configured between nodes (no modification of the user's .ssh directory is done).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#ssh_private_key BatchPool#ssh_private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#ssh_private_key | BatchPool#ssh_private_key}
 
 ---
 
@@ -5270,7 +5272,7 @@ The group ID for the user account.
 
 The `uid` and `gid` properties must be specified together or not at all. If not specified the underlying operating system picks the gid.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#uid BatchPool#uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#uid | BatchPool#uid}
 
 ---
 
@@ -5304,7 +5306,7 @@ public java.lang.String getLoginMode();
 
 The login mode for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#login_mode BatchPool#login_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#login_mode | BatchPool#login_mode}
 
 ---
 
@@ -5338,13 +5340,15 @@ public java.lang.Boolean|IResolvable getEnableAutomaticUpdates();
 
 Whether automatic updates are enabled on the Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#enable_automatic_updates BatchPool#enable_automatic_updates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#enable_automatic_updates | BatchPool#enable_automatic_updates}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BatchPoolAutoScaleOutputReference <a name="BatchPoolAutoScaleOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolAutoScaleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolAutoScaleOutputReference.Initializer"></a>
 
@@ -5646,6 +5650,8 @@ public BatchPoolAutoScale getInternalValue();
 
 ### BatchPoolContainerConfigurationContainerRegistriesList <a name="BatchPoolContainerConfigurationContainerRegistriesList" id="@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistriesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistriesList.Initializer"></a>
 
 ```java
@@ -5805,6 +5811,8 @@ public IResolvable|java.util.List<BatchPoolContainerConfigurationContainerRegist
 
 
 ### BatchPoolContainerConfigurationContainerRegistriesOutputReference <a name="BatchPoolContainerConfigurationContainerRegistriesOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistriesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationContainerRegistriesOutputReference.Initializer"></a>
 
@@ -6189,6 +6197,8 @@ public IResolvable|BatchPoolContainerConfigurationContainerRegistries getInterna
 
 ### BatchPoolContainerConfigurationOutputReference <a name="BatchPoolContainerConfigurationOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolContainerConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -6538,6 +6548,8 @@ public BatchPoolContainerConfiguration getInternalValue();
 
 ### BatchPoolDataDisksList <a name="BatchPoolDataDisksList" id="@cdktn/provider-azurerm.batchPool.BatchPoolDataDisksList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolDataDisksList.Initializer"></a>
 
 ```java
@@ -6697,6 +6709,8 @@ public IResolvable|java.util.List<BatchPoolDataDisks> getInternalValue();
 
 
 ### BatchPoolDataDisksOutputReference <a name="BatchPoolDataDisksOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolDataDisksOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolDataDisksOutputReference.Initializer"></a>
 
@@ -7067,6 +7081,8 @@ public IResolvable|BatchPoolDataDisks getInternalValue();
 
 ### BatchPoolDiskEncryptionList <a name="BatchPoolDiskEncryptionList" id="@cdktn/provider-azurerm.batchPool.BatchPoolDiskEncryptionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolDiskEncryptionList.Initializer"></a>
 
 ```java
@@ -7226,6 +7242,8 @@ public IResolvable|java.util.List<BatchPoolDiskEncryption> getInternalValue();
 
 
 ### BatchPoolDiskEncryptionOutputReference <a name="BatchPoolDiskEncryptionOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolDiskEncryptionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolDiskEncryptionOutputReference.Initializer"></a>
 
@@ -7516,6 +7534,8 @@ public IResolvable|BatchPoolDiskEncryption getInternalValue();
 
 ### BatchPoolExtensionsList <a name="BatchPoolExtensionsList" id="@cdktn/provider-azurerm.batchPool.BatchPoolExtensionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolExtensionsList.Initializer"></a>
 
 ```java
@@ -7675,6 +7695,8 @@ public IResolvable|java.util.List<BatchPoolExtensions> getInternalValue();
 
 
 ### BatchPoolExtensionsOutputReference <a name="BatchPoolExtensionsOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolExtensionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolExtensionsOutputReference.Initializer"></a>
 
@@ -8183,6 +8205,8 @@ public IResolvable|BatchPoolExtensions getInternalValue();
 
 ### BatchPoolFixedScaleOutputReference <a name="BatchPoolFixedScaleOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolFixedScaleOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolFixedScaleOutputReference.Initializer"></a>
 
 ```java
@@ -8548,6 +8572,8 @@ public BatchPoolFixedScale getInternalValue();
 
 ### BatchPoolIdentityOutputReference <a name="BatchPoolIdentityOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolIdentityOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolIdentityOutputReference.Initializer"></a>
 
 ```java
@@ -8840,6 +8866,8 @@ public BatchPoolIdentity getInternalValue();
 
 
 ### BatchPoolMountAzureBlobFileSystemOutputReference <a name="BatchPoolMountAzureBlobFileSystemOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountAzureBlobFileSystemOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountAzureBlobFileSystemOutputReference.Initializer"></a>
 
@@ -9272,6 +9300,8 @@ public BatchPoolMountAzureBlobFileSystem getInternalValue();
 
 ### BatchPoolMountAzureFileShareList <a name="BatchPoolMountAzureFileShareList" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountAzureFileShareList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountAzureFileShareList.Initializer"></a>
 
 ```java
@@ -9431,6 +9461,8 @@ public IResolvable|java.util.List<BatchPoolMountAzureFileShare> getInternalValue
 
 
 ### BatchPoolMountAzureFileShareOutputReference <a name="BatchPoolMountAzureFileShareOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountAzureFileShareOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountAzureFileShareOutputReference.Initializer"></a>
 
@@ -9816,6 +9848,8 @@ public IResolvable|BatchPoolMountAzureFileShare getInternalValue();
 
 ### BatchPoolMountCifsMountList <a name="BatchPoolMountCifsMountList" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountCifsMountList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountCifsMountList.Initializer"></a>
 
 ```java
@@ -9975,6 +10009,8 @@ public IResolvable|java.util.List<BatchPoolMountCifsMount> getInternalValue();
 
 
 ### BatchPoolMountCifsMountOutputReference <a name="BatchPoolMountCifsMountOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountCifsMountOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountCifsMountOutputReference.Initializer"></a>
 
@@ -10360,6 +10396,8 @@ public IResolvable|BatchPoolMountCifsMount getInternalValue();
 
 ### BatchPoolMountList <a name="BatchPoolMountList" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountList.Initializer"></a>
 
 ```java
@@ -10520,6 +10558,8 @@ public IResolvable|java.util.List<BatchPoolMount> getInternalValue();
 
 ### BatchPoolMountNfsMountList <a name="BatchPoolMountNfsMountList" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountNfsMountList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountNfsMountList.Initializer"></a>
 
 ```java
@@ -10679,6 +10719,8 @@ public IResolvable|java.util.List<BatchPoolMountNfsMount> getInternalValue();
 
 
 ### BatchPoolMountNfsMountOutputReference <a name="BatchPoolMountNfsMountOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountNfsMountOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountNfsMountOutputReference.Initializer"></a>
 
@@ -11019,6 +11061,8 @@ public IResolvable|BatchPoolMountNfsMount getInternalValue();
 
 
 ### BatchPoolMountOutputReference <a name="BatchPoolMountOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolMountOutputReference.Initializer"></a>
 
@@ -11455,6 +11499,8 @@ public IResolvable|BatchPoolMount getInternalValue();
 
 ### BatchPoolNetworkConfigurationEndpointConfigurationList <a name="BatchPoolNetworkConfigurationEndpointConfigurationList" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationEndpointConfigurationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationEndpointConfigurationList.Initializer"></a>
 
 ```java
@@ -11615,6 +11661,8 @@ public IResolvable|java.util.List<BatchPoolNetworkConfigurationEndpointConfigura
 
 ### BatchPoolNetworkConfigurationEndpointConfigurationNetworkSecurityGroupRulesList <a name="BatchPoolNetworkConfigurationEndpointConfigurationNetworkSecurityGroupRulesList" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationEndpointConfigurationNetworkSecurityGroupRulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationEndpointConfigurationNetworkSecurityGroupRulesList.Initializer"></a>
 
 ```java
@@ -11774,6 +11822,8 @@ public IResolvable|java.util.List<BatchPoolNetworkConfigurationEndpointConfigura
 
 
 ### BatchPoolNetworkConfigurationEndpointConfigurationNetworkSecurityGroupRulesOutputReference <a name="BatchPoolNetworkConfigurationEndpointConfigurationNetworkSecurityGroupRulesOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationEndpointConfigurationNetworkSecurityGroupRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationEndpointConfigurationNetworkSecurityGroupRulesOutputReference.Initializer"></a>
 
@@ -12136,6 +12186,8 @@ public IResolvable|BatchPoolNetworkConfigurationEndpointConfigurationNetworkSecu
 
 
 ### BatchPoolNetworkConfigurationEndpointConfigurationOutputReference <a name="BatchPoolNetworkConfigurationEndpointConfigurationOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationEndpointConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationEndpointConfigurationOutputReference.Initializer"></a>
 
@@ -12533,6 +12585,8 @@ public IResolvable|BatchPoolNetworkConfigurationEndpointConfiguration getInterna
 
 
 ### BatchPoolNetworkConfigurationOutputReference <a name="BatchPoolNetworkConfigurationOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolNetworkConfigurationOutputReference.Initializer"></a>
 
@@ -12970,6 +13024,8 @@ public BatchPoolNetworkConfiguration getInternalValue();
 
 ### BatchPoolNodePlacementList <a name="BatchPoolNodePlacementList" id="@cdktn/provider-azurerm.batchPool.BatchPoolNodePlacementList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolNodePlacementList.Initializer"></a>
 
 ```java
@@ -13129,6 +13185,8 @@ public IResolvable|java.util.List<BatchPoolNodePlacement> getInternalValue();
 
 
 ### BatchPoolNodePlacementOutputReference <a name="BatchPoolNodePlacementOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolNodePlacementOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolNodePlacementOutputReference.Initializer"></a>
 
@@ -13425,6 +13483,8 @@ public IResolvable|BatchPoolNodePlacement getInternalValue();
 
 
 ### BatchPoolSecurityProfileOutputReference <a name="BatchPoolSecurityProfileOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolSecurityProfileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolSecurityProfileOutputReference.Initializer"></a>
 
@@ -13791,6 +13851,8 @@ public BatchPoolSecurityProfile getInternalValue();
 
 ### BatchPoolStartTaskContainerList <a name="BatchPoolStartTaskContainerList" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskContainerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskContainerList.Initializer"></a>
 
 ```java
@@ -13950,6 +14012,8 @@ public IResolvable|java.util.List<BatchPoolStartTaskContainer> getInternalValue(
 
 
 ### BatchPoolStartTaskContainerOutputReference <a name="BatchPoolStartTaskContainerOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskContainerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskContainerOutputReference.Initializer"></a>
 
@@ -14340,6 +14404,8 @@ public IResolvable|BatchPoolStartTaskContainer getInternalValue();
 
 ### BatchPoolStartTaskContainerRegistryList <a name="BatchPoolStartTaskContainerRegistryList" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskContainerRegistryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskContainerRegistryList.Initializer"></a>
 
 ```java
@@ -14499,6 +14565,8 @@ public IResolvable|java.util.List<BatchPoolStartTaskContainerRegistry> getIntern
 
 
 ### BatchPoolStartTaskContainerRegistryOutputReference <a name="BatchPoolStartTaskContainerRegistryOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskContainerRegistryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskContainerRegistryOutputReference.Initializer"></a>
 
@@ -14875,6 +14943,8 @@ public IResolvable|BatchPoolStartTaskContainerRegistry getInternalValue();
 
 
 ### BatchPoolStartTaskOutputReference <a name="BatchPoolStartTaskOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskOutputReference.Initializer"></a>
 
@@ -15353,6 +15423,8 @@ public BatchPoolStartTask getInternalValue();
 
 ### BatchPoolStartTaskResourceFileList <a name="BatchPoolStartTaskResourceFileList" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskResourceFileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskResourceFileList.Initializer"></a>
 
 ```java
@@ -15512,6 +15584,8 @@ public IResolvable|java.util.List<BatchPoolStartTaskResourceFile> getInternalVal
 
 
 ### BatchPoolStartTaskResourceFileOutputReference <a name="BatchPoolStartTaskResourceFileOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskResourceFileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskResourceFileOutputReference.Initializer"></a>
 
@@ -15983,6 +16057,8 @@ public IResolvable|BatchPoolStartTaskResourceFile getInternalValue();
 
 ### BatchPoolStartTaskUserIdentityAutoUserOutputReference <a name="BatchPoolStartTaskUserIdentityAutoUserOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskUserIdentityAutoUserOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskUserIdentityAutoUserOutputReference.Initializer"></a>
 
 ```java
@@ -16289,6 +16365,8 @@ public BatchPoolStartTaskUserIdentityAutoUser getInternalValue();
 
 
 ### BatchPoolStartTaskUserIdentityOutputReference <a name="BatchPoolStartTaskUserIdentityOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskUserIdentityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStartTaskUserIdentityOutputReference.Initializer"></a>
 
@@ -16609,6 +16687,8 @@ public BatchPoolStartTaskUserIdentity getInternalValue();
 
 
 ### BatchPoolStorageImageReferenceOutputReference <a name="BatchPoolStorageImageReferenceOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolStorageImageReferenceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolStorageImageReferenceOutputReference.Initializer"></a>
 
@@ -17004,6 +17084,8 @@ public BatchPoolStorageImageReference getInternalValue();
 
 ### BatchPoolTaskSchedulingPolicyList <a name="BatchPoolTaskSchedulingPolicyList" id="@cdktn/provider-azurerm.batchPool.BatchPoolTaskSchedulingPolicyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolTaskSchedulingPolicyList.Initializer"></a>
 
 ```java
@@ -17163,6 +17245,8 @@ public IResolvable|java.util.List<BatchPoolTaskSchedulingPolicy> getInternalValu
 
 
 ### BatchPoolTaskSchedulingPolicyOutputReference <a name="BatchPoolTaskSchedulingPolicyOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolTaskSchedulingPolicyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolTaskSchedulingPolicyOutputReference.Initializer"></a>
 
@@ -17459,6 +17543,8 @@ public IResolvable|BatchPoolTaskSchedulingPolicy getInternalValue();
 
 
 ### BatchPoolTimeoutsOutputReference <a name="BatchPoolTimeoutsOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolTimeoutsOutputReference.Initializer"></a>
 
@@ -17825,6 +17911,8 @@ public IResolvable|BatchPoolTimeouts getInternalValue();
 
 ### BatchPoolUserAccountsLinuxUserConfigurationList <a name="BatchPoolUserAccountsLinuxUserConfigurationList" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsLinuxUserConfigurationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsLinuxUserConfigurationList.Initializer"></a>
 
 ```java
@@ -17984,6 +18072,8 @@ public IResolvable|java.util.List<BatchPoolUserAccountsLinuxUserConfiguration> g
 
 
 ### BatchPoolUserAccountsLinuxUserConfigurationOutputReference <a name="BatchPoolUserAccountsLinuxUserConfigurationOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsLinuxUserConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsLinuxUserConfigurationOutputReference.Initializer"></a>
 
@@ -18339,6 +18429,8 @@ public IResolvable|BatchPoolUserAccountsLinuxUserConfiguration getInternalValue(
 
 ### BatchPoolUserAccountsList <a name="BatchPoolUserAccountsList" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsList.Initializer"></a>
 
 ```java
@@ -18498,6 +18590,8 @@ public IResolvable|java.util.List<BatchPoolUserAccounts> getInternalValue();
 
 
 ### BatchPoolUserAccountsOutputReference <a name="BatchPoolUserAccountsOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsOutputReference.Initializer"></a>
 
@@ -18916,6 +19010,8 @@ public IResolvable|BatchPoolUserAccounts getInternalValue();
 
 ### BatchPoolUserAccountsWindowsUserConfigurationList <a name="BatchPoolUserAccountsWindowsUserConfigurationList" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsWindowsUserConfigurationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsWindowsUserConfigurationList.Initializer"></a>
 
 ```java
@@ -19075,6 +19171,8 @@ public IResolvable|java.util.List<BatchPoolUserAccountsWindowsUserConfiguration>
 
 
 ### BatchPoolUserAccountsWindowsUserConfigurationOutputReference <a name="BatchPoolUserAccountsWindowsUserConfigurationOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsWindowsUserConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolUserAccountsWindowsUserConfigurationOutputReference.Initializer"></a>
 
@@ -19365,6 +19463,8 @@ public IResolvable|BatchPoolUserAccountsWindowsUserConfiguration getInternalValu
 
 ### BatchPoolWindowsList <a name="BatchPoolWindowsList" id="@cdktn/provider-azurerm.batchPool.BatchPoolWindowsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolWindowsList.Initializer"></a>
 
 ```java
@@ -19524,6 +19624,8 @@ public IResolvable|java.util.List<BatchPoolWindows> getInternalValue();
 
 
 ### BatchPoolWindowsOutputReference <a name="BatchPoolWindowsOutputReference" id="@cdktn/provider-azurerm.batchPool.BatchPoolWindowsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.batchPool.BatchPoolWindowsOutputReference.Initializer"></a>
 

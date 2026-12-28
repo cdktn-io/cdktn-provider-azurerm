@@ -4,7 +4,9 @@
 
 ### VmwareCluster <a name="VmwareCluster" id="@cdktn/provider-azurerm.vmwareCluster.VmwareCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster azurerm_vmware_cluster}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster | azurerm_vmware_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.vmwareCluster.VmwareCluster.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the VmwareCluster to import.
 
 The id of the existing VmwareCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -939,7 +941,7 @@ new VmwareClusterConfig {
 | <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterConfig.property.name">Name</a></code> | <code>string</code> | The name which should be used for this Azure VMware Solution Cluster. |
 | <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterConfig.property.skuName">SkuName</a></code> | <code>string</code> | The Cluster SKU to use. |
 | <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterConfig.property.vmwareCloudId">VmwareCloudId</a></code> | <code>string</code> | The ID of the Azure VMware Solution Private Cloud in which to create this Cluster. |
-| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#id VmwareCluster#id}. |
+| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#id \| VmwareCluster#id}. |
 | <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeouts">VmwareClusterTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1024,7 +1026,7 @@ public double ClusterNodeCount { get; set; }
 
 The count of the Azure VMware Solution Cluster nodes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#cluster_node_count VmwareCluster#cluster_node_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#cluster_node_count | VmwareCluster#cluster_node_count}
 
 ---
 
@@ -1038,7 +1040,7 @@ public string Name { get; set; }
 
 The name which should be used for this Azure VMware Solution Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#name VmwareCluster#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#name | VmwareCluster#name}
 
 ---
 
@@ -1052,7 +1054,7 @@ public string SkuName { get; set; }
 
 The Cluster SKU to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#sku_name VmwareCluster#sku_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#sku_name | VmwareCluster#sku_name}
 
 ---
 
@@ -1066,7 +1068,7 @@ public string VmwareCloudId { get; set; }
 
 The ID of the Azure VMware Solution Private Cloud in which to create this Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#vmware_cloud_id VmwareCluster#vmware_cloud_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#vmware_cloud_id | VmwareCluster#vmware_cloud_id}
 
 ---
 
@@ -1078,7 +1080,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#id VmwareCluster#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#id | VmwareCluster#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1095,7 +1097,7 @@ public VmwareClusterTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#timeouts VmwareCluster#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#timeouts | VmwareCluster#timeouts}
 
 ---
 
@@ -1118,10 +1120,10 @@ new VmwareClusterTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#create VmwareCluster#create}. |
-| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#delete VmwareCluster#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#read VmwareCluster#read}. |
-| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#update VmwareCluster#update}. |
+| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#create \| VmwareCluster#create}. |
+| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#delete \| VmwareCluster#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#read \| VmwareCluster#read}. |
+| <code><a href="#@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#update \| VmwareCluster#update}. |
 
 ---
 
@@ -1133,7 +1135,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#create VmwareCluster#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#create | VmwareCluster#create}.
 
 ---
 
@@ -1145,7 +1147,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#delete VmwareCluster#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#delete | VmwareCluster#delete}.
 
 ---
 
@@ -1157,7 +1159,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#read VmwareCluster#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#read | VmwareCluster#read}.
 
 ---
 
@@ -1169,13 +1171,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#update VmwareCluster#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_cluster#update | VmwareCluster#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### VmwareClusterTimeoutsOutputReference <a name="VmwareClusterTimeoutsOutputReference" id="@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.vmwareCluster.VmwareClusterTimeoutsOutputReference.Initializer"></a>
 

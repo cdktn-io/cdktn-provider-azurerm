@@ -4,7 +4,9 @@
 
 ### CdnFrontdoorRoute <a name="CdnFrontdoorRoute" id="@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRoute"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route azurerm_cdn_frontdoor_route}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route | azurerm_cdn_frontdoor_route}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRoute.Initializer"></a>
 
@@ -627,7 +629,7 @@ The construct id used in the generated config for the CdnFrontdoorRoute to impor
 
 The id of the existing CdnFrontdoorRoute that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1205,7 +1207,7 @@ public readonly compressionEnabled: boolean | IResolvable;
 
 Whether content compression is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#compression_enabled CdnFrontdoorRoute#compression_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#compression_enabled | CdnFrontdoorRoute#compression_enabled}
 
 ---
 
@@ -1219,7 +1221,7 @@ public readonly contentTypesToCompress: string[];
 
 A list of one or more `Content types` (formerly known as `MIME types`) to compress.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#content_types_to_compress CdnFrontdoorRoute#content_types_to_compress}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#content_types_to_compress | CdnFrontdoorRoute#content_types_to_compress}
 
 ---
 
@@ -1233,7 +1235,7 @@ public readonly queryStringCachingBehavior: string;
 
 How the Front Door Route will cache requests that include query strings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#query_string_caching_behavior CdnFrontdoorRoute#query_string_caching_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#query_string_caching_behavior | CdnFrontdoorRoute#query_string_caching_behavior}
 
 ---
 
@@ -1247,7 +1249,7 @@ public readonly queryStrings: string[];
 
 Query strings to include or ignore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#query_strings CdnFrontdoorRoute#query_strings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#query_strings | CdnFrontdoorRoute#query_strings}
 
 ---
 
@@ -1285,7 +1287,7 @@ const cdnFrontdoorRouteConfig: cdnFrontdoorRoute.CdnFrontdoorRouteConfig = { ...
 | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteConfig.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether this Front Door Route is enabled. |
 | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteConfig.property.forwardingProtocol">forwardingProtocol</a></code> | <code>string</code> | The Protocol that will be use when forwarding traffic to backends. |
 | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteConfig.property.httpsRedirectEnabled">httpsRedirectEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether to automatically redirect HTTP traffic to HTTPS traffic. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#id CdnFrontdoorRoute#id}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#id \| CdnFrontdoorRoute#id}. |
 | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteConfig.property.linkToDefaultDomain">linkToDefaultDomain</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether this Front Door Route should be linked to the default endpoint. |
 | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts">CdnFrontdoorRouteTimeouts</a></code> | timeouts block. |
 
@@ -1371,7 +1373,7 @@ public readonly cdnFrontdoorEndpointId: string;
 
 The resource ID of the Front Door Endpoint where this Front Door Route should exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_endpoint_id CdnFrontdoorRoute#cdn_frontdoor_endpoint_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_endpoint_id | CdnFrontdoorRoute#cdn_frontdoor_endpoint_id}
 
 ---
 
@@ -1385,7 +1387,7 @@ public readonly cdnFrontdoorOriginGroupId: string;
 
 The resource ID of the Front Door Origin Group where this Front Door Route should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_origin_group_id CdnFrontdoorRoute#cdn_frontdoor_origin_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_origin_group_id | CdnFrontdoorRoute#cdn_frontdoor_origin_group_id}
 
 ---
 
@@ -1399,7 +1401,7 @@ public readonly name: string;
 
 The name which should be used for this Front Door Route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#name CdnFrontdoorRoute#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#name | CdnFrontdoorRoute#name}
 
 ---
 
@@ -1413,7 +1415,7 @@ public readonly patternsToMatch: string[];
 
 The route patterns of the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#patterns_to_match CdnFrontdoorRoute#patterns_to_match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#patterns_to_match | CdnFrontdoorRoute#patterns_to_match}
 
 ---
 
@@ -1427,7 +1429,7 @@ public readonly supportedProtocols: string[];
 
 One or more Protocols supported by this Front Door Route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#supported_protocols CdnFrontdoorRoute#supported_protocols}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#supported_protocols | CdnFrontdoorRoute#supported_protocols}
 
 ---
 
@@ -1441,7 +1443,7 @@ public readonly cache: CdnFrontdoorRouteCache;
 
 cache block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cache CdnFrontdoorRoute#cache}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cache | CdnFrontdoorRoute#cache}
 
 ---
 
@@ -1455,7 +1457,7 @@ public readonly cdnFrontdoorCustomDomainIds: string[];
 
 The IDs of the Front Door Custom Domains which are associated with this Front Door Route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_custom_domain_ids CdnFrontdoorRoute#cdn_frontdoor_custom_domain_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_custom_domain_ids | CdnFrontdoorRoute#cdn_frontdoor_custom_domain_ids}
 
 ---
 
@@ -1469,7 +1471,7 @@ public readonly cdnFrontdoorOriginIds: string[];
 
 One or more Front Door Origin resource IDs for this Front Door Route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_origin_ids CdnFrontdoorRoute#cdn_frontdoor_origin_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_origin_ids | CdnFrontdoorRoute#cdn_frontdoor_origin_ids}
 
 ---
 
@@ -1483,7 +1485,7 @@ public readonly cdnFrontdoorOriginPath: string;
 
 A directory path on the Front Door Origin that can be used to retrieve content (e.g. `contoso.cloudapp.net/originpath`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_origin_path CdnFrontdoorRoute#cdn_frontdoor_origin_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_origin_path | CdnFrontdoorRoute#cdn_frontdoor_origin_path}
 
 ---
 
@@ -1497,7 +1499,7 @@ public readonly cdnFrontdoorRuleSetIds: string[];
 
 A list of the Front Door Rule Set IDs which should be assigned to this Front Door Route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_rule_set_ids CdnFrontdoorRoute#cdn_frontdoor_rule_set_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#cdn_frontdoor_rule_set_ids | CdnFrontdoorRoute#cdn_frontdoor_rule_set_ids}
 
 ---
 
@@ -1511,7 +1513,7 @@ public readonly enabled: boolean | IResolvable;
 
 Whether this Front Door Route is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#enabled CdnFrontdoorRoute#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#enabled | CdnFrontdoorRoute#enabled}
 
 ---
 
@@ -1525,7 +1527,7 @@ public readonly forwardingProtocol: string;
 
 The Protocol that will be use when forwarding traffic to backends.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#forwarding_protocol CdnFrontdoorRoute#forwarding_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#forwarding_protocol | CdnFrontdoorRoute#forwarding_protocol}
 
 ---
 
@@ -1539,7 +1541,7 @@ public readonly httpsRedirectEnabled: boolean | IResolvable;
 
 Whether to automatically redirect HTTP traffic to HTTPS traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#https_redirect_enabled CdnFrontdoorRoute#https_redirect_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#https_redirect_enabled | CdnFrontdoorRoute#https_redirect_enabled}
 
 ---
 
@@ -1551,7 +1553,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#id CdnFrontdoorRoute#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#id | CdnFrontdoorRoute#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1568,7 +1570,7 @@ public readonly linkToDefaultDomain: boolean | IResolvable;
 
 Whether this Front Door Route should be linked to the default endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#link_to_default_domain CdnFrontdoorRoute#link_to_default_domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#link_to_default_domain | CdnFrontdoorRoute#link_to_default_domain}
 
 ---
 
@@ -1582,7 +1584,7 @@ public readonly timeouts: CdnFrontdoorRouteTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#timeouts CdnFrontdoorRoute#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#timeouts | CdnFrontdoorRoute#timeouts}
 
 ---
 
@@ -1600,10 +1602,10 @@ const cdnFrontdoorRouteTimeouts: cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts = {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#create CdnFrontdoorRoute#create}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#delete CdnFrontdoorRoute#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#read CdnFrontdoorRoute#read}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#update CdnFrontdoorRoute#update}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#create \| CdnFrontdoorRoute#create}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#delete \| CdnFrontdoorRoute#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#read \| CdnFrontdoorRoute#read}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#update \| CdnFrontdoorRoute#update}. |
 
 ---
 
@@ -1615,7 +1617,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#create CdnFrontdoorRoute#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#create | CdnFrontdoorRoute#create}.
 
 ---
 
@@ -1627,7 +1629,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#delete CdnFrontdoorRoute#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#delete | CdnFrontdoorRoute#delete}.
 
 ---
 
@@ -1639,7 +1641,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#read CdnFrontdoorRoute#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#read | CdnFrontdoorRoute#read}.
 
 ---
 
@@ -1651,13 +1653,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#update CdnFrontdoorRoute#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_route#update | CdnFrontdoorRoute#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CdnFrontdoorRouteCacheOutputReference <a name="CdnFrontdoorRouteCacheOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteCacheOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteCacheOutputReference.Initializer"></a>
 
@@ -2023,6 +2027,8 @@ public readonly internalValue: CdnFrontdoorRouteCache;
 
 
 ### CdnFrontdoorRouteTimeoutsOutputReference <a name="CdnFrontdoorRouteTimeoutsOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorRoute.CdnFrontdoorRouteTimeoutsOutputReference.Initializer"></a>
 

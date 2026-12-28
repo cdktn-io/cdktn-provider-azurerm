@@ -4,7 +4,9 @@
 
 ### ApplicationLoadBalancer <a name="ApplicationLoadBalancer" id="@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancer"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer azurerm_application_load_balancer}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer | azurerm_application_load_balancer}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancer.Initializer"></a>
 
@@ -42,7 +44,7 @@ ApplicationLoadBalancer.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancer.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancer.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | The name which should be used for this Application Gateway for Containers (ALB). |
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancer.Initializer.parameter.resourceGroupName">resourceGroupName</a></code> | <code>java.lang.String</code> | The name of the resource group in which to create the resource. |
-| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancer.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#id ApplicationLoadBalancer#id}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancer.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#id \| ApplicationLoadBalancer#id}. |
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancer.Initializer.parameter.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancer.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts">ApplicationLoadBalancerTimeouts</a></code> | timeouts block. |
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#location ApplicationLoadBalancer#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#location | ApplicationLoadBalancer#location}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name which should be used for this Application Gateway for Containers (ALB).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#name ApplicationLoadBalancer#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#name | ApplicationLoadBalancer#name}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#resource_group_name ApplicationLoadBalancer#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#resource_group_name | ApplicationLoadBalancer#resource_group_name}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#id ApplicationLoadBalancer#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#id | ApplicationLoadBalancer#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -155,7 +157,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#tags ApplicationLoadBalancer#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#tags | ApplicationLoadBalancer#tags}
 
 ---
 
@@ -165,7 +167,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#timeouts ApplicationLoadBalancer#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#timeouts | ApplicationLoadBalancer#timeouts}
 
 ---
 
@@ -683,7 +685,7 @@ The construct id used in the generated config for the ApplicationLoadBalancer to
 
 The id of the existing ApplicationLoadBalancer that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1059,7 +1061,7 @@ ApplicationLoadBalancerConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerConfig.property.location">location</a></code> | <code>java.lang.String</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerConfig.property.name">name</a></code> | <code>java.lang.String</code> | The name which should be used for this Application Gateway for Containers (ALB). |
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>java.lang.String</code> | The name of the resource group in which to create the resource. |
-| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#id ApplicationLoadBalancer#id}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#id \| ApplicationLoadBalancer#id}. |
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerConfig.property.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts">ApplicationLoadBalancerTimeouts</a></code> | timeouts block. |
 
@@ -1145,7 +1147,7 @@ public java.lang.String getLocation();
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#location ApplicationLoadBalancer#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#location | ApplicationLoadBalancer#location}
 
 ---
 
@@ -1159,7 +1161,7 @@ public java.lang.String getName();
 
 The name which should be used for this Application Gateway for Containers (ALB).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#name ApplicationLoadBalancer#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#name | ApplicationLoadBalancer#name}
 
 ---
 
@@ -1173,7 +1175,7 @@ public java.lang.String getResourceGroupName();
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#resource_group_name ApplicationLoadBalancer#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#resource_group_name | ApplicationLoadBalancer#resource_group_name}
 
 ---
 
@@ -1185,7 +1187,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#id ApplicationLoadBalancer#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#id | ApplicationLoadBalancer#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1202,7 +1204,7 @@ public java.util.Map<java.lang.String, java.lang.String> getTags();
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#tags ApplicationLoadBalancer#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#tags | ApplicationLoadBalancer#tags}
 
 ---
 
@@ -1216,7 +1218,7 @@ public ApplicationLoadBalancerTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#timeouts ApplicationLoadBalancer#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#timeouts | ApplicationLoadBalancer#timeouts}
 
 ---
 
@@ -1239,10 +1241,10 @@ ApplicationLoadBalancerTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#create ApplicationLoadBalancer#create}. |
-| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#delete ApplicationLoadBalancer#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#read ApplicationLoadBalancer#read}. |
-| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#update ApplicationLoadBalancer#update}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#create \| ApplicationLoadBalancer#create}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#delete \| ApplicationLoadBalancer#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#read \| ApplicationLoadBalancer#read}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#update \| ApplicationLoadBalancer#update}. |
 
 ---
 
@@ -1254,7 +1256,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#create ApplicationLoadBalancer#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#create | ApplicationLoadBalancer#create}.
 
 ---
 
@@ -1266,7 +1268,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#delete ApplicationLoadBalancer#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#delete | ApplicationLoadBalancer#delete}.
 
 ---
 
@@ -1278,7 +1280,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#read ApplicationLoadBalancer#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#read | ApplicationLoadBalancer#read}.
 
 ---
 
@@ -1290,13 +1292,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#update ApplicationLoadBalancer#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_load_balancer#update | ApplicationLoadBalancer#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApplicationLoadBalancerTimeoutsOutputReference <a name="ApplicationLoadBalancerTimeoutsOutputReference" id="@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationLoadBalancer.ApplicationLoadBalancerTimeoutsOutputReference.Initializer"></a>
 

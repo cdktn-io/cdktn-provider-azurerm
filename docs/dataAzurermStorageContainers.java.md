@@ -4,7 +4,9 @@
 
 ### DataAzurermStorageContainers <a name="DataAzurermStorageContainers" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers azurerm_storage_containers}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers | azurerm_storage_containers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers.Initializer"></a>
 
@@ -38,7 +40,7 @@ DataAzurermStorageContainers.Builder.create(Construct scope, java.lang.String id
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers.Initializer.parameter.storageAccountId">storageAccountId</a></code> | <code>java.lang.String</code> | The ID of the Storage Account that the Storage Containers reside in. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id DataAzurermStorageContainers#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id \| DataAzurermStorageContainers#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers.Initializer.parameter.namePrefix">namePrefix</a></code> | <code>java.lang.String</code> | A prefix match used for the Storage Container `name` field. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainers.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersTimeouts">DataAzurermStorageContainersTimeouts</a></code> | timeouts block. |
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the Storage Account that the Storage Containers reside in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#storage_account_id DataAzurermStorageContainers#storage_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#storage_account_id | DataAzurermStorageContainers#storage_account_id}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id DataAzurermStorageContainers#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id | DataAzurermStorageContainers#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -131,7 +133,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 A prefix match used for the Storage Container `name` field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#name_prefix DataAzurermStorageContainers#name_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#name_prefix | DataAzurermStorageContainers#name_prefix}
 
 ---
 
@@ -141,7 +143,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#timeouts DataAzurermStorageContainers#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#timeouts | DataAzurermStorageContainers#timeouts}
 
 ---
 
@@ -555,7 +557,7 @@ The construct id used in the generated config for the DataAzurermStorageContaine
 
 The id of the existing DataAzurermStorageContainers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -861,7 +863,7 @@ DataAzurermStorageContainersConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.storageAccountId">storageAccountId</a></code> | <code>java.lang.String</code> | The ID of the Storage Account that the Storage Containers reside in. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id DataAzurermStorageContainers#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id \| DataAzurermStorageContainers#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.namePrefix">namePrefix</a></code> | <code>java.lang.String</code> | A prefix match used for the Storage Container `name` field. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersTimeouts">DataAzurermStorageContainersTimeouts</a></code> | timeouts block. |
 
@@ -947,7 +949,7 @@ public java.lang.String getStorageAccountId();
 
 The ID of the Storage Account that the Storage Containers reside in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#storage_account_id DataAzurermStorageContainers#storage_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#storage_account_id | DataAzurermStorageContainers#storage_account_id}
 
 ---
 
@@ -959,7 +961,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id DataAzurermStorageContainers#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#id | DataAzurermStorageContainers#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -976,7 +978,7 @@ public java.lang.String getNamePrefix();
 
 A prefix match used for the Storage Container `name` field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#name_prefix DataAzurermStorageContainers#name_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#name_prefix | DataAzurermStorageContainers#name_prefix}
 
 ---
 
@@ -990,7 +992,7 @@ public DataAzurermStorageContainersTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#timeouts DataAzurermStorageContainers#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#timeouts | DataAzurermStorageContainers#timeouts}
 
 ---
 
@@ -1022,7 +1024,7 @@ DataAzurermStorageContainersTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#read DataAzurermStorageContainers#read}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#read \| DataAzurermStorageContainers#read}. |
 
 ---
 
@@ -1034,13 +1036,15 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#read DataAzurermStorageContainers#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_containers#read | DataAzurermStorageContainers#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAzurermStorageContainersContainersList <a name="DataAzurermStorageContainersContainersList" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersContainersList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersContainersList.Initializer"></a>
 
@@ -1190,6 +1194,8 @@ public java.lang.String getFqn();
 
 
 ### DataAzurermStorageContainersContainersOutputReference <a name="DataAzurermStorageContainersContainersOutputReference" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersContainersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersContainersOutputReference.Initializer"></a>
 
@@ -1490,6 +1496,8 @@ public DataAzurermStorageContainersContainers getInternalValue();
 
 
 ### DataAzurermStorageContainersTimeoutsOutputReference <a name="DataAzurermStorageContainersTimeoutsOutputReference" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermStorageContainers.DataAzurermStorageContainersTimeoutsOutputReference.Initializer"></a>
 

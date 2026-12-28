@@ -4,7 +4,9 @@
 
 ### ManagementLock <a name="ManagementLock" id="@cdktn/provider-azurerm.managementLock.ManagementLock"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock azurerm_management_lock}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock | azurerm_management_lock}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.managementLock.ManagementLock.Initializer"></a>
 
@@ -42,7 +44,7 @@ ManagementLock.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLock.Initializer.parameter.lockLevel">lockLevel</a></code> | <code>java.lang.String</code> | The Level to be used for this Lock. |
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLock.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | The name of the Management Lock. |
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLock.Initializer.parameter.scope">scope</a></code> | <code>java.lang.String</code> | The scope at which the Management Lock should be created. |
-| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLock.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#id ManagementLock#id}. |
+| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLock.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#id \| ManagementLock#id}. |
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLock.Initializer.parameter.notes">notes</a></code> | <code>java.lang.String</code> | Notes about the lock. |
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLock.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockTimeouts">ManagementLockTimeouts</a></code> | timeouts block. |
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The Level to be used for this Lock.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#lock_level ManagementLock#lock_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#lock_level | ManagementLock#lock_level}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the Management Lock.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#name ManagementLock#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#name | ManagementLock#name}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The scope at which the Management Lock should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#scope ManagementLock#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#scope | ManagementLock#scope}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#id ManagementLock#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#id | ManagementLock#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -155,7 +157,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 Notes about the lock.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#notes ManagementLock#notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#notes | ManagementLock#notes}
 
 ---
 
@@ -165,7 +167,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#timeouts ManagementLock#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#timeouts | ManagementLock#timeouts}
 
 ---
 
@@ -683,7 +685,7 @@ The construct id used in the generated config for the ManagementLock to import.
 
 The id of the existing ManagementLock that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1048,7 +1050,7 @@ ManagementLockConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockConfig.property.lockLevel">lockLevel</a></code> | <code>java.lang.String</code> | The Level to be used for this Lock. |
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockConfig.property.name">name</a></code> | <code>java.lang.String</code> | The name of the Management Lock. |
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockConfig.property.scope">scope</a></code> | <code>java.lang.String</code> | The scope at which the Management Lock should be created. |
-| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#id ManagementLock#id}. |
+| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#id \| ManagementLock#id}. |
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockConfig.property.notes">notes</a></code> | <code>java.lang.String</code> | Notes about the lock. |
 | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockTimeouts">ManagementLockTimeouts</a></code> | timeouts block. |
 
@@ -1134,7 +1136,7 @@ public java.lang.String getLockLevel();
 
 The Level to be used for this Lock.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#lock_level ManagementLock#lock_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#lock_level | ManagementLock#lock_level}
 
 ---
 
@@ -1148,7 +1150,7 @@ public java.lang.String getName();
 
 The name of the Management Lock.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#name ManagementLock#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#name | ManagementLock#name}
 
 ---
 
@@ -1162,7 +1164,7 @@ public java.lang.String getScope();
 
 The scope at which the Management Lock should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#scope ManagementLock#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#scope | ManagementLock#scope}
 
 ---
 
@@ -1174,7 +1176,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#id ManagementLock#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#id | ManagementLock#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1191,7 +1193,7 @@ public java.lang.String getNotes();
 
 Notes about the lock.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#notes ManagementLock#notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#notes | ManagementLock#notes}
 
 ---
 
@@ -1205,7 +1207,7 @@ public ManagementLockTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#timeouts ManagementLock#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#timeouts | ManagementLock#timeouts}
 
 ---
 
@@ -1227,9 +1229,9 @@ ManagementLockTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#create ManagementLock#create}. |
-| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#delete ManagementLock#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#read ManagementLock#read}. |
+| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#create \| ManagementLock#create}. |
+| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#delete \| ManagementLock#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.managementLock.ManagementLockTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#read \| ManagementLock#read}. |
 
 ---
 
@@ -1241,7 +1243,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#create ManagementLock#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#create | ManagementLock#create}.
 
 ---
 
@@ -1253,7 +1255,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#delete ManagementLock#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#delete | ManagementLock#delete}.
 
 ---
 
@@ -1265,13 +1267,15 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#read ManagementLock#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_lock#read | ManagementLock#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ManagementLockTimeoutsOutputReference <a name="ManagementLockTimeoutsOutputReference" id="@cdktn/provider-azurerm.managementLock.ManagementLockTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.managementLock.ManagementLockTimeoutsOutputReference.Initializer"></a>
 

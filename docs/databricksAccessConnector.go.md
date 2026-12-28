@@ -4,7 +4,9 @@
 
 ### DatabricksAccessConnector <a name="DatabricksAccessConnector" id="@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnector"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector azurerm_databricks_access_connector}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector | azurerm_databricks_access_connector}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnector.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the DatabricksAccessConnector 
 
 The id of the existing DatabricksAccessConnector that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -966,7 +968,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/databricksacce
 | <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorConfig.property.location">Location</a></code> | <code>*string</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorConfig.property.name">Name</a></code> | <code>*string</code> | The name of the Databricks Access Connector resource. |
 | <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
-| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#id DatabricksAccessConnector#id}. |
+| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#id \| DatabricksAccessConnector#id}. |
 | <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorConfig.property.identity">Identity</a></code> | <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorIdentity">DatabricksAccessConnectorIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeouts">DatabricksAccessConnectorTimeouts</a></code> | timeouts block. |
@@ -1053,7 +1055,7 @@ Location *string
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#location DatabricksAccessConnector#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#location | DatabricksAccessConnector#location}
 
 ---
 
@@ -1067,7 +1069,7 @@ Name *string
 
 The name of the Databricks Access Connector resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#name DatabricksAccessConnector#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#name | DatabricksAccessConnector#name}
 
 ---
 
@@ -1081,7 +1083,7 @@ ResourceGroupName *string
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#resource_group_name DatabricksAccessConnector#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#resource_group_name | DatabricksAccessConnector#resource_group_name}
 
 ---
 
@@ -1093,7 +1095,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#id DatabricksAccessConnector#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#id | DatabricksAccessConnector#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1110,7 +1112,7 @@ Identity DatabricksAccessConnectorIdentity
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#identity DatabricksAccessConnector#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#identity | DatabricksAccessConnector#identity}
 
 ---
 
@@ -1124,7 +1126,7 @@ Tags *map[string]*string
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#tags DatabricksAccessConnector#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#tags | DatabricksAccessConnector#tags}
 
 ---
 
@@ -1138,7 +1140,7 @@ Timeouts DatabricksAccessConnectorTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#timeouts DatabricksAccessConnector#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#timeouts | DatabricksAccessConnector#timeouts}
 
 ---
 
@@ -1174,7 +1176,7 @@ Type *string
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#type DatabricksAccessConnector#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#type | DatabricksAccessConnector#type}
 
 ---
 
@@ -1188,7 +1190,7 @@ IdentityIds *[]*string
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#identity_ids DatabricksAccessConnector#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#identity_ids | DatabricksAccessConnector#identity_ids}
 
 ---
 
@@ -1211,10 +1213,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/databricksacce
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#create DatabricksAccessConnector#create}. |
-| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#delete DatabricksAccessConnector#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#read DatabricksAccessConnector#read}. |
-| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#update DatabricksAccessConnector#update}. |
+| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#create \| DatabricksAccessConnector#create}. |
+| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#delete \| DatabricksAccessConnector#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#read \| DatabricksAccessConnector#read}. |
+| <code><a href="#@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#update \| DatabricksAccessConnector#update}. |
 
 ---
 
@@ -1226,7 +1228,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#create DatabricksAccessConnector#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#create | DatabricksAccessConnector#create}.
 
 ---
 
@@ -1238,7 +1240,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#delete DatabricksAccessConnector#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#delete | DatabricksAccessConnector#delete}.
 
 ---
 
@@ -1250,7 +1252,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#read DatabricksAccessConnector#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#read | DatabricksAccessConnector#read}.
 
 ---
 
@@ -1262,13 +1264,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#update DatabricksAccessConnector#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/databricks_access_connector#update | DatabricksAccessConnector#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DatabricksAccessConnectorIdentityOutputReference <a name="DatabricksAccessConnectorIdentityOutputReference" id="@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorIdentityOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorIdentityOutputReference.Initializer"></a>
 
@@ -1591,6 +1595,8 @@ func InternalValue() DatabricksAccessConnectorIdentity
 
 
 ### DatabricksAccessConnectorTimeoutsOutputReference <a name="DatabricksAccessConnectorTimeoutsOutputReference" id="@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.databricksAccessConnector.DatabricksAccessConnectorTimeoutsOutputReference.Initializer"></a>
 

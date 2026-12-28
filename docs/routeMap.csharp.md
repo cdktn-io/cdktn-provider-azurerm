@@ -4,7 +4,9 @@
 
 ### RouteMap <a name="RouteMap" id="@cdktn/provider-azurerm.routeMap.RouteMap"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map azurerm_route_map}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map | azurerm_route_map}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMap.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the RouteMap to import.
 
 The id of the existing RouteMap that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -912,7 +914,7 @@ new RouteMapConfig {
 | <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapConfig.property.name">Name</a></code> | <code>string</code> | The name which should be used for this Route Map. |
 | <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapConfig.property.virtualHubId">VirtualHubId</a></code> | <code>string</code> | The resource ID of the Virtual Hub. |
-| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#id RouteMap#id}. |
+| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#id \| RouteMap#id}. |
 | <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapConfig.property.rule">Rule</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.routeMap.RouteMapRule">RouteMapRule</a>[]</code> | rule block. |
 | <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapTimeouts">RouteMapTimeouts</a></code> | timeouts block. |
 
@@ -998,7 +1000,7 @@ public string Name { get; set; }
 
 The name which should be used for this Route Map.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#name RouteMap#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#name | RouteMap#name}
 
 ---
 
@@ -1012,7 +1014,7 @@ public string VirtualHubId { get; set; }
 
 The resource ID of the Virtual Hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#virtual_hub_id RouteMap#virtual_hub_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#virtual_hub_id | RouteMap#virtual_hub_id}
 
 ---
 
@@ -1024,7 +1026,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#id RouteMap#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#id | RouteMap#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1041,7 +1043,7 @@ public IResolvable|RouteMapRule[] Rule { get; set; }
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#rule RouteMap#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#rule | RouteMap#rule}
 
 ---
 
@@ -1055,7 +1057,7 @@ public RouteMapTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#timeouts RouteMap#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#timeouts | RouteMap#timeouts}
 
 ---
 
@@ -1095,7 +1097,7 @@ public string Name { get; set; }
 
 The unique name for the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#name RouteMap#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#name | RouteMap#name}
 
 ---
 
@@ -1109,7 +1111,7 @@ public IResolvable|RouteMapRuleAction[] Action { get; set; }
 
 action block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#action RouteMap#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#action | RouteMap#action}
 
 ---
 
@@ -1123,7 +1125,7 @@ public IResolvable|RouteMapRuleMatchCriterion[] MatchCriterion { get; set; }
 
 match_criterion block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#match_criterion RouteMap#match_criterion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#match_criterion | RouteMap#match_criterion}
 
 ---
 
@@ -1137,7 +1139,7 @@ public string NextStepIfMatched { get; set; }
 
 The next step after the rule is evaluated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#next_step_if_matched RouteMap#next_step_if_matched}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#next_step_if_matched | RouteMap#next_step_if_matched}
 
 ---
 
@@ -1173,7 +1175,7 @@ public string Type { get; set; }
 
 The type of the action to be taken.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#type RouteMap#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#type | RouteMap#type}
 
 ---
 
@@ -1187,7 +1189,7 @@ public IResolvable|RouteMapRuleActionParameter[] Parameter { get; set; }
 
 parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#parameter RouteMap#parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#parameter | RouteMap#parameter}
 
 ---
 
@@ -1225,7 +1227,7 @@ public string[] AsPath { get; set; }
 
 A list of AS paths.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#as_path RouteMap#as_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#as_path | RouteMap#as_path}
 
 ---
 
@@ -1239,7 +1241,7 @@ public string[] Community { get; set; }
 
 A list of BGP communities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#community RouteMap#community}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#community | RouteMap#community}
 
 ---
 
@@ -1253,7 +1255,7 @@ public string[] RoutePrefix { get; set; }
 
 A list of route prefixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#route_prefix RouteMap#route_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#route_prefix | RouteMap#route_prefix}
 
 ---
 
@@ -1293,7 +1295,7 @@ public string MatchCondition { get; set; }
 
 The match condition to apply the rule of the Route Map.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#match_condition RouteMap#match_condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#match_condition | RouteMap#match_condition}
 
 ---
 
@@ -1307,7 +1309,7 @@ public string[] AsPath { get; set; }
 
 A list of AS paths which this criterion matches.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#as_path RouteMap#as_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#as_path | RouteMap#as_path}
 
 ---
 
@@ -1321,7 +1323,7 @@ public string[] Community { get; set; }
 
 A list of BGP communities which this criterion matches.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#community RouteMap#community}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#community | RouteMap#community}
 
 ---
 
@@ -1335,7 +1337,7 @@ public string[] RoutePrefix { get; set; }
 
 A list of route prefixes which this criterion matches.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#route_prefix RouteMap#route_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#route_prefix | RouteMap#route_prefix}
 
 ---
 
@@ -1358,10 +1360,10 @@ new RouteMapTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#create RouteMap#create}. |
-| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#delete RouteMap#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#read RouteMap#read}. |
-| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#update RouteMap#update}. |
+| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#create \| RouteMap#create}. |
+| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#delete \| RouteMap#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#read \| RouteMap#read}. |
+| <code><a href="#@cdktn/provider-azurerm.routeMap.RouteMapTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#update \| RouteMap#update}. |
 
 ---
 
@@ -1373,7 +1375,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#create RouteMap#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#create | RouteMap#create}.
 
 ---
 
@@ -1385,7 +1387,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#delete RouteMap#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#delete | RouteMap#delete}.
 
 ---
 
@@ -1397,7 +1399,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#read RouteMap#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#read | RouteMap#read}.
 
 ---
 
@@ -1409,13 +1411,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#update RouteMap#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route_map#update | RouteMap#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RouteMapRuleActionList <a name="RouteMapRuleActionList" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleActionList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleActionList.Initializer"></a>
 
@@ -1576,6 +1580,8 @@ public IResolvable|RouteMapRuleAction[] InternalValue { get; }
 
 
 ### RouteMapRuleActionOutputReference <a name="RouteMapRuleActionOutputReference" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleActionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleActionOutputReference.Initializer"></a>
 
@@ -1908,6 +1914,8 @@ public IResolvable|RouteMapRuleAction InternalValue { get; }
 
 ### RouteMapRuleActionParameterList <a name="RouteMapRuleActionParameterList" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleActionParameterList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleActionParameterList.Initializer"></a>
 
 ```csharp
@@ -2067,6 +2075,8 @@ public IResolvable|RouteMapRuleActionParameter[] InternalValue { get; }
 
 
 ### RouteMapRuleActionParameterOutputReference <a name="RouteMapRuleActionParameterOutputReference" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleActionParameterOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleActionParameterOutputReference.Initializer"></a>
 
@@ -2422,6 +2432,8 @@ public IResolvable|RouteMapRuleActionParameter InternalValue { get; }
 
 ### RouteMapRuleList <a name="RouteMapRuleList" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleList.Initializer"></a>
 
 ```csharp
@@ -2582,6 +2594,8 @@ public IResolvable|RouteMapRule[] InternalValue { get; }
 
 ### RouteMapRuleMatchCriterionList <a name="RouteMapRuleMatchCriterionList" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleMatchCriterionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleMatchCriterionList.Initializer"></a>
 
 ```csharp
@@ -2741,6 +2755,8 @@ public IResolvable|RouteMapRuleMatchCriterion[] InternalValue { get; }
 
 
 ### RouteMapRuleMatchCriterionOutputReference <a name="RouteMapRuleMatchCriterionOutputReference" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleMatchCriterionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleMatchCriterionOutputReference.Initializer"></a>
 
@@ -3117,6 +3133,8 @@ public IResolvable|RouteMapRuleMatchCriterion InternalValue { get; }
 
 
 ### RouteMapRuleOutputReference <a name="RouteMapRuleOutputReference" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMapRuleOutputReference.Initializer"></a>
 
@@ -3519,6 +3537,8 @@ public IResolvable|RouteMapRule InternalValue { get; }
 
 
 ### RouteMapTimeoutsOutputReference <a name="RouteMapTimeoutsOutputReference" id="@cdktn/provider-azurerm.routeMap.RouteMapTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.routeMap.RouteMapTimeoutsOutputReference.Initializer"></a>
 

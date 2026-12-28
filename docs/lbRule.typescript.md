@@ -4,7 +4,9 @@
 
 ### LbRule <a name="LbRule" id="@cdktn/provider-azurerm.lbRule.LbRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule azurerm_lb_rule}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule | azurerm_lb_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.lbRule.LbRule.Initializer"></a>
 
@@ -600,7 +602,7 @@ The construct id used in the generated config for the LbRule to import.
 
 The id of the existing LbRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1166,7 +1168,7 @@ const lbRuleConfig: lbRule.LbRuleConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleConfig.property.backendAddressPoolIds">backendAddressPoolIds</a></code> | <code>string[]</code> | A list of reference to a Backend Address Pool over which this Load Balancing Rule operates. |
 | <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleConfig.property.disableOutboundSnat">disableOutboundSnat</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether SNAT is enabled for this Load Balancer Rule. |
 | <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleConfig.property.floatingIpEnabled">floatingIpEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether the Floating IPs are enabled for this Load Balancer Rule. |
-| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#id LbRule#id}. |
+| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#id \| LbRule#id}. |
 | <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleConfig.property.idleTimeoutInMinutes">idleTimeoutInMinutes</a></code> | <code>number</code> | The idle timeout in minutes for TCP connections. |
 | <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleConfig.property.loadDistribution">loadDistribution</a></code> | <code>string</code> | The load balancing distribution type to be used by the Load Balancer. |
 | <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleConfig.property.probeId">probeId</a></code> | <code>string</code> | A reference to a Probe used by this Load Balancing Rule. |
@@ -1255,7 +1257,7 @@ public readonly backendPort: number;
 
 The port used for internal connections on the endpoint. A port of `0` means "Any Port".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#backend_port LbRule#backend_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#backend_port | LbRule#backend_port}
 
 ---
 
@@ -1269,7 +1271,7 @@ public readonly frontendIpConfigurationName: string;
 
 The name of the frontend IP configuration to which the rule is associated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#frontend_ip_configuration_name LbRule#frontend_ip_configuration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#frontend_ip_configuration_name | LbRule#frontend_ip_configuration_name}
 
 ---
 
@@ -1285,7 +1287,7 @@ The port for the external endpoint.
 
 Port numbers for each Rule must be unique within the Load Balancer. A port of `0` means "Any Port".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#frontend_port LbRule#frontend_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#frontend_port | LbRule#frontend_port}
 
 ---
 
@@ -1299,7 +1301,7 @@ public readonly loadbalancerId: string;
 
 The ID of the Load Balancer in which to create the Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#loadbalancer_id LbRule#loadbalancer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#loadbalancer_id | LbRule#loadbalancer_id}
 
 ---
 
@@ -1313,7 +1315,7 @@ public readonly name: string;
 
 The name of the LB Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#name LbRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#name | LbRule#name}
 
 ---
 
@@ -1327,7 +1329,7 @@ public readonly protocol: string;
 
 The transport protocol for the external endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#protocol LbRule#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#protocol | LbRule#protocol}
 
 ---
 
@@ -1341,7 +1343,7 @@ public readonly backendAddressPoolIds: string[];
 
 A list of reference to a Backend Address Pool over which this Load Balancing Rule operates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#backend_address_pool_ids LbRule#backend_address_pool_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#backend_address_pool_ids | LbRule#backend_address_pool_ids}
 
 ---
 
@@ -1355,7 +1357,7 @@ public readonly disableOutboundSnat: boolean | IResolvable;
 
 Whether SNAT is enabled for this Load Balancer Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#disable_outbound_snat LbRule#disable_outbound_snat}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#disable_outbound_snat | LbRule#disable_outbound_snat}
 
 ---
 
@@ -1371,7 +1373,7 @@ Whether the Floating IPs are enabled for this Load Balancer Rule.
 
 A floating IP is reassigned to a secondary server in case the primary server fails. Required to configure a SQL AlwaysOn Availability Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#floating_ip_enabled LbRule#floating_ip_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#floating_ip_enabled | LbRule#floating_ip_enabled}
 
 ---
 
@@ -1383,7 +1385,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#id LbRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#id | LbRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1400,7 +1402,7 @@ public readonly idleTimeoutInMinutes: number;
 
 The idle timeout in minutes for TCP connections.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#idle_timeout_in_minutes LbRule#idle_timeout_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#idle_timeout_in_minutes | LbRule#idle_timeout_in_minutes}
 
 ---
 
@@ -1414,7 +1416,7 @@ public readonly loadDistribution: string;
 
 The load balancing distribution type to be used by the Load Balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#load_distribution LbRule#load_distribution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#load_distribution | LbRule#load_distribution}
 
 ---
 
@@ -1428,7 +1430,7 @@ public readonly probeId: string;
 
 A reference to a Probe used by this Load Balancing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#probe_id LbRule#probe_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#probe_id | LbRule#probe_id}
 
 ---
 
@@ -1442,7 +1444,7 @@ public readonly tcpResetEnabled: boolean | IResolvable;
 
 Whether TCP Reset is enabled for this Load Balancer Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#tcp_reset_enabled LbRule#tcp_reset_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#tcp_reset_enabled | LbRule#tcp_reset_enabled}
 
 ---
 
@@ -1456,7 +1458,7 @@ public readonly timeouts: LbRuleTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#timeouts LbRule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#timeouts | LbRule#timeouts}
 
 ---
 
@@ -1474,10 +1476,10 @@ const lbRuleTimeouts: lbRule.LbRuleTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#create LbRule#create}. |
-| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#delete LbRule#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#read LbRule#read}. |
-| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#update LbRule#update}. |
+| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#create \| LbRule#create}. |
+| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#delete \| LbRule#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#read \| LbRule#read}. |
+| <code><a href="#@cdktn/provider-azurerm.lbRule.LbRuleTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#update \| LbRule#update}. |
 
 ---
 
@@ -1489,7 +1491,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#create LbRule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#create | LbRule#create}.
 
 ---
 
@@ -1501,7 +1503,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#delete LbRule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#delete | LbRule#delete}.
 
 ---
 
@@ -1513,7 +1515,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#read LbRule#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#read | LbRule#read}.
 
 ---
 
@@ -1525,13 +1527,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#update LbRule#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_rule#update | LbRule#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LbRuleTimeoutsOutputReference <a name="LbRuleTimeoutsOutputReference" id="@cdktn/provider-azurerm.lbRule.LbRuleTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.lbRule.LbRuleTimeoutsOutputReference.Initializer"></a>
 

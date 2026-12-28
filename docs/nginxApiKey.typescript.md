@@ -4,7 +4,9 @@
 
 ### NginxApiKey <a name="NginxApiKey" id="@cdktn/provider-azurerm.nginxApiKey.NginxApiKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key azurerm_nginx_api_key}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key | azurerm_nginx_api_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.nginxApiKey.NginxApiKey.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the NginxApiKey to import.
 
 The id of the existing NginxApiKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,7 +916,7 @@ const nginxApiKeyConfig: nginxApiKey.NginxApiKeyConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyConfig.property.name">name</a></code> | <code>string</code> | The name of the NGINX Dataplane API Key. |
 | <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyConfig.property.nginxDeploymentId">nginxDeploymentId</a></code> | <code>string</code> | The ID of the NGINX Deployment that the API key is associated with. |
 | <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyConfig.property.secretText">secretText</a></code> | <code>string</code> | The value used as the Dataplane API Key. The API key requirements can be found in the [NGINXaaS Documentation](https://docs.nginx.com/nginxaas/azure/quickstart/loadbalancer-kubernetes/#create-an-nginxaas-data-plane-api-key). |
-| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#id NginxApiKey#id}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#id \| NginxApiKey#id}. |
 | <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeouts">NginxApiKeyTimeouts</a></code> | timeouts block. |
 
 ---
@@ -999,7 +1001,7 @@ public readonly endDateTime: string;
 
 The RFC3339 formatted date-time after which this Dataplane API Key is no longer valid. The maximum value is now+2y.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#end_date_time NginxApiKey#end_date_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#end_date_time | NginxApiKey#end_date_time}
 
 ---
 
@@ -1013,7 +1015,7 @@ public readonly name: string;
 
 The name of the NGINX Dataplane API Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#name NginxApiKey#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#name | NginxApiKey#name}
 
 ---
 
@@ -1027,7 +1029,7 @@ public readonly nginxDeploymentId: string;
 
 The ID of the NGINX Deployment that the API key is associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#nginx_deployment_id NginxApiKey#nginx_deployment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#nginx_deployment_id | NginxApiKey#nginx_deployment_id}
 
 ---
 
@@ -1041,7 +1043,7 @@ public readonly secretText: string;
 
 The value used as the Dataplane API Key. The API key requirements can be found in the [NGINXaaS Documentation](https://docs.nginx.com/nginxaas/azure/quickstart/loadbalancer-kubernetes/#create-an-nginxaas-data-plane-api-key).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#secret_text NginxApiKey#secret_text}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#secret_text | NginxApiKey#secret_text}
 
 ---
 
@@ -1053,7 +1055,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#id NginxApiKey#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#id | NginxApiKey#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1070,7 +1072,7 @@ public readonly timeouts: NginxApiKeyTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#timeouts NginxApiKey#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#timeouts | NginxApiKey#timeouts}
 
 ---
 
@@ -1088,10 +1090,10 @@ const nginxApiKeyTimeouts: nginxApiKey.NginxApiKeyTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#create NginxApiKey#create}. |
-| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#delete NginxApiKey#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#read NginxApiKey#read}. |
-| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#update NginxApiKey#update}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#create \| NginxApiKey#create}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#delete \| NginxApiKey#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#read \| NginxApiKey#read}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#update \| NginxApiKey#update}. |
 
 ---
 
@@ -1103,7 +1105,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#create NginxApiKey#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#create | NginxApiKey#create}.
 
 ---
 
@@ -1115,7 +1117,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#delete NginxApiKey#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#delete | NginxApiKey#delete}.
 
 ---
 
@@ -1127,7 +1129,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#read NginxApiKey#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#read | NginxApiKey#read}.
 
 ---
 
@@ -1139,13 +1141,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#update NginxApiKey#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_api_key#update | NginxApiKey#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NginxApiKeyTimeoutsOutputReference <a name="NginxApiKeyTimeoutsOutputReference" id="@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.nginxApiKey.NginxApiKeyTimeoutsOutputReference.Initializer"></a>
 

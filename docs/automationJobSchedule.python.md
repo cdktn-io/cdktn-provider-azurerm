@@ -4,7 +4,9 @@
 
 ### AutomationJobSchedule <a name="AutomationJobSchedule" id="@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule azurerm_automation_job_schedule}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule | azurerm_automation_job_schedule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule.Initializer"></a>
 
@@ -48,7 +50,7 @@ automationJobSchedule.AutomationJobSchedule(
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule.Initializer.parameter.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule.Initializer.parameter.runbookName">runbook_name</a></code> | <code>str</code> | The name of a Runbook to link to a Schedule. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule.Initializer.parameter.scheduleName">schedule_name</a></code> | <code>str</code> | The name of the Schedule. |
-| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#id AutomationJobSchedule#id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#id \| AutomationJobSchedule#id}. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule.Initializer.parameter.jobScheduleId">job_schedule_id</a></code> | <code>str</code> | The UUID identifying the Automation Job Schedule. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule.Initializer.parameter.parameters">parameters</a></code> | <code>typing.Mapping[str]</code> | A map of key/value pairs corresponding to the arguments that can be passed to the Runbook. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobSchedule.Initializer.parameter.runOn">run_on</a></code> | <code>str</code> | Name of a Hybrid Worker Group the Runbook will be executed on. |
@@ -122,7 +124,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the Automation Account in which the Job Schedule is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#automation_account_name AutomationJobSchedule#automation_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#automation_account_name | AutomationJobSchedule#automation_account_name}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#resource_group_name AutomationJobSchedule#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#resource_group_name | AutomationJobSchedule#resource_group_name}
 
 ---
 
@@ -144,7 +146,7 @@ The name of a Runbook to link to a Schedule.
 
 It needs to be in the same Automation Account as the Schedule and Job Schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#runbook_name AutomationJobSchedule#runbook_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#runbook_name | AutomationJobSchedule#runbook_name}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the Schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#schedule_name AutomationJobSchedule#schedule_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#schedule_name | AutomationJobSchedule#schedule_name}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#id AutomationJobSchedule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#id | AutomationJobSchedule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -175,7 +177,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The UUID identifying the Automation Job Schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#job_schedule_id AutomationJobSchedule#job_schedule_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#job_schedule_id | AutomationJobSchedule#job_schedule_id}
 
 ---
 
@@ -185,7 +187,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A map of key/value pairs corresponding to the arguments that can be passed to the Runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#parameters AutomationJobSchedule#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#parameters | AutomationJobSchedule#parameters}
 
 ---
 
@@ -195,7 +197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Name of a Hybrid Worker Group the Runbook will be executed on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#run_on AutomationJobSchedule#run_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#run_on | AutomationJobSchedule#run_on}
 
 ---
 
@@ -205,7 +207,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#timeouts AutomationJobSchedule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#timeouts | AutomationJobSchedule#timeouts}
 
 ---
 
@@ -647,7 +649,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#create AutomationJobSchedule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#create | AutomationJobSchedule#create}.
 
 ---
 
@@ -655,7 +657,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#delete AutomationJobSchedule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#delete | AutomationJobSchedule#delete}.
 
 ---
 
@@ -663,7 +665,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#read AutomationJobSchedule#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#read | AutomationJobSchedule#read}.
 
 ---
 
@@ -811,7 +813,7 @@ The construct id used in the generated config for the AutomationJobSchedule to i
 
 The id of the existing AutomationJobSchedule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1257,7 +1259,7 @@ automationJobSchedule.AutomationJobScheduleConfig(
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleConfig.property.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleConfig.property.runbookName">runbook_name</a></code> | <code>str</code> | The name of a Runbook to link to a Schedule. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleConfig.property.scheduleName">schedule_name</a></code> | <code>str</code> | The name of the Schedule. |
-| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#id AutomationJobSchedule#id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#id \| AutomationJobSchedule#id}. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleConfig.property.jobScheduleId">job_schedule_id</a></code> | <code>str</code> | The UUID identifying the Automation Job Schedule. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleConfig.property.parameters">parameters</a></code> | <code>typing.Mapping[str]</code> | A map of key/value pairs corresponding to the arguments that can be passed to the Runbook. |
 | <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleConfig.property.runOn">run_on</a></code> | <code>str</code> | Name of a Hybrid Worker Group the Runbook will be executed on. |
@@ -1345,7 +1347,7 @@ automation_account_name: str
 
 The name of the Automation Account in which the Job Schedule is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#automation_account_name AutomationJobSchedule#automation_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#automation_account_name | AutomationJobSchedule#automation_account_name}
 
 ---
 
@@ -1359,7 +1361,7 @@ resource_group_name: str
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#resource_group_name AutomationJobSchedule#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#resource_group_name | AutomationJobSchedule#resource_group_name}
 
 ---
 
@@ -1375,7 +1377,7 @@ The name of a Runbook to link to a Schedule.
 
 It needs to be in the same Automation Account as the Schedule and Job Schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#runbook_name AutomationJobSchedule#runbook_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#runbook_name | AutomationJobSchedule#runbook_name}
 
 ---
 
@@ -1389,7 +1391,7 @@ schedule_name: str
 
 The name of the Schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#schedule_name AutomationJobSchedule#schedule_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#schedule_name | AutomationJobSchedule#schedule_name}
 
 ---
 
@@ -1401,7 +1403,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#id AutomationJobSchedule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#id | AutomationJobSchedule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1418,7 +1420,7 @@ job_schedule_id: str
 
 The UUID identifying the Automation Job Schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#job_schedule_id AutomationJobSchedule#job_schedule_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#job_schedule_id | AutomationJobSchedule#job_schedule_id}
 
 ---
 
@@ -1432,7 +1434,7 @@ parameters: typing.Mapping[str]
 
 A map of key/value pairs corresponding to the arguments that can be passed to the Runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#parameters AutomationJobSchedule#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#parameters | AutomationJobSchedule#parameters}
 
 ---
 
@@ -1446,7 +1448,7 @@ run_on: str
 
 Name of a Hybrid Worker Group the Runbook will be executed on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#run_on AutomationJobSchedule#run_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#run_on | AutomationJobSchedule#run_on}
 
 ---
 
@@ -1460,7 +1462,7 @@ timeouts: AutomationJobScheduleTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#timeouts AutomationJobSchedule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#timeouts | AutomationJobSchedule#timeouts}
 
 ---
 
@@ -1482,9 +1484,9 @@ automationJobSchedule.AutomationJobScheduleTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#create AutomationJobSchedule#create}. |
-| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#delete AutomationJobSchedule#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#read AutomationJobSchedule#read}. |
+| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#create \| AutomationJobSchedule#create}. |
+| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#delete \| AutomationJobSchedule#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#read \| AutomationJobSchedule#read}. |
 
 ---
 
@@ -1496,7 +1498,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#create AutomationJobSchedule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#create | AutomationJobSchedule#create}.
 
 ---
 
@@ -1508,7 +1510,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#delete AutomationJobSchedule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#delete | AutomationJobSchedule#delete}.
 
 ---
 
@@ -1520,13 +1522,15 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#read AutomationJobSchedule#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_job_schedule#read | AutomationJobSchedule#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AutomationJobScheduleTimeoutsOutputReference <a name="AutomationJobScheduleTimeoutsOutputReference" id="@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationJobSchedule.AutomationJobScheduleTimeoutsOutputReference.Initializer"></a>
 

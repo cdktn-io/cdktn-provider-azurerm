@@ -4,7 +4,9 @@
 
 ### IothubEndpointEventhub <a name="IothubEndpointEventhub" id="@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhub"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub azurerm_iothub_endpoint_eventhub}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub | azurerm_iothub_endpoint_eventhub}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhub.Initializer"></a>
 
@@ -593,7 +595,7 @@ The construct id used in the generated config for the IothubEndpointEventhub to 
 
 The id of the existing IothubEndpointEventhub that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1077,7 +1079,7 @@ new IothubEndpointEventhubConfig {
 | <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubConfig.property.connectionString">ConnectionString</a></code> | <code>string</code> | The connection string for the endpoint. This attribute can only be specified and is mandatory when `authentication_type` is `keyBased`. |
 | <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubConfig.property.endpointUri">EndpointUri</a></code> | <code>string</code> | URI of the Event Hubs Namespace endpoint. |
 | <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubConfig.property.entityPath">EntityPath</a></code> | <code>string</code> | Name of the Event Hub. This attribute can only be specified and is mandatory when `authentication_type` is `identityBased`. |
-| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#id IothubEndpointEventhub#id}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#id \| IothubEndpointEventhub#id}. |
 | <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubConfig.property.identityId">IdentityId</a></code> | <code>string</code> | ID of the User Managed Identity used to authenticate against the Event Hub endpoint. |
 | <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubConfig.property.subscriptionId">SubscriptionId</a></code> | <code>string</code> | The subscription ID for the endpoint. |
 | <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeouts">IothubEndpointEventhubTimeouts</a></code> | timeouts block. |
@@ -1164,7 +1166,7 @@ public string IothubId { get; set; }
 
 The IoTHub ID for the endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#iothub_id IothubEndpointEventhub#iothub_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#iothub_id | IothubEndpointEventhub#iothub_id}
 
 ---
 
@@ -1180,7 +1182,7 @@ The name of the endpoint.
 
 The name must be unique across endpoint types. The following names are reserved: `events`, `operationsMonitoringEvents`, `fileNotifications` and `$default`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#name IothubEndpointEventhub#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#name | IothubEndpointEventhub#name}
 
 ---
 
@@ -1194,7 +1196,7 @@ public string ResourceGroupName { get; set; }
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#resource_group_name IothubEndpointEventhub#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#resource_group_name | IothubEndpointEventhub#resource_group_name}
 
 ---
 
@@ -1208,7 +1210,7 @@ public string AuthenticationType { get; set; }
 
 Type used to authenticate against the Event Hub endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#authentication_type IothubEndpointEventhub#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#authentication_type | IothubEndpointEventhub#authentication_type}
 
 ---
 
@@ -1222,7 +1224,7 @@ public string ConnectionString { get; set; }
 
 The connection string for the endpoint. This attribute can only be specified and is mandatory when `authentication_type` is `keyBased`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#connection_string IothubEndpointEventhub#connection_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#connection_string | IothubEndpointEventhub#connection_string}
 
 ---
 
@@ -1238,7 +1240,7 @@ URI of the Event Hubs Namespace endpoint.
 
 This attribute can only be specified and is mandatory when `authentication_type` is `identityBased`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#endpoint_uri IothubEndpointEventhub#endpoint_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#endpoint_uri | IothubEndpointEventhub#endpoint_uri}
 
 ---
 
@@ -1252,7 +1254,7 @@ public string EntityPath { get; set; }
 
 Name of the Event Hub. This attribute can only be specified and is mandatory when `authentication_type` is `identityBased`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#entity_path IothubEndpointEventhub#entity_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#entity_path | IothubEndpointEventhub#entity_path}
 
 ---
 
@@ -1264,7 +1266,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#id IothubEndpointEventhub#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#id | IothubEndpointEventhub#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1281,7 +1283,7 @@ public string IdentityId { get; set; }
 
 ID of the User Managed Identity used to authenticate against the Event Hub endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#identity_id IothubEndpointEventhub#identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#identity_id | IothubEndpointEventhub#identity_id}
 
 ---
 
@@ -1295,7 +1297,7 @@ public string SubscriptionId { get; set; }
 
 The subscription ID for the endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#subscription_id IothubEndpointEventhub#subscription_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#subscription_id | IothubEndpointEventhub#subscription_id}
 
 ---
 
@@ -1309,7 +1311,7 @@ public IothubEndpointEventhubTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#timeouts IothubEndpointEventhub#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#timeouts | IothubEndpointEventhub#timeouts}
 
 ---
 
@@ -1332,10 +1334,10 @@ new IothubEndpointEventhubTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#create IothubEndpointEventhub#create}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#delete IothubEndpointEventhub#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#read IothubEndpointEventhub#read}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#update IothubEndpointEventhub#update}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#create \| IothubEndpointEventhub#create}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#delete \| IothubEndpointEventhub#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#read \| IothubEndpointEventhub#read}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#update \| IothubEndpointEventhub#update}. |
 
 ---
 
@@ -1347,7 +1349,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#create IothubEndpointEventhub#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#create | IothubEndpointEventhub#create}.
 
 ---
 
@@ -1359,7 +1361,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#delete IothubEndpointEventhub#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#delete | IothubEndpointEventhub#delete}.
 
 ---
 
@@ -1371,7 +1373,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#read IothubEndpointEventhub#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#read | IothubEndpointEventhub#read}.
 
 ---
 
@@ -1383,13 +1385,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#update IothubEndpointEventhub#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_endpoint_eventhub#update | IothubEndpointEventhub#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IothubEndpointEventhubTimeoutsOutputReference <a name="IothubEndpointEventhubTimeoutsOutputReference" id="@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubEndpointEventhub.IothubEndpointEventhubTimeoutsOutputReference.Initializer"></a>
 

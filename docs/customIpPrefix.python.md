@@ -4,7 +4,9 @@
 
 ### CustomIpPrefix <a name="CustomIpPrefix" id="@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix azurerm_custom_ip_prefix}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix | azurerm_custom_ip_prefix}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix.Initializer"></a>
 
@@ -53,7 +55,7 @@ customIpPrefix.CustomIpPrefix(
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix.Initializer.parameter.name">name</a></code> | <code>str</code> | The name of the Custom IP Prefix. |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix.Initializer.parameter.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix.Initializer.parameter.commissioningEnabled">commissioning_enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | The custom IP prefix should be commissioned after provisioning in Azure. |
-| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#id CustomIpPrefix#id}. |
+| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#id \| CustomIpPrefix#id}. |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix.Initializer.parameter.internetAdvertisingDisabled">internet_advertising_disabled</a></code> | <code>bool \| cdktn.IResolvable</code> | The custom IP prefix should not be publicly advertised on the Internet when commissioned (regional commissioning feature). |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix.Initializer.parameter.parentCustomIpPrefixId">parent_custom_ip_prefix_id</a></code> | <code>str</code> | The ID of the parent prefix. Only needed when creating a regional/child IPv6 prefix. |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefix.Initializer.parameter.roaValidityEndDate">roa_validity_end_date</a></code> | <code>str</code> | The expiration date of the Route Origin Authorization (ROA) document which has been filed with the Routing Internet Registry (RIR) for this prefix. |
@@ -130,7 +132,7 @@ Must be unique amongst siblings in the same scope
 
 The `cidr` of the Custom IP Prefix, either IPv4 or IPv6.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#cidr CustomIpPrefix#cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#cidr | CustomIpPrefix#cidr}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#location CustomIpPrefix#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#location | CustomIpPrefix#location}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the Custom IP Prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#name CustomIpPrefix#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#name | CustomIpPrefix#name}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#resource_group_name CustomIpPrefix#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#resource_group_name | CustomIpPrefix#resource_group_name}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The custom IP prefix should be commissioned after provisioning in Azure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#commissioning_enabled CustomIpPrefix#commissioning_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#commissioning_enabled | CustomIpPrefix#commissioning_enabled}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#id CustomIpPrefix#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#id | CustomIpPrefix#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -191,7 +193,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The custom IP prefix should not be publicly advertised on the Internet when commissioned (regional commissioning feature).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#internet_advertising_disabled CustomIpPrefix#internet_advertising_disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#internet_advertising_disabled | CustomIpPrefix#internet_advertising_disabled}
 
 ---
 
@@ -201,7 +203,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the parent prefix. Only needed when creating a regional/child IPv6 prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#parent_custom_ip_prefix_id CustomIpPrefix#parent_custom_ip_prefix_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#parent_custom_ip_prefix_id | CustomIpPrefix#parent_custom_ip_prefix_id}
 
 ---
 
@@ -213,7 +215,7 @@ The expiration date of the Route Origin Authorization (ROA) document which has b
 
 The expected format is `YYYY-MM-DD`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#roa_validity_end_date CustomIpPrefix#roa_validity_end_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#roa_validity_end_date | CustomIpPrefix#roa_validity_end_date}
 
 ---
 
@@ -223,7 +225,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#tags CustomIpPrefix#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#tags | CustomIpPrefix#tags}
 
 ---
 
@@ -233,7 +235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#timeouts CustomIpPrefix#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#timeouts | CustomIpPrefix#timeouts}
 
 ---
 
@@ -245,7 +247,7 @@ The signed base64-encoded authorization message, which will be sent to Microsoft
 
 Refer to [Azure documentation](https://learn.microsoft.com/azure/virtual-network/ip-services/create-custom-ip-address-prefix-cli#certificate-readiness) for more details about the process for your RIR.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#wan_validation_signed_message CustomIpPrefix#wan_validation_signed_message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#wan_validation_signed_message | CustomIpPrefix#wan_validation_signed_message}
 
 ---
 
@@ -255,7 +257,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#zones CustomIpPrefix#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#zones | CustomIpPrefix#zones}
 
 ---
 
@@ -702,7 +704,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#create CustomIpPrefix#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#create | CustomIpPrefix#create}.
 
 ---
 
@@ -710,7 +712,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#delete CustomIpPrefix#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#delete | CustomIpPrefix#delete}.
 
 ---
 
@@ -718,7 +720,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#read CustomIpPrefix#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#read | CustomIpPrefix#read}.
 
 ---
 
@@ -726,7 +728,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#update CustomIpPrefix#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#update | CustomIpPrefix#update}.
 
 ---
 
@@ -898,7 +900,7 @@ The construct id used in the generated config for the CustomIpPrefix to import.
 
 The id of the existing CustomIpPrefix that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1426,7 +1428,7 @@ customIpPrefix.CustomIpPrefixConfig(
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixConfig.property.name">name</a></code> | <code>str</code> | The name of the Custom IP Prefix. |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixConfig.property.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixConfig.property.commissioningEnabled">commissioning_enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | The custom IP prefix should be commissioned after provisioning in Azure. |
-| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#id CustomIpPrefix#id}. |
+| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#id \| CustomIpPrefix#id}. |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixConfig.property.internetAdvertisingDisabled">internet_advertising_disabled</a></code> | <code>bool \| cdktn.IResolvable</code> | The custom IP prefix should not be publicly advertised on the Internet when commissioned (regional commissioning feature). |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixConfig.property.parentCustomIpPrefixId">parent_custom_ip_prefix_id</a></code> | <code>str</code> | The ID of the parent prefix. Only needed when creating a regional/child IPv6 prefix. |
 | <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixConfig.property.roaValidityEndDate">roa_validity_end_date</a></code> | <code>str</code> | The expiration date of the Route Origin Authorization (ROA) document which has been filed with the Routing Internet Registry (RIR) for this prefix. |
@@ -1517,7 +1519,7 @@ cidr: str
 
 The `cidr` of the Custom IP Prefix, either IPv4 or IPv6.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#cidr CustomIpPrefix#cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#cidr | CustomIpPrefix#cidr}
 
 ---
 
@@ -1531,7 +1533,7 @@ location: str
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#location CustomIpPrefix#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#location | CustomIpPrefix#location}
 
 ---
 
@@ -1545,7 +1547,7 @@ name: str
 
 The name of the Custom IP Prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#name CustomIpPrefix#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#name | CustomIpPrefix#name}
 
 ---
 
@@ -1559,7 +1561,7 @@ resource_group_name: str
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#resource_group_name CustomIpPrefix#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#resource_group_name | CustomIpPrefix#resource_group_name}
 
 ---
 
@@ -1573,7 +1575,7 @@ commissioning_enabled: bool | IResolvable
 
 The custom IP prefix should be commissioned after provisioning in Azure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#commissioning_enabled CustomIpPrefix#commissioning_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#commissioning_enabled | CustomIpPrefix#commissioning_enabled}
 
 ---
 
@@ -1585,7 +1587,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#id CustomIpPrefix#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#id | CustomIpPrefix#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1602,7 +1604,7 @@ internet_advertising_disabled: bool | IResolvable
 
 The custom IP prefix should not be publicly advertised on the Internet when commissioned (regional commissioning feature).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#internet_advertising_disabled CustomIpPrefix#internet_advertising_disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#internet_advertising_disabled | CustomIpPrefix#internet_advertising_disabled}
 
 ---
 
@@ -1616,7 +1618,7 @@ parent_custom_ip_prefix_id: str
 
 The ID of the parent prefix. Only needed when creating a regional/child IPv6 prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#parent_custom_ip_prefix_id CustomIpPrefix#parent_custom_ip_prefix_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#parent_custom_ip_prefix_id | CustomIpPrefix#parent_custom_ip_prefix_id}
 
 ---
 
@@ -1632,7 +1634,7 @@ The expiration date of the Route Origin Authorization (ROA) document which has b
 
 The expected format is `YYYY-MM-DD`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#roa_validity_end_date CustomIpPrefix#roa_validity_end_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#roa_validity_end_date | CustomIpPrefix#roa_validity_end_date}
 
 ---
 
@@ -1646,7 +1648,7 @@ tags: typing.Mapping[str]
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#tags CustomIpPrefix#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#tags | CustomIpPrefix#tags}
 
 ---
 
@@ -1660,7 +1662,7 @@ timeouts: CustomIpPrefixTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#timeouts CustomIpPrefix#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#timeouts | CustomIpPrefix#timeouts}
 
 ---
 
@@ -1676,7 +1678,7 @@ The signed base64-encoded authorization message, which will be sent to Microsoft
 
 Refer to [Azure documentation](https://learn.microsoft.com/azure/virtual-network/ip-services/create-custom-ip-address-prefix-cli#certificate-readiness) for more details about the process for your RIR.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#wan_validation_signed_message CustomIpPrefix#wan_validation_signed_message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#wan_validation_signed_message | CustomIpPrefix#wan_validation_signed_message}
 
 ---
 
@@ -1690,7 +1692,7 @@ zones: typing.List[str]
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#zones CustomIpPrefix#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#zones | CustomIpPrefix#zones}
 
 ---
 
@@ -1713,10 +1715,10 @@ customIpPrefix.CustomIpPrefixTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#create CustomIpPrefix#create}. |
-| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#delete CustomIpPrefix#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#read CustomIpPrefix#read}. |
-| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#update CustomIpPrefix#update}. |
+| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#create \| CustomIpPrefix#create}. |
+| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#delete \| CustomIpPrefix#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#read \| CustomIpPrefix#read}. |
+| <code><a href="#@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#update \| CustomIpPrefix#update}. |
 
 ---
 
@@ -1728,7 +1730,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#create CustomIpPrefix#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#create | CustomIpPrefix#create}.
 
 ---
 
@@ -1740,7 +1742,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#delete CustomIpPrefix#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#delete | CustomIpPrefix#delete}.
 
 ---
 
@@ -1752,7 +1754,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#read CustomIpPrefix#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#read | CustomIpPrefix#read}.
 
 ---
 
@@ -1764,13 +1766,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#update CustomIpPrefix#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_ip_prefix#update | CustomIpPrefix#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CustomIpPrefixTimeoutsOutputReference <a name="CustomIpPrefixTimeoutsOutputReference" id="@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.customIpPrefix.CustomIpPrefixTimeoutsOutputReference.Initializer"></a>
 

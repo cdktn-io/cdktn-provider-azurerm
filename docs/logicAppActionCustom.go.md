@@ -4,7 +4,9 @@
 
 ### LogicAppActionCustom <a name="LogicAppActionCustom" id="@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustom"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom azurerm_logic_app_action_custom}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom | azurerm_logic_app_action_custom}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustom.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the LogicAppActionCustom to im
 
 The id of the existing LogicAppActionCustom that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -893,7 +895,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/logicappaction
 | <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomConfig.property.body">Body</a></code> | <code>*string</code> | The JSON Blob defining the Body of this Custom Action. |
 | <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomConfig.property.logicAppId">LogicAppId</a></code> | <code>*string</code> | The ID of the Logic App Workflow. |
 | <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomConfig.property.name">Name</a></code> | <code>*string</code> | The name of the HTTP Action to be created within the Logic App Workflow. |
-| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#id LogicAppActionCustom#id}. |
+| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#id \| LogicAppActionCustom#id}. |
 | <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts">LogicAppActionCustomTimeouts</a></code> | timeouts block. |
 
 ---
@@ -978,7 +980,7 @@ Body *string
 
 The JSON Blob defining the Body of this Custom Action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#body LogicAppActionCustom#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#body | LogicAppActionCustom#body}
 
 ---
 
@@ -992,7 +994,7 @@ LogicAppId *string
 
 The ID of the Logic App Workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#logic_app_id LogicAppActionCustom#logic_app_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#logic_app_id | LogicAppActionCustom#logic_app_id}
 
 ---
 
@@ -1006,7 +1008,7 @@ Name *string
 
 The name of the HTTP Action to be created within the Logic App Workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#name LogicAppActionCustom#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#name | LogicAppActionCustom#name}
 
 ---
 
@@ -1018,7 +1020,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#id LogicAppActionCustom#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#id | LogicAppActionCustom#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1035,7 +1037,7 @@ Timeouts LogicAppActionCustomTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#timeouts LogicAppActionCustom#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#timeouts | LogicAppActionCustom#timeouts}
 
 ---
 
@@ -1058,10 +1060,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/logicappaction
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#create LogicAppActionCustom#create}. |
-| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#delete LogicAppActionCustom#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#read LogicAppActionCustom#read}. |
-| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#update LogicAppActionCustom#update}. |
+| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#create \| LogicAppActionCustom#create}. |
+| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#delete \| LogicAppActionCustom#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#read \| LogicAppActionCustom#read}. |
+| <code><a href="#@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#update \| LogicAppActionCustom#update}. |
 
 ---
 
@@ -1073,7 +1075,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#create LogicAppActionCustom#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#create | LogicAppActionCustom#create}.
 
 ---
 
@@ -1085,7 +1087,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#delete LogicAppActionCustom#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#delete | LogicAppActionCustom#delete}.
 
 ---
 
@@ -1097,7 +1099,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#read LogicAppActionCustom#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#read | LogicAppActionCustom#read}.
 
 ---
 
@@ -1109,13 +1111,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#update LogicAppActionCustom#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#update | LogicAppActionCustom#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LogicAppActionCustomTimeoutsOutputReference <a name="LogicAppActionCustomTimeoutsOutputReference" id="@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.logicAppActionCustom.LogicAppActionCustomTimeoutsOutputReference.Initializer"></a>
 

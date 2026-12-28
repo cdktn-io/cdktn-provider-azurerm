@@ -4,7 +4,9 @@
 
 ### BotChannelAlexa <a name="BotChannelAlexa" id="@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexa"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa azurerm_bot_channel_alexa}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa | azurerm_bot_channel_alexa}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexa.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the BotChannelAlexa to import.
 
 The id of the existing BotChannelAlexa that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -917,7 +919,7 @@ new BotChannelAlexaConfig {
 | <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaConfig.property.location">Location</a></code> | <code>string</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaConfig.property.skillId">SkillId</a></code> | <code>string</code> | The Alexa skill ID for the Alexa Channel. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#id BotChannelAlexa#id}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#id \| BotChannelAlexa#id}. |
 | <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeouts">BotChannelAlexaTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1002,7 +1004,7 @@ public string BotName { get; set; }
 
 The name of the Bot Resource this channel will be associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#bot_name BotChannelAlexa#bot_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#bot_name | BotChannelAlexa#bot_name}
 
 ---
 
@@ -1016,7 +1018,7 @@ public string Location { get; set; }
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#location BotChannelAlexa#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#location | BotChannelAlexa#location}
 
 ---
 
@@ -1030,7 +1032,7 @@ public string ResourceGroupName { get; set; }
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#resource_group_name BotChannelAlexa#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#resource_group_name | BotChannelAlexa#resource_group_name}
 
 ---
 
@@ -1044,7 +1046,7 @@ public string SkillId { get; set; }
 
 The Alexa skill ID for the Alexa Channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#skill_id BotChannelAlexa#skill_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#skill_id | BotChannelAlexa#skill_id}
 
 ---
 
@@ -1056,7 +1058,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#id BotChannelAlexa#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#id | BotChannelAlexa#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1073,7 +1075,7 @@ public BotChannelAlexaTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#timeouts BotChannelAlexa#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#timeouts | BotChannelAlexa#timeouts}
 
 ---
 
@@ -1096,10 +1098,10 @@ new BotChannelAlexaTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#create BotChannelAlexa#create}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#delete BotChannelAlexa#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#read BotChannelAlexa#read}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#update BotChannelAlexa#update}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#create \| BotChannelAlexa#create}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#delete \| BotChannelAlexa#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#read \| BotChannelAlexa#read}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#update \| BotChannelAlexa#update}. |
 
 ---
 
@@ -1111,7 +1113,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#create BotChannelAlexa#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#create | BotChannelAlexa#create}.
 
 ---
 
@@ -1123,7 +1125,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#delete BotChannelAlexa#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#delete | BotChannelAlexa#delete}.
 
 ---
 
@@ -1135,7 +1137,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#read BotChannelAlexa#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#read | BotChannelAlexa#read}.
 
 ---
 
@@ -1147,13 +1149,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#update BotChannelAlexa#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_alexa#update | BotChannelAlexa#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BotChannelAlexaTimeoutsOutputReference <a name="BotChannelAlexaTimeoutsOutputReference" id="@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.botChannelAlexa.BotChannelAlexaTimeoutsOutputReference.Initializer"></a>
 

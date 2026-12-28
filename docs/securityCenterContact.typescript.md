@@ -4,7 +4,9 @@
 
 ### SecurityCenterContact <a name="SecurityCenterContact" id="@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContact"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact azurerm_security_center_contact}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact | azurerm_security_center_contact}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContact.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the SecurityCenterContact to i
 
 The id of the existing SecurityCenterContact that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -932,7 +934,7 @@ const securityCenterContactConfig: securityCenterContact.SecurityCenterContactCo
 | <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactConfig.property.alertsToAdmins">alertsToAdmins</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether to send security alerts notifications to subscription admins. |
 | <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactConfig.property.email">email</a></code> | <code>string</code> | The email of the Security Center Contact. |
 | <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactConfig.property.name">name</a></code> | <code>string</code> | The name of the Security Center Contact. |
-| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#id SecurityCenterContact#id}. |
+| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#id \| SecurityCenterContact#id}. |
 | <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactConfig.property.phone">phone</a></code> | <code>string</code> | The phone number of the Security Center Contact. |
 | <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeouts">SecurityCenterContactTimeouts</a></code> | timeouts block. |
 
@@ -1018,7 +1020,7 @@ public readonly alertNotifications: boolean | IResolvable;
 
 Whether to send security alerts notifications to the security contact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#alert_notifications SecurityCenterContact#alert_notifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#alert_notifications | SecurityCenterContact#alert_notifications}
 
 ---
 
@@ -1032,7 +1034,7 @@ public readonly alertsToAdmins: boolean | IResolvable;
 
 Whether to send security alerts notifications to subscription admins.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#alerts_to_admins SecurityCenterContact#alerts_to_admins}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#alerts_to_admins | SecurityCenterContact#alerts_to_admins}
 
 ---
 
@@ -1046,7 +1048,7 @@ public readonly email: string;
 
 The email of the Security Center Contact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#email SecurityCenterContact#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#email | SecurityCenterContact#email}
 
 ---
 
@@ -1060,7 +1062,7 @@ public readonly name: string;
 
 The name of the Security Center Contact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#name SecurityCenterContact#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#name | SecurityCenterContact#name}
 
 ---
 
@@ -1072,7 +1074,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#id SecurityCenterContact#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#id | SecurityCenterContact#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1089,7 +1091,7 @@ public readonly phone: string;
 
 The phone number of the Security Center Contact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#phone SecurityCenterContact#phone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#phone | SecurityCenterContact#phone}
 
 ---
 
@@ -1103,7 +1105,7 @@ public readonly timeouts: SecurityCenterContactTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#timeouts SecurityCenterContact#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#timeouts | SecurityCenterContact#timeouts}
 
 ---
 
@@ -1121,10 +1123,10 @@ const securityCenterContactTimeouts: securityCenterContact.SecurityCenterContact
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#create SecurityCenterContact#create}. |
-| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#delete SecurityCenterContact#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#read SecurityCenterContact#read}. |
-| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#update SecurityCenterContact#update}. |
+| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#create \| SecurityCenterContact#create}. |
+| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#delete \| SecurityCenterContact#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#read \| SecurityCenterContact#read}. |
+| <code><a href="#@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#update \| SecurityCenterContact#update}. |
 
 ---
 
@@ -1136,7 +1138,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#create SecurityCenterContact#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#create | SecurityCenterContact#create}.
 
 ---
 
@@ -1148,7 +1150,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#delete SecurityCenterContact#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#delete | SecurityCenterContact#delete}.
 
 ---
 
@@ -1160,7 +1162,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#read SecurityCenterContact#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#read | SecurityCenterContact#read}.
 
 ---
 
@@ -1172,13 +1174,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#update SecurityCenterContact#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_contact#update | SecurityCenterContact#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecurityCenterContactTimeoutsOutputReference <a name="SecurityCenterContactTimeoutsOutputReference" id="@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.securityCenterContact.SecurityCenterContactTimeoutsOutputReference.Initializer"></a>
 

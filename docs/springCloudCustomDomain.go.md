@@ -4,7 +4,9 @@
 
 ### SpringCloudCustomDomain <a name="SpringCloudCustomDomain" id="@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomain"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain azurerm_spring_cloud_custom_domain}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain | azurerm_spring_cloud_custom_domain}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomain.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the SpringCloudCustomDomain to
 
 The id of the existing SpringCloudCustomDomain that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -930,7 +932,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/springcloudcus
 | <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainConfig.property.name">Name</a></code> | <code>*string</code> | The name of the Spring Cloud Custom Domain. |
 | <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainConfig.property.springCloudAppId">SpringCloudAppId</a></code> | <code>*string</code> | The resource ID of the Spring Cloud Application. |
 | <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainConfig.property.certificateName">CertificateName</a></code> | <code>*string</code> | The name of the Spring Cloud Certificate that binds to the Spring Cloud Custom Domain. |
-| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#id SpringCloudCustomDomain#id}. |
+| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#id \| SpringCloudCustomDomain#id}. |
 | <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainConfig.property.thumbprint">Thumbprint</a></code> | <code>*string</code> | The thumbprint of the Spring Cloud Certificate that binds to the Spring Cloud Custom Domain. |
 | <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeouts">SpringCloudCustomDomainTimeouts</a></code> | timeouts block. |
 
@@ -1016,7 +1018,7 @@ Name *string
 
 The name of the Spring Cloud Custom Domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#name SpringCloudCustomDomain#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#name | SpringCloudCustomDomain#name}
 
 ---
 
@@ -1030,7 +1032,7 @@ SpringCloudAppId *string
 
 The resource ID of the Spring Cloud Application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#spring_cloud_app_id SpringCloudCustomDomain#spring_cloud_app_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#spring_cloud_app_id | SpringCloudCustomDomain#spring_cloud_app_id}
 
 ---
 
@@ -1044,7 +1046,7 @@ CertificateName *string
 
 The name of the Spring Cloud Certificate that binds to the Spring Cloud Custom Domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#certificate_name SpringCloudCustomDomain#certificate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#certificate_name | SpringCloudCustomDomain#certificate_name}
 
 ---
 
@@ -1056,7 +1058,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#id SpringCloudCustomDomain#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#id | SpringCloudCustomDomain#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1073,7 +1075,7 @@ Thumbprint *string
 
 The thumbprint of the Spring Cloud Certificate that binds to the Spring Cloud Custom Domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#thumbprint SpringCloudCustomDomain#thumbprint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#thumbprint | SpringCloudCustomDomain#thumbprint}
 
 ---
 
@@ -1087,7 +1089,7 @@ Timeouts SpringCloudCustomDomainTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#timeouts SpringCloudCustomDomain#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#timeouts | SpringCloudCustomDomain#timeouts}
 
 ---
 
@@ -1110,10 +1112,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/springcloudcus
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#create SpringCloudCustomDomain#create}. |
-| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#delete SpringCloudCustomDomain#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#read SpringCloudCustomDomain#read}. |
-| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#update SpringCloudCustomDomain#update}. |
+| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#create \| SpringCloudCustomDomain#create}. |
+| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#delete \| SpringCloudCustomDomain#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#read \| SpringCloudCustomDomain#read}. |
+| <code><a href="#@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#update \| SpringCloudCustomDomain#update}. |
 
 ---
 
@@ -1125,7 +1127,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#create SpringCloudCustomDomain#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#create | SpringCloudCustomDomain#create}.
 
 ---
 
@@ -1137,7 +1139,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#delete SpringCloudCustomDomain#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#delete | SpringCloudCustomDomain#delete}.
 
 ---
 
@@ -1149,7 +1151,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#read SpringCloudCustomDomain#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#read | SpringCloudCustomDomain#read}.
 
 ---
 
@@ -1161,13 +1163,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#update SpringCloudCustomDomain#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_custom_domain#update | SpringCloudCustomDomain#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SpringCloudCustomDomainTimeoutsOutputReference <a name="SpringCloudCustomDomainTimeoutsOutputReference" id="@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.springCloudCustomDomain.SpringCloudCustomDomainTimeoutsOutputReference.Initializer"></a>
 

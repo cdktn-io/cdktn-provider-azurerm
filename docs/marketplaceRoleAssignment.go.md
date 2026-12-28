@@ -4,7 +4,9 @@
 
 ### MarketplaceRoleAssignment <a name="MarketplaceRoleAssignment" id="@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment azurerm_marketplace_role_assignment}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment | azurerm_marketplace_role_assignment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignment.Initializer"></a>
 
@@ -607,7 +609,7 @@ The construct id used in the generated config for the MarketplaceRoleAssignment 
 
 The id of the existing MarketplaceRoleAssignment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1100,7 +1102,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/marketplacerol
 | <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentConfig.property.conditionVersion">ConditionVersion</a></code> | <code>*string</code> | The version of the condition. |
 | <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentConfig.property.delegatedManagedIdentityResourceId">DelegatedManagedIdentityResourceId</a></code> | <code>*string</code> | The delegated Azure Resource ID which contains a Managed Identity. |
 | <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentConfig.property.description">Description</a></code> | <code>*string</code> | The description for this Role Assignment. |
-| <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#id MarketplaceRoleAssignment#id}. |
+| <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#id \| MarketplaceRoleAssignment#id}. |
 | <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentConfig.property.name">Name</a></code> | <code>*string</code> | A unique UUID/GUID for this Role Assignment - one will be generated if not specified. |
 | <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentConfig.property.roleDefinitionId">RoleDefinitionId</a></code> | <code>*string</code> | The Scoped-ID of the Role Definition. |
 | <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentConfig.property.roleDefinitionName">RoleDefinitionName</a></code> | <code>*string</code> | The name of a built-in Role. |
@@ -1189,7 +1191,7 @@ PrincipalId *string
 
 The ID of the Principal (User, Group or Service Principal) to assign the Role Definition to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#principal_id MarketplaceRoleAssignment#principal_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#principal_id | MarketplaceRoleAssignment#principal_id}
 
 ---
 
@@ -1203,7 +1205,7 @@ Condition *string
 
 The condition that limits the resources that the role can be assigned to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#condition MarketplaceRoleAssignment#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#condition | MarketplaceRoleAssignment#condition}
 
 ---
 
@@ -1217,7 +1219,7 @@ ConditionVersion *string
 
 The version of the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#condition_version MarketplaceRoleAssignment#condition_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#condition_version | MarketplaceRoleAssignment#condition_version}
 
 ---
 
@@ -1231,7 +1233,7 @@ DelegatedManagedIdentityResourceId *string
 
 The delegated Azure Resource ID which contains a Managed Identity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#delegated_managed_identity_resource_id MarketplaceRoleAssignment#delegated_managed_identity_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#delegated_managed_identity_resource_id | MarketplaceRoleAssignment#delegated_managed_identity_resource_id}
 
 ---
 
@@ -1245,7 +1247,7 @@ Description *string
 
 The description for this Role Assignment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#description MarketplaceRoleAssignment#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#description | MarketplaceRoleAssignment#description}
 
 ---
 
@@ -1257,7 +1259,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#id MarketplaceRoleAssignment#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#id | MarketplaceRoleAssignment#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1274,7 +1276,7 @@ Name *string
 
 A unique UUID/GUID for this Role Assignment - one will be generated if not specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#name MarketplaceRoleAssignment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#name | MarketplaceRoleAssignment#name}
 
 ---
 
@@ -1288,7 +1290,7 @@ RoleDefinitionId *string
 
 The Scoped-ID of the Role Definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#role_definition_id MarketplaceRoleAssignment#role_definition_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#role_definition_id | MarketplaceRoleAssignment#role_definition_id}
 
 ---
 
@@ -1302,7 +1304,7 @@ RoleDefinitionName *string
 
 The name of a built-in Role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#role_definition_name MarketplaceRoleAssignment#role_definition_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#role_definition_name | MarketplaceRoleAssignment#role_definition_name}
 
 ---
 
@@ -1318,7 +1320,7 @@ If the `principal_id` is a newly provisioned `Service Principal` set this value 
 
 This argument is only valid if the `principal_id` is a `Service Principal` identity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#skip_service_principal_aad_check MarketplaceRoleAssignment#skip_service_principal_aad_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#skip_service_principal_aad_check | MarketplaceRoleAssignment#skip_service_principal_aad_check}
 
 ---
 
@@ -1332,7 +1334,7 @@ Timeouts MarketplaceRoleAssignmentTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#timeouts MarketplaceRoleAssignment#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#timeouts | MarketplaceRoleAssignment#timeouts}
 
 ---
 
@@ -1354,9 +1356,9 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/marketplacerol
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#create MarketplaceRoleAssignment#create}. |
-| <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#delete MarketplaceRoleAssignment#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#read MarketplaceRoleAssignment#read}. |
+| <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#create \| MarketplaceRoleAssignment#create}. |
+| <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#delete \| MarketplaceRoleAssignment#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#read \| MarketplaceRoleAssignment#read}. |
 
 ---
 
@@ -1368,7 +1370,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#create MarketplaceRoleAssignment#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#create | MarketplaceRoleAssignment#create}.
 
 ---
 
@@ -1380,7 +1382,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#delete MarketplaceRoleAssignment#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#delete | MarketplaceRoleAssignment#delete}.
 
 ---
 
@@ -1392,13 +1394,15 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#read MarketplaceRoleAssignment#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#read | MarketplaceRoleAssignment#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MarketplaceRoleAssignmentTimeoutsOutputReference <a name="MarketplaceRoleAssignmentTimeoutsOutputReference" id="@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentTimeoutsOutputReference.Initializer"></a>
 

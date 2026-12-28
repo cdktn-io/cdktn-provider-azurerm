@@ -4,7 +4,9 @@
 
 ### ServicebusQueue <a name="ServicebusQueue" id="@cdktn/provider-azurerm.servicebusQueue.ServicebusQueue"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue azurerm_servicebus_queue}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue | azurerm_servicebus_queue}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.servicebusQueue.ServicebusQueue.Initializer"></a>
 
@@ -663,7 +665,7 @@ The construct id used in the generated config for the ServicebusQueue to import.
 
 The id of the existing ServicebusQueue that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1329,7 +1331,7 @@ const servicebusQueueConfig: servicebusQueue.ServicebusQueueConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueConfig.property.expressEnabled">expressEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Boolean flag which controls whether Express Entities are enabled. |
 | <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueConfig.property.forwardDeadLetteredMessagesTo">forwardDeadLetteredMessagesTo</a></code> | <code>string</code> | The name of a Queue or Topic to automatically forward dead lettered messages to. |
 | <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueConfig.property.forwardTo">forwardTo</a></code> | <code>string</code> | The name of a Queue or Topic to automatically forward messages to. [See the documentation](https://learn.microsoft.com/azure/service-bus-messaging/service-bus-auto-forwarding) for more information. |
-| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#id ServicebusQueue#id}. |
+| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#id \| ServicebusQueue#id}. |
 | <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueConfig.property.lockDuration">lockDuration</a></code> | <code>string</code> | The ISO 8601 timespan duration of a peek-lock; |
 | <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueConfig.property.maxDeliveryCount">maxDeliveryCount</a></code> | <code>number</code> | Integer value which controls when a message is automatically dead lettered. |
 | <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueConfig.property.maxMessageSizeInKilobytes">maxMessageSizeInKilobytes</a></code> | <code>number</code> | Integer value which controls the maximum size of a message allowed on the queue for Premium SKU. |
@@ -1422,7 +1424,7 @@ public readonly name: string;
 
 The name of the ServiceBus Queue resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#name ServicebusQueue#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#name | ServicebusQueue#name}
 
 ---
 
@@ -1436,7 +1438,7 @@ public readonly namespaceId: string;
 
 The ID of the ServiceBus Namespace to create this queue in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#namespace_id ServicebusQueue#namespace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#namespace_id | ServicebusQueue#namespace_id}
 
 ---
 
@@ -1450,7 +1452,7 @@ public readonly autoDeleteOnIdle: string;
 
 The ISO 8601 timespan duration of the idle interval after which the Queue is automatically deleted, minimum of 5 minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#auto_delete_on_idle ServicebusQueue#auto_delete_on_idle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#auto_delete_on_idle | ServicebusQueue#auto_delete_on_idle}
 
 ---
 
@@ -1464,7 +1466,7 @@ public readonly batchedOperationsEnabled: boolean | IResolvable;
 
 Boolean flag which controls whether server-side batched operations are enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#batched_operations_enabled ServicebusQueue#batched_operations_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#batched_operations_enabled | ServicebusQueue#batched_operations_enabled}
 
 ---
 
@@ -1478,7 +1480,7 @@ public readonly deadLetteringOnMessageExpiration: boolean | IResolvable;
 
 Boolean flag which controls whether the Queue has dead letter support when a message expires.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#dead_lettering_on_message_expiration ServicebusQueue#dead_lettering_on_message_expiration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#dead_lettering_on_message_expiration | ServicebusQueue#dead_lettering_on_message_expiration}
 
 ---
 
@@ -1494,7 +1496,7 @@ The ISO 8601 timespan duration of the TTL of messages sent to this queue.
 
 This is the default value used when TTL is not set on a message itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#default_message_ttl ServicebusQueue#default_message_ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#default_message_ttl | ServicebusQueue#default_message_ttl}
 
 ---
 
@@ -1508,7 +1510,7 @@ public readonly duplicateDetectionHistoryTimeWindow: string;
 
 The ISO 8601 timespan duration during which duplicates can be detected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#duplicate_detection_history_time_window ServicebusQueue#duplicate_detection_history_time_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#duplicate_detection_history_time_window | ServicebusQueue#duplicate_detection_history_time_window}
 
 ---
 
@@ -1524,7 +1526,7 @@ Boolean flag which controls whether Express Entities are enabled.
 
 An express queue holds a message in memory temporarily before writing it to persistent storage. For Premium, it MUST be set to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#express_enabled ServicebusQueue#express_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#express_enabled | ServicebusQueue#express_enabled}
 
 ---
 
@@ -1538,7 +1540,7 @@ public readonly forwardDeadLetteredMessagesTo: string;
 
 The name of a Queue or Topic to automatically forward dead lettered messages to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#forward_dead_lettered_messages_to ServicebusQueue#forward_dead_lettered_messages_to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#forward_dead_lettered_messages_to | ServicebusQueue#forward_dead_lettered_messages_to}
 
 ---
 
@@ -1552,7 +1554,7 @@ public readonly forwardTo: string;
 
 The name of a Queue or Topic to automatically forward messages to. [See the documentation](https://learn.microsoft.com/azure/service-bus-messaging/service-bus-auto-forwarding) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#forward_to ServicebusQueue#forward_to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#forward_to | ServicebusQueue#forward_to}
 
 ---
 
@@ -1564,7 +1566,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#id ServicebusQueue#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#id | ServicebusQueue#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1583,7 +1585,7 @@ The ISO 8601 timespan duration of a peek-lock;
 
 that is, the amount of time that the message is locked for other receivers. Maximum value is 5 minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#lock_duration ServicebusQueue#lock_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#lock_duration | ServicebusQueue#lock_duration}
 
 ---
 
@@ -1597,7 +1599,7 @@ public readonly maxDeliveryCount: number;
 
 Integer value which controls when a message is automatically dead lettered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#max_delivery_count ServicebusQueue#max_delivery_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#max_delivery_count | ServicebusQueue#max_delivery_count}
 
 ---
 
@@ -1613,7 +1615,7 @@ Integer value which controls the maximum size of a message allowed on the queue 
 
 For supported values see the "Large messages support" section of [this document](https://learn.microsoft.com/azure/service-bus-messaging/service-bus-premium-messaging#large-messages-support-preview).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#max_message_size_in_kilobytes ServicebusQueue#max_message_size_in_kilobytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#max_message_size_in_kilobytes | ServicebusQueue#max_message_size_in_kilobytes}
 
 ---
 
@@ -1629,7 +1631,7 @@ Integer value which controls the size of memory allocated for the queue.
 
 For supported values see the "Queue or topic size" section of [Service Bus Quotas](https://learn.microsoft.com/azure/service-bus-messaging/service-bus-quotas).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#max_size_in_megabytes ServicebusQueue#max_size_in_megabytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#max_size_in_megabytes | ServicebusQueue#max_size_in_megabytes}
 
 ---
 
@@ -1643,7 +1645,7 @@ public readonly partitioningEnabled: boolean | IResolvable;
 
 Boolean flag which controls whether to enable the queue to be partitioned across multiple message brokers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#partitioning_enabled ServicebusQueue#partitioning_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#partitioning_enabled | ServicebusQueue#partitioning_enabled}
 
 ---
 
@@ -1657,7 +1659,7 @@ public readonly requiresDuplicateDetection: boolean | IResolvable;
 
 Boolean flag which controls whether the Queue requires duplicate detection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#requires_duplicate_detection ServicebusQueue#requires_duplicate_detection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#requires_duplicate_detection | ServicebusQueue#requires_duplicate_detection}
 
 ---
 
@@ -1673,7 +1675,7 @@ Boolean flag which controls whether the Queue requires sessions.
 
 This will allow ordered handling of unbounded sequences of related messages. With sessions enabled a queue can guarantee first-in-first-out delivery of messages.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#requires_session ServicebusQueue#requires_session}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#requires_session | ServicebusQueue#requires_session}
 
 ---
 
@@ -1687,7 +1689,7 @@ public readonly status: string;
 
 The status of the Queue. `Restoring` is not accepted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#status ServicebusQueue#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#status | ServicebusQueue#status}
 
 ---
 
@@ -1701,7 +1703,7 @@ public readonly timeouts: ServicebusQueueTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#timeouts ServicebusQueue#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#timeouts | ServicebusQueue#timeouts}
 
 ---
 
@@ -1719,10 +1721,10 @@ const servicebusQueueTimeouts: servicebusQueue.ServicebusQueueTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#create ServicebusQueue#create}. |
-| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#delete ServicebusQueue#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#read ServicebusQueue#read}. |
-| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#update ServicebusQueue#update}. |
+| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#create \| ServicebusQueue#create}. |
+| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#delete \| ServicebusQueue#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#read \| ServicebusQueue#read}. |
+| <code><a href="#@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#update \| ServicebusQueue#update}. |
 
 ---
 
@@ -1734,7 +1736,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#create ServicebusQueue#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#create | ServicebusQueue#create}.
 
 ---
 
@@ -1746,7 +1748,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#delete ServicebusQueue#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#delete | ServicebusQueue#delete}.
 
 ---
 
@@ -1758,7 +1760,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#read ServicebusQueue#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#read | ServicebusQueue#read}.
 
 ---
 
@@ -1770,13 +1772,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#update ServicebusQueue#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_queue#update | ServicebusQueue#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ServicebusQueueTimeoutsOutputReference <a name="ServicebusQueueTimeoutsOutputReference" id="@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.servicebusQueue.ServicebusQueueTimeoutsOutputReference.Initializer"></a>
 

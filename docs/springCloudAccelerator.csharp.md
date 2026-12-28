@@ -4,7 +4,9 @@
 
 ### SpringCloudAccelerator <a name="SpringCloudAccelerator" id="@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAccelerator"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator azurerm_spring_cloud_accelerator}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator | azurerm_spring_cloud_accelerator}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAccelerator.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the SpringCloudAccelerator to 
 
 The id of the existing SpringCloudAccelerator that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -869,7 +871,7 @@ new SpringCloudAcceleratorConfig {
 | <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorConfig.property.name">Name</a></code> | <code>string</code> | The name which should be used for this Spring Cloud Accelerator. |
 | <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorConfig.property.springCloudServiceId">SpringCloudServiceId</a></code> | <code>string</code> | The ID of the Spring Cloud Service. |
-| <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#id SpringCloudAccelerator#id}. |
+| <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#id \| SpringCloudAccelerator#id}. |
 | <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorTimeouts">SpringCloudAcceleratorTimeouts</a></code> | timeouts block. |
 
 ---
@@ -954,7 +956,7 @@ public string Name { get; set; }
 
 The name which should be used for this Spring Cloud Accelerator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#name SpringCloudAccelerator#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#name | SpringCloudAccelerator#name}
 
 ---
 
@@ -968,7 +970,7 @@ public string SpringCloudServiceId { get; set; }
 
 The ID of the Spring Cloud Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#spring_cloud_service_id SpringCloudAccelerator#spring_cloud_service_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#spring_cloud_service_id | SpringCloudAccelerator#spring_cloud_service_id}
 
 ---
 
@@ -980,7 +982,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#id SpringCloudAccelerator#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#id | SpringCloudAccelerator#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -997,7 +999,7 @@ public SpringCloudAcceleratorTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#timeouts SpringCloudAccelerator#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#timeouts | SpringCloudAccelerator#timeouts}
 
 ---
 
@@ -1019,9 +1021,9 @@ new SpringCloudAcceleratorTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#create SpringCloudAccelerator#create}. |
-| <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#delete SpringCloudAccelerator#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#read SpringCloudAccelerator#read}. |
+| <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#create \| SpringCloudAccelerator#create}. |
+| <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#delete \| SpringCloudAccelerator#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#read \| SpringCloudAccelerator#read}. |
 
 ---
 
@@ -1033,7 +1035,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#create SpringCloudAccelerator#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#create | SpringCloudAccelerator#create}.
 
 ---
 
@@ -1045,7 +1047,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#delete SpringCloudAccelerator#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#delete | SpringCloudAccelerator#delete}.
 
 ---
 
@@ -1057,13 +1059,15 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#read SpringCloudAccelerator#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_accelerator#read | SpringCloudAccelerator#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SpringCloudAcceleratorTimeoutsOutputReference <a name="SpringCloudAcceleratorTimeoutsOutputReference" id="@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.springCloudAccelerator.SpringCloudAcceleratorTimeoutsOutputReference.Initializer"></a>
 

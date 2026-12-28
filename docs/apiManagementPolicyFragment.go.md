@@ -4,7 +4,9 @@
 
 ### ApiManagementPolicyFragment <a name="ApiManagementPolicyFragment" id="@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment azurerm_api_management_policy_fragment}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment | azurerm_api_management_policy_fragment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragment.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the ApiManagementPolicyFragmen
 
 The id of the existing ApiManagementPolicyFragment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -955,7 +957,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/apimanagementp
 | <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentConfig.property.value">Value</a></code> | <code>*string</code> | The value of the Policy Fragment. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentConfig.property.description">Description</a></code> | <code>*string</code> | The description for the Policy Fragment. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentConfig.property.format">Format</a></code> | <code>*string</code> | The format of the Policy Fragment. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#id ApiManagementPolicyFragment#id}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#id \| ApiManagementPolicyFragment#id}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeouts">ApiManagementPolicyFragmentTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1040,7 +1042,7 @@ ApiManagementId *string
 
 The ID of the API Management Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#api_management_id ApiManagementPolicyFragment#api_management_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#api_management_id | ApiManagementPolicyFragment#api_management_id}
 
 ---
 
@@ -1054,7 +1056,7 @@ Name *string
 
 The name which should be used for this API Management Policy Fragment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#name ApiManagementPolicyFragment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#name | ApiManagementPolicyFragment#name}
 
 ---
 
@@ -1068,7 +1070,7 @@ Value *string
 
 The value of the Policy Fragment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#value ApiManagementPolicyFragment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#value | ApiManagementPolicyFragment#value}
 
 ---
 
@@ -1082,7 +1084,7 @@ Description *string
 
 The description for the Policy Fragment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#description ApiManagementPolicyFragment#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#description | ApiManagementPolicyFragment#description}
 
 ---
 
@@ -1096,7 +1098,7 @@ Format *string
 
 The format of the Policy Fragment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#format ApiManagementPolicyFragment#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#format | ApiManagementPolicyFragment#format}
 
 ---
 
@@ -1108,7 +1110,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#id ApiManagementPolicyFragment#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#id | ApiManagementPolicyFragment#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1125,7 +1127,7 @@ Timeouts ApiManagementPolicyFragmentTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#timeouts ApiManagementPolicyFragment#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#timeouts | ApiManagementPolicyFragment#timeouts}
 
 ---
 
@@ -1148,10 +1150,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/apimanagementp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#create ApiManagementPolicyFragment#create}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#delete ApiManagementPolicyFragment#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#read ApiManagementPolicyFragment#read}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#update ApiManagementPolicyFragment#update}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#create \| ApiManagementPolicyFragment#create}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#delete \| ApiManagementPolicyFragment#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#read \| ApiManagementPolicyFragment#read}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#update \| ApiManagementPolicyFragment#update}. |
 
 ---
 
@@ -1163,7 +1165,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#create ApiManagementPolicyFragment#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#create | ApiManagementPolicyFragment#create}.
 
 ---
 
@@ -1175,7 +1177,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#delete ApiManagementPolicyFragment#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#delete | ApiManagementPolicyFragment#delete}.
 
 ---
 
@@ -1187,7 +1189,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#read ApiManagementPolicyFragment#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#read | ApiManagementPolicyFragment#read}.
 
 ---
 
@@ -1199,13 +1201,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#update ApiManagementPolicyFragment#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy_fragment#update | ApiManagementPolicyFragment#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiManagementPolicyFragmentTimeoutsOutputReference <a name="ApiManagementPolicyFragmentTimeoutsOutputReference" id="@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementPolicyFragment.ApiManagementPolicyFragmentTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### ApplicationInsightsWebTest <a name="ApplicationInsightsWebTest" id="@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTest"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test azurerm_application_insights_web_test}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test | azurerm_application_insights_web_test}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTest.Initializer"></a>
 
@@ -593,7 +595,7 @@ The construct id used in the generated config for the ApplicationInsightsWebTest
 
 The id of the existing ApplicationInsightsWebTest that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1160,7 +1162,7 @@ const applicationInsightsWebTestConfig: applicationInsightsWebTest.ApplicationIn
 | <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestConfig.property.description">description</a></code> | <code>string</code> | Purpose/user defined descriptive test for this WebTest. |
 | <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestConfig.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether the test is actively monitored. |
 | <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestConfig.property.frequency">frequency</a></code> | <code>number</code> | Interval in seconds between test runs for this WebTest. |
-| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#id ApplicationInsightsWebTest#id}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#id \| ApplicationInsightsWebTest#id}. |
 | <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestConfig.property.retryEnabled">retryEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Allow for retries should this WebTest fail. |
 | <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestConfig.property.timeout">timeout</a></code> | <code>number</code> | Seconds until this WebTest will timeout and fail. |
@@ -1248,7 +1250,7 @@ public readonly applicationInsightsId: string;
 
 The ID of the Application Insights component on which the WebTest operates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#application_insights_id ApplicationInsightsWebTest#application_insights_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#application_insights_id | ApplicationInsightsWebTest#application_insights_id}
 
 ---
 
@@ -1262,7 +1264,7 @@ public readonly configuration: string;
 
 An XML configuration specification for a WebTest ([see here for more information](https://learn.microsoft.com/rest/api/application-insights/webtests/createorupdate/)).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#configuration ApplicationInsightsWebTest#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#configuration | ApplicationInsightsWebTest#configuration}
 
 ---
 
@@ -1276,7 +1278,7 @@ public readonly geoLocations: string[];
 
 A list of where to physically run the tests from to give global coverage for accessibility of your application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#geo_locations ApplicationInsightsWebTest#geo_locations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#geo_locations | ApplicationInsightsWebTest#geo_locations}
 
 ---
 
@@ -1290,7 +1292,7 @@ public readonly kind: string;
 
 The kind of web test that this web test watches. Choices are `ping` and `multistep`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#kind ApplicationInsightsWebTest#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#kind | ApplicationInsightsWebTest#kind}
 
 ---
 
@@ -1304,7 +1306,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#location ApplicationInsightsWebTest#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#location | ApplicationInsightsWebTest#location}
 
 ---
 
@@ -1318,7 +1320,7 @@ public readonly name: string;
 
 The name of the Application Insights WebTest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#name ApplicationInsightsWebTest#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#name | ApplicationInsightsWebTest#name}
 
 ---
 
@@ -1332,7 +1334,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#resource_group_name ApplicationInsightsWebTest#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#resource_group_name | ApplicationInsightsWebTest#resource_group_name}
 
 ---
 
@@ -1346,7 +1348,7 @@ public readonly description: string;
 
 Purpose/user defined descriptive test for this WebTest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#description ApplicationInsightsWebTest#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#description | ApplicationInsightsWebTest#description}
 
 ---
 
@@ -1360,7 +1362,7 @@ public readonly enabled: boolean | IResolvable;
 
 Whether the test is actively monitored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#enabled ApplicationInsightsWebTest#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#enabled | ApplicationInsightsWebTest#enabled}
 
 ---
 
@@ -1374,7 +1376,7 @@ public readonly frequency: number;
 
 Interval in seconds between test runs for this WebTest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#frequency ApplicationInsightsWebTest#frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#frequency | ApplicationInsightsWebTest#frequency}
 
 ---
 
@@ -1386,7 +1388,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#id ApplicationInsightsWebTest#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#id | ApplicationInsightsWebTest#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1403,7 +1405,7 @@ public readonly retryEnabled: boolean | IResolvable;
 
 Allow for retries should this WebTest fail.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#retry_enabled ApplicationInsightsWebTest#retry_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#retry_enabled | ApplicationInsightsWebTest#retry_enabled}
 
 ---
 
@@ -1417,7 +1419,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#tags ApplicationInsightsWebTest#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#tags | ApplicationInsightsWebTest#tags}
 
 ---
 
@@ -1431,7 +1433,7 @@ public readonly timeout: number;
 
 Seconds until this WebTest will timeout and fail.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#timeout ApplicationInsightsWebTest#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#timeout | ApplicationInsightsWebTest#timeout}
 
 ---
 
@@ -1445,7 +1447,7 @@ public readonly timeouts: ApplicationInsightsWebTestTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#timeouts ApplicationInsightsWebTest#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#timeouts | ApplicationInsightsWebTest#timeouts}
 
 ---
 
@@ -1463,10 +1465,10 @@ const applicationInsightsWebTestTimeouts: applicationInsightsWebTest.Application
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#create ApplicationInsightsWebTest#create}. |
-| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#delete ApplicationInsightsWebTest#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#read ApplicationInsightsWebTest#read}. |
-| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#update ApplicationInsightsWebTest#update}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#create \| ApplicationInsightsWebTest#create}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#delete \| ApplicationInsightsWebTest#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#read \| ApplicationInsightsWebTest#read}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#update \| ApplicationInsightsWebTest#update}. |
 
 ---
 
@@ -1478,7 +1480,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#create ApplicationInsightsWebTest#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#create | ApplicationInsightsWebTest#create}.
 
 ---
 
@@ -1490,7 +1492,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#delete ApplicationInsightsWebTest#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#delete | ApplicationInsightsWebTest#delete}.
 
 ---
 
@@ -1502,7 +1504,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#read ApplicationInsightsWebTest#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#read | ApplicationInsightsWebTest#read}.
 
 ---
 
@@ -1514,13 +1516,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#update ApplicationInsightsWebTest#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_web_test#update | ApplicationInsightsWebTest#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApplicationInsightsWebTestTimeoutsOutputReference <a name="ApplicationInsightsWebTestTimeoutsOutputReference" id="@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationInsightsWebTest.ApplicationInsightsWebTestTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### NewRelicTagRule <a name="NewRelicTagRule" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule azurerm_new_relic_tag_rule}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule | azurerm_new_relic_tag_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRule.Initializer"></a>
 
@@ -619,7 +621,7 @@ The construct id used in the generated config for the NewRelicTagRule to import.
 
 The id of the existing NewRelicTagRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1053,7 +1055,7 @@ new NewRelicTagRuleConfig {
 | <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleConfig.property.monitorId">MonitorId</a></code> | <code>string</code> | The ID of the New Relic Monitor this Tag Rule should be created within. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleConfig.property.activityLogEnabled">ActivityLogEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether activity logs from Azure resources should be sent for the Monitor resource. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleConfig.property.azureActiveDirectoryLogEnabled">AzureActiveDirectoryLogEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether Azure Active Directory logs should be sent for the Monitor resource. |
-| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#id NewRelicTagRule#id}. |
+| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#id \| NewRelicTagRule#id}. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleConfig.property.logTagFilter">LogTagFilter</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleLogTagFilter">NewRelicTagRuleLogTagFilter</a>[]</code> | log_tag_filter block. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleConfig.property.metricEnabled">MetricEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether metrics should be sent for the Monitor resource. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleConfig.property.metricTagFilter">MetricTagFilter</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleMetricTagFilter">NewRelicTagRuleMetricTagFilter</a>[]</code> | metric_tag_filter block. |
@@ -1142,7 +1144,7 @@ public string MonitorId { get; set; }
 
 The ID of the New Relic Monitor this Tag Rule should be created within.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#monitor_id NewRelicTagRule#monitor_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#monitor_id | NewRelicTagRule#monitor_id}
 
 ---
 
@@ -1156,7 +1158,7 @@ public bool|IResolvable ActivityLogEnabled { get; set; }
 
 Whether activity logs from Azure resources should be sent for the Monitor resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#activity_log_enabled NewRelicTagRule#activity_log_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#activity_log_enabled | NewRelicTagRule#activity_log_enabled}
 
 ---
 
@@ -1170,7 +1172,7 @@ public bool|IResolvable AzureActiveDirectoryLogEnabled { get; set; }
 
 Whether Azure Active Directory logs should be sent for the Monitor resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#azure_active_directory_log_enabled NewRelicTagRule#azure_active_directory_log_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#azure_active_directory_log_enabled | NewRelicTagRule#azure_active_directory_log_enabled}
 
 ---
 
@@ -1182,7 +1184,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#id NewRelicTagRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#id | NewRelicTagRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1199,7 +1201,7 @@ public IResolvable|NewRelicTagRuleLogTagFilter[] LogTagFilter { get; set; }
 
 log_tag_filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#log_tag_filter NewRelicTagRule#log_tag_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#log_tag_filter | NewRelicTagRule#log_tag_filter}
 
 ---
 
@@ -1213,7 +1215,7 @@ public bool|IResolvable MetricEnabled { get; set; }
 
 Whether metrics should be sent for the Monitor resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#metric_enabled NewRelicTagRule#metric_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#metric_enabled | NewRelicTagRule#metric_enabled}
 
 ---
 
@@ -1227,7 +1229,7 @@ public IResolvable|NewRelicTagRuleMetricTagFilter[] MetricTagFilter { get; set; 
 
 metric_tag_filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#metric_tag_filter NewRelicTagRule#metric_tag_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#metric_tag_filter | NewRelicTagRule#metric_tag_filter}
 
 ---
 
@@ -1241,7 +1243,7 @@ public bool|IResolvable SubscriptionLogEnabled { get; set; }
 
 Whether subscription logs should be sent for the Monitor resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#subscription_log_enabled NewRelicTagRule#subscription_log_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#subscription_log_enabled | NewRelicTagRule#subscription_log_enabled}
 
 ---
 
@@ -1255,7 +1257,7 @@ public NewRelicTagRuleTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#timeouts NewRelicTagRule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#timeouts | NewRelicTagRule#timeouts}
 
 ---
 
@@ -1293,7 +1295,7 @@ public string Action { get; set; }
 
 Valid actions for a filtering tag. Exclusion takes priority over inclusion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#action NewRelicTagRule#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#action | NewRelicTagRule#action}
 
 ---
 
@@ -1307,7 +1309,7 @@ public string Name { get; set; }
 
 The name (also known as the key) of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#name NewRelicTagRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#name | NewRelicTagRule#name}
 
 ---
 
@@ -1321,7 +1323,7 @@ public string Value { get; set; }
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#value NewRelicTagRule#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#value | NewRelicTagRule#value}
 
 ---
 
@@ -1359,7 +1361,7 @@ public string Action { get; set; }
 
 Valid actions for a filtering tag. Exclusion takes priority over inclusion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#action NewRelicTagRule#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#action | NewRelicTagRule#action}
 
 ---
 
@@ -1373,7 +1375,7 @@ public string Name { get; set; }
 
 The name (also known as the key) of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#name NewRelicTagRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#name | NewRelicTagRule#name}
 
 ---
 
@@ -1387,7 +1389,7 @@ public string Value { get; set; }
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#value NewRelicTagRule#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#value | NewRelicTagRule#value}
 
 ---
 
@@ -1410,10 +1412,10 @@ new NewRelicTagRuleTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#create NewRelicTagRule#create}. |
-| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#delete NewRelicTagRule#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#read NewRelicTagRule#read}. |
-| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#update NewRelicTagRule#update}. |
+| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#create \| NewRelicTagRule#create}. |
+| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#delete \| NewRelicTagRule#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#read \| NewRelicTagRule#read}. |
+| <code><a href="#@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#update \| NewRelicTagRule#update}. |
 
 ---
 
@@ -1425,7 +1427,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#create NewRelicTagRule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#create | NewRelicTagRule#create}.
 
 ---
 
@@ -1437,7 +1439,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#delete NewRelicTagRule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#delete | NewRelicTagRule#delete}.
 
 ---
 
@@ -1449,7 +1451,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#read NewRelicTagRule#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#read | NewRelicTagRule#read}.
 
 ---
 
@@ -1461,13 +1463,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#update NewRelicTagRule#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#update | NewRelicTagRule#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NewRelicTagRuleLogTagFilterList <a name="NewRelicTagRuleLogTagFilterList" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleLogTagFilterList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleLogTagFilterList.Initializer"></a>
 
@@ -1628,6 +1632,8 @@ public IResolvable|NewRelicTagRuleLogTagFilter[] InternalValue { get; }
 
 
 ### NewRelicTagRuleLogTagFilterOutputReference <a name="NewRelicTagRuleLogTagFilterOutputReference" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleLogTagFilterOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleLogTagFilterOutputReference.Initializer"></a>
 
@@ -1962,6 +1968,8 @@ public IResolvable|NewRelicTagRuleLogTagFilter InternalValue { get; }
 
 ### NewRelicTagRuleMetricTagFilterList <a name="NewRelicTagRuleMetricTagFilterList" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleMetricTagFilterList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleMetricTagFilterList.Initializer"></a>
 
 ```csharp
@@ -2121,6 +2129,8 @@ public IResolvable|NewRelicTagRuleMetricTagFilter[] InternalValue { get; }
 
 
 ### NewRelicTagRuleMetricTagFilterOutputReference <a name="NewRelicTagRuleMetricTagFilterOutputReference" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleMetricTagFilterOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleMetricTagFilterOutputReference.Initializer"></a>
 
@@ -2454,6 +2464,8 @@ public IResolvable|NewRelicTagRuleMetricTagFilter InternalValue { get; }
 
 
 ### NewRelicTagRuleTimeoutsOutputReference <a name="NewRelicTagRuleTimeoutsOutputReference" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicTagRule.NewRelicTagRuleTimeoutsOutputReference.Initializer"></a>
 

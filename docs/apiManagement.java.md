@@ -4,7 +4,9 @@
 
 ### ApiManagement <a name="ApiManagement" id="@cdktn/provider-azurerm.apiManagement.ApiManagement"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management azurerm_api_management}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management | azurerm_api_management}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer"></a>
 
@@ -62,7 +64,7 @@ ApiManagement.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | The Azure Region in which to provision the resource. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#name ApiManagement#name}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#name \| ApiManagement#name}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.publisherEmail">publisherEmail</a></code> | <code>java.lang.String</code> | The email of publisher/company. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.publisherName">publisherName</a></code> | <code>java.lang.String</code> | The name of publisher/company. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.resourceGroupName">resourceGroupName</a></code> | <code>java.lang.String</code> | The name of the resource group in which to create the resource. |
@@ -73,7 +75,7 @@ ApiManagement.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.delegation">delegation</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementDelegation">ApiManagementDelegation</a></code> | delegation block. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.gatewayDisabled">gatewayDisabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether to disable the gateway in the main region. This is only supported when `additional_location` is set. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.hostnameConfiguration">hostnameConfiguration</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfiguration">ApiManagementHostnameConfiguration</a></code> | hostname_configuration block. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#id ApiManagement#id}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#id \| ApiManagement#id}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementIdentity">ApiManagementIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.minApiVersion">minApiVersion</a></code> | <code>java.lang.String</code> | The version which the control plane API calls to API Management service are limited with version equal to or newer than. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagement.Initializer.parameter.notificationSenderEmail">notificationSenderEmail</a></code> | <code>java.lang.String</code> | Email address from which the notification will be sent. |
@@ -158,7 +160,7 @@ Must be unique amongst siblings in the same scope
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#location ApiManagement#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#location | ApiManagement#location}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#name ApiManagement#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#name | ApiManagement#name}.
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The email of publisher/company.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#publisher_email ApiManagement#publisher_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#publisher_email | ApiManagement#publisher_email}
 
 ---
 
@@ -186,7 +188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of publisher/company.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#publisher_name ApiManagement#publisher_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#publisher_name | ApiManagement#publisher_name}
 
 ---
 
@@ -196,7 +198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#resource_group_name ApiManagement#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#resource_group_name | ApiManagement#resource_group_name}
 
 ---
 
@@ -208,7 +210,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The first part is the `name`. The second part is the `capacity` (e.g. the number of deployed units of the `sku`), which must be a positive `integer` (e.g. `Developer_1`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sku_name ApiManagement#sku_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sku_name | ApiManagement#sku_name}
 
 ---
 
@@ -218,7 +220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 additional_location block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#additional_location ApiManagement#additional_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#additional_location | ApiManagement#additional_location}
 
 ---
 
@@ -228,7 +230,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 certificate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate ApiManagement#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate | ApiManagement#certificate}
 
 ---
 
@@ -240,7 +242,7 @@ Whether to enforce a client certificate to be presented on each request to the g
 
 This is only supported when SKU type is `Consumption`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#client_certificate_enabled ApiManagement#client_certificate_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#client_certificate_enabled | ApiManagement#client_certificate_enabled}
 
 ---
 
@@ -250,7 +252,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 delegation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#delegation ApiManagement#delegation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#delegation | ApiManagement#delegation}
 
 ---
 
@@ -260,7 +262,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Whether to disable the gateway in the main region. This is only supported when `additional_location` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#gateway_disabled ApiManagement#gateway_disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#gateway_disabled | ApiManagement#gateway_disabled}
 
 ---
 
@@ -270,7 +272,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 hostname_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#hostname_configuration ApiManagement#hostname_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#hostname_configuration | ApiManagement#hostname_configuration}
 
 ---
 
@@ -278,7 +280,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#id ApiManagement#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#id | ApiManagement#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -291,7 +293,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#identity ApiManagement#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#identity | ApiManagement#identity}
 
 ---
 
@@ -301,7 +303,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The version which the control plane API calls to API Management service are limited with version equal to or newer than.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#min_api_version ApiManagement#min_api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#min_api_version | ApiManagement#min_api_version}
 
 ---
 
@@ -311,7 +313,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Email address from which the notification will be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#notification_sender_email ApiManagement#notification_sender_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#notification_sender_email | ApiManagement#notification_sender_email}
 
 ---
 
@@ -321,7 +323,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 protocols block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#protocols ApiManagement#protocols}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#protocols | ApiManagement#protocols}
 
 ---
 
@@ -331,7 +333,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 ID of a standard SKU IPv4 Public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_ip_address_id ApiManagement#public_ip_address_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_ip_address_id | ApiManagement#public_ip_address_id}
 
 ---
 
@@ -341,7 +343,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Whether public access to the service is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_network_access_enabled ApiManagement#public_network_access_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_network_access_enabled | ApiManagement#public_network_access_enabled}
 
 ---
 
@@ -351,7 +353,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 security block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#security ApiManagement#security}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#security | ApiManagement#security}
 
 ---
 
@@ -361,7 +363,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 sign_in block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sign_in ApiManagement#sign_in}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sign_in | ApiManagement#sign_in}
 
 ---
 
@@ -371,7 +373,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 sign_up block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sign_up ApiManagement#sign_up}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sign_up | ApiManagement#sign_up}
 
 ---
 
@@ -381,7 +383,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tags ApiManagement#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tags | ApiManagement#tags}
 
 ---
 
@@ -391,7 +393,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 tenant_access block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tenant_access ApiManagement#tenant_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tenant_access | ApiManagement#tenant_access}
 
 ---
 
@@ -401,7 +403,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#timeouts ApiManagement#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#timeouts | ApiManagement#timeouts}
 
 ---
 
@@ -411,7 +413,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 virtual_network_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_configuration ApiManagement#virtual_network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_configuration | ApiManagement#virtual_network_configuration}
 
 ---
 
@@ -421,7 +423,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of Virtual Network you want to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_type ApiManagement#virtual_network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_type | ApiManagement#virtual_network_type}
 
 ---
 
@@ -431,7 +433,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#zones ApiManagement#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#zones | ApiManagement#zones}
 
 ---
 
@@ -1225,7 +1227,7 @@ The construct id used in the generated config for the ApiManagement to import.
 
 The id of the existing ApiManagement that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2164,7 +2166,7 @@ public java.lang.String getLocation();
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#location ApiManagement#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#location | ApiManagement#location}
 
 ---
 
@@ -2178,7 +2180,7 @@ public java.lang.Number getCapacity();
 
 The number of compute units in this region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#capacity ApiManagement#capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#capacity | ApiManagement#capacity}
 
 ---
 
@@ -2194,7 +2196,7 @@ Only valid for an API Management service deployed in multiple locations.
 
 This can be used to disable the gateway in this additional location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#gateway_disabled ApiManagement#gateway_disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#gateway_disabled | ApiManagement#gateway_disabled}
 
 ---
 
@@ -2208,7 +2210,7 @@ public java.lang.String getPublicIpAddressId();
 
 ID of a standard SKU IPv4 Public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_ip_address_id ApiManagement#public_ip_address_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_ip_address_id | ApiManagement#public_ip_address_id}
 
 ---
 
@@ -2222,7 +2224,7 @@ public ApiManagementAdditionalLocationVirtualNetworkConfiguration getVirtualNetw
 
 virtual_network_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_configuration ApiManagement#virtual_network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_configuration | ApiManagement#virtual_network_configuration}
 
 ---
 
@@ -2236,7 +2238,7 @@ public java.util.List<java.lang.String> getZones();
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#zones ApiManagement#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#zones | ApiManagement#zones}
 
 ---
 
@@ -2270,7 +2272,7 @@ public java.lang.String getSubnetId();
 
 The ID of the subnet that will be used for the API Management.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#subnet_id ApiManagement#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#subnet_id | ApiManagement#subnet_id}
 
 ---
 
@@ -2308,7 +2310,7 @@ public java.lang.String getEncodedCertificate();
 
 The Base64 Encoded PFX or Base64 Encoded X.509 Certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#encoded_certificate ApiManagement#encoded_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#encoded_certificate | ApiManagement#encoded_certificate}
 
 ---
 
@@ -2322,7 +2324,7 @@ public java.lang.String getStoreName();
 
 The name of the Certificate Store where this certificate should be stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#store_name ApiManagement#store_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#store_name | ApiManagement#store_name}
 
 ---
 
@@ -2336,7 +2338,7 @@ public java.lang.String getCertificatePassword();
 
 The password for the certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password ApiManagement#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password | ApiManagement#certificate_password}
 
 ---
 
@@ -2398,7 +2400,7 @@ ApiManagementConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.location">location</a></code> | <code>java.lang.String</code> | The Azure Region in which to provision the resource. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#name ApiManagement#name}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#name \| ApiManagement#name}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.publisherEmail">publisherEmail</a></code> | <code>java.lang.String</code> | The email of publisher/company. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.publisherName">publisherName</a></code> | <code>java.lang.String</code> | The name of publisher/company. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>java.lang.String</code> | The name of the resource group in which to create the resource. |
@@ -2409,7 +2411,7 @@ ApiManagementConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.delegation">delegation</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementDelegation">ApiManagementDelegation</a></code> | delegation block. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.gatewayDisabled">gatewayDisabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether to disable the gateway in the main region. This is only supported when `additional_location` is set. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.hostnameConfiguration">hostnameConfiguration</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfiguration">ApiManagementHostnameConfiguration</a></code> | hostname_configuration block. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#id ApiManagement#id}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#id \| ApiManagement#id}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementIdentity">ApiManagementIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.minApiVersion">minApiVersion</a></code> | <code>java.lang.String</code> | The version which the control plane API calls to API Management service are limited with version equal to or newer than. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementConfig.property.notificationSenderEmail">notificationSenderEmail</a></code> | <code>java.lang.String</code> | Email address from which the notification will be sent. |
@@ -2508,7 +2510,7 @@ public java.lang.String getLocation();
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#location ApiManagement#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#location | ApiManagement#location}
 
 ---
 
@@ -2520,7 +2522,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#name ApiManagement#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#name | ApiManagement#name}.
 
 ---
 
@@ -2534,7 +2536,7 @@ public java.lang.String getPublisherEmail();
 
 The email of publisher/company.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#publisher_email ApiManagement#publisher_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#publisher_email | ApiManagement#publisher_email}
 
 ---
 
@@ -2548,7 +2550,7 @@ public java.lang.String getPublisherName();
 
 The name of publisher/company.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#publisher_name ApiManagement#publisher_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#publisher_name | ApiManagement#publisher_name}
 
 ---
 
@@ -2562,7 +2564,7 @@ public java.lang.String getResourceGroupName();
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#resource_group_name ApiManagement#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#resource_group_name | ApiManagement#resource_group_name}
 
 ---
 
@@ -2578,7 +2580,7 @@ public java.lang.String getSkuName();
 
 The first part is the `name`. The second part is the `capacity` (e.g. the number of deployed units of the `sku`), which must be a positive `integer` (e.g. `Developer_1`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sku_name ApiManagement#sku_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sku_name | ApiManagement#sku_name}
 
 ---
 
@@ -2592,7 +2594,7 @@ public IResolvable|java.util.List<ApiManagementAdditionalLocation> getAdditional
 
 additional_location block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#additional_location ApiManagement#additional_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#additional_location | ApiManagement#additional_location}
 
 ---
 
@@ -2606,7 +2608,7 @@ public IResolvable|java.util.List<ApiManagementCertificate> getCertificate();
 
 certificate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate ApiManagement#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate | ApiManagement#certificate}
 
 ---
 
@@ -2622,7 +2624,7 @@ Whether to enforce a client certificate to be presented on each request to the g
 
 This is only supported when SKU type is `Consumption`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#client_certificate_enabled ApiManagement#client_certificate_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#client_certificate_enabled | ApiManagement#client_certificate_enabled}
 
 ---
 
@@ -2636,7 +2638,7 @@ public ApiManagementDelegation getDelegation();
 
 delegation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#delegation ApiManagement#delegation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#delegation | ApiManagement#delegation}
 
 ---
 
@@ -2650,7 +2652,7 @@ public java.lang.Boolean|IResolvable getGatewayDisabled();
 
 Whether to disable the gateway in the main region. This is only supported when `additional_location` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#gateway_disabled ApiManagement#gateway_disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#gateway_disabled | ApiManagement#gateway_disabled}
 
 ---
 
@@ -2664,7 +2666,7 @@ public ApiManagementHostnameConfiguration getHostnameConfiguration();
 
 hostname_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#hostname_configuration ApiManagement#hostname_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#hostname_configuration | ApiManagement#hostname_configuration}
 
 ---
 
@@ -2676,7 +2678,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#id ApiManagement#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#id | ApiManagement#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2693,7 +2695,7 @@ public ApiManagementIdentity getIdentity();
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#identity ApiManagement#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#identity | ApiManagement#identity}
 
 ---
 
@@ -2707,7 +2709,7 @@ public java.lang.String getMinApiVersion();
 
 The version which the control plane API calls to API Management service are limited with version equal to or newer than.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#min_api_version ApiManagement#min_api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#min_api_version | ApiManagement#min_api_version}
 
 ---
 
@@ -2721,7 +2723,7 @@ public java.lang.String getNotificationSenderEmail();
 
 Email address from which the notification will be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#notification_sender_email ApiManagement#notification_sender_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#notification_sender_email | ApiManagement#notification_sender_email}
 
 ---
 
@@ -2735,7 +2737,7 @@ public ApiManagementProtocols getProtocols();
 
 protocols block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#protocols ApiManagement#protocols}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#protocols | ApiManagement#protocols}
 
 ---
 
@@ -2749,7 +2751,7 @@ public java.lang.String getPublicIpAddressId();
 
 ID of a standard SKU IPv4 Public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_ip_address_id ApiManagement#public_ip_address_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_ip_address_id | ApiManagement#public_ip_address_id}
 
 ---
 
@@ -2763,7 +2765,7 @@ public java.lang.Boolean|IResolvable getPublicNetworkAccessEnabled();
 
 Whether public access to the service is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_network_access_enabled ApiManagement#public_network_access_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#public_network_access_enabled | ApiManagement#public_network_access_enabled}
 
 ---
 
@@ -2777,7 +2779,7 @@ public ApiManagementSecurity getSecurity();
 
 security block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#security ApiManagement#security}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#security | ApiManagement#security}
 
 ---
 
@@ -2791,7 +2793,7 @@ public ApiManagementSignIn getSignIn();
 
 sign_in block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sign_in ApiManagement#sign_in}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sign_in | ApiManagement#sign_in}
 
 ---
 
@@ -2805,7 +2807,7 @@ public ApiManagementSignUp getSignUp();
 
 sign_up block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sign_up ApiManagement#sign_up}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#sign_up | ApiManagement#sign_up}
 
 ---
 
@@ -2819,7 +2821,7 @@ public java.util.Map<java.lang.String, java.lang.String> getTags();
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tags ApiManagement#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tags | ApiManagement#tags}
 
 ---
 
@@ -2833,7 +2835,7 @@ public ApiManagementTenantAccess getTenantAccess();
 
 tenant_access block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tenant_access ApiManagement#tenant_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tenant_access | ApiManagement#tenant_access}
 
 ---
 
@@ -2847,7 +2849,7 @@ public ApiManagementTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#timeouts ApiManagement#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#timeouts | ApiManagement#timeouts}
 
 ---
 
@@ -2861,7 +2863,7 @@ public ApiManagementVirtualNetworkConfiguration getVirtualNetworkConfiguration()
 
 virtual_network_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_configuration ApiManagement#virtual_network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_configuration | ApiManagement#virtual_network_configuration}
 
 ---
 
@@ -2875,7 +2877,7 @@ public java.lang.String getVirtualNetworkType();
 
 The type of Virtual Network you want to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_type ApiManagement#virtual_network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#virtual_network_type | ApiManagement#virtual_network_type}
 
 ---
 
@@ -2889,7 +2891,7 @@ public java.util.List<java.lang.String> getZones();
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#zones ApiManagement#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#zones | ApiManagement#zones}
 
 ---
 
@@ -2929,7 +2931,7 @@ public java.lang.Boolean|IResolvable getSubscriptionsEnabled();
 
 Whether subscription requests should be delegated to an external URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#subscriptions_enabled ApiManagement#subscriptions_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#subscriptions_enabled | ApiManagement#subscriptions_enabled}
 
 ---
 
@@ -2943,7 +2945,7 @@ public java.lang.String getUrl();
 
 The delegation URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#url ApiManagement#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#url | ApiManagement#url}
 
 ---
 
@@ -2957,7 +2959,7 @@ public java.lang.Boolean|IResolvable getUserRegistrationEnabled();
 
 Whether user registration requests should be delegated to an external URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#user_registration_enabled ApiManagement#user_registration_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#user_registration_enabled | ApiManagement#user_registration_enabled}
 
 ---
 
@@ -2971,7 +2973,7 @@ public java.lang.String getValidationKey();
 
 A base64-encoded validation key to validate, that a request is coming from Azure API Management.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#validation_key ApiManagement#validation_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#validation_key | ApiManagement#validation_key}
 
 ---
 
@@ -3013,7 +3015,7 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationDeveloperPor
 
 developer_portal block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#developer_portal ApiManagement#developer_portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#developer_portal | ApiManagement#developer_portal}
 
 ---
 
@@ -3027,7 +3029,7 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationManagement> 
 
 management block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#management ApiManagement#management}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#management | ApiManagement#management}
 
 ---
 
@@ -3041,7 +3043,7 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationPortal> getP
 
 portal block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#portal ApiManagement#portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#portal | ApiManagement#portal}
 
 ---
 
@@ -3055,7 +3057,7 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationProxy> getPr
 
 proxy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#proxy ApiManagement#proxy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#proxy | ApiManagement#proxy}
 
 ---
 
@@ -3069,7 +3071,7 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationScm> getScm(
 
 scm block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#scm ApiManagement#scm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#scm | ApiManagement#scm}
 
 ---
 
@@ -3113,7 +3115,7 @@ public java.lang.String getHostName();
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name ApiManagement#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name | ApiManagement#host_name}
 
 ---
 
@@ -3127,7 +3129,7 @@ public java.lang.String getCertificate();
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate ApiManagement#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate | ApiManagement#certificate}
 
 ---
 
@@ -3141,7 +3143,7 @@ public java.lang.String getCertificatePassword();
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password ApiManagement#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password | ApiManagement#certificate_password}
 
 ---
 
@@ -3155,7 +3157,7 @@ public java.lang.String getKeyVaultCertificateId();
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id ApiManagement#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id | ApiManagement#key_vault_certificate_id}
 
 ---
 
@@ -3169,7 +3171,7 @@ public java.lang.Boolean|IResolvable getNegotiateClientCertificate();
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate ApiManagement#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate | ApiManagement#negotiate_client_certificate}
 
 ---
 
@@ -3183,7 +3185,7 @@ public java.lang.String getSslKeyvaultIdentityClientId();
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id ApiManagement#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id | ApiManagement#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -3227,7 +3229,7 @@ public java.lang.String getHostName();
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name ApiManagement#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name | ApiManagement#host_name}
 
 ---
 
@@ -3241,7 +3243,7 @@ public java.lang.String getCertificate();
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate ApiManagement#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate | ApiManagement#certificate}
 
 ---
 
@@ -3255,7 +3257,7 @@ public java.lang.String getCertificatePassword();
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password ApiManagement#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password | ApiManagement#certificate_password}
 
 ---
 
@@ -3269,7 +3271,7 @@ public java.lang.String getKeyVaultCertificateId();
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id ApiManagement#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id | ApiManagement#key_vault_certificate_id}
 
 ---
 
@@ -3283,7 +3285,7 @@ public java.lang.Boolean|IResolvable getNegotiateClientCertificate();
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate ApiManagement#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate | ApiManagement#negotiate_client_certificate}
 
 ---
 
@@ -3297,7 +3299,7 @@ public java.lang.String getSslKeyvaultIdentityClientId();
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id ApiManagement#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id | ApiManagement#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -3341,7 +3343,7 @@ public java.lang.String getHostName();
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name ApiManagement#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name | ApiManagement#host_name}
 
 ---
 
@@ -3355,7 +3357,7 @@ public java.lang.String getCertificate();
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate ApiManagement#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate | ApiManagement#certificate}
 
 ---
 
@@ -3369,7 +3371,7 @@ public java.lang.String getCertificatePassword();
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password ApiManagement#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password | ApiManagement#certificate_password}
 
 ---
 
@@ -3383,7 +3385,7 @@ public java.lang.String getKeyVaultCertificateId();
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id ApiManagement#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id | ApiManagement#key_vault_certificate_id}
 
 ---
 
@@ -3397,7 +3399,7 @@ public java.lang.Boolean|IResolvable getNegotiateClientCertificate();
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate ApiManagement#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate | ApiManagement#negotiate_client_certificate}
 
 ---
 
@@ -3411,7 +3413,7 @@ public java.lang.String getSslKeyvaultIdentityClientId();
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id ApiManagement#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id | ApiManagement#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -3440,7 +3442,7 @@ ApiManagementHostnameConfigurationProxy.builder()
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxy.property.hostName">hostName</a></code> | <code>java.lang.String</code> | The host name to use. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxy.property.certificate">certificate</a></code> | <code>java.lang.String</code> | The Base64-encoded certificate. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxy.property.certificatePassword">certificatePassword</a></code> | <code>java.lang.String</code> | The password associated with the certificate provided above. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxy.property.defaultSslBinding">defaultSslBinding</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#default_ssl_binding ApiManagement#default_ssl_binding}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxy.property.defaultSslBinding">defaultSslBinding</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#default_ssl_binding \| ApiManagement#default_ssl_binding}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxy.property.keyVaultCertificateId">keyVaultCertificateId</a></code> | <code>java.lang.String</code> | The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxy.property.negotiateClientCertificate">negotiateClientCertificate</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether Client Certificate Negotiation should be enabled for this Hostname. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxy.property.sslKeyvaultIdentityClientId">sslKeyvaultIdentityClientId</a></code> | <code>java.lang.String</code> | The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate. |
@@ -3457,7 +3459,7 @@ public java.lang.String getHostName();
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name ApiManagement#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name | ApiManagement#host_name}
 
 ---
 
@@ -3471,7 +3473,7 @@ public java.lang.String getCertificate();
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate ApiManagement#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate | ApiManagement#certificate}
 
 ---
 
@@ -3485,7 +3487,7 @@ public java.lang.String getCertificatePassword();
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password ApiManagement#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password | ApiManagement#certificate_password}
 
 ---
 
@@ -3497,7 +3499,7 @@ public java.lang.Boolean|IResolvable getDefaultSslBinding();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#default_ssl_binding ApiManagement#default_ssl_binding}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#default_ssl_binding | ApiManagement#default_ssl_binding}.
 
 ---
 
@@ -3511,7 +3513,7 @@ public java.lang.String getKeyVaultCertificateId();
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id ApiManagement#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id | ApiManagement#key_vault_certificate_id}
 
 ---
 
@@ -3525,7 +3527,7 @@ public java.lang.Boolean|IResolvable getNegotiateClientCertificate();
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate ApiManagement#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate | ApiManagement#negotiate_client_certificate}
 
 ---
 
@@ -3539,7 +3541,7 @@ public java.lang.String getSslKeyvaultIdentityClientId();
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id ApiManagement#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id | ApiManagement#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -3583,7 +3585,7 @@ public java.lang.String getHostName();
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name ApiManagement#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#host_name | ApiManagement#host_name}
 
 ---
 
@@ -3597,7 +3599,7 @@ public java.lang.String getCertificate();
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate ApiManagement#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate | ApiManagement#certificate}
 
 ---
 
@@ -3611,7 +3613,7 @@ public java.lang.String getCertificatePassword();
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password ApiManagement#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#certificate_password | ApiManagement#certificate_password}
 
 ---
 
@@ -3625,7 +3627,7 @@ public java.lang.String getKeyVaultCertificateId();
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id ApiManagement#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#key_vault_certificate_id | ApiManagement#key_vault_certificate_id}
 
 ---
 
@@ -3639,7 +3641,7 @@ public java.lang.Boolean|IResolvable getNegotiateClientCertificate();
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate ApiManagement#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#negotiate_client_certificate | ApiManagement#negotiate_client_certificate}
 
 ---
 
@@ -3653,7 +3655,7 @@ public java.lang.String getSslKeyvaultIdentityClientId();
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id ApiManagement#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#ssl_keyvault_identity_client_id | ApiManagement#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -3689,7 +3691,7 @@ public java.lang.String getType();
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#type ApiManagement#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#type | ApiManagement#type}
 
 ---
 
@@ -3703,7 +3705,7 @@ public java.util.List<java.lang.String> getIdentityIds();
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#identity_ids ApiManagement#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#identity_ids | ApiManagement#identity_ids}
 
 ---
 
@@ -3737,7 +3739,7 @@ public java.lang.Boolean|IResolvable getHttp2Enabled();
 
 Whether HTTP/2 should be supported by the API Management Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#http2_enabled ApiManagement#http2_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#http2_enabled | ApiManagement#http2_enabled}
 
 ---
 
@@ -3803,7 +3805,7 @@ public java.lang.Boolean|IResolvable getBackendSsl30Enabled();
 
 Whether SSL 3.0 should be enabled on the backend of the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#backend_ssl30_enabled ApiManagement#backend_ssl30_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#backend_ssl30_enabled | ApiManagement#backend_ssl30_enabled}
 
 ---
 
@@ -3817,7 +3819,7 @@ public java.lang.Boolean|IResolvable getBackendTls10Enabled();
 
 Whether TLS 1.0 should be enabled on the backend of the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#backend_tls10_enabled ApiManagement#backend_tls10_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#backend_tls10_enabled | ApiManagement#backend_tls10_enabled}
 
 ---
 
@@ -3831,7 +3833,7 @@ public java.lang.Boolean|IResolvable getBackendTls11Enabled();
 
 Whether TLS 1.1 should be enabled on the backend of the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#backend_tls11_enabled ApiManagement#backend_tls11_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#backend_tls11_enabled | ApiManagement#backend_tls11_enabled}
 
 ---
 
@@ -3845,7 +3847,7 @@ public java.lang.Boolean|IResolvable getFrontendSsl30Enabled();
 
 Whether SSL 3.0 should be enabled on the frontend of the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#frontend_ssl30_enabled ApiManagement#frontend_ssl30_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#frontend_ssl30_enabled | ApiManagement#frontend_ssl30_enabled}
 
 ---
 
@@ -3859,7 +3861,7 @@ public java.lang.Boolean|IResolvable getFrontendTls10Enabled();
 
 Whether TLS 1.0 should be enabled on the frontend of the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#frontend_tls10_enabled ApiManagement#frontend_tls10_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#frontend_tls10_enabled | ApiManagement#frontend_tls10_enabled}
 
 ---
 
@@ -3873,7 +3875,7 @@ public java.lang.Boolean|IResolvable getFrontendTls11Enabled();
 
 Whether TLS 1.1 should be enabled on the frontend of the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#frontend_tls11_enabled ApiManagement#frontend_tls11_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#frontend_tls11_enabled | ApiManagement#frontend_tls11_enabled}
 
 ---
 
@@ -3887,7 +3889,7 @@ public java.lang.Boolean|IResolvable getTlsEcdheEcdsaWithAes128CbcShaCiphersEnab
 
 Whether the `TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_ecdhe_ecdsa_with_aes128_cbc_sha_ciphers_enabled ApiManagement#tls_ecdhe_ecdsa_with_aes128_cbc_sha_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_ecdhe_ecdsa_with_aes128_cbc_sha_ciphers_enabled | ApiManagement#tls_ecdhe_ecdsa_with_aes128_cbc_sha_ciphers_enabled}
 
 ---
 
@@ -3901,7 +3903,7 @@ public java.lang.Boolean|IResolvable getTlsEcdheEcdsaWithAes256CbcShaCiphersEnab
 
 Whether the `TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_ecdhe_ecdsa_with_aes256_cbc_sha_ciphers_enabled ApiManagement#tls_ecdhe_ecdsa_with_aes256_cbc_sha_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_ecdhe_ecdsa_with_aes256_cbc_sha_ciphers_enabled | ApiManagement#tls_ecdhe_ecdsa_with_aes256_cbc_sha_ciphers_enabled}
 
 ---
 
@@ -3915,7 +3917,7 @@ public java.lang.Boolean|IResolvable getTlsEcdheRsaWithAes128CbcShaCiphersEnable
 
 Whether the `TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_ecdhe_rsa_with_aes128_cbc_sha_ciphers_enabled ApiManagement#tls_ecdhe_rsa_with_aes128_cbc_sha_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_ecdhe_rsa_with_aes128_cbc_sha_ciphers_enabled | ApiManagement#tls_ecdhe_rsa_with_aes128_cbc_sha_ciphers_enabled}
 
 ---
 
@@ -3929,7 +3931,7 @@ public java.lang.Boolean|IResolvable getTlsEcdheRsaWithAes256CbcShaCiphersEnable
 
 Whether the `TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_ecdhe_rsa_with_aes256_cbc_sha_ciphers_enabled ApiManagement#tls_ecdhe_rsa_with_aes256_cbc_sha_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_ecdhe_rsa_with_aes256_cbc_sha_ciphers_enabled | ApiManagement#tls_ecdhe_rsa_with_aes256_cbc_sha_ciphers_enabled}
 
 ---
 
@@ -3943,7 +3945,7 @@ public java.lang.Boolean|IResolvable getTlsRsaWithAes128CbcSha256CiphersEnabled(
 
 Whether the `TLS_RSA_WITH_AES_128_CBC_SHA256` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes128_cbc_sha256_ciphers_enabled ApiManagement#tls_rsa_with_aes128_cbc_sha256_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes128_cbc_sha256_ciphers_enabled | ApiManagement#tls_rsa_with_aes128_cbc_sha256_ciphers_enabled}
 
 ---
 
@@ -3957,7 +3959,7 @@ public java.lang.Boolean|IResolvable getTlsRsaWithAes128CbcShaCiphersEnabled();
 
 Whether the `TLS_RSA_WITH_AES_128_CBC_SHA` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes128_cbc_sha_ciphers_enabled ApiManagement#tls_rsa_with_aes128_cbc_sha_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes128_cbc_sha_ciphers_enabled | ApiManagement#tls_rsa_with_aes128_cbc_sha_ciphers_enabled}
 
 ---
 
@@ -3971,7 +3973,7 @@ public java.lang.Boolean|IResolvable getTlsRsaWithAes128GcmSha256CiphersEnabled(
 
 Whether the `TLS_RSA_WITH_AES_128_GCM_SHA256` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes128_gcm_sha256_ciphers_enabled ApiManagement#tls_rsa_with_aes128_gcm_sha256_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes128_gcm_sha256_ciphers_enabled | ApiManagement#tls_rsa_with_aes128_gcm_sha256_ciphers_enabled}
 
 ---
 
@@ -3985,7 +3987,7 @@ public java.lang.Boolean|IResolvable getTlsRsaWithAes256CbcSha256CiphersEnabled(
 
 Whether the `TLS_RSA_WITH_AES_256_CBC_SHA256` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes256_cbc_sha256_ciphers_enabled ApiManagement#tls_rsa_with_aes256_cbc_sha256_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes256_cbc_sha256_ciphers_enabled | ApiManagement#tls_rsa_with_aes256_cbc_sha256_ciphers_enabled}
 
 ---
 
@@ -3999,7 +4001,7 @@ public java.lang.Boolean|IResolvable getTlsRsaWithAes256CbcShaCiphersEnabled();
 
 Whether the `TLS_RSA_WITH_AES_256_CBC_SHA` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes256_cbc_sha_ciphers_enabled ApiManagement#tls_rsa_with_aes256_cbc_sha_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes256_cbc_sha_ciphers_enabled | ApiManagement#tls_rsa_with_aes256_cbc_sha_ciphers_enabled}
 
 ---
 
@@ -4013,7 +4015,7 @@ public java.lang.Boolean|IResolvable getTlsRsaWithAes256GcmSha384CiphersEnabled(
 
 Whether the `TLS_RSA_WITH_AES_256_GCM_SHA384` cipher should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes256_gcm_sha384_ciphers_enabled ApiManagement#tls_rsa_with_aes256_gcm_sha384_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#tls_rsa_with_aes256_gcm_sha384_ciphers_enabled | ApiManagement#tls_rsa_with_aes256_gcm_sha384_ciphers_enabled}
 
 ---
 
@@ -4027,7 +4029,7 @@ public java.lang.Boolean|IResolvable getTripleDesCiphersEnabled();
 
 Whether the `TLS_RSA_WITH_3DES_EDE_CBC_SHA` cipher should be enabled for alL TLS versions (1.0, 1.1 and 1.2).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#triple_des_ciphers_enabled ApiManagement#triple_des_ciphers_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#triple_des_ciphers_enabled | ApiManagement#triple_des_ciphers_enabled}
 
 ---
 
@@ -4061,7 +4063,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether anonymous users should be redirected to the sign in page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#enabled ApiManagement#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#enabled | ApiManagement#enabled}
 
 ---
 
@@ -4097,7 +4099,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether users can sign up on the development portal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#enabled ApiManagement#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#enabled | ApiManagement#enabled}
 
 ---
 
@@ -4111,7 +4113,7 @@ public ApiManagementSignUpTermsOfService getTermsOfService();
 
 terms_of_service block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#terms_of_service ApiManagement#terms_of_service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#terms_of_service | ApiManagement#terms_of_service}
 
 ---
 
@@ -4149,7 +4151,7 @@ public java.lang.Boolean|IResolvable getConsentRequired();
 
 Whether the user should be asked for consent during sign up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#consent_required ApiManagement#consent_required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#consent_required | ApiManagement#consent_required}
 
 ---
 
@@ -4163,7 +4165,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether Terms of Service should be displayed during sign up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#enabled ApiManagement#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#enabled | ApiManagement#enabled}
 
 ---
 
@@ -4177,7 +4179,7 @@ public java.lang.String getText();
 
 The Terms of Service which users are required to agree to before signing up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#text ApiManagement#text}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#text | ApiManagement#text}
 
 ---
 
@@ -4211,7 +4213,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether the access to the management API should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#enabled ApiManagement#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#enabled | ApiManagement#enabled}
 
 ---
 
@@ -4234,10 +4236,10 @@ ApiManagementTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#create ApiManagement#create}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#delete ApiManagement#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#read ApiManagement#read}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#update ApiManagement#update}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#create \| ApiManagement#create}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#delete \| ApiManagement#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#read \| ApiManagement#read}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagement.ApiManagementTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#update \| ApiManagement#update}. |
 
 ---
 
@@ -4249,7 +4251,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#create ApiManagement#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#create | ApiManagement#create}.
 
 ---
 
@@ -4261,7 +4263,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#delete ApiManagement#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#delete | ApiManagement#delete}.
 
 ---
 
@@ -4273,7 +4275,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#read ApiManagement#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#read | ApiManagement#read}.
 
 ---
 
@@ -4285,7 +4287,7 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#update ApiManagement#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#update | ApiManagement#update}.
 
 ---
 
@@ -4319,13 +4321,15 @@ public java.lang.String getSubnetId();
 
 The ID of the subnet that will be used for the API Management.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#subnet_id ApiManagement#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#subnet_id | ApiManagement#subnet_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiManagementAdditionalLocationList <a name="ApiManagementAdditionalLocationList" id="@cdktn/provider-azurerm.apiManagement.ApiManagementAdditionalLocationList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementAdditionalLocationList.Initializer"></a>
 
@@ -4486,6 +4490,8 @@ public IResolvable|java.util.List<ApiManagementAdditionalLocation> getInternalVa
 
 
 ### ApiManagementAdditionalLocationOutputReference <a name="ApiManagementAdditionalLocationOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementAdditionalLocationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementAdditionalLocationOutputReference.Initializer"></a>
 
@@ -4967,6 +4973,8 @@ public IResolvable|ApiManagementAdditionalLocation getInternalValue();
 
 ### ApiManagementAdditionalLocationVirtualNetworkConfigurationOutputReference <a name="ApiManagementAdditionalLocationVirtualNetworkConfigurationOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementAdditionalLocationVirtualNetworkConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementAdditionalLocationVirtualNetworkConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -5238,6 +5246,8 @@ public ApiManagementAdditionalLocationVirtualNetworkConfiguration getInternalVal
 
 ### ApiManagementCertificateList <a name="ApiManagementCertificateList" id="@cdktn/provider-azurerm.apiManagement.ApiManagementCertificateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementCertificateList.Initializer"></a>
 
 ```java
@@ -5397,6 +5407,8 @@ public IResolvable|java.util.List<ApiManagementCertificate> getInternalValue();
 
 
 ### ApiManagementCertificateOutputReference <a name="ApiManagementCertificateOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementCertificateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementCertificateOutputReference.Initializer"></a>
 
@@ -5771,6 +5783,8 @@ public IResolvable|ApiManagementCertificate getInternalValue();
 
 ### ApiManagementDelegationOutputReference <a name="ApiManagementDelegationOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementDelegationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementDelegationOutputReference.Initializer"></a>
 
 ```java
@@ -6136,6 +6150,8 @@ public ApiManagementDelegation getInternalValue();
 
 ### ApiManagementHostnameConfigurationDeveloperPortalList <a name="ApiManagementHostnameConfigurationDeveloperPortalList" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationDeveloperPortalList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationDeveloperPortalList.Initializer"></a>
 
 ```java
@@ -6295,6 +6311,8 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationDeveloperPor
 
 
 ### ApiManagementHostnameConfigurationDeveloperPortalOutputReference <a name="ApiManagementHostnameConfigurationDeveloperPortalOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationDeveloperPortalOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationDeveloperPortalOutputReference.Initializer"></a>
 
@@ -6785,6 +6803,8 @@ public IResolvable|ApiManagementHostnameConfigurationDeveloperPortal getInternal
 
 ### ApiManagementHostnameConfigurationManagementList <a name="ApiManagementHostnameConfigurationManagementList" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationManagementList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationManagementList.Initializer"></a>
 
 ```java
@@ -6944,6 +6964,8 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationManagement> 
 
 
 ### ApiManagementHostnameConfigurationManagementOutputReference <a name="ApiManagementHostnameConfigurationManagementOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationManagementOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationManagementOutputReference.Initializer"></a>
 
@@ -7434,6 +7456,8 @@ public IResolvable|ApiManagementHostnameConfigurationManagement getInternalValue
 
 ### ApiManagementHostnameConfigurationOutputReference <a name="ApiManagementHostnameConfigurationOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -7893,6 +7917,8 @@ public ApiManagementHostnameConfiguration getInternalValue();
 
 ### ApiManagementHostnameConfigurationPortalList <a name="ApiManagementHostnameConfigurationPortalList" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationPortalList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationPortalList.Initializer"></a>
 
 ```java
@@ -8052,6 +8078,8 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationPortal> getI
 
 
 ### ApiManagementHostnameConfigurationPortalOutputReference <a name="ApiManagementHostnameConfigurationPortalOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationPortalOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationPortalOutputReference.Initializer"></a>
 
@@ -8542,6 +8570,8 @@ public IResolvable|ApiManagementHostnameConfigurationPortal getInternalValue();
 
 ### ApiManagementHostnameConfigurationProxyList <a name="ApiManagementHostnameConfigurationProxyList" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxyList.Initializer"></a>
 
 ```java
@@ -8701,6 +8731,8 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationProxy> getIn
 
 
 ### ApiManagementHostnameConfigurationProxyOutputReference <a name="ApiManagementHostnameConfigurationProxyOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationProxyOutputReference.Initializer"></a>
 
@@ -9220,6 +9252,8 @@ public IResolvable|ApiManagementHostnameConfigurationProxy getInternalValue();
 
 ### ApiManagementHostnameConfigurationScmList <a name="ApiManagementHostnameConfigurationScmList" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationScmList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationScmList.Initializer"></a>
 
 ```java
@@ -9379,6 +9413,8 @@ public IResolvable|java.util.List<ApiManagementHostnameConfigurationScm> getInte
 
 
 ### ApiManagementHostnameConfigurationScmOutputReference <a name="ApiManagementHostnameConfigurationScmOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationScmOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementHostnameConfigurationScmOutputReference.Initializer"></a>
 
@@ -9869,6 +9905,8 @@ public IResolvable|ApiManagementHostnameConfigurationScm getInternalValue();
 
 ### ApiManagementIdentityOutputReference <a name="ApiManagementIdentityOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementIdentityOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementIdentityOutputReference.Initializer"></a>
 
 ```java
@@ -10191,6 +10229,8 @@ public ApiManagementIdentity getInternalValue();
 
 ### ApiManagementProtocolsOutputReference <a name="ApiManagementProtocolsOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementProtocolsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementProtocolsOutputReference.Initializer"></a>
 
 ```java
@@ -10468,6 +10508,8 @@ public ApiManagementProtocols getInternalValue();
 
 
 ### ApiManagementSecurityOutputReference <a name="ApiManagementSecurityOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementSecurityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementSecurityOutputReference.Initializer"></a>
 
@@ -11211,6 +11253,8 @@ public ApiManagementSecurity getInternalValue();
 
 ### ApiManagementSignInOutputReference <a name="ApiManagementSignInOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementSignInOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementSignInOutputReference.Initializer"></a>
 
 ```java
@@ -11481,6 +11525,8 @@ public ApiManagementSignIn getInternalValue();
 
 
 ### ApiManagementSignUpOutputReference <a name="ApiManagementSignUpOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementSignUpOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementSignUpOutputReference.Initializer"></a>
 
@@ -11787,6 +11833,8 @@ public ApiManagementSignUp getInternalValue();
 
 
 ### ApiManagementSignUpTermsOfServiceOutputReference <a name="ApiManagementSignUpTermsOfServiceOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementSignUpTermsOfServiceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementSignUpTermsOfServiceOutputReference.Initializer"></a>
 
@@ -12110,6 +12158,8 @@ public ApiManagementSignUpTermsOfService getInternalValue();
 
 ### ApiManagementTenantAccessOutputReference <a name="ApiManagementTenantAccessOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementTenantAccessOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementTenantAccessOutputReference.Initializer"></a>
 
 ```java
@@ -12413,6 +12463,8 @@ public ApiManagementTenantAccess getInternalValue();
 
 
 ### ApiManagementTimeoutsOutputReference <a name="ApiManagementTimeoutsOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementTimeoutsOutputReference.Initializer"></a>
 
@@ -12778,6 +12830,8 @@ public IResolvable|ApiManagementTimeouts getInternalValue();
 
 
 ### ApiManagementVirtualNetworkConfigurationOutputReference <a name="ApiManagementVirtualNetworkConfigurationOutputReference" id="@cdktn/provider-azurerm.apiManagement.ApiManagementVirtualNetworkConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagement.ApiManagementVirtualNetworkConfigurationOutputReference.Initializer"></a>
 

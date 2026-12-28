@@ -4,7 +4,9 @@
 
 ### ApiManagementTag <a name="ApiManagementTag" id="@cdktn/provider-azurerm.apiManagementTag.ApiManagementTag"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag azurerm_api_management_tag}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag | azurerm_api_management_tag}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementTag.ApiManagementTag.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the ApiManagementTag to import
 
 The id of the existing ApiManagementTag that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -887,7 +889,7 @@ const apiManagementTagConfig: apiManagementTag.ApiManagementTagConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagConfig.property.apiManagementId">apiManagementId</a></code> | <code>string</code> | The ID of the API Management. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagConfig.property.name">name</a></code> | <code>string</code> | The name which should be used for this API Management Tag. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagConfig.property.displayName">displayName</a></code> | <code>string</code> | The display name of the API Management Tag. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#id ApiManagementTag#id}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#id \| ApiManagementTag#id}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeouts">ApiManagementTagTimeouts</a></code> | timeouts block. |
 
 ---
@@ -972,7 +974,7 @@ public readonly apiManagementId: string;
 
 The ID of the API Management.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#api_management_id ApiManagementTag#api_management_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#api_management_id | ApiManagementTag#api_management_id}
 
 ---
 
@@ -988,7 +990,7 @@ The name which should be used for this API Management Tag.
 
 The name must be unique in the API Management Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#name ApiManagementTag#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#name | ApiManagementTag#name}
 
 ---
 
@@ -1002,7 +1004,7 @@ public readonly displayName: string;
 
 The display name of the API Management Tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#display_name ApiManagementTag#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#display_name | ApiManagementTag#display_name}
 
 ---
 
@@ -1014,7 +1016,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#id ApiManagementTag#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#id | ApiManagementTag#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1031,7 +1033,7 @@ public readonly timeouts: ApiManagementTagTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#timeouts ApiManagementTag#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#timeouts | ApiManagementTag#timeouts}
 
 ---
 
@@ -1049,10 +1051,10 @@ const apiManagementTagTimeouts: apiManagementTag.ApiManagementTagTimeouts = { ..
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#create ApiManagementTag#create}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#delete ApiManagementTag#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#read ApiManagementTag#read}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#update ApiManagementTag#update}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#create \| ApiManagementTag#create}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#delete \| ApiManagementTag#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#read \| ApiManagementTag#read}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#update \| ApiManagementTag#update}. |
 
 ---
 
@@ -1064,7 +1066,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#create ApiManagementTag#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#create | ApiManagementTag#create}.
 
 ---
 
@@ -1076,7 +1078,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#delete ApiManagementTag#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#delete | ApiManagementTag#delete}.
 
 ---
 
@@ -1088,7 +1090,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#read ApiManagementTag#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#read | ApiManagementTag#read}.
 
 ---
 
@@ -1100,13 +1102,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#update ApiManagementTag#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_tag#update | ApiManagementTag#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiManagementTagTimeoutsOutputReference <a name="ApiManagementTagTimeoutsOutputReference" id="@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementTag.ApiManagementTagTimeoutsOutputReference.Initializer"></a>
 

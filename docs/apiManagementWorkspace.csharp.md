@@ -4,7 +4,9 @@
 
 ### ApiManagementWorkspace <a name="ApiManagementWorkspace" id="@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace azurerm_api_management_workspace}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace | azurerm_api_management_workspace}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspace.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the ApiManagementWorkspace to 
 
 The id of the existing ApiManagementWorkspace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -924,7 +926,7 @@ new ApiManagementWorkspaceConfig {
 | <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceConfig.property.displayName">DisplayName</a></code> | <code>string</code> | The display name of the API Management Workspace. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceConfig.property.name">Name</a></code> | <code>string</code> | The name which should be used for this API Management Workspace. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceConfig.property.description">Description</a></code> | <code>string</code> | The description of the API Management Workspace. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#id ApiManagementWorkspace#id}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#id \| ApiManagementWorkspace#id}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeouts">ApiManagementWorkspaceTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1009,7 +1011,7 @@ public string ApiManagementId { get; set; }
 
 The ID of the API Management Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#api_management_id ApiManagementWorkspace#api_management_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#api_management_id | ApiManagementWorkspace#api_management_id}
 
 ---
 
@@ -1023,7 +1025,7 @@ public string DisplayName { get; set; }
 
 The display name of the API Management Workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#display_name ApiManagementWorkspace#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#display_name | ApiManagementWorkspace#display_name}
 
 ---
 
@@ -1037,7 +1039,7 @@ public string Name { get; set; }
 
 The name which should be used for this API Management Workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#name ApiManagementWorkspace#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#name | ApiManagementWorkspace#name}
 
 ---
 
@@ -1051,7 +1053,7 @@ public string Description { get; set; }
 
 The description of the API Management Workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#description ApiManagementWorkspace#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#description | ApiManagementWorkspace#description}
 
 ---
 
@@ -1063,7 +1065,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#id ApiManagementWorkspace#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#id | ApiManagementWorkspace#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1080,7 +1082,7 @@ public ApiManagementWorkspaceTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#timeouts ApiManagementWorkspace#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#timeouts | ApiManagementWorkspace#timeouts}
 
 ---
 
@@ -1103,10 +1105,10 @@ new ApiManagementWorkspaceTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#create ApiManagementWorkspace#create}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#delete ApiManagementWorkspace#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#read ApiManagementWorkspace#read}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#update ApiManagementWorkspace#update}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#create \| ApiManagementWorkspace#create}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#delete \| ApiManagementWorkspace#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#read \| ApiManagementWorkspace#read}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#update \| ApiManagementWorkspace#update}. |
 
 ---
 
@@ -1118,7 +1120,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#create ApiManagementWorkspace#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#create | ApiManagementWorkspace#create}.
 
 ---
 
@@ -1130,7 +1132,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#delete ApiManagementWorkspace#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#delete | ApiManagementWorkspace#delete}.
 
 ---
 
@@ -1142,7 +1144,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#read ApiManagementWorkspace#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#read | ApiManagementWorkspace#read}.
 
 ---
 
@@ -1154,13 +1156,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#update ApiManagementWorkspace#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_workspace#update | ApiManagementWorkspace#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiManagementWorkspaceTimeoutsOutputReference <a name="ApiManagementWorkspaceTimeoutsOutputReference" id="@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementWorkspace.ApiManagementWorkspaceTimeoutsOutputReference.Initializer"></a>
 

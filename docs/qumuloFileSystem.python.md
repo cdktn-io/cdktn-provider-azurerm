@@ -4,7 +4,9 @@
 
 ### QumuloFileSystem <a name="QumuloFileSystem" id="@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system azurerm_qumulo_file_system}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system | azurerm_qumulo_file_system}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem.Initializer"></a>
 
@@ -57,7 +59,7 @@ qumuloFileSystem.QumuloFileSystem(
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem.Initializer.parameter.storageSku">storage_sku</a></code> | <code>str</code> | The storage SKU. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem.Initializer.parameter.subnetId">subnet_id</a></code> | <code>str</code> | The delegated subnet ID for VNet injection. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem.Initializer.parameter.zone">zone</a></code> | <code>str</code> | The availability zone to deploy to. |
-| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#id QumuloFileSystem#id}. |
+| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#id \| QumuloFileSystem#id}. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem.Initializer.parameter.offerId">offer_id</a></code> | <code>str</code> | The marketplace offer ID. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem.Initializer.parameter.planId">plan_id</a></code> | <code>str</code> | The marketplace plan ID. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystem.Initializer.parameter.publisherId">publisher_id</a></code> | <code>str</code> | The marketplace publisher ID. |
@@ -132,7 +134,7 @@ Must be unique amongst siblings in the same scope
 
 The initial administrator password of the Azure Native Qumulo Scalable File System.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#admin_password QumuloFileSystem#admin_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#admin_password | QumuloFileSystem#admin_password}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The email address used for the Azure Native Qumulo Scalable File System.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#email QumuloFileSystem#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#email | QumuloFileSystem#email}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#location QumuloFileSystem#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#location | QumuloFileSystem#location}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of this Azure Native Qumulo Scalable File System resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#name QumuloFileSystem#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#name | QumuloFileSystem#name}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#resource_group_name QumuloFileSystem#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#resource_group_name | QumuloFileSystem#resource_group_name}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The storage SKU.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#storage_sku QumuloFileSystem#storage_sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#storage_sku | QumuloFileSystem#storage_sku}
 
 ---
 
@@ -192,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The delegated subnet ID for VNet injection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#subnet_id QumuloFileSystem#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#subnet_id | QumuloFileSystem#subnet_id}
 
 ---
 
@@ -202,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The availability zone to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#zone QumuloFileSystem#zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#zone | QumuloFileSystem#zone}
 
 ---
 
@@ -210,7 +212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#id QumuloFileSystem#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#id | QumuloFileSystem#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -223,7 +225,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The marketplace offer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#offer_id QumuloFileSystem#offer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#offer_id | QumuloFileSystem#offer_id}
 
 ---
 
@@ -233,7 +235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The marketplace plan ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#plan_id QumuloFileSystem#plan_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#plan_id | QumuloFileSystem#plan_id}
 
 ---
 
@@ -243,7 +245,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The marketplace publisher ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#publisher_id QumuloFileSystem#publisher_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#publisher_id | QumuloFileSystem#publisher_id}
 
 ---
 
@@ -253,7 +255,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#tags QumuloFileSystem#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#tags | QumuloFileSystem#tags}
 
 ---
 
@@ -263,7 +265,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#timeouts QumuloFileSystem#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#timeouts | QumuloFileSystem#timeouts}
 
 ---
 
@@ -707,7 +709,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#create QumuloFileSystem#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#create | QumuloFileSystem#create}.
 
 ---
 
@@ -715,7 +717,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#delete QumuloFileSystem#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#delete | QumuloFileSystem#delete}.
 
 ---
 
@@ -723,7 +725,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#read QumuloFileSystem#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#read | QumuloFileSystem#read}.
 
 ---
 
@@ -731,7 +733,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#update QumuloFileSystem#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#update | QumuloFileSystem#update}.
 
 ---
 
@@ -885,7 +887,7 @@ The construct id used in the generated config for the QumuloFileSystem to import
 
 The id of the existing QumuloFileSystem that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1439,7 +1441,7 @@ qumuloFileSystem.QumuloFileSystemConfig(
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemConfig.property.storageSku">storage_sku</a></code> | <code>str</code> | The storage SKU. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemConfig.property.subnetId">subnet_id</a></code> | <code>str</code> | The delegated subnet ID for VNet injection. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemConfig.property.zone">zone</a></code> | <code>str</code> | The availability zone to deploy to. |
-| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#id QumuloFileSystem#id}. |
+| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#id \| QumuloFileSystem#id}. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemConfig.property.offerId">offer_id</a></code> | <code>str</code> | The marketplace offer ID. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemConfig.property.planId">plan_id</a></code> | <code>str</code> | The marketplace plan ID. |
 | <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemConfig.property.publisherId">publisher_id</a></code> | <code>str</code> | The marketplace publisher ID. |
@@ -1528,7 +1530,7 @@ admin_password: str
 
 The initial administrator password of the Azure Native Qumulo Scalable File System.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#admin_password QumuloFileSystem#admin_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#admin_password | QumuloFileSystem#admin_password}
 
 ---
 
@@ -1542,7 +1544,7 @@ email: str
 
 The email address used for the Azure Native Qumulo Scalable File System.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#email QumuloFileSystem#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#email | QumuloFileSystem#email}
 
 ---
 
@@ -1556,7 +1558,7 @@ location: str
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#location QumuloFileSystem#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#location | QumuloFileSystem#location}
 
 ---
 
@@ -1570,7 +1572,7 @@ name: str
 
 The name of this Azure Native Qumulo Scalable File System resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#name QumuloFileSystem#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#name | QumuloFileSystem#name}
 
 ---
 
@@ -1584,7 +1586,7 @@ resource_group_name: str
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#resource_group_name QumuloFileSystem#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#resource_group_name | QumuloFileSystem#resource_group_name}
 
 ---
 
@@ -1598,7 +1600,7 @@ storage_sku: str
 
 The storage SKU.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#storage_sku QumuloFileSystem#storage_sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#storage_sku | QumuloFileSystem#storage_sku}
 
 ---
 
@@ -1612,7 +1614,7 @@ subnet_id: str
 
 The delegated subnet ID for VNet injection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#subnet_id QumuloFileSystem#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#subnet_id | QumuloFileSystem#subnet_id}
 
 ---
 
@@ -1626,7 +1628,7 @@ zone: str
 
 The availability zone to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#zone QumuloFileSystem#zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#zone | QumuloFileSystem#zone}
 
 ---
 
@@ -1638,7 +1640,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#id QumuloFileSystem#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#id | QumuloFileSystem#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1655,7 +1657,7 @@ offer_id: str
 
 The marketplace offer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#offer_id QumuloFileSystem#offer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#offer_id | QumuloFileSystem#offer_id}
 
 ---
 
@@ -1669,7 +1671,7 @@ plan_id: str
 
 The marketplace plan ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#plan_id QumuloFileSystem#plan_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#plan_id | QumuloFileSystem#plan_id}
 
 ---
 
@@ -1683,7 +1685,7 @@ publisher_id: str
 
 The marketplace publisher ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#publisher_id QumuloFileSystem#publisher_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#publisher_id | QumuloFileSystem#publisher_id}
 
 ---
 
@@ -1697,7 +1699,7 @@ tags: typing.Mapping[str]
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#tags QumuloFileSystem#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#tags | QumuloFileSystem#tags}
 
 ---
 
@@ -1711,7 +1713,7 @@ timeouts: QumuloFileSystemTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#timeouts QumuloFileSystem#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#timeouts | QumuloFileSystem#timeouts}
 
 ---
 
@@ -1734,10 +1736,10 @@ qumuloFileSystem.QumuloFileSystemTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#create QumuloFileSystem#create}. |
-| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#delete QumuloFileSystem#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#read QumuloFileSystem#read}. |
-| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#update QumuloFileSystem#update}. |
+| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#create \| QumuloFileSystem#create}. |
+| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#delete \| QumuloFileSystem#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#read \| QumuloFileSystem#read}. |
+| <code><a href="#@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#update \| QumuloFileSystem#update}. |
 
 ---
 
@@ -1749,7 +1751,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#create QumuloFileSystem#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#create | QumuloFileSystem#create}.
 
 ---
 
@@ -1761,7 +1763,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#delete QumuloFileSystem#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#delete | QumuloFileSystem#delete}.
 
 ---
 
@@ -1773,7 +1775,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#read QumuloFileSystem#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#read | QumuloFileSystem#read}.
 
 ---
 
@@ -1785,13 +1787,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#update QumuloFileSystem#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/qumulo_file_system#update | QumuloFileSystem#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### QumuloFileSystemTimeoutsOutputReference <a name="QumuloFileSystemTimeoutsOutputReference" id="@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.qumuloFileSystem.QumuloFileSystemTimeoutsOutputReference.Initializer"></a>
 

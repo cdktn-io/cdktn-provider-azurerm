@@ -4,7 +4,9 @@
 
 ### Aadb2CDirectory <a name="Aadb2CDirectory" id="@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectory"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory azurerm_aadb2c_directory}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory | azurerm_aadb2c_directory}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectory.Initializer"></a>
 
@@ -50,7 +52,7 @@ aadb2CDirectory.Aadb2CDirectory(
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectory.Initializer.parameter.skuName">sku_name</a></code> | <code>str</code> | Billing SKU for the B2C tenant. See [official docs](https://aka.ms/b2cBilling) for more information. |
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectory.Initializer.parameter.countryCode">country_code</a></code> | <code>str</code> | Country code of the B2C tenant. |
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectory.Initializer.parameter.displayName">display_name</a></code> | <code>str</code> | The initial display name of the B2C tenant. |
-| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectory.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id Aadb2CDirectory#id}. |
+| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectory.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id \| Aadb2CDirectory#id}. |
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectory.Initializer.parameter.tags">tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectory.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts">Aadb2CDirectoryTimeouts</a></code> | timeouts block. |
 
@@ -124,7 +126,7 @@ Location in which the B2C tenant is hosted and data resides.
 
 The `data_residency_location` should be valid for the specified `country_code`. See [official docs](https://aka.ms/B2CDataResidency) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#data_residency_location Aadb2CDirectory#data_residency_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#data_residency_location | Aadb2CDirectory#data_residency_location}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Domain name of the B2C tenant, including the `.onmicrosoft.com` suffix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#domain_name Aadb2CDirectory#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#domain_name | Aadb2CDirectory#domain_name}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#resource_group_name Aadb2CDirectory#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#resource_group_name | Aadb2CDirectory#resource_group_name}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Billing SKU for the B2C tenant. See [official docs](https://aka.ms/b2cBilling) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#sku_name Aadb2CDirectory#sku_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#sku_name | Aadb2CDirectory#sku_name}
 
 ---
 
@@ -166,7 +168,7 @@ Country code of the B2C tenant.
 
 The `country_code` should be valid for the specified `data_residency_location`. See [official docs](https://aka.ms/B2CDataResidency) for valid country codes. Required when creating a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#country_code Aadb2CDirectory#country_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#country_code | Aadb2CDirectory#country_code}
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The initial display name of the B2C tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#display_name Aadb2CDirectory#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#display_name | Aadb2CDirectory#display_name}
 
 ---
 
@@ -184,7 +186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id Aadb2CDirectory#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id | Aadb2CDirectory#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -197,7 +199,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#tags Aadb2CDirectory#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#tags | Aadb2CDirectory#tags}
 
 ---
 
@@ -207,7 +209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#timeouts Aadb2CDirectory#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#timeouts | Aadb2CDirectory#timeouts}
 
 ---
 
@@ -650,7 +652,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#create Aadb2CDirectory#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#create | Aadb2CDirectory#create}.
 
 ---
 
@@ -658,7 +660,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#delete Aadb2CDirectory#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#delete | Aadb2CDirectory#delete}.
 
 ---
 
@@ -666,7 +668,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#read Aadb2CDirectory#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#read | Aadb2CDirectory#read}.
 
 ---
 
@@ -674,7 +676,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#update Aadb2CDirectory#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#update | Aadb2CDirectory#update}.
 
 ---
 
@@ -822,7 +824,7 @@ The construct id used in the generated config for the Aadb2CDirectory to import.
 
 The id of the existing Aadb2CDirectory that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1292,7 +1294,7 @@ aadb2CDirectory.Aadb2CDirectoryConfig(
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryConfig.property.skuName">sku_name</a></code> | <code>str</code> | Billing SKU for the B2C tenant. See [official docs](https://aka.ms/b2cBilling) for more information. |
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryConfig.property.countryCode">country_code</a></code> | <code>str</code> | Country code of the B2C tenant. |
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryConfig.property.displayName">display_name</a></code> | <code>str</code> | The initial display name of the B2C tenant. |
-| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id Aadb2CDirectory#id}. |
+| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id \| Aadb2CDirectory#id}. |
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryConfig.property.tags">tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts">Aadb2CDirectoryTimeouts</a></code> | timeouts block. |
 
@@ -1380,7 +1382,7 @@ Location in which the B2C tenant is hosted and data resides.
 
 The `data_residency_location` should be valid for the specified `country_code`. See [official docs](https://aka.ms/B2CDataResidency) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#data_residency_location Aadb2CDirectory#data_residency_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#data_residency_location | Aadb2CDirectory#data_residency_location}
 
 ---
 
@@ -1394,7 +1396,7 @@ domain_name: str
 
 Domain name of the B2C tenant, including the `.onmicrosoft.com` suffix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#domain_name Aadb2CDirectory#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#domain_name | Aadb2CDirectory#domain_name}
 
 ---
 
@@ -1408,7 +1410,7 @@ resource_group_name: str
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#resource_group_name Aadb2CDirectory#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#resource_group_name | Aadb2CDirectory#resource_group_name}
 
 ---
 
@@ -1422,7 +1424,7 @@ sku_name: str
 
 Billing SKU for the B2C tenant. See [official docs](https://aka.ms/b2cBilling) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#sku_name Aadb2CDirectory#sku_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#sku_name | Aadb2CDirectory#sku_name}
 
 ---
 
@@ -1438,7 +1440,7 @@ Country code of the B2C tenant.
 
 The `country_code` should be valid for the specified `data_residency_location`. See [official docs](https://aka.ms/B2CDataResidency) for valid country codes. Required when creating a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#country_code Aadb2CDirectory#country_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#country_code | Aadb2CDirectory#country_code}
 
 ---
 
@@ -1452,7 +1454,7 @@ display_name: str
 
 The initial display name of the B2C tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#display_name Aadb2CDirectory#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#display_name | Aadb2CDirectory#display_name}
 
 ---
 
@@ -1464,7 +1466,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id Aadb2CDirectory#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id | Aadb2CDirectory#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1481,7 +1483,7 @@ tags: typing.Mapping[str]
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#tags Aadb2CDirectory#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#tags | Aadb2CDirectory#tags}
 
 ---
 
@@ -1495,7 +1497,7 @@ timeouts: Aadb2CDirectoryTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#timeouts Aadb2CDirectory#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#timeouts | Aadb2CDirectory#timeouts}
 
 ---
 
@@ -1518,10 +1520,10 @@ aadb2CDirectory.Aadb2CDirectoryTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#create Aadb2CDirectory#create}. |
-| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#delete Aadb2CDirectory#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#read Aadb2CDirectory#read}. |
-| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#update Aadb2CDirectory#update}. |
+| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#create \| Aadb2CDirectory#create}. |
+| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#delete \| Aadb2CDirectory#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#read \| Aadb2CDirectory#read}. |
+| <code><a href="#@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#update \| Aadb2CDirectory#update}. |
 
 ---
 
@@ -1533,7 +1535,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#create Aadb2CDirectory#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#create | Aadb2CDirectory#create}.
 
 ---
 
@@ -1545,7 +1547,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#delete Aadb2CDirectory#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#delete | Aadb2CDirectory#delete}.
 
 ---
 
@@ -1557,7 +1559,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#read Aadb2CDirectory#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#read | Aadb2CDirectory#read}.
 
 ---
 
@@ -1569,13 +1571,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#update Aadb2CDirectory#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#update | Aadb2CDirectory#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Aadb2CDirectoryTimeoutsOutputReference <a name="Aadb2CDirectoryTimeoutsOutputReference" id="@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.aadb2CDirectory.Aadb2CDirectoryTimeoutsOutputReference.Initializer"></a>
 
