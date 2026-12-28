@@ -4,7 +4,9 @@
 
 ### ApiManagementCustomDomain <a name="ApiManagementCustomDomain" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomain"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain azurerm_api_management_custom_domain}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain | azurerm_api_management_custom_domain}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomain.Initializer"></a>
 
@@ -651,7 +653,7 @@ The construct id used in the generated config for the ApiManagementCustomDomain 
 
 The id of the existing ApiManagementCustomDomain that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1046,7 +1048,7 @@ const apiManagementCustomDomainConfig: apiManagementCustomDomain.ApiManagementCu
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainConfig.property.apiManagementId">apiManagementId</a></code> | <code>string</code> | The ID of the API Management service for which to configure Custom Domains. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainConfig.property.developerPortal">developerPortal</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainDeveloperPortal">ApiManagementCustomDomainDeveloperPortal</a>[]</code> | developer_portal block. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainConfig.property.gateway">gateway</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGateway">ApiManagementCustomDomainGateway</a>[]</code> | gateway block. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#id ApiManagementCustomDomain#id}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#id \| ApiManagementCustomDomain#id}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainConfig.property.management">management</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainManagement">ApiManagementCustomDomainManagement</a>[]</code> | management block. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainConfig.property.portal">portal</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainPortal">ApiManagementCustomDomainPortal</a>[]</code> | portal block. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainConfig.property.scm">scm</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainScm">ApiManagementCustomDomainScm</a>[]</code> | scm block. |
@@ -1134,7 +1136,7 @@ public readonly apiManagementId: string;
 
 The ID of the API Management service for which to configure Custom Domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#api_management_id ApiManagementCustomDomain#api_management_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#api_management_id | ApiManagementCustomDomain#api_management_id}
 
 ---
 
@@ -1148,7 +1150,7 @@ public readonly developerPortal: IResolvable | ApiManagementCustomDomainDevelope
 
 developer_portal block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#developer_portal ApiManagementCustomDomain#developer_portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#developer_portal | ApiManagementCustomDomain#developer_portal}
 
 ---
 
@@ -1162,7 +1164,7 @@ public readonly gateway: IResolvable | ApiManagementCustomDomainGateway[];
 
 gateway block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#gateway ApiManagementCustomDomain#gateway}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#gateway | ApiManagementCustomDomain#gateway}
 
 ---
 
@@ -1174,7 +1176,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#id ApiManagementCustomDomain#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#id | ApiManagementCustomDomain#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1191,7 +1193,7 @@ public readonly management: IResolvable | ApiManagementCustomDomainManagement[];
 
 management block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#management ApiManagementCustomDomain#management}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#management | ApiManagementCustomDomain#management}
 
 ---
 
@@ -1205,7 +1207,7 @@ public readonly portal: IResolvable | ApiManagementCustomDomainPortal[];
 
 portal block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#portal ApiManagementCustomDomain#portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#portal | ApiManagementCustomDomain#portal}
 
 ---
 
@@ -1219,7 +1221,7 @@ public readonly scm: IResolvable | ApiManagementCustomDomainScm[];
 
 scm block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#scm ApiManagementCustomDomain#scm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#scm | ApiManagementCustomDomain#scm}
 
 ---
 
@@ -1233,7 +1235,7 @@ public readonly timeouts: ApiManagementCustomDomainTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#timeouts ApiManagementCustomDomain#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#timeouts | ApiManagementCustomDomain#timeouts}
 
 ---
 
@@ -1270,7 +1272,7 @@ public readonly hostName: string;
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name ApiManagementCustomDomain#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name | ApiManagementCustomDomain#host_name}
 
 ---
 
@@ -1284,7 +1286,7 @@ public readonly certificate: string;
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate ApiManagementCustomDomain#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate | ApiManagementCustomDomain#certificate}
 
 ---
 
@@ -1298,7 +1300,7 @@ public readonly certificatePassword: string;
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password ApiManagementCustomDomain#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password | ApiManagementCustomDomain#certificate_password}
 
 ---
 
@@ -1312,7 +1314,7 @@ public readonly keyVaultCertificateId: string;
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id ApiManagementCustomDomain#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id | ApiManagementCustomDomain#key_vault_certificate_id}
 
 ---
 
@@ -1326,7 +1328,7 @@ public readonly negotiateClientCertificate: boolean | IResolvable;
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate ApiManagementCustomDomain#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate | ApiManagementCustomDomain#negotiate_client_certificate}
 
 ---
 
@@ -1340,7 +1342,7 @@ public readonly sslKeyvaultIdentityClientId: string;
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id | ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -1361,7 +1363,7 @@ const apiManagementCustomDomainGateway: apiManagementCustomDomain.ApiManagementC
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGateway.property.hostName">hostName</a></code> | <code>string</code> | The host name to use. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGateway.property.certificate">certificate</a></code> | <code>string</code> | The Base64-encoded certificate. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGateway.property.certificatePassword">certificatePassword</a></code> | <code>string</code> | The password associated with the certificate provided above. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGateway.property.defaultSslBinding">defaultSslBinding</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#default_ssl_binding ApiManagementCustomDomain#default_ssl_binding}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGateway.property.defaultSslBinding">defaultSslBinding</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#default_ssl_binding \| ApiManagementCustomDomain#default_ssl_binding}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGateway.property.keyVaultCertificateId">keyVaultCertificateId</a></code> | <code>string</code> | The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGateway.property.negotiateClientCertificate">negotiateClientCertificate</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether Client Certificate Negotiation should be enabled for this Hostname. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGateway.property.sslKeyvaultIdentityClientId">sslKeyvaultIdentityClientId</a></code> | <code>string</code> | The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate. |
@@ -1378,7 +1380,7 @@ public readonly hostName: string;
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name ApiManagementCustomDomain#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name | ApiManagementCustomDomain#host_name}
 
 ---
 
@@ -1392,7 +1394,7 @@ public readonly certificate: string;
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate ApiManagementCustomDomain#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate | ApiManagementCustomDomain#certificate}
 
 ---
 
@@ -1406,7 +1408,7 @@ public readonly certificatePassword: string;
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password ApiManagementCustomDomain#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password | ApiManagementCustomDomain#certificate_password}
 
 ---
 
@@ -1418,7 +1420,7 @@ public readonly defaultSslBinding: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#default_ssl_binding ApiManagementCustomDomain#default_ssl_binding}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#default_ssl_binding | ApiManagementCustomDomain#default_ssl_binding}.
 
 ---
 
@@ -1432,7 +1434,7 @@ public readonly keyVaultCertificateId: string;
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id ApiManagementCustomDomain#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id | ApiManagementCustomDomain#key_vault_certificate_id}
 
 ---
 
@@ -1446,7 +1448,7 @@ public readonly negotiateClientCertificate: boolean | IResolvable;
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate ApiManagementCustomDomain#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate | ApiManagementCustomDomain#negotiate_client_certificate}
 
 ---
 
@@ -1460,7 +1462,7 @@ public readonly sslKeyvaultIdentityClientId: string;
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id | ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -1497,7 +1499,7 @@ public readonly hostName: string;
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name ApiManagementCustomDomain#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name | ApiManagementCustomDomain#host_name}
 
 ---
 
@@ -1511,7 +1513,7 @@ public readonly certificate: string;
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate ApiManagementCustomDomain#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate | ApiManagementCustomDomain#certificate}
 
 ---
 
@@ -1525,7 +1527,7 @@ public readonly certificatePassword: string;
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password ApiManagementCustomDomain#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password | ApiManagementCustomDomain#certificate_password}
 
 ---
 
@@ -1539,7 +1541,7 @@ public readonly keyVaultCertificateId: string;
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id ApiManagementCustomDomain#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id | ApiManagementCustomDomain#key_vault_certificate_id}
 
 ---
 
@@ -1553,7 +1555,7 @@ public readonly negotiateClientCertificate: boolean | IResolvable;
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate ApiManagementCustomDomain#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate | ApiManagementCustomDomain#negotiate_client_certificate}
 
 ---
 
@@ -1567,7 +1569,7 @@ public readonly sslKeyvaultIdentityClientId: string;
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id | ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -1604,7 +1606,7 @@ public readonly hostName: string;
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name ApiManagementCustomDomain#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name | ApiManagementCustomDomain#host_name}
 
 ---
 
@@ -1618,7 +1620,7 @@ public readonly certificate: string;
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate ApiManagementCustomDomain#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate | ApiManagementCustomDomain#certificate}
 
 ---
 
@@ -1632,7 +1634,7 @@ public readonly certificatePassword: string;
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password ApiManagementCustomDomain#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password | ApiManagementCustomDomain#certificate_password}
 
 ---
 
@@ -1646,7 +1648,7 @@ public readonly keyVaultCertificateId: string;
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id ApiManagementCustomDomain#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id | ApiManagementCustomDomain#key_vault_certificate_id}
 
 ---
 
@@ -1660,7 +1662,7 @@ public readonly negotiateClientCertificate: boolean | IResolvable;
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate ApiManagementCustomDomain#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate | ApiManagementCustomDomain#negotiate_client_certificate}
 
 ---
 
@@ -1674,7 +1676,7 @@ public readonly sslKeyvaultIdentityClientId: string;
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id | ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -1711,7 +1713,7 @@ public readonly hostName: string;
 
 The host name to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name ApiManagementCustomDomain#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#host_name | ApiManagementCustomDomain#host_name}
 
 ---
 
@@ -1725,7 +1727,7 @@ public readonly certificate: string;
 
 The Base64-encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate ApiManagementCustomDomain#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate | ApiManagementCustomDomain#certificate}
 
 ---
 
@@ -1739,7 +1741,7 @@ public readonly certificatePassword: string;
 
 The password associated with the certificate provided above.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password ApiManagementCustomDomain#certificate_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#certificate_password | ApiManagementCustomDomain#certificate_password}
 
 ---
 
@@ -1753,7 +1755,7 @@ public readonly keyVaultCertificateId: string;
 
 The ID of the Key Vault Secret containing the SSL Certificate, which must be of the type `application/x-pkcs12`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id ApiManagementCustomDomain#key_vault_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#key_vault_certificate_id | ApiManagementCustomDomain#key_vault_certificate_id}
 
 ---
 
@@ -1767,7 +1769,7 @@ public readonly negotiateClientCertificate: boolean | IResolvable;
 
 Whether Client Certificate Negotiation should be enabled for this Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate ApiManagementCustomDomain#negotiate_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#negotiate_client_certificate | ApiManagementCustomDomain#negotiate_client_certificate}
 
 ---
 
@@ -1781,7 +1783,7 @@ public readonly sslKeyvaultIdentityClientId: string;
 
 The Managed Service Identity Client ID, which has `GET` access to the Key Vault containing the SSL certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#ssl_keyvault_identity_client_id | ApiManagementCustomDomain#ssl_keyvault_identity_client_id}
 
 ---
 
@@ -1799,10 +1801,10 @@ const apiManagementCustomDomainTimeouts: apiManagementCustomDomain.ApiManagement
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#create ApiManagementCustomDomain#create}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#delete ApiManagementCustomDomain#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#read ApiManagementCustomDomain#read}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#update ApiManagementCustomDomain#update}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#create \| ApiManagementCustomDomain#create}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#delete \| ApiManagementCustomDomain#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#read \| ApiManagementCustomDomain#read}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#update \| ApiManagementCustomDomain#update}. |
 
 ---
 
@@ -1814,7 +1816,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#create ApiManagementCustomDomain#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#create | ApiManagementCustomDomain#create}.
 
 ---
 
@@ -1826,7 +1828,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#delete ApiManagementCustomDomain#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#delete | ApiManagementCustomDomain#delete}.
 
 ---
 
@@ -1838,7 +1840,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#read ApiManagementCustomDomain#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#read | ApiManagementCustomDomain#read}.
 
 ---
 
@@ -1850,13 +1852,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#update ApiManagementCustomDomain#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_custom_domain#update | ApiManagementCustomDomain#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiManagementCustomDomainDeveloperPortalList <a name="ApiManagementCustomDomainDeveloperPortalList" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainDeveloperPortalList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainDeveloperPortalList.Initializer"></a>
 
@@ -2017,6 +2021,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainDeveloperP
 
 
 ### ApiManagementCustomDomainDeveloperPortalOutputReference <a name="ApiManagementCustomDomainDeveloperPortalOutputReference" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainDeveloperPortalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainDeveloperPortalOutputReference.Initializer"></a>
 
@@ -2507,6 +2513,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainDeveloperP
 
 ### ApiManagementCustomDomainGatewayList <a name="ApiManagementCustomDomainGatewayList" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGatewayList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGatewayList.Initializer"></a>
 
 ```typescript
@@ -2666,6 +2674,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainGateway[];
 
 
 ### ApiManagementCustomDomainGatewayOutputReference <a name="ApiManagementCustomDomainGatewayOutputReference" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGatewayOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainGatewayOutputReference.Initializer"></a>
 
@@ -3185,6 +3195,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainGateway;
 
 ### ApiManagementCustomDomainManagementList <a name="ApiManagementCustomDomainManagementList" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainManagementList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainManagementList.Initializer"></a>
 
 ```typescript
@@ -3344,6 +3356,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainManagement
 
 
 ### ApiManagementCustomDomainManagementOutputReference <a name="ApiManagementCustomDomainManagementOutputReference" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainManagementOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainManagementOutputReference.Initializer"></a>
 
@@ -3834,6 +3848,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainManagement
 
 ### ApiManagementCustomDomainPortalList <a name="ApiManagementCustomDomainPortalList" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainPortalList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainPortalList.Initializer"></a>
 
 ```typescript
@@ -3993,6 +4009,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainPortal[];
 
 
 ### ApiManagementCustomDomainPortalOutputReference <a name="ApiManagementCustomDomainPortalOutputReference" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainPortalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainPortalOutputReference.Initializer"></a>
 
@@ -4483,6 +4501,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainPortal;
 
 ### ApiManagementCustomDomainScmList <a name="ApiManagementCustomDomainScmList" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainScmList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainScmList.Initializer"></a>
 
 ```typescript
@@ -4642,6 +4662,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainScm[];
 
 
 ### ApiManagementCustomDomainScmOutputReference <a name="ApiManagementCustomDomainScmOutputReference" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainScmOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainScmOutputReference.Initializer"></a>
 
@@ -5131,6 +5153,8 @@ public readonly internalValue: IResolvable | ApiManagementCustomDomainScm;
 
 
 ### ApiManagementCustomDomainTimeoutsOutputReference <a name="ApiManagementCustomDomainTimeoutsOutputReference" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementCustomDomain.ApiManagementCustomDomainTimeoutsOutputReference.Initializer"></a>
 

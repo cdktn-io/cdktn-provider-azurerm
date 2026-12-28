@@ -4,7 +4,9 @@
 
 ### PublicIp <a name="PublicIp" id="@cdktn/provider-azurerm.publicIp.PublicIp"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip azurerm_public_ip}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip | azurerm_public_ip}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.publicIp.PublicIp.Initializer"></a>
 
@@ -64,7 +66,7 @@ publicIp.PublicIp(
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIp.Initializer.parameter.domainNameLabel">domain_name_label</a></code> | <code>str</code> | Label for the Domain Name. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIp.Initializer.parameter.domainNameLabelScope">domain_name_label_scope</a></code> | <code>str</code> | Scope for the domain name label. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIp.Initializer.parameter.edgeZone">edge_zone</a></code> | <code>str</code> | The Edge Zone within the Azure Region to deploy to. |
-| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIp.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#id PublicIp#id}. |
+| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIp.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#id \| PublicIp#id}. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIp.Initializer.parameter.idleTimeoutInMinutes">idle_timeout_in_minutes</a></code> | <code>typing.Union[int, float]</code> | The timeout for the TCP idle connection. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIp.Initializer.parameter.ipTags">ip_tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of IP tags to assign to the public IP. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIp.Initializer.parameter.ipVersion">ip_version</a></code> | <code>str</code> | The IP Version to use, IPv6 or IPv4. |
@@ -144,7 +146,7 @@ Must be unique amongst siblings in the same scope
 
 The allocation method for this IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#allocation_method PublicIp#allocation_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#allocation_method | PublicIp#allocation_method}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#location PublicIp#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#location | PublicIp#location}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the Public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#name PublicIp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#name | PublicIp#name}
 
 ---
 
@@ -174,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#resource_group_name PublicIp#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#resource_group_name | PublicIp#resource_group_name}
 
 ---
 
@@ -184,7 +186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The DDoS protection mode of the public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ddos_protection_mode PublicIp#ddos_protection_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ddos_protection_mode | PublicIp#ddos_protection_mode}
 
 ---
 
@@ -194,7 +196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of DDoS protection plan associated with the public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ddos_protection_plan_id PublicIp#ddos_protection_plan_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ddos_protection_plan_id | PublicIp#ddos_protection_plan_id}
 
 ---
 
@@ -206,7 +208,7 @@ Label for the Domain Name.
 
 Will be used to make up the FQDN. If a domain name label is specified, an A DNS record is created for the public IP in the Microsoft Azure DNS system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#domain_name_label PublicIp#domain_name_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#domain_name_label | PublicIp#domain_name_label}
 
 ---
 
@@ -218,7 +220,7 @@ Scope for the domain name label.
 
 If a domain name label scope is specified, an A DNS record is created for the public IP in the Microsoft Azure DNS system with a hashed value includes in FQDN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#domain_name_label_scope PublicIp#domain_name_label_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#domain_name_label_scope | PublicIp#domain_name_label_scope}
 
 ---
 
@@ -228,7 +230,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Edge Zone within the Azure Region to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#edge_zone PublicIp#edge_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#edge_zone | PublicIp#edge_zone}
 
 ---
 
@@ -236,7 +238,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#id PublicIp#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#id | PublicIp#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -249,7 +251,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The timeout for the TCP idle connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#idle_timeout_in_minutes PublicIp#idle_timeout_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#idle_timeout_in_minutes | PublicIp#idle_timeout_in_minutes}
 
 ---
 
@@ -259,7 +261,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A mapping of IP tags to assign to the public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ip_tags PublicIp#ip_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ip_tags | PublicIp#ip_tags}
 
 ---
 
@@ -269,7 +271,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The IP Version to use, IPv6 or IPv4.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ip_version PublicIp#ip_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ip_version | PublicIp#ip_version}
 
 ---
 
@@ -279,7 +281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 If specified then public IP address allocated will be provided from the public IP prefix resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#public_ip_prefix_id PublicIp#public_ip_prefix_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#public_ip_prefix_id | PublicIp#public_ip_prefix_id}
 
 ---
 
@@ -291,7 +293,7 @@ A fully qualified domain name that resolves to this public IP address.
 
 If the reverseFqdn is specified, then a PTR DNS record is created pointing from the IP address in the in-addr.arpa domain to the reverse FQDN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#reverse_fqdn PublicIp#reverse_fqdn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#reverse_fqdn | PublicIp#reverse_fqdn}
 
 ---
 
@@ -301,7 +303,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The SKU of the Public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#sku PublicIp#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#sku | PublicIp#sku}
 
 ---
 
@@ -311,7 +313,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The SKU Tier that should be used for the Public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#sku_tier PublicIp#sku_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#sku_tier | PublicIp#sku_tier}
 
 ---
 
@@ -321,7 +323,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#tags PublicIp#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#tags | PublicIp#tags}
 
 ---
 
@@ -331,7 +333,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#timeouts PublicIp#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#timeouts | PublicIp#timeouts}
 
 ---
 
@@ -341,7 +343,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#zones PublicIp#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#zones | PublicIp#zones}
 
 ---
 
@@ -795,7 +797,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#create PublicIp#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#create | PublicIp#create}.
 
 ---
 
@@ -803,7 +805,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#delete PublicIp#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#delete | PublicIp#delete}.
 
 ---
 
@@ -811,7 +813,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#read PublicIp#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#read | PublicIp#read}.
 
 ---
 
@@ -819,7 +821,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#update PublicIp#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#update | PublicIp#update}.
 
 ---
 
@@ -1033,7 +1035,7 @@ The construct id used in the generated config for the PublicIp to import.
 
 The id of the existing PublicIp that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1748,7 +1750,7 @@ publicIp.PublicIpConfig(
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpConfig.property.domainNameLabel">domain_name_label</a></code> | <code>str</code> | Label for the Domain Name. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpConfig.property.domainNameLabelScope">domain_name_label_scope</a></code> | <code>str</code> | Scope for the domain name label. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpConfig.property.edgeZone">edge_zone</a></code> | <code>str</code> | The Edge Zone within the Azure Region to deploy to. |
-| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#id PublicIp#id}. |
+| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#id \| PublicIp#id}. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpConfig.property.idleTimeoutInMinutes">idle_timeout_in_minutes</a></code> | <code>typing.Union[int, float]</code> | The timeout for the TCP idle connection. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpConfig.property.ipTags">ip_tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of IP tags to assign to the public IP. |
 | <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpConfig.property.ipVersion">ip_version</a></code> | <code>str</code> | The IP Version to use, IPv6 or IPv4. |
@@ -1842,7 +1844,7 @@ allocation_method: str
 
 The allocation method for this IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#allocation_method PublicIp#allocation_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#allocation_method | PublicIp#allocation_method}
 
 ---
 
@@ -1856,7 +1858,7 @@ location: str
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#location PublicIp#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#location | PublicIp#location}
 
 ---
 
@@ -1870,7 +1872,7 @@ name: str
 
 The name of the Public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#name PublicIp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#name | PublicIp#name}
 
 ---
 
@@ -1884,7 +1886,7 @@ resource_group_name: str
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#resource_group_name PublicIp#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#resource_group_name | PublicIp#resource_group_name}
 
 ---
 
@@ -1898,7 +1900,7 @@ ddos_protection_mode: str
 
 The DDoS protection mode of the public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ddos_protection_mode PublicIp#ddos_protection_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ddos_protection_mode | PublicIp#ddos_protection_mode}
 
 ---
 
@@ -1912,7 +1914,7 @@ ddos_protection_plan_id: str
 
 The ID of DDoS protection plan associated with the public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ddos_protection_plan_id PublicIp#ddos_protection_plan_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ddos_protection_plan_id | PublicIp#ddos_protection_plan_id}
 
 ---
 
@@ -1928,7 +1930,7 @@ Label for the Domain Name.
 
 Will be used to make up the FQDN. If a domain name label is specified, an A DNS record is created for the public IP in the Microsoft Azure DNS system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#domain_name_label PublicIp#domain_name_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#domain_name_label | PublicIp#domain_name_label}
 
 ---
 
@@ -1944,7 +1946,7 @@ Scope for the domain name label.
 
 If a domain name label scope is specified, an A DNS record is created for the public IP in the Microsoft Azure DNS system with a hashed value includes in FQDN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#domain_name_label_scope PublicIp#domain_name_label_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#domain_name_label_scope | PublicIp#domain_name_label_scope}
 
 ---
 
@@ -1958,7 +1960,7 @@ edge_zone: str
 
 The Edge Zone within the Azure Region to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#edge_zone PublicIp#edge_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#edge_zone | PublicIp#edge_zone}
 
 ---
 
@@ -1970,7 +1972,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#id PublicIp#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#id | PublicIp#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1987,7 +1989,7 @@ idle_timeout_in_minutes: typing.Union[int, float]
 
 The timeout for the TCP idle connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#idle_timeout_in_minutes PublicIp#idle_timeout_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#idle_timeout_in_minutes | PublicIp#idle_timeout_in_minutes}
 
 ---
 
@@ -2001,7 +2003,7 @@ ip_tags: typing.Mapping[str]
 
 A mapping of IP tags to assign to the public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ip_tags PublicIp#ip_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ip_tags | PublicIp#ip_tags}
 
 ---
 
@@ -2015,7 +2017,7 @@ ip_version: str
 
 The IP Version to use, IPv6 or IPv4.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ip_version PublicIp#ip_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#ip_version | PublicIp#ip_version}
 
 ---
 
@@ -2029,7 +2031,7 @@ public_ip_prefix_id: str
 
 If specified then public IP address allocated will be provided from the public IP prefix resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#public_ip_prefix_id PublicIp#public_ip_prefix_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#public_ip_prefix_id | PublicIp#public_ip_prefix_id}
 
 ---
 
@@ -2045,7 +2047,7 @@ A fully qualified domain name that resolves to this public IP address.
 
 If the reverseFqdn is specified, then a PTR DNS record is created pointing from the IP address in the in-addr.arpa domain to the reverse FQDN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#reverse_fqdn PublicIp#reverse_fqdn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#reverse_fqdn | PublicIp#reverse_fqdn}
 
 ---
 
@@ -2059,7 +2061,7 @@ sku: str
 
 The SKU of the Public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#sku PublicIp#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#sku | PublicIp#sku}
 
 ---
 
@@ -2073,7 +2075,7 @@ sku_tier: str
 
 The SKU Tier that should be used for the Public IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#sku_tier PublicIp#sku_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#sku_tier | PublicIp#sku_tier}
 
 ---
 
@@ -2087,7 +2089,7 @@ tags: typing.Mapping[str]
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#tags PublicIp#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#tags | PublicIp#tags}
 
 ---
 
@@ -2101,7 +2103,7 @@ timeouts: PublicIpTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#timeouts PublicIp#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#timeouts | PublicIp#timeouts}
 
 ---
 
@@ -2115,7 +2117,7 @@ zones: typing.List[str]
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#zones PublicIp#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#zones | PublicIp#zones}
 
 ---
 
@@ -2138,10 +2140,10 @@ publicIp.PublicIpTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#create PublicIp#create}. |
-| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#delete PublicIp#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#read PublicIp#read}. |
-| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#update PublicIp#update}. |
+| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#create \| PublicIp#create}. |
+| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#delete \| PublicIp#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#read \| PublicIp#read}. |
+| <code><a href="#@cdktn/provider-azurerm.publicIp.PublicIpTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#update \| PublicIp#update}. |
 
 ---
 
@@ -2153,7 +2155,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#create PublicIp#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#create | PublicIp#create}.
 
 ---
 
@@ -2165,7 +2167,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#delete PublicIp#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#delete | PublicIp#delete}.
 
 ---
 
@@ -2177,7 +2179,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#read PublicIp#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#read | PublicIp#read}.
 
 ---
 
@@ -2189,13 +2191,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#update PublicIp#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip#update | PublicIp#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PublicIpTimeoutsOutputReference <a name="PublicIpTimeoutsOutputReference" id="@cdktn/provider-azurerm.publicIp.PublicIpTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.publicIp.PublicIpTimeoutsOutputReference.Initializer"></a>
 

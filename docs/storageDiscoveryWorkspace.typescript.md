@@ -4,7 +4,9 @@
 
 ### StorageDiscoveryWorkspace <a name="StorageDiscoveryWorkspace" id="@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace azurerm_storage_discovery_workspace}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace | azurerm_storage_discovery_workspace}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspace.Initializer"></a>
 
@@ -585,7 +587,7 @@ The construct id used in the generated config for the StorageDiscoveryWorkspace 
 
 The id of the existing StorageDiscoveryWorkspace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1027,7 +1029,7 @@ const storageDiscoveryWorkspaceConfig: storageDiscoveryWorkspace.StorageDiscover
 | <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceConfig.property.scope">scope</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceScope">StorageDiscoveryWorkspaceScope</a>[]</code> | scope block. |
 | <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceConfig.property.workspaceRoots">workspaceRoots</a></code> | <code>string[]</code> | A set of top-level Azure resource identifiers (Subscription IDs or Resource Group IDs) where Storage Discovery initiates its scan for Storage Accounts. |
 | <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceConfig.property.description">description</a></code> | <code>string</code> | A description for the Discovery workspace resource. |
-| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#id StorageDiscoveryWorkspace#id}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#id \| StorageDiscoveryWorkspace#id}. |
 | <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceConfig.property.sku">sku</a></code> | <code>string</code> | The Storage Discovery pricing plan. |
 | <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeouts">StorageDiscoveryWorkspaceTimeouts</a></code> | timeouts block. |
@@ -1114,7 +1116,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#location StorageDiscoveryWorkspace#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#location | StorageDiscoveryWorkspace#location}
 
 ---
 
@@ -1128,7 +1130,7 @@ public readonly name: string;
 
 The name of the Discovery workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#name StorageDiscoveryWorkspace#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#name | StorageDiscoveryWorkspace#name}
 
 ---
 
@@ -1142,7 +1144,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#resource_group_name StorageDiscoveryWorkspace#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#resource_group_name | StorageDiscoveryWorkspace#resource_group_name}
 
 ---
 
@@ -1156,7 +1158,7 @@ public readonly scope: IResolvable | StorageDiscoveryWorkspaceScope[];
 
 scope block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#scope StorageDiscoveryWorkspace#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#scope | StorageDiscoveryWorkspace#scope}
 
 ---
 
@@ -1172,7 +1174,7 @@ A set of top-level Azure resource identifiers (Subscription IDs or Resource Grou
 
 You cannot specify both a subscription and its child Resource Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#workspace_roots StorageDiscoveryWorkspace#workspace_roots}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#workspace_roots | StorageDiscoveryWorkspace#workspace_roots}
 
 ---
 
@@ -1186,7 +1188,7 @@ public readonly description: string;
 
 A description for the Discovery workspace resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#description StorageDiscoveryWorkspace#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#description | StorageDiscoveryWorkspace#description}
 
 ---
 
@@ -1198,7 +1200,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#id StorageDiscoveryWorkspace#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#id | StorageDiscoveryWorkspace#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1215,7 +1217,7 @@ public readonly sku: string;
 
 The Storage Discovery pricing plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#sku StorageDiscoveryWorkspace#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#sku | StorageDiscoveryWorkspace#sku}
 
 ---
 
@@ -1229,7 +1231,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#tags StorageDiscoveryWorkspace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#tags | StorageDiscoveryWorkspace#tags}
 
 ---
 
@@ -1243,7 +1245,7 @@ public readonly timeouts: StorageDiscoveryWorkspaceTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#timeouts StorageDiscoveryWorkspace#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#timeouts | StorageDiscoveryWorkspace#timeouts}
 
 ---
 
@@ -1280,7 +1282,7 @@ The display name for this scope.
 
 Cannot start or end with a number, space, or hyphen, and cannot contain consecutive hyphens or spaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#display_name StorageDiscoveryWorkspace#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#display_name | StorageDiscoveryWorkspace#display_name}
 
 ---
 
@@ -1294,7 +1296,7 @@ public readonly resourceTypes: string[];
 
 A set of Azure resource type strings to include in this scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#resource_types StorageDiscoveryWorkspace#resource_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#resource_types | StorageDiscoveryWorkspace#resource_types}
 
 ---
 
@@ -1308,7 +1310,7 @@ public readonly tagKeysOnly: string[];
 
 A set of tag keys used to filter resources. Resources with any of these tag keys will be included.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#tag_keys_only StorageDiscoveryWorkspace#tag_keys_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#tag_keys_only | StorageDiscoveryWorkspace#tag_keys_only}
 
 ---
 
@@ -1322,7 +1324,7 @@ public readonly tags: {[ key: string ]: string};
 
 A map of tag key-value pairs that resources must have to be included in this scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#tags StorageDiscoveryWorkspace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#tags | StorageDiscoveryWorkspace#tags}
 
 ---
 
@@ -1340,10 +1342,10 @@ const storageDiscoveryWorkspaceTimeouts: storageDiscoveryWorkspace.StorageDiscov
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#create StorageDiscoveryWorkspace#create}. |
-| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#delete StorageDiscoveryWorkspace#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#read StorageDiscoveryWorkspace#read}. |
-| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#update StorageDiscoveryWorkspace#update}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#create \| StorageDiscoveryWorkspace#create}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#delete \| StorageDiscoveryWorkspace#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#read \| StorageDiscoveryWorkspace#read}. |
+| <code><a href="#@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#update \| StorageDiscoveryWorkspace#update}. |
 
 ---
 
@@ -1355,7 +1357,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#create StorageDiscoveryWorkspace#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#create | StorageDiscoveryWorkspace#create}.
 
 ---
 
@@ -1367,7 +1369,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#delete StorageDiscoveryWorkspace#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#delete | StorageDiscoveryWorkspace#delete}.
 
 ---
 
@@ -1379,7 +1381,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#read StorageDiscoveryWorkspace#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#read | StorageDiscoveryWorkspace#read}.
 
 ---
 
@@ -1391,13 +1393,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#update StorageDiscoveryWorkspace#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_discovery_workspace#update | StorageDiscoveryWorkspace#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StorageDiscoveryWorkspaceScopeList <a name="StorageDiscoveryWorkspaceScopeList" id="@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceScopeList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceScopeList.Initializer"></a>
 
@@ -1558,6 +1562,8 @@ public readonly internalValue: IResolvable | StorageDiscoveryWorkspaceScope[];
 
 
 ### StorageDiscoveryWorkspaceScopeOutputReference <a name="StorageDiscoveryWorkspaceScopeOutputReference" id="@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceScopeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceScopeOutputReference.Initializer"></a>
 
@@ -1927,6 +1933,8 @@ public readonly internalValue: IResolvable | StorageDiscoveryWorkspaceScope;
 
 
 ### StorageDiscoveryWorkspaceTimeoutsOutputReference <a name="StorageDiscoveryWorkspaceTimeoutsOutputReference" id="@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageDiscoveryWorkspace.StorageDiscoveryWorkspaceTimeoutsOutputReference.Initializer"></a>
 

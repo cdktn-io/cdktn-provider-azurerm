@@ -4,7 +4,9 @@
 
 ### AutomationCredential <a name="AutomationCredential" id="@cdktn/provider-azurerm.automationCredential.AutomationCredential"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential azurerm_automation_credential}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential | azurerm_automation_credential}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationCredential.AutomationCredential.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the AutomationCredential to im
 
 The id of the existing AutomationCredential that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -972,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/automationcred
 | <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialConfig.property.username">Username</a></code> | <code>*string</code> | The username associated with this Automation Credential. |
 | <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialConfig.property.description">Description</a></code> | <code>*string</code> | The description associated with this Automation Credential. |
-| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#id AutomationCredential#id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#id \| AutomationCredential#id}. |
 | <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeouts">AutomationCredentialTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1057,7 +1059,7 @@ AutomationAccountName *string
 
 The name of the Automation Account in which the Credential is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#automation_account_name AutomationCredential#automation_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#automation_account_name | AutomationCredential#automation_account_name}
 
 ---
 
@@ -1071,7 +1073,7 @@ Name *string
 
 The name of the Credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#name AutomationCredential#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#name | AutomationCredential#name}
 
 ---
 
@@ -1085,7 +1087,7 @@ Password *string
 
 The password associated with this Automation Credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#password AutomationCredential#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#password | AutomationCredential#password}
 
 ---
 
@@ -1099,7 +1101,7 @@ ResourceGroupName *string
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#resource_group_name AutomationCredential#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#resource_group_name | AutomationCredential#resource_group_name}
 
 ---
 
@@ -1113,7 +1115,7 @@ Username *string
 
 The username associated with this Automation Credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#username AutomationCredential#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#username | AutomationCredential#username}
 
 ---
 
@@ -1127,7 +1129,7 @@ Description *string
 
 The description associated with this Automation Credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#description AutomationCredential#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#description | AutomationCredential#description}
 
 ---
 
@@ -1139,7 +1141,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#id AutomationCredential#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#id | AutomationCredential#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1156,7 +1158,7 @@ Timeouts AutomationCredentialTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#timeouts AutomationCredential#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#timeouts | AutomationCredential#timeouts}
 
 ---
 
@@ -1179,10 +1181,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/automationcred
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#create AutomationCredential#create}. |
-| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#delete AutomationCredential#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#read AutomationCredential#read}. |
-| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#update AutomationCredential#update}. |
+| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#create \| AutomationCredential#create}. |
+| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#delete \| AutomationCredential#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#read \| AutomationCredential#read}. |
+| <code><a href="#@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#update \| AutomationCredential#update}. |
 
 ---
 
@@ -1194,7 +1196,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#create AutomationCredential#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#create | AutomationCredential#create}.
 
 ---
 
@@ -1206,7 +1208,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#delete AutomationCredential#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#delete | AutomationCredential#delete}.
 
 ---
 
@@ -1218,7 +1220,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#read AutomationCredential#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#read | AutomationCredential#read}.
 
 ---
 
@@ -1230,13 +1232,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#update AutomationCredential#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_credential#update | AutomationCredential#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AutomationCredentialTimeoutsOutputReference <a name="AutomationCredentialTimeoutsOutputReference" id="@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationCredential.AutomationCredentialTimeoutsOutputReference.Initializer"></a>
 

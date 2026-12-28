@@ -4,7 +4,9 @@
 
 ### DataAzurermApplicationGateway <a name="DataAzurermApplicationGateway" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway azurerm_application_gateway}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway | azurerm_application_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGateway.Initializer"></a>
 
@@ -449,7 +451,7 @@ The construct id used in the generated config for the DataAzurermApplicationGate
 
 The id of the existing DataAzurermApplicationGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1162,7 +1164,7 @@ const dataAzurermApplicationGatewayConfig: dataAzurermApplicationGateway.DataAzu
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayConfig.property.name">name</a></code> | <code>string</code> | The name of this Application Gateway. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | The name of the resource group in which the resource is located. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#id DataAzurermApplicationGateway#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#id \| DataAzurermApplicationGateway#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTimeouts">DataAzurermApplicationGatewayTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1247,7 +1249,7 @@ public readonly name: string;
 
 The name of this Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#name DataAzurermApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#name | DataAzurermApplicationGateway#name}
 
 ---
 
@@ -1261,7 +1263,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which the resource is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#resource_group_name DataAzurermApplicationGateway#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#resource_group_name | DataAzurermApplicationGateway#resource_group_name}
 
 ---
 
@@ -1273,7 +1275,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#id DataAzurermApplicationGateway#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#id | DataAzurermApplicationGateway#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1290,7 +1292,7 @@ public readonly timeouts: DataAzurermApplicationGatewayTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#timeouts DataAzurermApplicationGateway#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#timeouts | DataAzurermApplicationGateway#timeouts}
 
 ---
 
@@ -1616,7 +1618,7 @@ const dataAzurermApplicationGatewayTimeouts: dataAzurermApplicationGateway.DataA
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#read DataAzurermApplicationGateway#read}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#read \| DataAzurermApplicationGateway#read}. |
 
 ---
 
@@ -1628,7 +1630,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#read DataAzurermApplicationGateway#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/application_gateway#read | DataAzurermApplicationGateway#read}.
 
 ---
 
@@ -1712,6 +1714,8 @@ const dataAzurermApplicationGatewayWafConfigurationExclusion: dataAzurermApplica
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAzurermApplicationGatewayAutoscaleConfigurationList <a name="DataAzurermApplicationGatewayAutoscaleConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayAutoscaleConfigurationList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayAutoscaleConfigurationList.Initializer"></a>
 
@@ -1861,6 +1865,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayAutoscaleConfigurationOutputReference <a name="DataAzurermApplicationGatewayAutoscaleConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayAutoscaleConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayAutoscaleConfigurationOutputReference.Initializer"></a>
 
@@ -2151,6 +2157,8 @@ public readonly internalValue: DataAzurermApplicationGatewayAutoscaleConfigurati
 
 ### DataAzurermApplicationGatewayBackendAddressPoolList <a name="DataAzurermApplicationGatewayBackendAddressPoolList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendAddressPoolList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendAddressPoolList.Initializer"></a>
 
 ```typescript
@@ -2299,6 +2307,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayBackendAddressPoolOutputReference <a name="DataAzurermApplicationGatewayBackendAddressPoolOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendAddressPoolOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendAddressPoolOutputReference.Initializer"></a>
 
@@ -2611,6 +2621,8 @@ public readonly internalValue: DataAzurermApplicationGatewayBackendAddressPool;
 
 ### DataAzurermApplicationGatewayBackendHttpSettingsConnectionDrainingList <a name="DataAzurermApplicationGatewayBackendHttpSettingsConnectionDrainingList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendHttpSettingsConnectionDrainingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendHttpSettingsConnectionDrainingList.Initializer"></a>
 
 ```typescript
@@ -2759,6 +2771,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayBackendHttpSettingsConnectionDrainingOutputReference <a name="DataAzurermApplicationGatewayBackendHttpSettingsConnectionDrainingOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendHttpSettingsConnectionDrainingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendHttpSettingsConnectionDrainingOutputReference.Initializer"></a>
 
@@ -3049,6 +3063,8 @@ public readonly internalValue: DataAzurermApplicationGatewayBackendHttpSettingsC
 
 ### DataAzurermApplicationGatewayBackendHttpSettingsList <a name="DataAzurermApplicationGatewayBackendHttpSettingsList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendHttpSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendHttpSettingsList.Initializer"></a>
 
 ```typescript
@@ -3197,6 +3213,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayBackendHttpSettingsOutputReference <a name="DataAzurermApplicationGatewayBackendHttpSettingsOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendHttpSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendHttpSettingsOutputReference.Initializer"></a>
 
@@ -3663,6 +3681,8 @@ public readonly internalValue: DataAzurermApplicationGatewayBackendHttpSettings;
 
 ### DataAzurermApplicationGatewayBackendList <a name="DataAzurermApplicationGatewayBackendList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendList.Initializer"></a>
 
 ```typescript
@@ -3811,6 +3831,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayBackendOutputReference <a name="DataAzurermApplicationGatewayBackendOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayBackendOutputReference.Initializer"></a>
 
@@ -4189,6 +4211,8 @@ public readonly internalValue: DataAzurermApplicationGatewayBackend;
 
 ### DataAzurermApplicationGatewayCustomErrorConfigurationList <a name="DataAzurermApplicationGatewayCustomErrorConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayCustomErrorConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayCustomErrorConfigurationList.Initializer"></a>
 
 ```typescript
@@ -4337,6 +4361,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayCustomErrorConfigurationOutputReference <a name="DataAzurermApplicationGatewayCustomErrorConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayCustomErrorConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayCustomErrorConfigurationOutputReference.Initializer"></a>
 
@@ -4638,6 +4664,8 @@ public readonly internalValue: DataAzurermApplicationGatewayCustomErrorConfigura
 
 ### DataAzurermApplicationGatewayFrontendIpConfigurationList <a name="DataAzurermApplicationGatewayFrontendIpConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayFrontendIpConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayFrontendIpConfigurationList.Initializer"></a>
 
 ```typescript
@@ -4786,6 +4814,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayFrontendIpConfigurationOutputReference <a name="DataAzurermApplicationGatewayFrontendIpConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayFrontendIpConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayFrontendIpConfigurationOutputReference.Initializer"></a>
 
@@ -5142,6 +5172,8 @@ public readonly internalValue: DataAzurermApplicationGatewayFrontendIpConfigurat
 
 ### DataAzurermApplicationGatewayFrontendPortList <a name="DataAzurermApplicationGatewayFrontendPortList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayFrontendPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayFrontendPortList.Initializer"></a>
 
 ```typescript
@@ -5290,6 +5322,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayFrontendPortOutputReference <a name="DataAzurermApplicationGatewayFrontendPortOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayFrontendPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayFrontendPortOutputReference.Initializer"></a>
 
@@ -5591,6 +5625,8 @@ public readonly internalValue: DataAzurermApplicationGatewayFrontendPort;
 
 ### DataAzurermApplicationGatewayGatewayIpConfigurationList <a name="DataAzurermApplicationGatewayGatewayIpConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayGatewayIpConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayGatewayIpConfigurationList.Initializer"></a>
 
 ```typescript
@@ -5739,6 +5775,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayGatewayIpConfigurationOutputReference <a name="DataAzurermApplicationGatewayGatewayIpConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayGatewayIpConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayGatewayIpConfigurationOutputReference.Initializer"></a>
 
@@ -6040,6 +6078,8 @@ public readonly internalValue: DataAzurermApplicationGatewayGatewayIpConfigurati
 
 ### DataAzurermApplicationGatewayGlobalList <a name="DataAzurermApplicationGatewayGlobalList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayGlobalList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayGlobalList.Initializer"></a>
 
 ```typescript
@@ -6188,6 +6228,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayGlobalOutputReference <a name="DataAzurermApplicationGatewayGlobalOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayGlobalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayGlobalOutputReference.Initializer"></a>
 
@@ -6478,6 +6520,8 @@ public readonly internalValue: DataAzurermApplicationGatewayGlobal;
 
 ### DataAzurermApplicationGatewayHttpListenerCustomErrorConfigurationList <a name="DataAzurermApplicationGatewayHttpListenerCustomErrorConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayHttpListenerCustomErrorConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayHttpListenerCustomErrorConfigurationList.Initializer"></a>
 
 ```typescript
@@ -6626,6 +6670,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayHttpListenerCustomErrorConfigurationOutputReference <a name="DataAzurermApplicationGatewayHttpListenerCustomErrorConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayHttpListenerCustomErrorConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayHttpListenerCustomErrorConfigurationOutputReference.Initializer"></a>
 
@@ -6927,6 +6973,8 @@ public readonly internalValue: DataAzurermApplicationGatewayHttpListenerCustomEr
 
 ### DataAzurermApplicationGatewayHttpListenerList <a name="DataAzurermApplicationGatewayHttpListenerList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayHttpListenerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayHttpListenerList.Initializer"></a>
 
 ```typescript
@@ -7075,6 +7123,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayHttpListenerOutputReference <a name="DataAzurermApplicationGatewayHttpListenerOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayHttpListenerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayHttpListenerOutputReference.Initializer"></a>
 
@@ -7519,6 +7569,8 @@ public readonly internalValue: DataAzurermApplicationGatewayHttpListener;
 
 ### DataAzurermApplicationGatewayIdentityList <a name="DataAzurermApplicationGatewayIdentityList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayIdentityList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayIdentityList.Initializer"></a>
 
 ```typescript
@@ -7667,6 +7719,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayIdentityOutputReference <a name="DataAzurermApplicationGatewayIdentityOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayIdentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayIdentityOutputReference.Initializer"></a>
 
@@ -7979,6 +8033,8 @@ public readonly internalValue: DataAzurermApplicationGatewayIdentity;
 
 ### DataAzurermApplicationGatewayListenerList <a name="DataAzurermApplicationGatewayListenerList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayListenerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayListenerList.Initializer"></a>
 
 ```typescript
@@ -8127,6 +8183,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayListenerOutputReference <a name="DataAzurermApplicationGatewayListenerOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayListenerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayListenerOutputReference.Initializer"></a>
 
@@ -8527,6 +8585,8 @@ public readonly internalValue: DataAzurermApplicationGatewayListener;
 
 ### DataAzurermApplicationGatewayPrivateEndpointConnectionList <a name="DataAzurermApplicationGatewayPrivateEndpointConnectionList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateEndpointConnectionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateEndpointConnectionList.Initializer"></a>
 
 ```typescript
@@ -8675,6 +8735,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayPrivateEndpointConnectionOutputReference <a name="DataAzurermApplicationGatewayPrivateEndpointConnectionOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateEndpointConnectionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateEndpointConnectionOutputReference.Initializer"></a>
 
@@ -8965,6 +9027,8 @@ public readonly internalValue: DataAzurermApplicationGatewayPrivateEndpointConne
 
 ### DataAzurermApplicationGatewayPrivateLinkConfigurationIpConfigurationList <a name="DataAzurermApplicationGatewayPrivateLinkConfigurationIpConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateLinkConfigurationIpConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateLinkConfigurationIpConfigurationList.Initializer"></a>
 
 ```typescript
@@ -9113,6 +9177,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayPrivateLinkConfigurationIpConfigurationOutputReference <a name="DataAzurermApplicationGatewayPrivateLinkConfigurationIpConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateLinkConfigurationIpConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateLinkConfigurationIpConfigurationOutputReference.Initializer"></a>
 
@@ -9436,6 +9502,8 @@ public readonly internalValue: DataAzurermApplicationGatewayPrivateLinkConfigura
 
 ### DataAzurermApplicationGatewayPrivateLinkConfigurationList <a name="DataAzurermApplicationGatewayPrivateLinkConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateLinkConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateLinkConfigurationList.Initializer"></a>
 
 ```typescript
@@ -9584,6 +9652,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayPrivateLinkConfigurationOutputReference <a name="DataAzurermApplicationGatewayPrivateLinkConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateLinkConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayPrivateLinkConfigurationOutputReference.Initializer"></a>
 
@@ -9885,6 +9955,8 @@ public readonly internalValue: DataAzurermApplicationGatewayPrivateLinkConfigura
 
 ### DataAzurermApplicationGatewayProbeList <a name="DataAzurermApplicationGatewayProbeList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayProbeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayProbeList.Initializer"></a>
 
 ```typescript
@@ -10034,6 +10106,8 @@ public readonly fqn: string;
 
 ### DataAzurermApplicationGatewayProbeMatchList <a name="DataAzurermApplicationGatewayProbeMatchList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayProbeMatchList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayProbeMatchList.Initializer"></a>
 
 ```typescript
@@ -10182,6 +10256,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayProbeMatchOutputReference <a name="DataAzurermApplicationGatewayProbeMatchOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayProbeMatchOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayProbeMatchOutputReference.Initializer"></a>
 
@@ -10471,6 +10547,8 @@ public readonly internalValue: DataAzurermApplicationGatewayProbeMatch;
 
 
 ### DataAzurermApplicationGatewayProbeOutputReference <a name="DataAzurermApplicationGatewayProbeOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayProbeOutputReference.Initializer"></a>
 
@@ -10882,6 +10960,8 @@ public readonly internalValue: DataAzurermApplicationGatewayProbe;
 
 ### DataAzurermApplicationGatewayRedirectConfigurationList <a name="DataAzurermApplicationGatewayRedirectConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRedirectConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRedirectConfigurationList.Initializer"></a>
 
 ```typescript
@@ -11030,6 +11110,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayRedirectConfigurationOutputReference <a name="DataAzurermApplicationGatewayRedirectConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRedirectConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRedirectConfigurationOutputReference.Initializer"></a>
 
@@ -11386,6 +11468,8 @@ public readonly internalValue: DataAzurermApplicationGatewayRedirectConfiguratio
 
 ### DataAzurermApplicationGatewayRequestRoutingRuleList <a name="DataAzurermApplicationGatewayRequestRoutingRuleList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRequestRoutingRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRequestRoutingRuleList.Initializer"></a>
 
 ```typescript
@@ -11534,6 +11618,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayRequestRoutingRuleOutputReference <a name="DataAzurermApplicationGatewayRequestRoutingRuleOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRequestRoutingRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRequestRoutingRuleOutputReference.Initializer"></a>
 
@@ -11978,6 +12064,8 @@ public readonly internalValue: DataAzurermApplicationGatewayRequestRoutingRule;
 
 ### DataAzurermApplicationGatewayRewriteRuleSetList <a name="DataAzurermApplicationGatewayRewriteRuleSetList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetList.Initializer"></a>
 
 ```typescript
@@ -12126,6 +12214,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayRewriteRuleSetOutputReference <a name="DataAzurermApplicationGatewayRewriteRuleSetOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetOutputReference.Initializer"></a>
 
@@ -12427,6 +12517,8 @@ public readonly internalValue: DataAzurermApplicationGatewayRewriteRuleSet;
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleConditionList <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleConditionList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleConditionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleConditionList.Initializer"></a>
 
 ```typescript
@@ -12575,6 +12667,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleConditionOutputReference <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleConditionOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleConditionOutputReference.Initializer"></a>
 
@@ -12887,6 +12981,8 @@ public readonly internalValue: DataAzurermApplicationGatewayRewriteRuleSetRewrit
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleList <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleList.Initializer"></a>
 
 ```typescript
@@ -13035,6 +13131,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleOutputReference <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleOutputReference.Initializer"></a>
 
@@ -13369,6 +13467,8 @@ public readonly internalValue: DataAzurermApplicationGatewayRewriteRuleSetRewrit
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationList <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationList.Initializer"></a>
 
 ```typescript
@@ -13517,6 +13617,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationOutputReference <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationOutputReference.Initializer"></a>
 
@@ -13807,6 +13909,8 @@ public readonly internalValue: DataAzurermApplicationGatewayRewriteRuleSetRewrit
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationList <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationList.Initializer"></a>
 
 ```typescript
@@ -13955,6 +14059,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationOutputReference <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationOutputReference.Initializer"></a>
 
@@ -14245,6 +14351,8 @@ public readonly internalValue: DataAzurermApplicationGatewayRewriteRuleSetRewrit
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleUrlList <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleUrlList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleUrlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleUrlList.Initializer"></a>
 
 ```typescript
@@ -14393,6 +14501,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleUrlOutputReference <a name="DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleUrlOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleUrlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRewriteRuleSetRewriteRuleUrlOutputReference.Initializer"></a>
 
@@ -14705,6 +14815,8 @@ public readonly internalValue: DataAzurermApplicationGatewayRewriteRuleSetRewrit
 
 ### DataAzurermApplicationGatewayRoutingRuleList <a name="DataAzurermApplicationGatewayRoutingRuleList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRoutingRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRoutingRuleList.Initializer"></a>
 
 ```typescript
@@ -14853,6 +14965,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayRoutingRuleOutputReference <a name="DataAzurermApplicationGatewayRoutingRuleOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRoutingRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayRoutingRuleOutputReference.Initializer"></a>
 
@@ -15220,6 +15334,8 @@ public readonly internalValue: DataAzurermApplicationGatewayRoutingRule;
 
 ### DataAzurermApplicationGatewaySkuList <a name="DataAzurermApplicationGatewaySkuList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySkuList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySkuList.Initializer"></a>
 
 ```typescript
@@ -15368,6 +15484,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewaySkuOutputReference <a name="DataAzurermApplicationGatewaySkuOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySkuOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySkuOutputReference.Initializer"></a>
 
@@ -15669,6 +15787,8 @@ public readonly internalValue: DataAzurermApplicationGatewaySku;
 
 ### DataAzurermApplicationGatewaySslCertificateList <a name="DataAzurermApplicationGatewaySslCertificateList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslCertificateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslCertificateList.Initializer"></a>
 
 ```typescript
@@ -15817,6 +15937,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewaySslCertificateOutputReference <a name="DataAzurermApplicationGatewaySslCertificateOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslCertificateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslCertificateOutputReference.Initializer"></a>
 
@@ -16129,6 +16251,8 @@ public readonly internalValue: DataAzurermApplicationGatewaySslCertificate;
 
 ### DataAzurermApplicationGatewaySslPolicyList <a name="DataAzurermApplicationGatewaySslPolicyList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslPolicyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslPolicyList.Initializer"></a>
 
 ```typescript
@@ -16277,6 +16401,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewaySslPolicyOutputReference <a name="DataAzurermApplicationGatewaySslPolicyOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslPolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslPolicyOutputReference.Initializer"></a>
 
@@ -16600,6 +16726,8 @@ public readonly internalValue: DataAzurermApplicationGatewaySslPolicy;
 
 ### DataAzurermApplicationGatewaySslProfileList <a name="DataAzurermApplicationGatewaySslProfileList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslProfileList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslProfileList.Initializer"></a>
 
 ```typescript
@@ -16748,6 +16876,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewaySslProfileOutputReference <a name="DataAzurermApplicationGatewaySslProfileOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslProfileOutputReference.Initializer"></a>
 
@@ -17093,6 +17223,8 @@ public readonly internalValue: DataAzurermApplicationGatewaySslProfile;
 
 ### DataAzurermApplicationGatewaySslProfileSslPolicyList <a name="DataAzurermApplicationGatewaySslProfileSslPolicyList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslProfileSslPolicyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslProfileSslPolicyList.Initializer"></a>
 
 ```typescript
@@ -17241,6 +17373,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewaySslProfileSslPolicyOutputReference <a name="DataAzurermApplicationGatewaySslProfileSslPolicyOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslProfileSslPolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewaySslProfileSslPolicyOutputReference.Initializer"></a>
 
@@ -17564,6 +17698,8 @@ public readonly internalValue: DataAzurermApplicationGatewaySslProfileSslPolicy;
 
 ### DataAzurermApplicationGatewayTimeoutsOutputReference <a name="DataAzurermApplicationGatewayTimeoutsOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTimeoutsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTimeoutsOutputReference.Initializer"></a>
 
 ```typescript
@@ -17842,6 +17978,8 @@ public readonly internalValue: IResolvable | DataAzurermApplicationGatewayTimeou
 
 ### DataAzurermApplicationGatewayTrustedClientCertificateList <a name="DataAzurermApplicationGatewayTrustedClientCertificateList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTrustedClientCertificateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTrustedClientCertificateList.Initializer"></a>
 
 ```typescript
@@ -17990,6 +18128,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayTrustedClientCertificateOutputReference <a name="DataAzurermApplicationGatewayTrustedClientCertificateOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTrustedClientCertificateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTrustedClientCertificateOutputReference.Initializer"></a>
 
@@ -18291,6 +18431,8 @@ public readonly internalValue: DataAzurermApplicationGatewayTrustedClientCertifi
 
 ### DataAzurermApplicationGatewayTrustedRootCertificateList <a name="DataAzurermApplicationGatewayTrustedRootCertificateList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTrustedRootCertificateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTrustedRootCertificateList.Initializer"></a>
 
 ```typescript
@@ -18439,6 +18581,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayTrustedRootCertificateOutputReference <a name="DataAzurermApplicationGatewayTrustedRootCertificateOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTrustedRootCertificateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayTrustedRootCertificateOutputReference.Initializer"></a>
 
@@ -18740,6 +18884,8 @@ public readonly internalValue: DataAzurermApplicationGatewayTrustedRootCertifica
 
 ### DataAzurermApplicationGatewayUrlPathMapList <a name="DataAzurermApplicationGatewayUrlPathMapList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayUrlPathMapList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayUrlPathMapList.Initializer"></a>
 
 ```typescript
@@ -18888,6 +19034,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayUrlPathMapOutputReference <a name="DataAzurermApplicationGatewayUrlPathMapOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayUrlPathMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayUrlPathMapOutputReference.Initializer"></a>
 
@@ -19277,6 +19425,8 @@ public readonly internalValue: DataAzurermApplicationGatewayUrlPathMap;
 
 ### DataAzurermApplicationGatewayUrlPathMapPathRuleList <a name="DataAzurermApplicationGatewayUrlPathMapPathRuleList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayUrlPathMapPathRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayUrlPathMapPathRuleList.Initializer"></a>
 
 ```typescript
@@ -19425,6 +19575,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayUrlPathMapPathRuleOutputReference <a name="DataAzurermApplicationGatewayUrlPathMapPathRuleOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayUrlPathMapPathRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayUrlPathMapPathRuleOutputReference.Initializer"></a>
 
@@ -19825,6 +19977,8 @@ public readonly internalValue: DataAzurermApplicationGatewayUrlPathMapPathRule;
 
 ### DataAzurermApplicationGatewayWafConfigurationDisabledRuleGroupList <a name="DataAzurermApplicationGatewayWafConfigurationDisabledRuleGroupList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationDisabledRuleGroupList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationDisabledRuleGroupList.Initializer"></a>
 
 ```typescript
@@ -19973,6 +20127,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayWafConfigurationDisabledRuleGroupOutputReference <a name="DataAzurermApplicationGatewayWafConfigurationDisabledRuleGroupOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationDisabledRuleGroupOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationDisabledRuleGroupOutputReference.Initializer"></a>
 
@@ -20263,6 +20419,8 @@ public readonly internalValue: DataAzurermApplicationGatewayWafConfigurationDisa
 
 ### DataAzurermApplicationGatewayWafConfigurationExclusionList <a name="DataAzurermApplicationGatewayWafConfigurationExclusionList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationExclusionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationExclusionList.Initializer"></a>
 
 ```typescript
@@ -20411,6 +20569,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayWafConfigurationExclusionOutputReference <a name="DataAzurermApplicationGatewayWafConfigurationExclusionOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationExclusionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationExclusionOutputReference.Initializer"></a>
 
@@ -20712,6 +20872,8 @@ public readonly internalValue: DataAzurermApplicationGatewayWafConfigurationExcl
 
 ### DataAzurermApplicationGatewayWafConfigurationList <a name="DataAzurermApplicationGatewayWafConfigurationList" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationList.Initializer"></a>
 
 ```typescript
@@ -20860,6 +21022,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermApplicationGatewayWafConfigurationOutputReference <a name="DataAzurermApplicationGatewayWafConfigurationOutputReference" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermApplicationGateway.DataAzurermApplicationGatewayWafConfigurationOutputReference.Initializer"></a>
 

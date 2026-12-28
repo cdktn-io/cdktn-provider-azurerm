@@ -4,7 +4,9 @@
 
 ### DataShare <a name="DataShare" id="@cdktn/provider-azurerm.dataShare.DataShare"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share azurerm_data_share}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share | azurerm_data_share}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataShare.DataShare.Initializer"></a>
 
@@ -585,7 +587,7 @@ The construct id used in the generated config for the DataShare to import.
 
 The id of the existing DataShare that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -997,7 +999,7 @@ new DataShareConfig {
 | <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareConfig.property.kind">Kind</a></code> | <code>string</code> | The kind of the Data Share. |
 | <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareConfig.property.name">Name</a></code> | <code>string</code> | The name which should be used for this Data Share. |
 | <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareConfig.property.description">Description</a></code> | <code>string</code> | The Data Share's description. |
-| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#id DataShare#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#id \| DataShare#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareConfig.property.snapshotSchedule">SnapshotSchedule</a></code> | <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareSnapshotSchedule">DataShareSnapshotSchedule</a></code> | snapshot_schedule block. |
 | <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareConfig.property.terms">Terms</a></code> | <code>string</code> | The terms of the Data Share. |
 | <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareTimeouts">DataShareTimeouts</a></code> | timeouts block. |
@@ -1084,7 +1086,7 @@ public string AccountId { get; set; }
 
 The ID of the Data Share Account in which the Data Share is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#account_id DataShare#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#account_id | DataShare#account_id}
 
 ---
 
@@ -1098,7 +1100,7 @@ public string Kind { get; set; }
 
 The kind of the Data Share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#kind DataShare#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#kind | DataShare#kind}
 
 ---
 
@@ -1112,7 +1114,7 @@ public string Name { get; set; }
 
 The name which should be used for this Data Share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#name DataShare#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#name | DataShare#name}
 
 ---
 
@@ -1126,7 +1128,7 @@ public string Description { get; set; }
 
 The Data Share's description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#description DataShare#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#description | DataShare#description}
 
 ---
 
@@ -1138,7 +1140,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#id DataShare#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#id | DataShare#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1155,7 +1157,7 @@ public DataShareSnapshotSchedule SnapshotSchedule { get; set; }
 
 snapshot_schedule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#snapshot_schedule DataShare#snapshot_schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#snapshot_schedule | DataShare#snapshot_schedule}
 
 ---
 
@@ -1169,7 +1171,7 @@ public string Terms { get; set; }
 
 The terms of the Data Share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#terms DataShare#terms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#terms | DataShare#terms}
 
 ---
 
@@ -1183,7 +1185,7 @@ public DataShareTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#timeouts DataShare#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#timeouts | DataShare#timeouts}
 
 ---
 
@@ -1221,7 +1223,7 @@ public string Name { get; set; }
 
 The name of the snapshot schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#name DataShare#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#name | DataShare#name}
 
 ---
 
@@ -1235,7 +1237,7 @@ public string Recurrence { get; set; }
 
 The interval of the synchronization with the source data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#recurrence DataShare#recurrence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#recurrence | DataShare#recurrence}
 
 ---
 
@@ -1249,7 +1251,7 @@ public string StartTime { get; set; }
 
 The synchronization with the source data's start time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#start_time DataShare#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#start_time | DataShare#start_time}
 
 ---
 
@@ -1272,10 +1274,10 @@ new DataShareTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#create DataShare#create}. |
-| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#delete DataShare#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#read DataShare#read}. |
-| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#update DataShare#update}. |
+| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#create \| DataShare#create}. |
+| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#delete \| DataShare#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#read \| DataShare#read}. |
+| <code><a href="#@cdktn/provider-azurerm.dataShare.DataShareTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#update \| DataShare#update}. |
 
 ---
 
@@ -1287,7 +1289,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#create DataShare#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#create | DataShare#create}.
 
 ---
 
@@ -1299,7 +1301,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#delete DataShare#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#delete | DataShare#delete}.
 
 ---
 
@@ -1311,7 +1313,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#read DataShare#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#read | DataShare#read}.
 
 ---
 
@@ -1323,13 +1325,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#update DataShare#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_share#update | DataShare#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataShareSnapshotScheduleOutputReference <a name="DataShareSnapshotScheduleOutputReference" id="@cdktn/provider-azurerm.dataShare.DataShareSnapshotScheduleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataShare.DataShareSnapshotScheduleOutputReference.Initializer"></a>
 
@@ -1645,6 +1649,8 @@ public DataShareSnapshotSchedule InternalValue { get; }
 
 
 ### DataShareTimeoutsOutputReference <a name="DataShareTimeoutsOutputReference" id="@cdktn/provider-azurerm.dataShare.DataShareTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataShare.DataShareTimeoutsOutputReference.Initializer"></a>
 

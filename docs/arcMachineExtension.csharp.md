@@ -4,7 +4,9 @@
 
 ### ArcMachineExtension <a name="ArcMachineExtension" id="@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtension"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension azurerm_arc_machine_extension}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension | azurerm_arc_machine_extension}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtension.Initializer"></a>
 
@@ -593,7 +595,7 @@ The construct id used in the generated config for the ArcMachineExtension to imp
 
 The id of the existing ArcMachineExtension that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1123,7 +1125,7 @@ new ArcMachineExtensionConfig {
 | <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionConfig.property.type">Type</a></code> | <code>string</code> | The type of the extension. For example `CustomScriptExtension` or `AzureMonitorLinuxAgent`. |
 | <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionConfig.property.automaticUpgradeEnabled">AutomaticUpgradeEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether the extension should be automatically upgraded by the platform if there is a newer version available. |
 | <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionConfig.property.forceUpdateTag">ForceUpdateTag</a></code> | <code>string</code> | How the extension handler should be forced to update even if the extension configuration has not changed. |
-| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#id ArcMachineExtension#id}. |
+| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#id \| ArcMachineExtension#id}. |
 | <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionConfig.property.protectedSettings">ProtectedSettings</a></code> | <code>string</code> | JSON formatted protected settings for the extension. |
 | <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionConfig.property.settings">Settings</a></code> | <code>string</code> | JSON formatted public settings for the extension. |
 | <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionConfig.property.tags">Tags</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | A mapping of tags which should be assigned to the resource. |
@@ -1212,7 +1214,7 @@ public string ArcMachineId { get; set; }
 
 The ID of the Hybrid Compute Machine Extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#arc_machine_id ArcMachineExtension#arc_machine_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#arc_machine_id | ArcMachineExtension#arc_machine_id}
 
 ---
 
@@ -1226,7 +1228,7 @@ public string Location { get; set; }
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#location ArcMachineExtension#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#location | ArcMachineExtension#location}
 
 ---
 
@@ -1240,7 +1242,7 @@ public string Name { get; set; }
 
 The name which should be used for this Hybrid Compute Machine Extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#name ArcMachineExtension#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#name | ArcMachineExtension#name}
 
 ---
 
@@ -1254,7 +1256,7 @@ public string Publisher { get; set; }
 
 The name of the extension handler publisher, such as `Microsoft.Azure.Monitor`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#publisher ArcMachineExtension#publisher}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#publisher | ArcMachineExtension#publisher}
 
 ---
 
@@ -1268,7 +1270,7 @@ public string Type { get; set; }
 
 The type of the extension. For example `CustomScriptExtension` or `AzureMonitorLinuxAgent`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#type ArcMachineExtension#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#type | ArcMachineExtension#type}
 
 ---
 
@@ -1282,7 +1284,7 @@ public bool|IResolvable AutomaticUpgradeEnabled { get; set; }
 
 Whether the extension should be automatically upgraded by the platform if there is a newer version available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#automatic_upgrade_enabled ArcMachineExtension#automatic_upgrade_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#automatic_upgrade_enabled | ArcMachineExtension#automatic_upgrade_enabled}
 
 ---
 
@@ -1296,7 +1298,7 @@ public string ForceUpdateTag { get; set; }
 
 How the extension handler should be forced to update even if the extension configuration has not changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#force_update_tag ArcMachineExtension#force_update_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#force_update_tag | ArcMachineExtension#force_update_tag}
 
 ---
 
@@ -1308,7 +1310,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#id ArcMachineExtension#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#id | ArcMachineExtension#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1325,7 +1327,7 @@ public string ProtectedSettings { get; set; }
 
 JSON formatted protected settings for the extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#protected_settings ArcMachineExtension#protected_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#protected_settings | ArcMachineExtension#protected_settings}
 
 ---
 
@@ -1339,7 +1341,7 @@ public string Settings { get; set; }
 
 JSON formatted public settings for the extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#settings ArcMachineExtension#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#settings | ArcMachineExtension#settings}
 
 ---
 
@@ -1353,7 +1355,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#tags ArcMachineExtension#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#tags | ArcMachineExtension#tags}
 
 ---
 
@@ -1367,7 +1369,7 @@ public ArcMachineExtensionTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#timeouts ArcMachineExtension#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#timeouts | ArcMachineExtension#timeouts}
 
 ---
 
@@ -1381,7 +1383,7 @@ public string TypeHandlerVersion { get; set; }
 
 The version of the script handler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#type_handler_version ArcMachineExtension#type_handler_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#type_handler_version | ArcMachineExtension#type_handler_version}
 
 ---
 
@@ -1404,10 +1406,10 @@ new ArcMachineExtensionTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#create ArcMachineExtension#create}. |
-| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#delete ArcMachineExtension#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#read ArcMachineExtension#read}. |
-| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#update ArcMachineExtension#update}. |
+| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#create \| ArcMachineExtension#create}. |
+| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#delete \| ArcMachineExtension#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#read \| ArcMachineExtension#read}. |
+| <code><a href="#@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#update \| ArcMachineExtension#update}. |
 
 ---
 
@@ -1419,7 +1421,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#create ArcMachineExtension#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#create | ArcMachineExtension#create}.
 
 ---
 
@@ -1431,7 +1433,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#delete ArcMachineExtension#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#delete | ArcMachineExtension#delete}.
 
 ---
 
@@ -1443,7 +1445,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#read ArcMachineExtension#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#read | ArcMachineExtension#read}.
 
 ---
 
@@ -1455,13 +1457,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#update ArcMachineExtension#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_machine_extension#update | ArcMachineExtension#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ArcMachineExtensionTimeoutsOutputReference <a name="ArcMachineExtensionTimeoutsOutputReference" id="@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.arcMachineExtension.ArcMachineExtensionTimeoutsOutputReference.Initializer"></a>
 

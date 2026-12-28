@@ -4,7 +4,9 @@
 
 ### ManagementGroupPolicyExemption <a name="ManagementGroupPolicyExemption" id="@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemption"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption azurerm_management_group_policy_exemption}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption | azurerm_management_group_policy_exemption}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemption.Initializer"></a>
 
@@ -586,7 +588,7 @@ The construct id used in the generated config for the ManagementGroupPolicyExemp
 
 The id of the existing ManagementGroupPolicyExemption that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1051,7 +1053,7 @@ const managementGroupPolicyExemptionConfig: managementGroupPolicyExemption.Manag
 | <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionConfig.property.description">description</a></code> | <code>string</code> | A description to use for this Policy Exemption. |
 | <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionConfig.property.displayName">displayName</a></code> | <code>string</code> | A friendly display name to use for this Policy Exemption. |
 | <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionConfig.property.expiresOn">expiresOn</a></code> | <code>string</code> | The expiration date and time in UTC ISO 8601 format of this policy exemption. |
-| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#id ManagementGroupPolicyExemption#id}. |
+| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#id \| ManagementGroupPolicyExemption#id}. |
 | <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionConfig.property.metadata">metadata</a></code> | <code>string</code> | A JSON string representing additional metadata to include. |
 | <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionConfig.property.policyDefinitionReferenceIds">policyDefinitionReferenceIds</a></code> | <code>string[]</code> | The policy definition reference ID list when the associated policy assignment is an assignment of a Policy Set Definition. |
 | <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeouts">ManagementGroupPolicyExemptionTimeouts</a></code> | timeouts block. |
@@ -1138,7 +1140,7 @@ public readonly exemptionCategory: string;
 
 The category of this policy exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#exemption_category ManagementGroupPolicyExemption#exemption_category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#exemption_category | ManagementGroupPolicyExemption#exemption_category}
 
 ---
 
@@ -1152,7 +1154,7 @@ public readonly managementGroupId: string;
 
 The Management Group ID where the Policy Exemption should be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#management_group_id ManagementGroupPolicyExemption#management_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#management_group_id | ManagementGroupPolicyExemption#management_group_id}
 
 ---
 
@@ -1166,7 +1168,7 @@ public readonly name: string;
 
 The name of the Policy Exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#name ManagementGroupPolicyExemption#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#name | ManagementGroupPolicyExemption#name}
 
 ---
 
@@ -1180,7 +1182,7 @@ public readonly policyAssignmentId: string;
 
 The ID of the Policy Assignment to be exempted at the specified Scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#policy_assignment_id ManagementGroupPolicyExemption#policy_assignment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#policy_assignment_id | ManagementGroupPolicyExemption#policy_assignment_id}
 
 ---
 
@@ -1194,7 +1196,7 @@ public readonly description: string;
 
 A description to use for this Policy Exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#description ManagementGroupPolicyExemption#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#description | ManagementGroupPolicyExemption#description}
 
 ---
 
@@ -1208,7 +1210,7 @@ public readonly displayName: string;
 
 A friendly display name to use for this Policy Exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#display_name ManagementGroupPolicyExemption#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#display_name | ManagementGroupPolicyExemption#display_name}
 
 ---
 
@@ -1222,7 +1224,7 @@ public readonly expiresOn: string;
 
 The expiration date and time in UTC ISO 8601 format of this policy exemption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#expires_on ManagementGroupPolicyExemption#expires_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#expires_on | ManagementGroupPolicyExemption#expires_on}
 
 ---
 
@@ -1234,7 +1236,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#id ManagementGroupPolicyExemption#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#id | ManagementGroupPolicyExemption#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1251,7 +1253,7 @@ public readonly metadata: string;
 
 A JSON string representing additional metadata to include.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#metadata ManagementGroupPolicyExemption#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#metadata | ManagementGroupPolicyExemption#metadata}
 
 ---
 
@@ -1265,7 +1267,7 @@ public readonly policyDefinitionReferenceIds: string[];
 
 The policy definition reference ID list when the associated policy assignment is an assignment of a Policy Set Definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#policy_definition_reference_ids ManagementGroupPolicyExemption#policy_definition_reference_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#policy_definition_reference_ids | ManagementGroupPolicyExemption#policy_definition_reference_ids}
 
 ---
 
@@ -1279,7 +1281,7 @@ public readonly timeouts: ManagementGroupPolicyExemptionTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#timeouts ManagementGroupPolicyExemption#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#timeouts | ManagementGroupPolicyExemption#timeouts}
 
 ---
 
@@ -1297,10 +1299,10 @@ const managementGroupPolicyExemptionTimeouts: managementGroupPolicyExemption.Man
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#create ManagementGroupPolicyExemption#create}. |
-| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#delete ManagementGroupPolicyExemption#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#read ManagementGroupPolicyExemption#read}. |
-| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#update ManagementGroupPolicyExemption#update}. |
+| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#create \| ManagementGroupPolicyExemption#create}. |
+| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#delete \| ManagementGroupPolicyExemption#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#read \| ManagementGroupPolicyExemption#read}. |
+| <code><a href="#@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#update \| ManagementGroupPolicyExemption#update}. |
 
 ---
 
@@ -1312,7 +1314,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#create ManagementGroupPolicyExemption#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#create | ManagementGroupPolicyExemption#create}.
 
 ---
 
@@ -1324,7 +1326,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#delete ManagementGroupPolicyExemption#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#delete | ManagementGroupPolicyExemption#delete}.
 
 ---
 
@@ -1336,7 +1338,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#read ManagementGroupPolicyExemption#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#read | ManagementGroupPolicyExemption#read}.
 
 ---
 
@@ -1348,13 +1350,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#update ManagementGroupPolicyExemption#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group_policy_exemption#update | ManagementGroupPolicyExemption#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ManagementGroupPolicyExemptionTimeoutsOutputReference <a name="ManagementGroupPolicyExemptionTimeoutsOutputReference" id="@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.managementGroupPolicyExemption.ManagementGroupPolicyExemptionTimeoutsOutputReference.Initializer"></a>
 

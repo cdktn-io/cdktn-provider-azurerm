@@ -4,7 +4,9 @@
 
 ### CdnFrontdoorBatchRuleSet <a name="CdnFrontdoorBatchRuleSet" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set azurerm_cdn_frontdoor_batch_rule_set}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set | azurerm_cdn_frontdoor_batch_rule_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSet.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The resource ID of the Front Door Profile where this Front Door Batch Rule Set should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#cdn_frontdoor_profile_id CdnFrontdoorBatchRuleSet#cdn_frontdoor_profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#cdn_frontdoor_profile_id | CdnFrontdoorBatchRuleSet#cdn_frontdoor_profile_id}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name which should be used for this Front Door Batch Rule Set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name CdnFrontdoorBatchRuleSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name | CdnFrontdoorBatchRuleSet#name}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#rule CdnFrontdoorBatchRuleSet#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#rule | CdnFrontdoorBatchRuleSet#rule}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#timeouts CdnFrontdoorBatchRuleSet#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#timeouts | CdnFrontdoorBatchRuleSet#timeouts}
 
 ---
 
@@ -657,7 +659,7 @@ The construct id used in the generated config for the CdnFrontdoorBatchRuleSet t
 
 The id of the existing CdnFrontdoorBatchRuleSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1071,7 +1073,7 @@ public java.lang.String getCdnFrontdoorProfileId();
 
 The resource ID of the Front Door Profile where this Front Door Batch Rule Set should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#cdn_frontdoor_profile_id CdnFrontdoorBatchRuleSet#cdn_frontdoor_profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#cdn_frontdoor_profile_id | CdnFrontdoorBatchRuleSet#cdn_frontdoor_profile_id}
 
 ---
 
@@ -1085,7 +1087,7 @@ public java.lang.String getName();
 
 The name which should be used for this Front Door Batch Rule Set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name CdnFrontdoorBatchRuleSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name | CdnFrontdoorBatchRuleSet#name}
 
 ---
 
@@ -1099,7 +1101,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRule> getRule();
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#rule CdnFrontdoorBatchRuleSet#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#rule | CdnFrontdoorBatchRuleSet#rule}
 
 ---
 
@@ -1113,7 +1115,7 @@ public CdnFrontdoorBatchRuleSetTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#timeouts CdnFrontdoorBatchRuleSet#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#timeouts | CdnFrontdoorBatchRuleSet#timeouts}
 
 ---
 
@@ -1155,7 +1157,7 @@ public CdnFrontdoorBatchRuleSetRuleActions getActions();
 
 actions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#actions CdnFrontdoorBatchRuleSet#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#actions | CdnFrontdoorBatchRuleSet#actions}
 
 ---
 
@@ -1169,7 +1171,7 @@ public java.lang.String getName();
 
 The name which should be used for this Front Door Batch Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name CdnFrontdoorBatchRuleSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name | CdnFrontdoorBatchRuleSet#name}
 
 ---
 
@@ -1185,7 +1187,7 @@ The order in which this rule will be applied for the Front Door Endpoint.
 
 Rules with a lesser `order` value are applied before rules with a greater `order` value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#order CdnFrontdoorBatchRuleSet#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#order | CdnFrontdoorBatchRuleSet#order}
 
 ---
 
@@ -1199,7 +1201,7 @@ public java.lang.String getBehaviourOnMatch();
 
 The behaviour on a condition match.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#behaviour_on_match CdnFrontdoorBatchRuleSet#behaviour_on_match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#behaviour_on_match | CdnFrontdoorBatchRuleSet#behaviour_on_match}
 
 ---
 
@@ -1213,7 +1215,7 @@ public CdnFrontdoorBatchRuleSetRuleConditions getConditions();
 
 conditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#conditions CdnFrontdoorBatchRuleSet#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#conditions | CdnFrontdoorBatchRuleSet#conditions}
 
 ---
 
@@ -1255,7 +1257,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleActionsModifyReque
 
 modify_request_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#modify_request_header CdnFrontdoorBatchRuleSet#modify_request_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#modify_request_header | CdnFrontdoorBatchRuleSet#modify_request_header}
 
 ---
 
@@ -1269,7 +1271,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleActionsModifyRespo
 
 modify_response_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#modify_response_header CdnFrontdoorBatchRuleSet#modify_response_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#modify_response_header | CdnFrontdoorBatchRuleSet#modify_response_header}
 
 ---
 
@@ -1283,7 +1285,7 @@ public CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverride getRouteCon
 
 route_configuration_override block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#route_configuration_override CdnFrontdoorBatchRuleSet#route_configuration_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#route_configuration_override | CdnFrontdoorBatchRuleSet#route_configuration_override}
 
 ---
 
@@ -1297,7 +1299,7 @@ public CdnFrontdoorBatchRuleSetRuleActionsUrlRedirect getUrlRedirect();
 
 url_redirect block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#url_redirect CdnFrontdoorBatchRuleSet#url_redirect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#url_redirect | CdnFrontdoorBatchRuleSet#url_redirect}
 
 ---
 
@@ -1311,7 +1313,7 @@ public CdnFrontdoorBatchRuleSetRuleActionsUrlRewrite getUrlRewrite();
 
 url_rewrite block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#url_rewrite CdnFrontdoorBatchRuleSet#url_rewrite}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#url_rewrite | CdnFrontdoorBatchRuleSet#url_rewrite}
 
 ---
 
@@ -1349,7 +1351,7 @@ public java.lang.String getHeaderName();
 
 The name of the header to modify.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#header_name CdnFrontdoorBatchRuleSet#header_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#header_name | CdnFrontdoorBatchRuleSet#header_name}
 
 ---
 
@@ -1363,7 +1365,7 @@ public java.lang.String getOperator();
 
 The action to take on `header_name`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -1377,7 +1379,7 @@ public java.lang.String getHeaderValue();
 
 The value to append or overwrite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#header_value CdnFrontdoorBatchRuleSet#header_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#header_value | CdnFrontdoorBatchRuleSet#header_value}
 
 ---
 
@@ -1415,7 +1417,7 @@ public java.lang.String getHeaderName();
 
 The name of the header to modify.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#header_name CdnFrontdoorBatchRuleSet#header_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#header_name | CdnFrontdoorBatchRuleSet#header_name}
 
 ---
 
@@ -1429,7 +1431,7 @@ public java.lang.String getOperator();
 
 The action to take on `header_name`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -1443,7 +1445,7 @@ public java.lang.String getHeaderValue();
 
 The value to append or overwrite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#header_value CdnFrontdoorBatchRuleSet#header_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#header_value | CdnFrontdoorBatchRuleSet#header_value}
 
 ---
 
@@ -1479,7 +1481,7 @@ public CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideCaching getC
 
 caching block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#caching CdnFrontdoorBatchRuleSet#caching}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#caching | CdnFrontdoorBatchRuleSet#caching}
 
 ---
 
@@ -1493,7 +1495,7 @@ public CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOriginGroup 
 
 origin_group block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#origin_group CdnFrontdoorBatchRuleSet#origin_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#origin_group | CdnFrontdoorBatchRuleSet#origin_group}
 
 ---
 
@@ -1535,7 +1537,7 @@ public java.lang.String getBehaviour();
 
 Controls how Front Door handles cache behaviour for the response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#behaviour CdnFrontdoorBatchRuleSet#behaviour}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#behaviour | CdnFrontdoorBatchRuleSet#behaviour}
 
 ---
 
@@ -1549,7 +1551,7 @@ public java.lang.Boolean|IResolvable getCompressionEnabled();
 
 Whether compression is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#compression_enabled CdnFrontdoorBatchRuleSet#compression_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#compression_enabled | CdnFrontdoorBatchRuleSet#compression_enabled}
 
 ---
 
@@ -1565,7 +1567,7 @@ When `behaviour` is set to `OverrideAlways` or `OverrideIfOriginMissing`, this f
 
 The maximum. If the desired maximum cache duration is less than `1` day, specify it in the `HH:MM:SS` format, for example `23:59:59`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#duration CdnFrontdoorBatchRuleSet#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#duration | CdnFrontdoorBatchRuleSet#duration}
 
 ---
 
@@ -1579,7 +1581,7 @@ public java.lang.String getQueryStringBehaviour();
 
 Controls how query strings contribute to the cache key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#query_string_behaviour CdnFrontdoorBatchRuleSet#query_string_behaviour}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#query_string_behaviour | CdnFrontdoorBatchRuleSet#query_string_behaviour}
 
 ---
 
@@ -1593,7 +1595,7 @@ public java.util.List<java.lang.String> getQueryStringParameters();
 
 A list of query string parameter names. A maximum of `100` parameters may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#query_string_parameters CdnFrontdoorBatchRuleSet#query_string_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#query_string_parameters | CdnFrontdoorBatchRuleSet#query_string_parameters}
 
 ---
 
@@ -1629,7 +1631,7 @@ public java.lang.String getCdnFrontdoorOriginGroupId();
 
 The Front Door Origin Group resource ID that the request should be routed to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#cdn_frontdoor_origin_group_id CdnFrontdoorBatchRuleSet#cdn_frontdoor_origin_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#cdn_frontdoor_origin_group_id | CdnFrontdoorBatchRuleSet#cdn_frontdoor_origin_group_id}
 
 ---
 
@@ -1643,7 +1645,7 @@ public java.lang.String getForwardingProtocol();
 
 The forwarding protocol the request is redirected as.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#forwarding_protocol CdnFrontdoorBatchRuleSet#forwarding_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#forwarding_protocol | CdnFrontdoorBatchRuleSet#forwarding_protocol}
 
 ---
 
@@ -1687,7 +1689,7 @@ public java.lang.String getRedirectType();
 
 The response type to return to the requestor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#redirect_type CdnFrontdoorBatchRuleSet#redirect_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#redirect_type | CdnFrontdoorBatchRuleSet#redirect_type}
 
 ---
 
@@ -1701,7 +1703,7 @@ public java.lang.String getDestinationFragment();
 
 The fragment to use in the redirect. Leave this unset to preserve the incoming fragment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#destination_fragment CdnFrontdoorBatchRuleSet#destination_fragment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#destination_fragment | CdnFrontdoorBatchRuleSet#destination_fragment}
 
 ---
 
@@ -1715,7 +1717,7 @@ public java.lang.String getDestinationHostName();
 
 The host name you want the request to be redirected to. Leave this unset to preserve the incoming host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#destination_host_name CdnFrontdoorBatchRuleSet#destination_host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#destination_host_name | CdnFrontdoorBatchRuleSet#destination_host_name}
 
 ---
 
@@ -1729,7 +1731,7 @@ public java.lang.String getDestinationPath();
 
 The path to use in the redirect. Leave this unset to preserve the incoming path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#destination_path CdnFrontdoorBatchRuleSet#destination_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#destination_path | CdnFrontdoorBatchRuleSet#destination_path}
 
 ---
 
@@ -1745,7 +1747,7 @@ The query string used in the redirect URL.
 
 Leave this unset to preserve the incoming query string. The maximum allowed length for this field is `2048` characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#query_string CdnFrontdoorBatchRuleSet#query_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#query_string | CdnFrontdoorBatchRuleSet#query_string}
 
 ---
 
@@ -1759,7 +1761,7 @@ public java.lang.String getRedirectProtocol();
 
 The protocol the request is redirected as.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#redirect_protocol CdnFrontdoorBatchRuleSet#redirect_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#redirect_protocol | CdnFrontdoorBatchRuleSet#redirect_protocol}
 
 ---
 
@@ -1797,7 +1799,7 @@ public java.lang.String getDestinationPath();
 
 The destination path to use in the rewrite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#destination_path CdnFrontdoorBatchRuleSet#destination_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#destination_path | CdnFrontdoorBatchRuleSet#destination_path}
 
 ---
 
@@ -1811,7 +1813,7 @@ public java.lang.String getSourcePattern();
 
 The source pattern in the URL path to replace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#source_pattern CdnFrontdoorBatchRuleSet#source_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#source_pattern | CdnFrontdoorBatchRuleSet#source_pattern}
 
 ---
 
@@ -1825,7 +1827,7 @@ public java.lang.Boolean|IResolvable getPreserveUnmatchedPathEnabled();
 
 Whether to append the remaining path after the source pattern to the new destination path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#preserve_unmatched_path_enabled CdnFrontdoorBatchRuleSet#preserve_unmatched_path_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#preserve_unmatched_path_enabled | CdnFrontdoorBatchRuleSet#preserve_unmatched_path_enabled}
 
 ---
 
@@ -1895,7 +1897,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsClientPo
 
 client_port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#client_port CdnFrontdoorBatchRuleSet#client_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#client_port | CdnFrontdoorBatchRuleSet#client_port}
 
 ---
 
@@ -1909,7 +1911,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsDeviceTy
 
 device_type block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#device_type CdnFrontdoorBatchRuleSet#device_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#device_type | CdnFrontdoorBatchRuleSet#device_type}
 
 ---
 
@@ -1923,7 +1925,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsHostName
 
 host_name block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#host_name CdnFrontdoorBatchRuleSet#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#host_name | CdnFrontdoorBatchRuleSet#host_name}
 
 ---
 
@@ -1937,7 +1939,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsHttpVers
 
 http_version block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#http_version CdnFrontdoorBatchRuleSet#http_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#http_version | CdnFrontdoorBatchRuleSet#http_version}
 
 ---
 
@@ -1951,7 +1953,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsPostArgu
 
 post_argument block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#post_argument CdnFrontdoorBatchRuleSet#post_argument}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#post_argument | CdnFrontdoorBatchRuleSet#post_argument}
 
 ---
 
@@ -1965,7 +1967,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsQueryStr
 
 query_string block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#query_string CdnFrontdoorBatchRuleSet#query_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#query_string | CdnFrontdoorBatchRuleSet#query_string}
 
 ---
 
@@ -1979,7 +1981,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRemoteAd
 
 remote_address block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#remote_address CdnFrontdoorBatchRuleSet#remote_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#remote_address | CdnFrontdoorBatchRuleSet#remote_address}
 
 ---
 
@@ -1993,7 +1995,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestB
 
 request_body block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_body CdnFrontdoorBatchRuleSet#request_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_body | CdnFrontdoorBatchRuleSet#request_body}
 
 ---
 
@@ -2007,7 +2009,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestC
 
 request_cookies block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_cookies CdnFrontdoorBatchRuleSet#request_cookies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_cookies | CdnFrontdoorBatchRuleSet#request_cookies}
 
 ---
 
@@ -2021,7 +2023,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestF
 
 request_file_extension block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_file_extension CdnFrontdoorBatchRuleSet#request_file_extension}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_file_extension | CdnFrontdoorBatchRuleSet#request_file_extension}
 
 ---
 
@@ -2035,7 +2037,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestF
 
 request_filename block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_filename CdnFrontdoorBatchRuleSet#request_filename}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_filename | CdnFrontdoorBatchRuleSet#request_filename}
 
 ---
 
@@ -2049,7 +2051,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestH
 
 request_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_header CdnFrontdoorBatchRuleSet#request_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_header | CdnFrontdoorBatchRuleSet#request_header}
 
 ---
 
@@ -2063,7 +2065,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestM
 
 request_method block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_method CdnFrontdoorBatchRuleSet#request_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_method | CdnFrontdoorBatchRuleSet#request_method}
 
 ---
 
@@ -2077,7 +2079,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestP
 
 request_path block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_path CdnFrontdoorBatchRuleSet#request_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_path | CdnFrontdoorBatchRuleSet#request_path}
 
 ---
 
@@ -2091,7 +2093,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestS
 
 request_scheme block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_scheme CdnFrontdoorBatchRuleSet#request_scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_scheme | CdnFrontdoorBatchRuleSet#request_scheme}
 
 ---
 
@@ -2105,7 +2107,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestU
 
 request_url block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_url CdnFrontdoorBatchRuleSet#request_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#request_url | CdnFrontdoorBatchRuleSet#request_url}
 
 ---
 
@@ -2119,7 +2121,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsServerPo
 
 server_port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#server_port CdnFrontdoorBatchRuleSet#server_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#server_port | CdnFrontdoorBatchRuleSet#server_port}
 
 ---
 
@@ -2133,7 +2135,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsSocketAd
 
 socket_address block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#socket_address CdnFrontdoorBatchRuleSet#socket_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#socket_address | CdnFrontdoorBatchRuleSet#socket_address}
 
 ---
 
@@ -2147,7 +2149,7 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsSslProto
 
 ssl_protocol block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#ssl_protocol CdnFrontdoorBatchRuleSet#ssl_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#ssl_protocol | CdnFrontdoorBatchRuleSet#ssl_protocol}
 
 ---
 
@@ -2183,7 +2185,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2197,7 +2199,7 @@ public java.util.List<java.lang.String> getValues();
 
 The values to match. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2233,7 +2235,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2247,7 +2249,7 @@ public java.util.List<java.lang.String> getValues();
 
 The device type to match.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2285,7 +2287,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2299,7 +2301,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -2313,7 +2315,7 @@ public java.util.List<java.lang.String> getValues();
 
 The values to match. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2349,7 +2351,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2363,7 +2365,7 @@ public java.util.List<java.lang.String> getValues();
 
 A list of one or more HTTP versions to match.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2403,7 +2405,7 @@ public java.lang.String getName();
 
 A string value representing the name of the `POST` argument.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name CdnFrontdoorBatchRuleSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name | CdnFrontdoorBatchRuleSet#name}
 
 ---
 
@@ -2417,7 +2419,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2431,7 +2433,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -2445,7 +2447,7 @@ public java.util.List<java.lang.String> getValues();
 
 The values to match. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2483,7 +2485,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2497,7 +2499,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -2511,7 +2513,7 @@ public java.util.List<java.lang.String> getValues();
 
 The values to match. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2547,7 +2549,7 @@ public java.lang.String getOperator();
 
 The type of remote address to match.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2561,7 +2563,7 @@ public java.util.List<java.lang.String> getValues();
 
 A list of CIDR ranges or country codes. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2599,7 +2601,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2613,7 +2615,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -2627,7 +2629,7 @@ public java.util.List<java.lang.String> getValues();
 
 The values to match. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2667,7 +2669,7 @@ public java.lang.String getName();
 
 The name of the cookie.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name CdnFrontdoorBatchRuleSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name | CdnFrontdoorBatchRuleSet#name}
 
 ---
 
@@ -2681,7 +2683,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2695,7 +2697,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -2709,7 +2711,7 @@ public java.util.List<java.lang.String> getValues();
 
 The values to match. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2747,7 +2749,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2761,7 +2763,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -2777,7 +2779,7 @@ One or more values representing the request file extension to match.
 
 If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2815,7 +2817,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2829,7 +2831,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -2843,7 +2845,7 @@ public java.util.List<java.lang.String> getValues();
 
 The values to match. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2883,7 +2885,7 @@ public java.lang.String getName();
 
 The name of the request header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name CdnFrontdoorBatchRuleSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#name | CdnFrontdoorBatchRuleSet#name}
 
 ---
 
@@ -2897,7 +2899,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2911,7 +2913,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -2925,7 +2927,7 @@ public java.util.List<java.lang.String> getValues();
 
 The values to match. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -2961,7 +2963,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -2975,7 +2977,7 @@ public java.util.List<java.lang.String> getValues();
 
 A list of one or more HTTP methods. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -3013,7 +3015,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -3027,7 +3029,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -3043,7 +3045,7 @@ One or more values representing the request path to match.
 
 If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -3079,7 +3081,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -3093,7 +3095,7 @@ public java.util.List<java.lang.String> getValues();
 
 The request protocol to match.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -3131,7 +3133,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -3145,7 +3147,7 @@ public java.util.List<java.lang.String> getTransforms();
 
 A list of condition transforms. A maximum of `4` transforms may be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms CdnFrontdoorBatchRuleSet#transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#transforms | CdnFrontdoorBatchRuleSet#transforms}
 
 ---
 
@@ -3159,7 +3161,7 @@ public java.util.List<java.lang.String> getValues();
 
 The values to match. If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -3195,7 +3197,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -3211,7 +3213,7 @@ A list of one or more values representing the server port to match.
 
 If multiple values are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -3247,7 +3249,7 @@ public java.lang.String getOperator();
 
 The type of match.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -3261,7 +3263,7 @@ public java.util.List<java.lang.String> getValues();
 
 One or more IP address ranges. If multiple IP address ranges are specified, they are evaluated using `OR` logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -3297,7 +3299,7 @@ public java.lang.String getOperator();
 
 A condition operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator CdnFrontdoorBatchRuleSet#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#operator | CdnFrontdoorBatchRuleSet#operator}
 
 ---
 
@@ -3311,7 +3313,7 @@ public java.util.List<java.lang.String> getValues();
 
 A list of one or more SSL protocol values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values CdnFrontdoorBatchRuleSet#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#values | CdnFrontdoorBatchRuleSet#values}
 
 ---
 
@@ -3334,10 +3336,10 @@ CdnFrontdoorBatchRuleSetTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#create CdnFrontdoorBatchRuleSet#create}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#delete CdnFrontdoorBatchRuleSet#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#read CdnFrontdoorBatchRuleSet#read}. |
-| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#update CdnFrontdoorBatchRuleSet#update}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#create \| CdnFrontdoorBatchRuleSet#create}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#delete \| CdnFrontdoorBatchRuleSet#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#read \| CdnFrontdoorBatchRuleSet#read}. |
+| <code><a href="#@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#update \| CdnFrontdoorBatchRuleSet#update}. |
 
 ---
 
@@ -3349,7 +3351,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#create CdnFrontdoorBatchRuleSet#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#create | CdnFrontdoorBatchRuleSet#create}.
 
 ---
 
@@ -3361,7 +3363,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#delete CdnFrontdoorBatchRuleSet#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#delete | CdnFrontdoorBatchRuleSet#delete}.
 
 ---
 
@@ -3373,7 +3375,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#read CdnFrontdoorBatchRuleSet#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#read | CdnFrontdoorBatchRuleSet#read}.
 
 ---
 
@@ -3385,13 +3387,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#update CdnFrontdoorBatchRuleSet#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_batch_rule_set#update | CdnFrontdoorBatchRuleSet#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CdnFrontdoorBatchRuleSetRuleActionsModifyRequestHeaderList <a name="CdnFrontdoorBatchRuleSetRuleActionsModifyRequestHeaderList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsModifyRequestHeaderList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsModifyRequestHeaderList.Initializer"></a>
 
@@ -3552,6 +3556,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleActionsModifyReque
 
 
 ### CdnFrontdoorBatchRuleSetRuleActionsModifyRequestHeaderOutputReference <a name="CdnFrontdoorBatchRuleSetRuleActionsModifyRequestHeaderOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsModifyRequestHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsModifyRequestHeaderOutputReference.Initializer"></a>
 
@@ -3893,6 +3899,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleActionsModifyRequestHeader getInt
 
 ### CdnFrontdoorBatchRuleSetRuleActionsModifyResponseHeaderList <a name="CdnFrontdoorBatchRuleSetRuleActionsModifyResponseHeaderList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsModifyResponseHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsModifyResponseHeaderList.Initializer"></a>
 
 ```java
@@ -4052,6 +4060,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleActionsModifyRespo
 
 
 ### CdnFrontdoorBatchRuleSetRuleActionsModifyResponseHeaderOutputReference <a name="CdnFrontdoorBatchRuleSetRuleActionsModifyResponseHeaderOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsModifyResponseHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsModifyResponseHeaderOutputReference.Initializer"></a>
 
@@ -4392,6 +4402,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleActionsModifyResponseHeader getIn
 
 
 ### CdnFrontdoorBatchRuleSetRuleActionsOutputReference <a name="CdnFrontdoorBatchRuleSetRuleActionsOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsOutputReference.Initializer"></a>
 
@@ -4852,6 +4864,8 @@ public CdnFrontdoorBatchRuleSetRuleActions getInternalValue();
 
 ### CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideCachingOutputReference <a name="CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideCachingOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideCachingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideCachingOutputReference.Initializer"></a>
 
 ```java
@@ -5239,6 +5253,8 @@ public CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideCaching getI
 
 ### CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOriginGroupOutputReference <a name="CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOriginGroupOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOriginGroupOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOriginGroupOutputReference.Initializer"></a>
 
 ```java
@@ -5531,6 +5547,8 @@ public CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOriginGroup 
 
 
 ### CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOutputReference <a name="CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverrideOutputReference.Initializer"></a>
 
@@ -5857,6 +5875,8 @@ public CdnFrontdoorBatchRuleSetRuleActionsRouteConfigurationOverride getInternal
 
 
 ### CdnFrontdoorBatchRuleSetRuleActionsUrlRedirectOutputReference <a name="CdnFrontdoorBatchRuleSetRuleActionsUrlRedirectOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsUrlRedirectOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsUrlRedirectOutputReference.Initializer"></a>
 
@@ -6274,6 +6294,8 @@ public CdnFrontdoorBatchRuleSetRuleActionsUrlRedirect getInternalValue();
 
 ### CdnFrontdoorBatchRuleSetRuleActionsUrlRewriteOutputReference <a name="CdnFrontdoorBatchRuleSetRuleActionsUrlRewriteOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsUrlRewriteOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleActionsUrlRewriteOutputReference.Initializer"></a>
 
 ```java
@@ -6596,6 +6618,8 @@ public CdnFrontdoorBatchRuleSetRuleActionsUrlRewrite getInternalValue();
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsClientPortList <a name="CdnFrontdoorBatchRuleSetRuleConditionsClientPortList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsClientPortList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsClientPortList.Initializer"></a>
 
 ```java
@@ -6755,6 +6779,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsClientPo
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsClientPortOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsClientPortOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsClientPortOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsClientPortOutputReference.Initializer"></a>
 
@@ -7074,6 +7100,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsClientPort getInternalV
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsDeviceTypeList <a name="CdnFrontdoorBatchRuleSetRuleConditionsDeviceTypeList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsDeviceTypeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsDeviceTypeList.Initializer"></a>
 
 ```java
@@ -7233,6 +7261,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsDeviceTy
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsDeviceTypeOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsDeviceTypeOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsDeviceTypeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsDeviceTypeOutputReference.Initializer"></a>
 
@@ -7545,6 +7575,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsDeviceType getInternalV
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsHostNameList <a name="CdnFrontdoorBatchRuleSetRuleConditionsHostNameList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsHostNameList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsHostNameList.Initializer"></a>
 
 ```java
@@ -7704,6 +7736,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsHostName
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsHostNameOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsHostNameOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsHostNameOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsHostNameOutputReference.Initializer"></a>
 
@@ -8052,6 +8086,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsHostName getInternalVal
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsHttpVersionList <a name="CdnFrontdoorBatchRuleSetRuleConditionsHttpVersionList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsHttpVersionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsHttpVersionList.Initializer"></a>
 
 ```java
@@ -8211,6 +8247,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsHttpVers
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsHttpVersionOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsHttpVersionOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsHttpVersionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsHttpVersionOutputReference.Initializer"></a>
 
@@ -8522,6 +8560,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsHttpVersion getInternal
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsOutputReference.Initializer"></a>
 
@@ -9570,6 +9610,8 @@ public CdnFrontdoorBatchRuleSetRuleConditions getInternalValue();
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsPostArgumentList <a name="CdnFrontdoorBatchRuleSetRuleConditionsPostArgumentList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsPostArgumentList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsPostArgumentList.Initializer"></a>
 
 ```java
@@ -9729,6 +9771,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsPostArgu
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsPostArgumentOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsPostArgumentOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsPostArgumentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsPostArgumentOutputReference.Initializer"></a>
 
@@ -10099,6 +10143,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsPostArgument getInterna
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsQueryStringList <a name="CdnFrontdoorBatchRuleSetRuleConditionsQueryStringList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsQueryStringList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsQueryStringList.Initializer"></a>
 
 ```java
@@ -10258,6 +10304,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsQueryStr
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsQueryStringOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsQueryStringOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsQueryStringOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsQueryStringOutputReference.Initializer"></a>
 
@@ -10606,6 +10654,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsQueryString getInternal
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRemoteAddressList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRemoteAddressList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRemoteAddressList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRemoteAddressList.Initializer"></a>
 
 ```java
@@ -10765,6 +10815,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRemoteAd
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRemoteAddressOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRemoteAddressOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRemoteAddressOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRemoteAddressOutputReference.Initializer"></a>
 
@@ -11077,6 +11129,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRemoteAddress getIntern
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestBodyList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestBodyList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestBodyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestBodyList.Initializer"></a>
 
 ```java
@@ -11236,6 +11290,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestB
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestBodyOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestBodyOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestBodyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestBodyOutputReference.Initializer"></a>
 
@@ -11584,6 +11640,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRequestBody getInternal
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestCookiesList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestCookiesList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestCookiesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestCookiesList.Initializer"></a>
 
 ```java
@@ -11743,6 +11801,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestC
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestCookiesOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestCookiesOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestCookiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestCookiesOutputReference.Initializer"></a>
 
@@ -12113,6 +12173,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRequestCookies getInter
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestFileExtensionList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestFileExtensionList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestFileExtensionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestFileExtensionList.Initializer"></a>
 
 ```java
@@ -12272,6 +12334,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestF
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestFileExtensionOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestFileExtensionOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestFileExtensionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestFileExtensionOutputReference.Initializer"></a>
 
@@ -12620,6 +12684,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRequestFileExtension ge
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestFilenameList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestFilenameList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestFilenameList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestFilenameList.Initializer"></a>
 
 ```java
@@ -12779,6 +12845,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestF
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestFilenameOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestFilenameOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestFilenameOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestFilenameOutputReference.Initializer"></a>
 
@@ -13127,6 +13195,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRequestFilename getInte
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestHeaderList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestHeaderList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestHeaderList.Initializer"></a>
 
 ```java
@@ -13286,6 +13356,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestH
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestHeaderOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestHeaderOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestHeaderOutputReference.Initializer"></a>
 
@@ -13656,6 +13728,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRequestHeader getIntern
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestMethodList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestMethodList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestMethodList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestMethodList.Initializer"></a>
 
 ```java
@@ -13815,6 +13889,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestM
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestMethodOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestMethodOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestMethodOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestMethodOutputReference.Initializer"></a>
 
@@ -14127,6 +14203,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRequestMethod getIntern
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestPathList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestPathList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestPathList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestPathList.Initializer"></a>
 
 ```java
@@ -14286,6 +14364,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestP
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestPathOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestPathOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestPathOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestPathOutputReference.Initializer"></a>
 
@@ -14634,6 +14714,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRequestPath getInternal
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestSchemeList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestSchemeList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestSchemeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestSchemeList.Initializer"></a>
 
 ```java
@@ -14793,6 +14875,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestS
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestSchemeOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestSchemeOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestSchemeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestSchemeOutputReference.Initializer"></a>
 
@@ -15105,6 +15189,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRequestScheme getIntern
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestUrlList <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestUrlList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestUrlList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestUrlList.Initializer"></a>
 
 ```java
@@ -15264,6 +15350,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsRequestU
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsRequestUrlOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsRequestUrlOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestUrlOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsRequestUrlOutputReference.Initializer"></a>
 
@@ -15612,6 +15700,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsRequestUrl getInternalV
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsServerPortList <a name="CdnFrontdoorBatchRuleSetRuleConditionsServerPortList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsServerPortList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsServerPortList.Initializer"></a>
 
 ```java
@@ -15771,6 +15861,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsServerPo
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsServerPortOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsServerPortOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsServerPortOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsServerPortOutputReference.Initializer"></a>
 
@@ -16090,6 +16182,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsServerPort getInternalV
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsSocketAddressList <a name="CdnFrontdoorBatchRuleSetRuleConditionsSocketAddressList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsSocketAddressList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsSocketAddressList.Initializer"></a>
 
 ```java
@@ -16249,6 +16343,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsSocketAd
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsSocketAddressOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsSocketAddressOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsSocketAddressOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsSocketAddressOutputReference.Initializer"></a>
 
@@ -16561,6 +16657,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsSocketAddress getIntern
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsSslProtocolList <a name="CdnFrontdoorBatchRuleSetRuleConditionsSslProtocolList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsSslProtocolList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsSslProtocolList.Initializer"></a>
 
 ```java
@@ -16720,6 +16818,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRuleConditionsSslProto
 
 
 ### CdnFrontdoorBatchRuleSetRuleConditionsSslProtocolOutputReference <a name="CdnFrontdoorBatchRuleSetRuleConditionsSslProtocolOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsSslProtocolOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleConditionsSslProtocolOutputReference.Initializer"></a>
 
@@ -17032,6 +17132,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRuleConditionsSslProtocol getInternal
 
 ### CdnFrontdoorBatchRuleSetRuleList <a name="CdnFrontdoorBatchRuleSetRuleList" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleList.Initializer"></a>
 
 ```java
@@ -17191,6 +17293,8 @@ public IResolvable|java.util.List<CdnFrontdoorBatchRuleSetRule> getInternalValue
 
 
 ### CdnFrontdoorBatchRuleSetRuleOutputReference <a name="CdnFrontdoorBatchRuleSetRuleOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetRuleOutputReference.Initializer"></a>
 
@@ -17608,6 +17712,8 @@ public IResolvable|CdnFrontdoorBatchRuleSetRule getInternalValue();
 
 
 ### CdnFrontdoorBatchRuleSetTimeoutsOutputReference <a name="CdnFrontdoorBatchRuleSetTimeoutsOutputReference" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.cdnFrontdoorBatchRuleSet.CdnFrontdoorBatchRuleSetTimeoutsOutputReference.Initializer"></a>
 

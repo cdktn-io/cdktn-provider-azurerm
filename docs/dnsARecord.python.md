@@ -4,7 +4,9 @@
 
 ### DnsARecord <a name="DnsARecord" id="@cdktn/provider-azurerm.dnsARecord.DnsARecord"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record azurerm_dns_a_record}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record | azurerm_dns_a_record}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dnsARecord.DnsARecord.Initializer"></a>
 
@@ -48,7 +50,7 @@ dnsARecord.DnsARecord(
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecord.Initializer.parameter.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecord.Initializer.parameter.ttl">ttl</a></code> | <code>typing.Union[int, float]</code> | The Time To Live (TTL) of the DNS record in seconds. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecord.Initializer.parameter.zoneName">zone_name</a></code> | <code>str</code> | The DNS Zone where the resource exists. |
-| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecord.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#id DnsARecord#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecord.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#id \| DnsARecord#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecord.Initializer.parameter.records">records</a></code> | <code>typing.List[str]</code> | List of IPv4 Addresses. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecord.Initializer.parameter.tags">tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecord.Initializer.parameter.targetResourceId">target_resource_id</a></code> | <code>str</code> | The Azure resource ID of the target object. |
@@ -122,7 +124,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the DNS A Record.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#name DnsARecord#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#name | DnsARecord#name}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#resource_group_name DnsARecord#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#resource_group_name | DnsARecord#resource_group_name}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Time To Live (TTL) of the DNS record in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#ttl DnsARecord#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#ttl | DnsARecord#ttl}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The DNS Zone where the resource exists.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#zone_name DnsARecord#zone_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#zone_name | DnsARecord#zone_name}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#id DnsARecord#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#id | DnsARecord#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -173,7 +175,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 List of IPv4 Addresses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#records DnsARecord#records}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#records | DnsARecord#records}
 
 ---
 
@@ -183,7 +185,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#tags DnsARecord#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#tags | DnsARecord#tags}
 
 ---
 
@@ -193,7 +195,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Azure resource ID of the target object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#target_resource_id DnsARecord#target_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#target_resource_id | DnsARecord#target_resource_id}
 
 ---
 
@@ -203,7 +205,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#timeouts DnsARecord#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#timeouts | DnsARecord#timeouts}
 
 ---
 
@@ -646,7 +648,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#create DnsARecord#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#create | DnsARecord#create}.
 
 ---
 
@@ -654,7 +656,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#delete DnsARecord#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#delete | DnsARecord#delete}.
 
 ---
 
@@ -662,7 +664,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#read DnsARecord#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#read | DnsARecord#read}.
 
 ---
 
@@ -670,7 +672,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#update DnsARecord#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#update | DnsARecord#update}.
 
 ---
 
@@ -818,7 +820,7 @@ The construct id used in the generated config for the DnsARecord to import.
 
 The id of the existing DnsARecord that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1264,7 +1266,7 @@ dnsARecord.DnsARecordConfig(
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordConfig.property.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordConfig.property.ttl">ttl</a></code> | <code>typing.Union[int, float]</code> | The Time To Live (TTL) of the DNS record in seconds. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordConfig.property.zoneName">zone_name</a></code> | <code>str</code> | The DNS Zone where the resource exists. |
-| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#id DnsARecord#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#id \| DnsARecord#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordConfig.property.records">records</a></code> | <code>typing.List[str]</code> | List of IPv4 Addresses. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordConfig.property.tags">tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordConfig.property.targetResourceId">target_resource_id</a></code> | <code>str</code> | The Azure resource ID of the target object. |
@@ -1352,7 +1354,7 @@ name: str
 
 The name of the DNS A Record.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#name DnsARecord#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#name | DnsARecord#name}
 
 ---
 
@@ -1366,7 +1368,7 @@ resource_group_name: str
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#resource_group_name DnsARecord#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#resource_group_name | DnsARecord#resource_group_name}
 
 ---
 
@@ -1380,7 +1382,7 @@ ttl: typing.Union[int, float]
 
 The Time To Live (TTL) of the DNS record in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#ttl DnsARecord#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#ttl | DnsARecord#ttl}
 
 ---
 
@@ -1394,7 +1396,7 @@ zone_name: str
 
 The DNS Zone where the resource exists.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#zone_name DnsARecord#zone_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#zone_name | DnsARecord#zone_name}
 
 ---
 
@@ -1406,7 +1408,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#id DnsARecord#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#id | DnsARecord#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1423,7 +1425,7 @@ records: typing.List[str]
 
 List of IPv4 Addresses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#records DnsARecord#records}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#records | DnsARecord#records}
 
 ---
 
@@ -1437,7 +1439,7 @@ tags: typing.Mapping[str]
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#tags DnsARecord#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#tags | DnsARecord#tags}
 
 ---
 
@@ -1451,7 +1453,7 @@ target_resource_id: str
 
 The Azure resource ID of the target object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#target_resource_id DnsARecord#target_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#target_resource_id | DnsARecord#target_resource_id}
 
 ---
 
@@ -1465,7 +1467,7 @@ timeouts: DnsARecordTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#timeouts DnsARecord#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#timeouts | DnsARecord#timeouts}
 
 ---
 
@@ -1488,10 +1490,10 @@ dnsARecord.DnsARecordTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#create DnsARecord#create}. |
-| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#delete DnsARecord#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#read DnsARecord#read}. |
-| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#update DnsARecord#update}. |
+| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#create \| DnsARecord#create}. |
+| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#delete \| DnsARecord#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#read \| DnsARecord#read}. |
+| <code><a href="#@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#update \| DnsARecord#update}. |
 
 ---
 
@@ -1503,7 +1505,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#create DnsARecord#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#create | DnsARecord#create}.
 
 ---
 
@@ -1515,7 +1517,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#delete DnsARecord#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#delete | DnsARecord#delete}.
 
 ---
 
@@ -1527,7 +1529,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#read DnsARecord#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#read | DnsARecord#read}.
 
 ---
 
@@ -1539,13 +1541,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#update DnsARecord#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_a_record#update | DnsARecord#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DnsARecordTimeoutsOutputReference <a name="DnsARecordTimeoutsOutputReference" id="@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dnsARecord.DnsARecordTimeoutsOutputReference.Initializer"></a>
 

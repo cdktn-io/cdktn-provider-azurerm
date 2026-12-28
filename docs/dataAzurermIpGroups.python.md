@@ -4,7 +4,9 @@
 
 ### DataAzurermIpGroups <a name="DataAzurermIpGroups" id="@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroups"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups azurerm_ip_groups}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups | azurerm_ip_groups}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroups.Initializer"></a>
 
@@ -41,7 +43,7 @@ dataAzurermIpGroups.DataAzurermIpGroups(
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroups.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroups.Initializer.parameter.name">name</a></code> | <code>str</code> | A substring to match some number of IP Groups. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroups.Initializer.parameter.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which the resource is located. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroups.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#id DataAzurermIpGroups#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroups.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#id \| DataAzurermIpGroups#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroups.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsTimeouts">DataAzurermIpGroupsTimeouts</a></code> | timeouts block. |
 
 ---
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 A substring to match some number of IP Groups.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#name DataAzurermIpGroups#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#name | DataAzurermIpGroups#name}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which the resource is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#resource_group_name DataAzurermIpGroups#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#resource_group_name | DataAzurermIpGroups#resource_group_name}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#id DataAzurermIpGroups#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#id | DataAzurermIpGroups#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -143,7 +145,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#timeouts DataAzurermIpGroups#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#timeouts | DataAzurermIpGroups#timeouts}
 
 ---
 
@@ -466,7 +468,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#read DataAzurermIpGroups#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#read | DataAzurermIpGroups#read}.
 
 ---
 
@@ -596,7 +598,7 @@ The construct id used in the generated config for the DataAzurermIpGroups to imp
 
 The id of the existing DataAzurermIpGroups that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -936,7 +938,7 @@ dataAzurermIpGroups.DataAzurermIpGroupsConfig(
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsConfig.property.name">name</a></code> | <code>str</code> | A substring to match some number of IP Groups. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsConfig.property.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which the resource is located. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#id DataAzurermIpGroups#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#id \| DataAzurermIpGroups#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsTimeouts">DataAzurermIpGroupsTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1021,7 +1023,7 @@ name: str
 
 A substring to match some number of IP Groups.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#name DataAzurermIpGroups#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#name | DataAzurermIpGroups#name}
 
 ---
 
@@ -1035,7 +1037,7 @@ resource_group_name: str
 
 The name of the resource group in which the resource is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#resource_group_name DataAzurermIpGroups#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#resource_group_name | DataAzurermIpGroups#resource_group_name}
 
 ---
 
@@ -1047,7 +1049,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#id DataAzurermIpGroups#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#id | DataAzurermIpGroups#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1064,7 +1066,7 @@ timeouts: DataAzurermIpGroupsTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#timeouts DataAzurermIpGroups#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#timeouts | DataAzurermIpGroups#timeouts}
 
 ---
 
@@ -1084,7 +1086,7 @@ dataAzurermIpGroups.DataAzurermIpGroupsTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#read DataAzurermIpGroups#read}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#read \| DataAzurermIpGroups#read}. |
 
 ---
 
@@ -1096,13 +1098,15 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#read DataAzurermIpGroups#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/ip_groups#read | DataAzurermIpGroups#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAzurermIpGroupsTimeoutsOutputReference <a name="DataAzurermIpGroupsTimeoutsOutputReference" id="@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermIpGroups.DataAzurermIpGroupsTimeoutsOutputReference.Initializer"></a>
 

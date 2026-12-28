@@ -4,7 +4,9 @@
 
 ### StaticWebApp <a name="StaticWebApp" id="@cdktn/provider-azurerm.staticWebApp.StaticWebApp"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app azurerm_static_web_app}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app | azurerm_static_web_app}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.staticWebApp.StaticWebApp.Initializer"></a>
 
@@ -661,7 +663,7 @@ The construct id used in the generated config for the StaticWebApp to import.
 
 The id of the existing StaticWebApp that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1284,7 +1286,7 @@ Environments *string
 
 The Environment types to use the Basic Auth for access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#environments StaticWebApp#environments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#environments | StaticWebApp#environments}
 
 ---
 
@@ -1298,7 +1300,7 @@ Password *string
 
 The password for the basic authentication access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#password StaticWebApp#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#password | StaticWebApp#password}
 
 ---
 
@@ -1354,7 +1356,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/staticwebapp"
 | <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppConfig.property.appSettings">AppSettings</a></code> | <code>*map[string]*string</code> | A key-value pair of App Settings. |
 | <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppConfig.property.basicAuth">BasicAuth</a></code> | <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppBasicAuth">StaticWebAppBasicAuth</a></code> | basic_auth block. |
 | <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppConfig.property.configurationFileChangesEnabled">ConfigurationFileChangesEnabled</a></code> | <code>interface{}</code> | Whether changes to the configuration file should be permitted. |
-| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#id StaticWebApp#id}. |
+| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#id \| StaticWebApp#id}. |
 | <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppConfig.property.identity">Identity</a></code> | <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppIdentity">StaticWebAppIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppConfig.property.previewEnvironmentsEnabled">PreviewEnvironmentsEnabled</a></code> | <code>interface{}</code> | Whether Preview (Staging) environments are enabled. |
 | <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppConfig.property.publicNetworkAccessEnabled">PublicNetworkAccessEnabled</a></code> | <code>interface{}</code> | Whether public network access should be enabled for the Static Web App. |
@@ -1448,7 +1450,7 @@ Location *string
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#location StaticWebApp#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#location | StaticWebApp#location}
 
 ---
 
@@ -1462,7 +1464,7 @@ Name *string
 
 The name which should be used for this Static Web App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#name StaticWebApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#name | StaticWebApp#name}
 
 ---
 
@@ -1476,7 +1478,7 @@ ResourceGroupName *string
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#resource_group_name StaticWebApp#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#resource_group_name | StaticWebApp#resource_group_name}
 
 ---
 
@@ -1490,7 +1492,7 @@ AppSettings *map[string]*string
 
 A key-value pair of App Settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#app_settings StaticWebApp#app_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#app_settings | StaticWebApp#app_settings}
 
 ---
 
@@ -1504,7 +1506,7 @@ BasicAuth StaticWebAppBasicAuth
 
 basic_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#basic_auth StaticWebApp#basic_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#basic_auth | StaticWebApp#basic_auth}
 
 ---
 
@@ -1518,7 +1520,7 @@ ConfigurationFileChangesEnabled interface{}
 
 Whether changes to the configuration file should be permitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#configuration_file_changes_enabled StaticWebApp#configuration_file_changes_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#configuration_file_changes_enabled | StaticWebApp#configuration_file_changes_enabled}
 
 ---
 
@@ -1530,7 +1532,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#id StaticWebApp#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#id | StaticWebApp#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1547,7 +1549,7 @@ Identity StaticWebAppIdentity
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#identity StaticWebApp#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#identity | StaticWebApp#identity}
 
 ---
 
@@ -1561,7 +1563,7 @@ PreviewEnvironmentsEnabled interface{}
 
 Whether Preview (Staging) environments are enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#preview_environments_enabled StaticWebApp#preview_environments_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#preview_environments_enabled | StaticWebApp#preview_environments_enabled}
 
 ---
 
@@ -1575,7 +1577,7 @@ PublicNetworkAccessEnabled interface{}
 
 Whether public network access should be enabled for the Static Web App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#public_network_access_enabled StaticWebApp#public_network_access_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#public_network_access_enabled | StaticWebApp#public_network_access_enabled}
 
 ---
 
@@ -1589,7 +1591,7 @@ RepositoryBranch *string
 
 Repository branch to use for the Static Web App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#repository_branch StaticWebApp#repository_branch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#repository_branch | StaticWebApp#repository_branch}
 
 ---
 
@@ -1603,7 +1605,7 @@ RepositoryToken *string
 
 Repository Token with `admin` privileges to use for the Static Web App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#repository_token StaticWebApp#repository_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#repository_token | StaticWebApp#repository_token}
 
 ---
 
@@ -1617,7 +1619,7 @@ RepositoryUrl *string
 
 Repository URL to use for the Static Web App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#repository_url StaticWebApp#repository_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#repository_url | StaticWebApp#repository_url}
 
 ---
 
@@ -1631,7 +1633,7 @@ SkuSize *string
 
 The SKU size of the Static Web App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#sku_size StaticWebApp#sku_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#sku_size | StaticWebApp#sku_size}
 
 ---
 
@@ -1645,7 +1647,7 @@ SkuTier *string
 
 The SKU tier of the Static Web App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#sku_tier StaticWebApp#sku_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#sku_tier | StaticWebApp#sku_tier}
 
 ---
 
@@ -1659,7 +1661,7 @@ Tags *map[string]*string
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#tags StaticWebApp#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#tags | StaticWebApp#tags}
 
 ---
 
@@ -1673,7 +1675,7 @@ Timeouts StaticWebAppTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#timeouts StaticWebApp#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#timeouts | StaticWebApp#timeouts}
 
 ---
 
@@ -1709,7 +1711,7 @@ Type *string
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#type StaticWebApp#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#type | StaticWebApp#type}
 
 ---
 
@@ -1723,7 +1725,7 @@ IdentityIds *[]*string
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#identity_ids StaticWebApp#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#identity_ids | StaticWebApp#identity_ids}
 
 ---
 
@@ -1746,10 +1748,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/staticwebapp"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#create StaticWebApp#create}. |
-| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#delete StaticWebApp#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#read StaticWebApp#read}. |
-| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#update StaticWebApp#update}. |
+| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#create \| StaticWebApp#create}. |
+| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#delete \| StaticWebApp#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#read \| StaticWebApp#read}. |
+| <code><a href="#@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#update \| StaticWebApp#update}. |
 
 ---
 
@@ -1761,7 +1763,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#create StaticWebApp#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#create | StaticWebApp#create}.
 
 ---
 
@@ -1773,7 +1775,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#delete StaticWebApp#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#delete | StaticWebApp#delete}.
 
 ---
 
@@ -1785,7 +1787,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#read StaticWebApp#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#read | StaticWebApp#read}.
 
 ---
 
@@ -1797,13 +1799,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#update StaticWebApp#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/static_web_app#update | StaticWebApp#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StaticWebAppBasicAuthOutputReference <a name="StaticWebAppBasicAuthOutputReference" id="@cdktn/provider-azurerm.staticWebApp.StaticWebAppBasicAuthOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.staticWebApp.StaticWebAppBasicAuthOutputReference.Initializer"></a>
 
@@ -2097,6 +2101,8 @@ func InternalValue() StaticWebAppBasicAuth
 
 
 ### StaticWebAppIdentityOutputReference <a name="StaticWebAppIdentityOutputReference" id="@cdktn/provider-azurerm.staticWebApp.StaticWebAppIdentityOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.staticWebApp.StaticWebAppIdentityOutputReference.Initializer"></a>
 
@@ -2419,6 +2425,8 @@ func InternalValue() StaticWebAppIdentity
 
 
 ### StaticWebAppTimeoutsOutputReference <a name="StaticWebAppTimeoutsOutputReference" id="@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.staticWebApp.StaticWebAppTimeoutsOutputReference.Initializer"></a>
 

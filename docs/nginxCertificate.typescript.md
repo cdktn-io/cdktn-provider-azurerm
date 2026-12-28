@@ -4,7 +4,9 @@
 
 ### NginxCertificate <a name="NginxCertificate" id="@cdktn/provider-azurerm.nginxCertificate.NginxCertificate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate azurerm_nginx_certificate}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate | azurerm_nginx_certificate}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.nginxCertificate.NginxCertificate.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the NginxCertificate to import
 
 The id of the existing NginxCertificate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -926,7 +928,7 @@ const nginxCertificateConfig: nginxCertificate.NginxCertificateConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateConfig.property.keyVirtualPath">keyVirtualPath</a></code> | <code>string</code> | The path to the key file of this certificate. |
 | <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateConfig.property.name">name</a></code> | <code>string</code> | The name which should be used for this NGINX Certificate. |
 | <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateConfig.property.nginxDeploymentId">nginxDeploymentId</a></code> | <code>string</code> | The ID of the NGINX Deployment that this Certificate should be associated with. |
-| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#id NginxCertificate#id}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#id \| NginxCertificate#id}. |
 | <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeouts">NginxCertificateTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1011,7 +1013,7 @@ public readonly certificateVirtualPath: string;
 
 The path to the certificate file of this certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#certificate_virtual_path NginxCertificate#certificate_virtual_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#certificate_virtual_path | NginxCertificate#certificate_virtual_path}
 
 ---
 
@@ -1025,7 +1027,7 @@ public readonly keyVaultSecretId: string;
 
 The ID of the Key Vault Secret for this certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#key_vault_secret_id NginxCertificate#key_vault_secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#key_vault_secret_id | NginxCertificate#key_vault_secret_id}
 
 ---
 
@@ -1039,7 +1041,7 @@ public readonly keyVirtualPath: string;
 
 The path to the key file of this certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#key_virtual_path NginxCertificate#key_virtual_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#key_virtual_path | NginxCertificate#key_virtual_path}
 
 ---
 
@@ -1053,7 +1055,7 @@ public readonly name: string;
 
 The name which should be used for this NGINX Certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#name NginxCertificate#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#name | NginxCertificate#name}
 
 ---
 
@@ -1067,7 +1069,7 @@ public readonly nginxDeploymentId: string;
 
 The ID of the NGINX Deployment that this Certificate should be associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#nginx_deployment_id NginxCertificate#nginx_deployment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#nginx_deployment_id | NginxCertificate#nginx_deployment_id}
 
 ---
 
@@ -1079,7 +1081,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#id NginxCertificate#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#id | NginxCertificate#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1096,7 +1098,7 @@ public readonly timeouts: NginxCertificateTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#timeouts NginxCertificate#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#timeouts | NginxCertificate#timeouts}
 
 ---
 
@@ -1114,10 +1116,10 @@ const nginxCertificateTimeouts: nginxCertificate.NginxCertificateTimeouts = { ..
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#create NginxCertificate#create}. |
-| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#delete NginxCertificate#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#read NginxCertificate#read}. |
-| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#update NginxCertificate#update}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#create \| NginxCertificate#create}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#delete \| NginxCertificate#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#read \| NginxCertificate#read}. |
+| <code><a href="#@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#update \| NginxCertificate#update}. |
 
 ---
 
@@ -1129,7 +1131,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#create NginxCertificate#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#create | NginxCertificate#create}.
 
 ---
 
@@ -1141,7 +1143,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#delete NginxCertificate#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#delete | NginxCertificate#delete}.
 
 ---
 
@@ -1153,7 +1155,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#read NginxCertificate#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#read | NginxCertificate#read}.
 
 ---
 
@@ -1165,13 +1167,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#update NginxCertificate#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_certificate#update | NginxCertificate#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NginxCertificateTimeoutsOutputReference <a name="NginxCertificateTimeoutsOutputReference" id="@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.nginxCertificate.NginxCertificateTimeoutsOutputReference.Initializer"></a>
 

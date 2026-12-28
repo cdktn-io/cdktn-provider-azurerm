@@ -4,7 +4,9 @@
 
 ### StorageAccount <a name="StorageAccount" id="@cdktn/provider-azurerm.storageAccount.StorageAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account azurerm_storage_account}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account | azurerm_storage_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccount.Initializer"></a>
 
@@ -919,7 +921,7 @@ The construct id used in the generated config for the StorageAccount to import.
 
 The id of the existing StorageAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2864,7 +2866,7 @@ DirectoryType *string
 
 The directory service used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#directory_type StorageAccount#directory_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#directory_type | StorageAccount#directory_type}
 
 ---
 
@@ -2878,7 +2880,7 @@ ActiveDirectory StorageAccountAzureFilesAuthenticationActiveDirectory
 
 active_directory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#active_directory StorageAccount#active_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#active_directory | StorageAccount#active_directory}
 
 ---
 
@@ -2892,7 +2894,7 @@ DefaultShareLevelPermission *string
 
 The default share level permissions applied to all users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_share_level_permission StorageAccount#default_share_level_permission}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_share_level_permission | StorageAccount#default_share_level_permission}
 
 ---
 
@@ -2936,7 +2938,7 @@ DomainGuid *string
 
 The domain GUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_guid StorageAccount#domain_guid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_guid | StorageAccount#domain_guid}
 
 ---
 
@@ -2950,7 +2952,7 @@ DomainName *string
 
 The primary domain that the AD DNS server is authoritative for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_name StorageAccount#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_name | StorageAccount#domain_name}
 
 ---
 
@@ -2964,7 +2966,7 @@ DomainSid *string
 
 The security identifier (SID).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_sid StorageAccount#domain_sid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_sid | StorageAccount#domain_sid}
 
 ---
 
@@ -2978,7 +2980,7 @@ ForestName *string
 
 The Active Directory forest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#forest_name StorageAccount#forest_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#forest_name | StorageAccount#forest_name}
 
 ---
 
@@ -2992,7 +2994,7 @@ NetbiosDomainName *string
 
 The NetBIOS domain name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#netbios_domain_name StorageAccount#netbios_domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#netbios_domain_name | StorageAccount#netbios_domain_name}
 
 ---
 
@@ -3006,7 +3008,7 @@ StorageSid *string
 
 The security identifier (SID) for Azure Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#storage_sid StorageAccount#storage_sid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#storage_sid | StorageAccount#storage_sid}
 
 ---
 
@@ -3056,7 +3058,7 @@ ChangeFeedEnabled interface{}
 
 Whether the blob service properties for change feed events is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#change_feed_enabled StorageAccount#change_feed_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#change_feed_enabled | StorageAccount#change_feed_enabled}
 
 ---
 
@@ -3072,7 +3074,7 @@ The duration of change feed events retention in days.
 
 Setting this to null (or omit this in the configuration file) indicates an infinite retention of the change feed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#change_feed_retention_in_days StorageAccount#change_feed_retention_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#change_feed_retention_in_days | StorageAccount#change_feed_retention_in_days}
 
 ---
 
@@ -3086,7 +3088,7 @@ ContainerDeleteRetentionPolicy StorageAccountBlobPropertiesContainerDeleteRetent
 
 container_delete_retention_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#container_delete_retention_policy StorageAccount#container_delete_retention_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#container_delete_retention_policy | StorageAccount#container_delete_retention_policy}
 
 ---
 
@@ -3100,7 +3102,7 @@ CorsRule interface{}
 
 cors_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#cors_rule StorageAccount#cors_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#cors_rule | StorageAccount#cors_rule}
 
 ---
 
@@ -3114,7 +3116,7 @@ DefaultServiceVersion *string
 
 The API Version which should be used by default for requests to the Data Plane API if an incoming request doesn't specify an API Version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_service_version StorageAccount#default_service_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_service_version | StorageAccount#default_service_version}
 
 ---
 
@@ -3128,7 +3130,7 @@ DeleteRetentionPolicy StorageAccountBlobPropertiesDeleteRetentionPolicy
 
 delete_retention_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#delete_retention_policy StorageAccount#delete_retention_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#delete_retention_policy | StorageAccount#delete_retention_policy}
 
 ---
 
@@ -3142,7 +3144,7 @@ LastAccessTimeEnabled interface{}
 
 Whether the last access time based tracking is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#last_access_time_enabled StorageAccount#last_access_time_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#last_access_time_enabled | StorageAccount#last_access_time_enabled}
 
 ---
 
@@ -3156,7 +3158,7 @@ RestorePolicy StorageAccountBlobPropertiesRestorePolicy
 
 restore_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#restore_policy StorageAccount#restore_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#restore_policy | StorageAccount#restore_policy}
 
 ---
 
@@ -3170,7 +3172,7 @@ VersioningEnabled interface{}
 
 Whether versioning is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#versioning_enabled StorageAccount#versioning_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#versioning_enabled | StorageAccount#versioning_enabled}
 
 ---
 
@@ -3204,7 +3206,7 @@ Days *f64
 
 The number of days that the container should be retained, between `1` and `365` days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#days StorageAccount#days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#days | StorageAccount#days}
 
 ---
 
@@ -3246,7 +3248,7 @@ AllowedHeaders *[]*string
 
 A list of headers that are allowed to be a part of the cross-origin request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_headers StorageAccount#allowed_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_headers | StorageAccount#allowed_headers}
 
 ---
 
@@ -3260,7 +3262,7 @@ AllowedMethods *[]*string
 
 A list of HTTP methods that are allowed to be executed by the origin.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_methods StorageAccount#allowed_methods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_methods | StorageAccount#allowed_methods}
 
 ---
 
@@ -3274,7 +3276,7 @@ AllowedOrigins *[]*string
 
 A list of origin domains that will be allowed by CORS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_origins StorageAccount#allowed_origins}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_origins | StorageAccount#allowed_origins}
 
 ---
 
@@ -3288,7 +3290,7 @@ ExposedHeaders *[]*string
 
 A list of response headers that are exposed to CORS clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#exposed_headers StorageAccount#exposed_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#exposed_headers | StorageAccount#exposed_headers}
 
 ---
 
@@ -3302,7 +3304,7 @@ MaxAgeInSeconds *f64
 
 The number of seconds the client should cache a preflight response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#max_age_in_seconds StorageAccount#max_age_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#max_age_in_seconds | StorageAccount#max_age_in_seconds}
 
 ---
 
@@ -3338,7 +3340,7 @@ Days *f64
 
 The number of days that the blob should be retained, between `1` and `365` days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#days StorageAccount#days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#days | StorageAccount#days}
 
 ---
 
@@ -3352,7 +3354,7 @@ PermanentDeleteEnabled interface{}
 
 Whether permanent deletion of the soft deleted blob versions and snapshots is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#permanent_delete_enabled StorageAccount#permanent_delete_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#permanent_delete_enabled | StorageAccount#permanent_delete_enabled}
 
 ---
 
@@ -3388,7 +3390,7 @@ The number of days that the blob can be restored, between `1` and `365` days.
 
 This must be less than the `days` specified for `delete_retention_policy`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#days StorageAccount#days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#days | StorageAccount#days}
 
 ---
 
@@ -3468,7 +3470,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/storageaccount
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.name">Name</a></code> | <code>*string</code> | The name of the Storage Account. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.accessTier">AccessTier</a></code> | <code>*string</code> | The access tier for `BlobStorage`, `FileStorage` and `StorageV2` accounts. |
-| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.accountKind">AccountKind</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#account_kind StorageAccount#account_kind}. |
+| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.accountKind">AccountKind</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#account_kind \| StorageAccount#account_kind}. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.allowedCopyScope">AllowedCopyScope</a></code> | <code>*string</code> | The permitted scope for copy operations between Storage Accounts. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.allowNestedItemsToBePublic">AllowNestedItemsToBePublic</a></code> | <code>interface{}</code> | Allow or disallow nested items within this Account to opt into being public. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.azureFilesAuthentication">AzureFilesAuthentication</a></code> | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountAzureFilesAuthentication">StorageAccountAzureFilesAuthentication</a></code> | azure_files_authentication block. |
@@ -3476,11 +3478,11 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/storageaccount
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.crossTenantReplicationEnabled">CrossTenantReplicationEnabled</a></code> | <code>interface{}</code> | Whether cross Tenant replication should be enabled. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.customDomain">CustomDomain</a></code> | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountCustomDomain">StorageAccountCustomDomain</a></code> | custom_domain block. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.customerManagedKey">CustomerManagedKey</a></code> | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountCustomerManagedKey">StorageAccountCustomerManagedKey</a></code> | customer_managed_key block. |
-| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.defaultToOauthAuthentication">DefaultToOauthAuthentication</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_to_oauth_authentication StorageAccount#default_to_oauth_authentication}. |
+| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.defaultToOauthAuthentication">DefaultToOauthAuthentication</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_to_oauth_authentication \| StorageAccount#default_to_oauth_authentication}. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.dnsEndpointType">DnsEndpointType</a></code> | <code>*string</code> | Which DNS endpoint type to use. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.edgeZone">EdgeZone</a></code> | <code>*string</code> | The Edge Zone within the Azure Region to deploy to. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.httpsTrafficOnlyEnabled">HttpsTrafficOnlyEnabled</a></code> | <code>interface{}</code> | Boolean flag which forces HTTPS if enabled, see [here](https://learn.microsoft.com/azure/storage/storage-require-secure-transfer/) for more information. |
-| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#id StorageAccount#id}. |
+| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#id \| StorageAccount#id}. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.identity">Identity</a></code> | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountIdentity">StorageAccountIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.immutabilityPolicy">ImmutabilityPolicy</a></code> | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountImmutabilityPolicy">StorageAccountImmutabilityPolicy</a></code> | immutability_policy block. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.infrastructureEncryptionEnabled">InfrastructureEncryptionEnabled</a></code> | <code>interface{}</code> | Whether infrastructure encryption is enabled. |
@@ -3491,8 +3493,8 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/storageaccount
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.networkRules">NetworkRules</a></code> | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountNetworkRules">StorageAccountNetworkRules</a></code> | network_rules block. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.nfsv3Enabled">Nfsv3Enabled</a></code> | <code>interface{}</code> | Whether NFSv3 protocol is enabled. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.provisionedBillingModelVersion">ProvisionedBillingModelVersion</a></code> | <code>*string</code> | The version of the **provisioned** billing model (e.g. when `account_kind = "FileStorage"` for Storage File). |
-| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.publicNetworkAccess">PublicNetworkAccess</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#public_network_access StorageAccount#public_network_access}. |
-| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.publicNetworkAccessEnabled">PublicNetworkAccessEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#public_network_access_enabled StorageAccount#public_network_access_enabled}. |
+| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.publicNetworkAccess">PublicNetworkAccess</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#public_network_access \| StorageAccount#public_network_access}. |
+| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.publicNetworkAccessEnabled">PublicNetworkAccessEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#public_network_access_enabled \| StorageAccount#public_network_access_enabled}. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.queueEncryptionKeyType">QueueEncryptionKeyType</a></code> | <code>*string</code> | The encryption type of the queue service. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.routing">Routing</a></code> | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountRouting">StorageAccountRouting</a></code> | routing block. |
 | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountConfig.property.sasPolicy">SasPolicy</a></code> | <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountSasPolicy">StorageAccountSasPolicy</a></code> | sas_policy block. |
@@ -3586,7 +3588,7 @@ AccountReplicationType *string
 
 The type of replication to use for this Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#account_replication_type StorageAccount#account_replication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#account_replication_type | StorageAccount#account_replication_type}
 
 ---
 
@@ -3602,7 +3604,7 @@ The Tier to use for this Storage Account.
 
 For `BlockBlobStorage` accounts only `Premium` is valid. For `FileStorage` accounts only `Premium` is valid, unless `provisioned_billing_model_version` is set to `V2`, in which case `Standard` is also valid.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#account_tier StorageAccount#account_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#account_tier | StorageAccount#account_tier}
 
 ---
 
@@ -3616,7 +3618,7 @@ Location *string
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#location StorageAccount#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#location | StorageAccount#location}
 
 ---
 
@@ -3632,7 +3634,7 @@ The name of the Storage Account.
 
 Only lowercase Alphanumeric characters allowed. This must be unique across the entire Azure service, not just within the Resource Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#name StorageAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#name | StorageAccount#name}
 
 ---
 
@@ -3646,7 +3648,7 @@ ResourceGroupName *string
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#resource_group_name StorageAccount#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#resource_group_name | StorageAccount#resource_group_name}
 
 ---
 
@@ -3660,7 +3662,7 @@ AccessTier *string
 
 The access tier for `BlobStorage`, `FileStorage` and `StorageV2` accounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#access_tier StorageAccount#access_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#access_tier | StorageAccount#access_tier}
 
 ---
 
@@ -3672,7 +3674,7 @@ AccountKind *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#account_kind StorageAccount#account_kind}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#account_kind | StorageAccount#account_kind}.
 
 ---
 
@@ -3686,7 +3688,7 @@ AllowedCopyScope *string
 
 The permitted scope for copy operations between Storage Accounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_copy_scope StorageAccount#allowed_copy_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_copy_scope | StorageAccount#allowed_copy_scope}
 
 ---
 
@@ -3700,7 +3702,7 @@ AllowNestedItemsToBePublic interface{}
 
 Allow or disallow nested items within this Account to opt into being public.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allow_nested_items_to_be_public StorageAccount#allow_nested_items_to_be_public}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allow_nested_items_to_be_public | StorageAccount#allow_nested_items_to_be_public}
 
 ---
 
@@ -3714,7 +3716,7 @@ AzureFilesAuthentication StorageAccountAzureFilesAuthentication
 
 azure_files_authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#azure_files_authentication StorageAccount#azure_files_authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#azure_files_authentication | StorageAccount#azure_files_authentication}
 
 ---
 
@@ -3728,7 +3730,7 @@ BlobProperties StorageAccountBlobProperties
 
 blob_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#blob_properties StorageAccount#blob_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#blob_properties | StorageAccount#blob_properties}
 
 ---
 
@@ -3742,7 +3744,7 @@ CrossTenantReplicationEnabled interface{}
 
 Whether cross Tenant replication should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#cross_tenant_replication_enabled StorageAccount#cross_tenant_replication_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#cross_tenant_replication_enabled | StorageAccount#cross_tenant_replication_enabled}
 
 ---
 
@@ -3756,7 +3758,7 @@ CustomDomain StorageAccountCustomDomain
 
 custom_domain block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#custom_domain StorageAccount#custom_domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#custom_domain | StorageAccount#custom_domain}
 
 ---
 
@@ -3770,7 +3772,7 @@ CustomerManagedKey StorageAccountCustomerManagedKey
 
 customer_managed_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#customer_managed_key StorageAccount#customer_managed_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#customer_managed_key | StorageAccount#customer_managed_key}
 
 ---
 
@@ -3782,7 +3784,7 @@ DefaultToOauthAuthentication interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_to_oauth_authentication StorageAccount#default_to_oauth_authentication}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_to_oauth_authentication | StorageAccount#default_to_oauth_authentication}.
 
 ---
 
@@ -3796,7 +3798,7 @@ DnsEndpointType *string
 
 Which DNS endpoint type to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#dns_endpoint_type StorageAccount#dns_endpoint_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#dns_endpoint_type | StorageAccount#dns_endpoint_type}
 
 ---
 
@@ -3810,7 +3812,7 @@ EdgeZone *string
 
 The Edge Zone within the Azure Region to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#edge_zone StorageAccount#edge_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#edge_zone | StorageAccount#edge_zone}
 
 ---
 
@@ -3824,7 +3826,7 @@ HttpsTrafficOnlyEnabled interface{}
 
 Boolean flag which forces HTTPS if enabled, see [here](https://learn.microsoft.com/azure/storage/storage-require-secure-transfer/) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#https_traffic_only_enabled StorageAccount#https_traffic_only_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#https_traffic_only_enabled | StorageAccount#https_traffic_only_enabled}
 
 ---
 
@@ -3836,7 +3838,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#id StorageAccount#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#id | StorageAccount#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -3853,7 +3855,7 @@ Identity StorageAccountIdentity
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#identity StorageAccount#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#identity | StorageAccount#identity}
 
 ---
 
@@ -3867,7 +3869,7 @@ ImmutabilityPolicy StorageAccountImmutabilityPolicy
 
 immutability_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#immutability_policy StorageAccount#immutability_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#immutability_policy | StorageAccount#immutability_policy}
 
 ---
 
@@ -3881,7 +3883,7 @@ InfrastructureEncryptionEnabled interface{}
 
 Whether infrastructure encryption is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#infrastructure_encryption_enabled StorageAccount#infrastructure_encryption_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#infrastructure_encryption_enabled | StorageAccount#infrastructure_encryption_enabled}
 
 ---
 
@@ -3895,7 +3897,7 @@ IsHnsEnabled interface{}
 
 Whether Hierarchical Namespace is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#is_hns_enabled StorageAccount#is_hns_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#is_hns_enabled | StorageAccount#is_hns_enabled}
 
 ---
 
@@ -3909,7 +3911,7 @@ LargeFileShareEnabled interface{}
 
 Whether Large File Shares are Enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#large_file_share_enabled StorageAccount#large_file_share_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#large_file_share_enabled | StorageAccount#large_file_share_enabled}
 
 ---
 
@@ -3923,7 +3925,7 @@ LocalUserEnabled interface{}
 
 Whether Local User is Enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#local_user_enabled StorageAccount#local_user_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#local_user_enabled | StorageAccount#local_user_enabled}
 
 ---
 
@@ -3937,7 +3939,7 @@ MinTlsVersion *string
 
 The minimum supported TLS version for the Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#min_tls_version StorageAccount#min_tls_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#min_tls_version | StorageAccount#min_tls_version}
 
 ---
 
@@ -3951,7 +3953,7 @@ NetworkRules StorageAccountNetworkRules
 
 network_rules block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#network_rules StorageAccount#network_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#network_rules | StorageAccount#network_rules}
 
 ---
 
@@ -3965,7 +3967,7 @@ Nfsv3Enabled interface{}
 
 Whether NFSv3 protocol is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#nfsv3_enabled StorageAccount#nfsv3_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#nfsv3_enabled | StorageAccount#nfsv3_enabled}
 
 ---
 
@@ -3979,7 +3981,7 @@ ProvisionedBillingModelVersion *string
 
 The version of the **provisioned** billing model (e.g. when `account_kind = "FileStorage"` for Storage File).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#provisioned_billing_model_version StorageAccount#provisioned_billing_model_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#provisioned_billing_model_version | StorageAccount#provisioned_billing_model_version}
 
 ---
 
@@ -3991,7 +3993,7 @@ PublicNetworkAccess *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#public_network_access StorageAccount#public_network_access}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#public_network_access | StorageAccount#public_network_access}.
 
 ---
 
@@ -4003,7 +4005,7 @@ PublicNetworkAccessEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#public_network_access_enabled StorageAccount#public_network_access_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#public_network_access_enabled | StorageAccount#public_network_access_enabled}.
 
 ---
 
@@ -4017,7 +4019,7 @@ QueueEncryptionKeyType *string
 
 The encryption type of the queue service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#queue_encryption_key_type StorageAccount#queue_encryption_key_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#queue_encryption_key_type | StorageAccount#queue_encryption_key_type}
 
 ---
 
@@ -4031,7 +4033,7 @@ Routing StorageAccountRouting
 
 routing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#routing StorageAccount#routing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#routing | StorageAccount#routing}
 
 ---
 
@@ -4045,7 +4047,7 @@ SasPolicy StorageAccountSasPolicy
 
 sas_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#sas_policy StorageAccount#sas_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#sas_policy | StorageAccount#sas_policy}
 
 ---
 
@@ -4059,7 +4061,7 @@ SftpEnabled interface{}
 
 Whether to enable SFTP for the Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#sftp_enabled StorageAccount#sftp_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#sftp_enabled | StorageAccount#sftp_enabled}
 
 ---
 
@@ -4075,7 +4077,7 @@ Whether the Storage Account permits requests to be authorized with the account a
 
 If false, then all requests, including shared access signatures, must be authorized with Azure Active Directory (Azure AD).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#shared_access_key_enabled StorageAccount#shared_access_key_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#shared_access_key_enabled | StorageAccount#shared_access_key_enabled}
 
 ---
 
@@ -4089,7 +4091,7 @@ ShareProperties StorageAccountShareProperties
 
 share_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#share_properties StorageAccount#share_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#share_properties | StorageAccount#share_properties}
 
 ---
 
@@ -4103,7 +4105,7 @@ SmbOauthEnabled interface{}
 
 Whether Managed Identities can access SMB Azure file shares using OAuth.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#smb_oauth_enabled StorageAccount#smb_oauth_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#smb_oauth_enabled | StorageAccount#smb_oauth_enabled}
 
 ---
 
@@ -4117,7 +4119,7 @@ TableEncryptionKeyType *string
 
 The encryption type of the table service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#table_encryption_key_type StorageAccount#table_encryption_key_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#table_encryption_key_type | StorageAccount#table_encryption_key_type}
 
 ---
 
@@ -4131,7 +4133,7 @@ Tags *map[string]*string
 
 A mapping of tags to assign to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#tags StorageAccount#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#tags | StorageAccount#tags}
 
 ---
 
@@ -4145,7 +4147,7 @@ Timeouts StorageAccountTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#timeouts StorageAccount#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#timeouts | StorageAccount#timeouts}
 
 ---
 
@@ -4181,7 +4183,7 @@ Name *string
 
 The Custom Domain Name to use for the Storage Account, which will be validated by Azure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#name StorageAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#name | StorageAccount#name}
 
 ---
 
@@ -4195,7 +4197,7 @@ UseSubdomain interface{}
 
 Whether the Custom Domain Name should be validated by using indirect CNAME validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#use_subdomain StorageAccount#use_subdomain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#use_subdomain | StorageAccount#use_subdomain}
 
 ---
 
@@ -4231,7 +4233,7 @@ KeyVaultKeyId *string
 
 The ID of the Key Vault Key, supplying a version-less key ID will enable auto-rotation of this key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#key_vault_key_id StorageAccount#key_vault_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#key_vault_key_id | StorageAccount#key_vault_key_id}
 
 ---
 
@@ -4245,7 +4247,7 @@ UserAssignedIdentityId *string
 
 The ID of a User Assigned Identity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#user_assigned_identity_id StorageAccount#user_assigned_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#user_assigned_identity_id | StorageAccount#user_assigned_identity_id}
 
 ---
 
@@ -4281,7 +4283,7 @@ Type *string
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#type StorageAccount#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#type | StorageAccount#type}
 
 ---
 
@@ -4295,7 +4297,7 @@ IdentityIds *[]*string
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#identity_ids StorageAccount#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#identity_ids | StorageAccount#identity_ids}
 
 ---
 
@@ -4335,7 +4337,7 @@ When enabled, new blocks can be written to an append blob while maintaining immu
 
 Only new blocks can be added and any existing blocks cannot be modified or deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allow_protected_append_writes StorageAccount#allow_protected_append_writes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allow_protected_append_writes | StorageAccount#allow_protected_append_writes}
 
 ---
 
@@ -4349,7 +4351,7 @@ PeriodSinceCreationInDays *f64
 
 The immutability period for the blobs in the container since the policy creation, in days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#period_since_creation_in_days StorageAccount#period_since_creation_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#period_since_creation_in_days | StorageAccount#period_since_creation_in_days}
 
 ---
 
@@ -4365,7 +4367,7 @@ The mode of the policy.
 
 `Disabled` state disables the policy, `Unlocked` state allows increase and decrease of immutability retention time and also allows toggling allowProtectedAppendWrites property, `Locked` state only allows the increase of the immutability retention time. A policy can only be created in a Disabled or Unlocked state and can be toggled between the two states. Only a policy in an Unlocked state can transition to a Locked state which cannot be reverted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#state StorageAccount#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#state | StorageAccount#state}
 
 ---
 
@@ -4407,7 +4409,7 @@ DefaultAction *string
 
 The default action of allow or deny when no other rules match.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_action StorageAccount#default_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_action | StorageAccount#default_action}
 
 ---
 
@@ -4421,7 +4423,7 @@ Bypass *[]*string
 
 Whether traffic is bypassed for Logging/Metrics/AzureServices.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#bypass StorageAccount#bypass}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#bypass | StorageAccount#bypass}
 
 ---
 
@@ -4437,7 +4439,7 @@ List of public IP or IP ranges in CIDR Format.
 
 Only IPv4 addresses are allowed. /31 CIDRs, /32 CIDRs, and Private IP address ranges (as defined in [RFC 1918](https://tools.ietf.org/html/rfc1918#section-3)), are not allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#ip_rules StorageAccount#ip_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#ip_rules | StorageAccount#ip_rules}
 
 ---
 
@@ -4451,7 +4453,7 @@ PrivateLinkAccess interface{}
 
 private_link_access block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#private_link_access StorageAccount#private_link_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#private_link_access | StorageAccount#private_link_access}
 
 ---
 
@@ -4465,7 +4467,7 @@ VirtualNetworkSubnetIds *[]*string
 
 A list of resource IDs for subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#virtual_network_subnet_ids StorageAccount#virtual_network_subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#virtual_network_subnet_ids | StorageAccount#virtual_network_subnet_ids}
 
 ---
 
@@ -4501,7 +4503,7 @@ EndpointResourceId *string
 
 The ID of the Azure resource that should be allowed access to the target Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#endpoint_resource_id StorageAccount#endpoint_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#endpoint_resource_id | StorageAccount#endpoint_resource_id}
 
 ---
 
@@ -4515,7 +4517,7 @@ EndpointTenantId *string
 
 The tenant ID of the resource of the resource access rule to be granted access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#endpoint_tenant_id StorageAccount#endpoint_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#endpoint_tenant_id | StorageAccount#endpoint_tenant_id}
 
 ---
 
@@ -4553,7 +4555,7 @@ Choice *string
 
 The kind of network routing opted by the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#choice StorageAccount#choice}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#choice | StorageAccount#choice}
 
 ---
 
@@ -4567,7 +4569,7 @@ PublishInternetEndpoints interface{}
 
 Whether internet routing storage endpoints should be published.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#publish_internet_endpoints StorageAccount#publish_internet_endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#publish_internet_endpoints | StorageAccount#publish_internet_endpoints}
 
 ---
 
@@ -4581,7 +4583,7 @@ PublishMicrosoftEndpoints interface{}
 
 Whether Microsoft routing storage endpoints should be published.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#publish_microsoft_endpoints StorageAccount#publish_microsoft_endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#publish_microsoft_endpoints | StorageAccount#publish_microsoft_endpoints}
 
 ---
 
@@ -4617,7 +4619,7 @@ ExpirationPeriod *string
 
 The SAS expiration period in format of `DD.HH:MM:SS`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#expiration_period StorageAccount#expiration_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#expiration_period | StorageAccount#expiration_period}
 
 ---
 
@@ -4631,7 +4633,7 @@ ExpirationAction *string
 
 The SAS expiration action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#expiration_action StorageAccount#expiration_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#expiration_action | StorageAccount#expiration_action}
 
 ---
 
@@ -4669,7 +4671,7 @@ CorsRule interface{}
 
 cors_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#cors_rule StorageAccount#cors_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#cors_rule | StorageAccount#cors_rule}
 
 ---
 
@@ -4683,7 +4685,7 @@ RetentionPolicy StorageAccountSharePropertiesRetentionPolicy
 
 retention_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#retention_policy StorageAccount#retention_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#retention_policy | StorageAccount#retention_policy}
 
 ---
 
@@ -4697,7 +4699,7 @@ Smb StorageAccountSharePropertiesSmb
 
 smb block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#smb StorageAccount#smb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#smb | StorageAccount#smb}
 
 ---
 
@@ -4739,7 +4741,7 @@ AllowedHeaders *[]*string
 
 A list of headers that are allowed to be a part of the cross-origin request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_headers StorageAccount#allowed_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_headers | StorageAccount#allowed_headers}
 
 ---
 
@@ -4753,7 +4755,7 @@ AllowedMethods *[]*string
 
 A list of HTTP methods that are allowed to be executed by the origin.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_methods StorageAccount#allowed_methods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_methods | StorageAccount#allowed_methods}
 
 ---
 
@@ -4767,7 +4769,7 @@ AllowedOrigins *[]*string
 
 A list of origin domains that will be allowed by CORS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_origins StorageAccount#allowed_origins}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_origins | StorageAccount#allowed_origins}
 
 ---
 
@@ -4781,7 +4783,7 @@ ExposedHeaders *[]*string
 
 A list of response headers that are exposed to CORS clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#exposed_headers StorageAccount#exposed_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#exposed_headers | StorageAccount#exposed_headers}
 
 ---
 
@@ -4795,7 +4797,7 @@ MaxAgeInSeconds *f64
 
 The number of seconds the client should cache a preflight response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#max_age_in_seconds StorageAccount#max_age_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#max_age_in_seconds | StorageAccount#max_age_in_seconds}
 
 ---
 
@@ -4829,7 +4831,7 @@ Days *f64
 
 The number of days that the `azurerm_storage_share` should be retained, between `1` and `365` days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#days StorageAccount#days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#days | StorageAccount#days}
 
 ---
 
@@ -4871,7 +4873,7 @@ AuthenticationTypes *[]*string
 
 A set of SMB authentication methods.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#authentication_types StorageAccount#authentication_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#authentication_types | StorageAccount#authentication_types}
 
 ---
 
@@ -4885,7 +4887,7 @@ ChannelEncryptionType *[]*string
 
 A set of SMB channel encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#channel_encryption_type StorageAccount#channel_encryption_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#channel_encryption_type | StorageAccount#channel_encryption_type}
 
 ---
 
@@ -4899,7 +4901,7 @@ KerberosTicketEncryptionType *[]*string
 
 A set of Kerberos ticket encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#kerberos_ticket_encryption_type StorageAccount#kerberos_ticket_encryption_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#kerberos_ticket_encryption_type | StorageAccount#kerberos_ticket_encryption_type}
 
 ---
 
@@ -4913,7 +4915,7 @@ MultichannelEnabled interface{}
 
 Whether multichannel is enabled. This is only supported on Premium Storage Accounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#multichannel_enabled StorageAccount#multichannel_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#multichannel_enabled | StorageAccount#multichannel_enabled}
 
 ---
 
@@ -4927,7 +4929,7 @@ Versions *[]*string
 
 A set of SMB protocol versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#versions StorageAccount#versions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#versions | StorageAccount#versions}
 
 ---
 
@@ -4950,10 +4952,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/storageaccount
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#create StorageAccount#create}. |
-| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#delete StorageAccount#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#read StorageAccount#read}. |
-| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#update StorageAccount#update}. |
+| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#create \| StorageAccount#create}. |
+| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#delete \| StorageAccount#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#read \| StorageAccount#read}. |
+| <code><a href="#@cdktn/provider-azurerm.storageAccount.StorageAccountTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#update \| StorageAccount#update}. |
 
 ---
 
@@ -4965,7 +4967,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#create StorageAccount#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#create | StorageAccount#create}.
 
 ---
 
@@ -4977,7 +4979,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#delete StorageAccount#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#delete | StorageAccount#delete}.
 
 ---
 
@@ -4989,7 +4991,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#read StorageAccount#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#read | StorageAccount#read}.
 
 ---
 
@@ -5001,13 +5003,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#update StorageAccount#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#update | StorageAccount#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StorageAccountAzureFilesAuthenticationActiveDirectoryOutputReference <a name="StorageAccountAzureFilesAuthenticationActiveDirectoryOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountAzureFilesAuthenticationActiveDirectoryOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountAzureFilesAuthenticationActiveDirectoryOutputReference.Initializer"></a>
 
@@ -5418,6 +5422,8 @@ func InternalValue() StorageAccountAzureFilesAuthenticationActiveDirectory
 
 ### StorageAccountAzureFilesAuthenticationOutputReference <a name="StorageAccountAzureFilesAuthenticationOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountAzureFilesAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountAzureFilesAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -5760,6 +5766,8 @@ func InternalValue() StorageAccountAzureFilesAuthentication
 
 ### StorageAccountBlobPropertiesContainerDeleteRetentionPolicyOutputReference <a name="StorageAccountBlobPropertiesContainerDeleteRetentionPolicyOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesContainerDeleteRetentionPolicyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesContainerDeleteRetentionPolicyOutputReference.Initializer"></a>
 
 ```go
@@ -6038,6 +6046,8 @@ func InternalValue() StorageAccountBlobPropertiesContainerDeleteRetentionPolicy
 
 ### StorageAccountBlobPropertiesCorsRuleList <a name="StorageAccountBlobPropertiesCorsRuleList" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesCorsRuleList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesCorsRuleList.Initializer"></a>
 
 ```go
@@ -6197,6 +6207,8 @@ func InternalValue() interface{}
 
 
 ### StorageAccountBlobPropertiesCorsRuleOutputReference <a name="StorageAccountBlobPropertiesCorsRuleOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesCorsRuleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesCorsRuleOutputReference.Initializer"></a>
 
@@ -6575,6 +6587,8 @@ func InternalValue() interface{}
 
 ### StorageAccountBlobPropertiesDeleteRetentionPolicyOutputReference <a name="StorageAccountBlobPropertiesDeleteRetentionPolicyOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesDeleteRetentionPolicyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesDeleteRetentionPolicyOutputReference.Initializer"></a>
 
 ```go
@@ -6881,6 +6895,8 @@ func InternalValue() StorageAccountBlobPropertiesDeleteRetentionPolicy
 
 
 ### StorageAccountBlobPropertiesOutputReference <a name="StorageAccountBlobPropertiesOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesOutputReference.Initializer"></a>
 
@@ -7444,6 +7460,8 @@ func InternalValue() StorageAccountBlobProperties
 
 ### StorageAccountBlobPropertiesRestorePolicyOutputReference <a name="StorageAccountBlobPropertiesRestorePolicyOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesRestorePolicyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountBlobPropertiesRestorePolicyOutputReference.Initializer"></a>
 
 ```go
@@ -7714,6 +7732,8 @@ func InternalValue() StorageAccountBlobPropertiesRestorePolicy
 
 
 ### StorageAccountCustomDomainOutputReference <a name="StorageAccountCustomDomainOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountCustomDomainOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountCustomDomainOutputReference.Initializer"></a>
 
@@ -8015,6 +8035,8 @@ func InternalValue() StorageAccountCustomDomain
 
 ### StorageAccountCustomerManagedKeyOutputReference <a name="StorageAccountCustomerManagedKeyOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountCustomerManagedKeyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountCustomerManagedKeyOutputReference.Initializer"></a>
 
 ```go
@@ -8307,6 +8329,8 @@ func InternalValue() StorageAccountCustomerManagedKey
 
 
 ### StorageAccountIdentityOutputReference <a name="StorageAccountIdentityOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountIdentityOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountIdentityOutputReference.Initializer"></a>
 
@@ -8630,6 +8654,8 @@ func InternalValue() StorageAccountIdentity
 
 ### StorageAccountImmutabilityPolicyOutputReference <a name="StorageAccountImmutabilityPolicyOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountImmutabilityPolicyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountImmutabilityPolicyOutputReference.Initializer"></a>
 
 ```go
@@ -8944,6 +8970,8 @@ func InternalValue() StorageAccountImmutabilityPolicy
 
 
 ### StorageAccountNetworkRulesOutputReference <a name="StorageAccountNetworkRulesOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountNetworkRulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountNetworkRulesOutputReference.Initializer"></a>
 
@@ -9345,6 +9373,8 @@ func InternalValue() StorageAccountNetworkRules
 
 ### StorageAccountNetworkRulesPrivateLinkAccessList <a name="StorageAccountNetworkRulesPrivateLinkAccessList" id="@cdktn/provider-azurerm.storageAccount.StorageAccountNetworkRulesPrivateLinkAccessList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountNetworkRulesPrivateLinkAccessList.Initializer"></a>
 
 ```go
@@ -9504,6 +9534,8 @@ func InternalValue() interface{}
 
 
 ### StorageAccountNetworkRulesPrivateLinkAccessOutputReference <a name="StorageAccountNetworkRulesPrivateLinkAccessOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountNetworkRulesPrivateLinkAccessOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountNetworkRulesPrivateLinkAccessOutputReference.Initializer"></a>
 
@@ -9822,6 +9854,8 @@ func InternalValue() interface{}
 
 
 ### StorageAccountRoutingOutputReference <a name="StorageAccountRoutingOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountRoutingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountRoutingOutputReference.Initializer"></a>
 
@@ -10159,6 +10193,8 @@ func InternalValue() StorageAccountRouting
 
 ### StorageAccountSasPolicyOutputReference <a name="StorageAccountSasPolicyOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSasPolicyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSasPolicyOutputReference.Initializer"></a>
 
 ```go
@@ -10459,6 +10495,8 @@ func InternalValue() StorageAccountSasPolicy
 
 ### StorageAccountSharePropertiesCorsRuleList <a name="StorageAccountSharePropertiesCorsRuleList" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesCorsRuleList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesCorsRuleList.Initializer"></a>
 
 ```go
@@ -10618,6 +10656,8 @@ func InternalValue() interface{}
 
 
 ### StorageAccountSharePropertiesCorsRuleOutputReference <a name="StorageAccountSharePropertiesCorsRuleOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesCorsRuleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesCorsRuleOutputReference.Initializer"></a>
 
@@ -10996,6 +11036,8 @@ func InternalValue() interface{}
 
 ### StorageAccountSharePropertiesOutputReference <a name="StorageAccountSharePropertiesOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -11371,6 +11413,8 @@ func InternalValue() StorageAccountShareProperties
 
 ### StorageAccountSharePropertiesRetentionPolicyOutputReference <a name="StorageAccountSharePropertiesRetentionPolicyOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesRetentionPolicyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesRetentionPolicyOutputReference.Initializer"></a>
 
 ```go
@@ -11648,6 +11692,8 @@ func InternalValue() StorageAccountSharePropertiesRetentionPolicy
 
 
 ### StorageAccountSharePropertiesSmbOutputReference <a name="StorageAccountSharePropertiesSmbOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesSmbOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountSharePropertiesSmbOutputReference.Initializer"></a>
 
@@ -12042,6 +12088,8 @@ func InternalValue() StorageAccountSharePropertiesSmb
 
 
 ### StorageAccountTimeoutsOutputReference <a name="StorageAccountTimeoutsOutputReference" id="@cdktn/provider-azurerm.storageAccount.StorageAccountTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageAccount.StorageAccountTimeoutsOutputReference.Initializer"></a>
 

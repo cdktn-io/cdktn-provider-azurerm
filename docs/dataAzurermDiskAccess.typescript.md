@@ -4,7 +4,9 @@
 
 ### DataAzurermDiskAccess <a name="DataAzurermDiskAccess" id="@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccess"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access azurerm_disk_access}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access | azurerm_disk_access}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccess.Initializer"></a>
 
@@ -449,7 +451,7 @@ The construct id used in the generated config for the DataAzurermDiskAccess to i
 
 The id of the existing DataAzurermDiskAccess that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -744,7 +746,7 @@ const dataAzurermDiskAccessConfig: dataAzurermDiskAccess.DataAzurermDiskAccessCo
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessConfig.property.name">name</a></code> | <code>string</code> | The name of this Disk Access. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | The name of the resource group in which the resource is located. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#id DataAzurermDiskAccess#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#id \| DataAzurermDiskAccess#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessTimeouts">DataAzurermDiskAccessTimeouts</a></code> | timeouts block. |
 
 ---
@@ -829,7 +831,7 @@ public readonly name: string;
 
 The name of this Disk Access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#name DataAzurermDiskAccess#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#name | DataAzurermDiskAccess#name}
 
 ---
 
@@ -843,7 +845,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which the resource is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#resource_group_name DataAzurermDiskAccess#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#resource_group_name | DataAzurermDiskAccess#resource_group_name}
 
 ---
 
@@ -855,7 +857,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#id DataAzurermDiskAccess#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#id | DataAzurermDiskAccess#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -872,7 +874,7 @@ public readonly timeouts: DataAzurermDiskAccessTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#timeouts DataAzurermDiskAccess#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#timeouts | DataAzurermDiskAccess#timeouts}
 
 ---
 
@@ -890,7 +892,7 @@ const dataAzurermDiskAccessTimeouts: dataAzurermDiskAccess.DataAzurermDiskAccess
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#read DataAzurermDiskAccess#read}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#read \| DataAzurermDiskAccess#read}. |
 
 ---
 
@@ -902,13 +904,15 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#read DataAzurermDiskAccess#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/disk_access#read | DataAzurermDiskAccess#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAzurermDiskAccessTimeoutsOutputReference <a name="DataAzurermDiskAccessTimeoutsOutputReference" id="@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermDiskAccess.DataAzurermDiskAccessTimeoutsOutputReference.Initializer"></a>
 

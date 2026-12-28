@@ -4,7 +4,9 @@
 
 ### StorageBlob <a name="StorageBlob" id="@cdktn/provider-azurerm.storageBlob.StorageBlob"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob azurerm_storage_blob}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob | azurerm_storage_blob}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageBlob.StorageBlob.Initializer"></a>
 
@@ -59,7 +61,7 @@ storageBlob.StorageBlob(
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlob.Initializer.parameter.contentMd5">content_md5</a></code> | <code>str</code> | The MD5 sum of the blob contents. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlob.Initializer.parameter.contentType">content_type</a></code> | <code>str</code> | The content type of the storage blob. Cannot be defined if `source_uri` is defined. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlob.Initializer.parameter.encryptionScope">encryption_scope</a></code> | <code>str</code> | The encryption scope to use for this blob. |
-| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlob.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#id StorageBlob#id}. |
+| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlob.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#id \| StorageBlob#id}. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlob.Initializer.parameter.metadata">metadata</a></code> | <code>typing.Mapping[str]</code> | A mapping of metadata to assign to this resource. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlob.Initializer.parameter.parallelism">parallelism</a></code> | <code>typing.Union[int, float]</code> | The number of workers per CPU core to run for concurrent uploads. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlob.Initializer.parameter.size">size</a></code> | <code>typing.Union[int, float]</code> | Used only for `page` blobs to specify the size in bytes of the blob to be created. |
@@ -136,7 +138,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the storage blob.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#name StorageBlob#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#name | StorageBlob#name}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the Storage Container in which this blob should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#storage_container_id StorageBlob#storage_container_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#storage_container_id | StorageBlob#storage_container_id}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of the storage blob to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#type StorageBlob#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#type | StorageBlob#type}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The access tier of the storage blob.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#access_tier StorageBlob#access_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#access_tier | StorageBlob#access_tier}
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Controls the [cache control header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control) content of the response when blob is requested.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#cache_control StorageBlob#cache_control}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#cache_control | StorageBlob#cache_control}
 
 ---
 
@@ -188,7 +190,7 @@ The MD5 sum of the blob contents.
 
 Cannot be defined if `source_uri` is defined, or if blob type is Append or Page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_md5 StorageBlob#content_md5}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_md5 | StorageBlob#content_md5}
 
 ---
 
@@ -198,7 +200,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The content type of the storage blob. Cannot be defined if `source_uri` is defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_type StorageBlob#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_type | StorageBlob#content_type}
 
 ---
 
@@ -208,7 +210,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The encryption scope to use for this blob.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#encryption_scope StorageBlob#encryption_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#encryption_scope | StorageBlob#encryption_scope}
 
 ---
 
@@ -216,7 +218,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#id StorageBlob#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#id | StorageBlob#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -229,7 +231,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 A mapping of metadata to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#metadata StorageBlob#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#metadata | StorageBlob#metadata}
 
 ---
 
@@ -239,7 +241,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The number of workers per CPU core to run for concurrent uploads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#parallelism StorageBlob#parallelism}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#parallelism | StorageBlob#parallelism}
 
 ---
 
@@ -249,7 +251,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Used only for `page` blobs to specify the size in bytes of the blob to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#size StorageBlob#size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#size | StorageBlob#size}
 
 ---
 
@@ -261,7 +263,7 @@ An absolute path to a file on the local system.
 
 This field cannot be specified for Append blobs and cannot be specified if `source_content` or `source_uri` is specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source StorageBlob#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source | StorageBlob#source}
 
 ---
 
@@ -273,7 +275,7 @@ The content for this blob which should be defined inline.
 
 This field can only be specified for Block blobs and cannot be specified if `source` or `source_uri` is specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_content StorageBlob#source_content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_content | StorageBlob#source_content}
 
 ---
 
@@ -285,7 +287,7 @@ The URI of an existing blob, or a file in the Azure File service, to use as the 
 
 This field cannot be specified for Append blobs and cannot be specified if `source` or `source_content` is specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_uri StorageBlob#source_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_uri | StorageBlob#source_uri}
 
 ---
 
@@ -295,7 +297,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#timeouts StorageBlob#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#timeouts | StorageBlob#timeouts}
 
 ---
 
@@ -746,7 +748,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#create StorageBlob#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#create | StorageBlob#create}.
 
 ---
 
@@ -754,7 +756,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#delete StorageBlob#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#delete | StorageBlob#delete}.
 
 ---
 
@@ -762,7 +764,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#read StorageBlob#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#read | StorageBlob#read}.
 
 ---
 
@@ -770,7 +772,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#update StorageBlob#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#update | StorageBlob#update}.
 
 ---
 
@@ -966,7 +968,7 @@ The construct id used in the generated config for the StorageBlob to import.
 
 The id of the existing StorageBlob that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1577,7 +1579,7 @@ storageBlob.StorageBlobConfig(
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobConfig.property.contentMd5">content_md5</a></code> | <code>str</code> | The MD5 sum of the blob contents. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobConfig.property.contentType">content_type</a></code> | <code>str</code> | The content type of the storage blob. Cannot be defined if `source_uri` is defined. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobConfig.property.encryptionScope">encryption_scope</a></code> | <code>str</code> | The encryption scope to use for this blob. |
-| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#id StorageBlob#id}. |
+| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#id \| StorageBlob#id}. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobConfig.property.metadata">metadata</a></code> | <code>typing.Mapping[str]</code> | A mapping of metadata to assign to this resource. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobConfig.property.parallelism">parallelism</a></code> | <code>typing.Union[int, float]</code> | The number of workers per CPU core to run for concurrent uploads. |
 | <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobConfig.property.size">size</a></code> | <code>typing.Union[int, float]</code> | Used only for `page` blobs to specify the size in bytes of the blob to be created. |
@@ -1668,7 +1670,7 @@ name: str
 
 The name of the storage blob.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#name StorageBlob#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#name | StorageBlob#name}
 
 ---
 
@@ -1682,7 +1684,7 @@ storage_container_id: str
 
 The ID of the Storage Container in which this blob should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#storage_container_id StorageBlob#storage_container_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#storage_container_id | StorageBlob#storage_container_id}
 
 ---
 
@@ -1696,7 +1698,7 @@ type: str
 
 The type of the storage blob to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#type StorageBlob#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#type | StorageBlob#type}
 
 ---
 
@@ -1710,7 +1712,7 @@ access_tier: str
 
 The access tier of the storage blob.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#access_tier StorageBlob#access_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#access_tier | StorageBlob#access_tier}
 
 ---
 
@@ -1724,7 +1726,7 @@ cache_control: str
 
 Controls the [cache control header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control) content of the response when blob is requested.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#cache_control StorageBlob#cache_control}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#cache_control | StorageBlob#cache_control}
 
 ---
 
@@ -1740,7 +1742,7 @@ The MD5 sum of the blob contents.
 
 Cannot be defined if `source_uri` is defined, or if blob type is Append or Page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_md5 StorageBlob#content_md5}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_md5 | StorageBlob#content_md5}
 
 ---
 
@@ -1754,7 +1756,7 @@ content_type: str
 
 The content type of the storage blob. Cannot be defined if `source_uri` is defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_type StorageBlob#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_type | StorageBlob#content_type}
 
 ---
 
@@ -1768,7 +1770,7 @@ encryption_scope: str
 
 The encryption scope to use for this blob.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#encryption_scope StorageBlob#encryption_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#encryption_scope | StorageBlob#encryption_scope}
 
 ---
 
@@ -1780,7 +1782,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#id StorageBlob#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#id | StorageBlob#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1797,7 +1799,7 @@ metadata: typing.Mapping[str]
 
 A mapping of metadata to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#metadata StorageBlob#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#metadata | StorageBlob#metadata}
 
 ---
 
@@ -1811,7 +1813,7 @@ parallelism: typing.Union[int, float]
 
 The number of workers per CPU core to run for concurrent uploads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#parallelism StorageBlob#parallelism}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#parallelism | StorageBlob#parallelism}
 
 ---
 
@@ -1825,7 +1827,7 @@ size: typing.Union[int, float]
 
 Used only for `page` blobs to specify the size in bytes of the blob to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#size StorageBlob#size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#size | StorageBlob#size}
 
 ---
 
@@ -1841,7 +1843,7 @@ An absolute path to a file on the local system.
 
 This field cannot be specified for Append blobs and cannot be specified if `source_content` or `source_uri` is specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source StorageBlob#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source | StorageBlob#source}
 
 ---
 
@@ -1857,7 +1859,7 @@ The content for this blob which should be defined inline.
 
 This field can only be specified for Block blobs and cannot be specified if `source` or `source_uri` is specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_content StorageBlob#source_content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_content | StorageBlob#source_content}
 
 ---
 
@@ -1873,7 +1875,7 @@ The URI of an existing blob, or a file in the Azure File service, to use as the 
 
 This field cannot be specified for Append blobs and cannot be specified if `source` or `source_content` is specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_uri StorageBlob#source_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_uri | StorageBlob#source_uri}
 
 ---
 
@@ -1887,7 +1889,7 @@ timeouts: StorageBlobTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#timeouts StorageBlob#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#timeouts | StorageBlob#timeouts}
 
 ---
 
@@ -1910,10 +1912,10 @@ storageBlob.StorageBlobTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#create StorageBlob#create}. |
-| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#delete StorageBlob#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#read StorageBlob#read}. |
-| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#update StorageBlob#update}. |
+| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#create \| StorageBlob#create}. |
+| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#delete \| StorageBlob#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#read \| StorageBlob#read}. |
+| <code><a href="#@cdktn/provider-azurerm.storageBlob.StorageBlobTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#update \| StorageBlob#update}. |
 
 ---
 
@@ -1925,7 +1927,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#create StorageBlob#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#create | StorageBlob#create}.
 
 ---
 
@@ -1937,7 +1939,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#delete StorageBlob#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#delete | StorageBlob#delete}.
 
 ---
 
@@ -1949,7 +1951,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#read StorageBlob#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#read | StorageBlob#read}.
 
 ---
 
@@ -1961,13 +1963,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#update StorageBlob#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#update | StorageBlob#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StorageBlobTimeoutsOutputReference <a name="StorageBlobTimeoutsOutputReference" id="@cdktn/provider-azurerm.storageBlob.StorageBlobTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageBlob.StorageBlobTimeoutsOutputReference.Initializer"></a>
 

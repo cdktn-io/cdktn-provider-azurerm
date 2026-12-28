@@ -4,7 +4,9 @@
 
 ### IotcentralOrganization <a name="IotcentralOrganization" id="@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganization"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization azurerm_iotcentral_organization}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization | azurerm_iotcentral_organization}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganization.Initializer"></a>
 
@@ -42,7 +44,7 @@ IotcentralOrganization.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganization.Initializer.parameter.displayName">displayName</a></code> | <code>java.lang.String</code> | Custom `display_name` for the organization. |
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganization.Initializer.parameter.iotcentralApplicationId">iotcentralApplicationId</a></code> | <code>java.lang.String</code> | The application `id`. |
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganization.Initializer.parameter.organizationId">organizationId</a></code> | <code>java.lang.String</code> | The ID of the organization. |
-| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganization.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#id IotcentralOrganization#id}. |
+| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganization.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#id \| IotcentralOrganization#id}. |
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganization.Initializer.parameter.parentOrganizationId">parentOrganizationId</a></code> | <code>java.lang.String</code> | The `organization_id` of the parent organization. |
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganization.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts">IotcentralOrganizationTimeouts</a></code> | timeouts block. |
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 Custom `display_name` for the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#display_name IotcentralOrganization#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#display_name | IotcentralOrganization#display_name}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The application `id`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#iotcentral_application_id IotcentralOrganization#iotcentral_application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#iotcentral_application_id | IotcentralOrganization#iotcentral_application_id}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#organization_id IotcentralOrganization#organization_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#organization_id | IotcentralOrganization#organization_id}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#id IotcentralOrganization#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#id | IotcentralOrganization#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -155,7 +157,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The `organization_id` of the parent organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#parent_organization_id IotcentralOrganization#parent_organization_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#parent_organization_id | IotcentralOrganization#parent_organization_id}
 
 ---
 
@@ -165,7 +167,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#timeouts IotcentralOrganization#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#timeouts | IotcentralOrganization#timeouts}
 
 ---
 
@@ -683,7 +685,7 @@ The construct id used in the generated config for the IotcentralOrganization to 
 
 The id of the existing IotcentralOrganization that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1048,7 +1050,7 @@ IotcentralOrganizationConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationConfig.property.displayName">displayName</a></code> | <code>java.lang.String</code> | Custom `display_name` for the organization. |
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationConfig.property.iotcentralApplicationId">iotcentralApplicationId</a></code> | <code>java.lang.String</code> | The application `id`. |
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationConfig.property.organizationId">organizationId</a></code> | <code>java.lang.String</code> | The ID of the organization. |
-| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#id IotcentralOrganization#id}. |
+| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#id \| IotcentralOrganization#id}. |
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationConfig.property.parentOrganizationId">parentOrganizationId</a></code> | <code>java.lang.String</code> | The `organization_id` of the parent organization. |
 | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts">IotcentralOrganizationTimeouts</a></code> | timeouts block. |
 
@@ -1134,7 +1136,7 @@ public java.lang.String getDisplayName();
 
 Custom `display_name` for the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#display_name IotcentralOrganization#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#display_name | IotcentralOrganization#display_name}
 
 ---
 
@@ -1148,7 +1150,7 @@ public java.lang.String getIotcentralApplicationId();
 
 The application `id`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#iotcentral_application_id IotcentralOrganization#iotcentral_application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#iotcentral_application_id | IotcentralOrganization#iotcentral_application_id}
 
 ---
 
@@ -1162,7 +1164,7 @@ public java.lang.String getOrganizationId();
 
 The ID of the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#organization_id IotcentralOrganization#organization_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#organization_id | IotcentralOrganization#organization_id}
 
 ---
 
@@ -1174,7 +1176,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#id IotcentralOrganization#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#id | IotcentralOrganization#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1191,7 +1193,7 @@ public java.lang.String getParentOrganizationId();
 
 The `organization_id` of the parent organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#parent_organization_id IotcentralOrganization#parent_organization_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#parent_organization_id | IotcentralOrganization#parent_organization_id}
 
 ---
 
@@ -1205,7 +1207,7 @@ public IotcentralOrganizationTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#timeouts IotcentralOrganization#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#timeouts | IotcentralOrganization#timeouts}
 
 ---
 
@@ -1228,10 +1230,10 @@ IotcentralOrganizationTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#create IotcentralOrganization#create}. |
-| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#delete IotcentralOrganization#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#read IotcentralOrganization#read}. |
-| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#update IotcentralOrganization#update}. |
+| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#create \| IotcentralOrganization#create}. |
+| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#delete \| IotcentralOrganization#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#read \| IotcentralOrganization#read}. |
+| <code><a href="#@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#update \| IotcentralOrganization#update}. |
 
 ---
 
@@ -1243,7 +1245,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#create IotcentralOrganization#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#create | IotcentralOrganization#create}.
 
 ---
 
@@ -1255,7 +1257,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#delete IotcentralOrganization#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#delete | IotcentralOrganization#delete}.
 
 ---
 
@@ -1267,7 +1269,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#read IotcentralOrganization#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#read | IotcentralOrganization#read}.
 
 ---
 
@@ -1279,13 +1281,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#update IotcentralOrganization#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_organization#update | IotcentralOrganization#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotcentralOrganizationTimeoutsOutputReference <a name="IotcentralOrganizationTimeoutsOutputReference" id="@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iotcentralOrganization.IotcentralOrganizationTimeoutsOutputReference.Initializer"></a>
 

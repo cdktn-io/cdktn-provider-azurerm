@@ -4,7 +4,9 @@
 
 ### ContainerRegistryWebhook <a name="ContainerRegistryWebhook" id="@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook azurerm_container_registry_webhook}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook | azurerm_container_registry_webhook}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook.Initializer"></a>
 
@@ -54,7 +56,7 @@ containerRegistryWebhook.ContainerRegistryWebhook(
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook.Initializer.parameter.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook.Initializer.parameter.serviceUri">service_uri</a></code> | <code>str</code> | The service URI for the Webhook to post notifications. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook.Initializer.parameter.customHeaders">custom_headers</a></code> | <code>typing.Mapping[str]</code> | Custom headers that will be added to the webhook notifications request. |
-| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#id ContainerRegistryWebhook#id}. |
+| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#id \| ContainerRegistryWebhook#id}. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook.Initializer.parameter.scope">scope</a></code> | <code>str</code> | The scope of repositories that can trigger an event. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook.Initializer.parameter.status">status</a></code> | <code>str</code> | Whether this Webhook triggers notifications. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhook.Initializer.parameter.tags">tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of tags which should be assigned to the resource. |
@@ -128,7 +130,7 @@ Must be unique amongst siblings in the same scope
 
 A list of actions that trigger the Webhook to post notifications. At least one action needs to be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#actions ContainerRegistryWebhook#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#actions | ContainerRegistryWebhook#actions}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#location ContainerRegistryWebhook#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#location | ContainerRegistryWebhook#location}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the Container Registry Webhook. Only Alphanumeric characters allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#name ContainerRegistryWebhook#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#name | ContainerRegistryWebhook#name}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Name of Container registry this Webhook belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#registry_name ContainerRegistryWebhook#registry_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#registry_name | ContainerRegistryWebhook#registry_name}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#resource_group_name ContainerRegistryWebhook#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#resource_group_name | ContainerRegistryWebhook#resource_group_name}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The service URI for the Webhook to post notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#service_uri ContainerRegistryWebhook#service_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#service_uri | ContainerRegistryWebhook#service_uri}
 
 ---
 
@@ -188,7 +190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Custom headers that will be added to the webhook notifications request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#custom_headers ContainerRegistryWebhook#custom_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#custom_headers | ContainerRegistryWebhook#custom_headers}
 
 ---
 
@@ -196,7 +198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#id ContainerRegistryWebhook#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#id | ContainerRegistryWebhook#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -211,7 +213,7 @@ The scope of repositories that can trigger an event.
 
 For example, `foo:*` means events for all tags under repository `foo`. `foo:bar` means events for `foo:bar` only. `foo` is equivalent to `foo:latest`. Empty means all events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#scope ContainerRegistryWebhook#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#scope | ContainerRegistryWebhook#scope}
 
 ---
 
@@ -221,7 +223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Whether this Webhook triggers notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#status ContainerRegistryWebhook#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#status | ContainerRegistryWebhook#status}
 
 ---
 
@@ -231,7 +233,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#tags ContainerRegistryWebhook#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#tags | ContainerRegistryWebhook#tags}
 
 ---
 
@@ -241,7 +243,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#timeouts ContainerRegistryWebhook#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#timeouts | ContainerRegistryWebhook#timeouts}
 
 ---
 
@@ -685,7 +687,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#create ContainerRegistryWebhook#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#create | ContainerRegistryWebhook#create}.
 
 ---
 
@@ -693,7 +695,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#delete ContainerRegistryWebhook#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#delete | ContainerRegistryWebhook#delete}.
 
 ---
 
@@ -701,7 +703,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#read ContainerRegistryWebhook#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#read | ContainerRegistryWebhook#read}.
 
 ---
 
@@ -709,7 +711,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#update ContainerRegistryWebhook#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#update | ContainerRegistryWebhook#update}.
 
 ---
 
@@ -863,7 +865,7 @@ The construct id used in the generated config for the ContainerRegistryWebhook t
 
 The id of the existing ContainerRegistryWebhook that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1370,7 +1372,7 @@ containerRegistryWebhook.ContainerRegistryWebhookConfig(
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookConfig.property.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookConfig.property.serviceUri">service_uri</a></code> | <code>str</code> | The service URI for the Webhook to post notifications. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookConfig.property.customHeaders">custom_headers</a></code> | <code>typing.Mapping[str]</code> | Custom headers that will be added to the webhook notifications request. |
-| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#id ContainerRegistryWebhook#id}. |
+| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#id \| ContainerRegistryWebhook#id}. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookConfig.property.scope">scope</a></code> | <code>str</code> | The scope of repositories that can trigger an event. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookConfig.property.status">status</a></code> | <code>str</code> | Whether this Webhook triggers notifications. |
 | <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookConfig.property.tags">tags</a></code> | <code>typing.Mapping[str]</code> | A mapping of tags which should be assigned to the resource. |
@@ -1458,7 +1460,7 @@ actions: typing.List[str]
 
 A list of actions that trigger the Webhook to post notifications. At least one action needs to be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#actions ContainerRegistryWebhook#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#actions | ContainerRegistryWebhook#actions}
 
 ---
 
@@ -1472,7 +1474,7 @@ location: str
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#location ContainerRegistryWebhook#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#location | ContainerRegistryWebhook#location}
 
 ---
 
@@ -1486,7 +1488,7 @@ name: str
 
 The name of the Container Registry Webhook. Only Alphanumeric characters allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#name ContainerRegistryWebhook#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#name | ContainerRegistryWebhook#name}
 
 ---
 
@@ -1500,7 +1502,7 @@ registry_name: str
 
 The Name of Container registry this Webhook belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#registry_name ContainerRegistryWebhook#registry_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#registry_name | ContainerRegistryWebhook#registry_name}
 
 ---
 
@@ -1514,7 +1516,7 @@ resource_group_name: str
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#resource_group_name ContainerRegistryWebhook#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#resource_group_name | ContainerRegistryWebhook#resource_group_name}
 
 ---
 
@@ -1528,7 +1530,7 @@ service_uri: str
 
 The service URI for the Webhook to post notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#service_uri ContainerRegistryWebhook#service_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#service_uri | ContainerRegistryWebhook#service_uri}
 
 ---
 
@@ -1542,7 +1544,7 @@ custom_headers: typing.Mapping[str]
 
 Custom headers that will be added to the webhook notifications request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#custom_headers ContainerRegistryWebhook#custom_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#custom_headers | ContainerRegistryWebhook#custom_headers}
 
 ---
 
@@ -1554,7 +1556,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#id ContainerRegistryWebhook#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#id | ContainerRegistryWebhook#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1573,7 +1575,7 @@ The scope of repositories that can trigger an event.
 
 For example, `foo:*` means events for all tags under repository `foo`. `foo:bar` means events for `foo:bar` only. `foo` is equivalent to `foo:latest`. Empty means all events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#scope ContainerRegistryWebhook#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#scope | ContainerRegistryWebhook#scope}
 
 ---
 
@@ -1587,7 +1589,7 @@ status: str
 
 Whether this Webhook triggers notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#status ContainerRegistryWebhook#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#status | ContainerRegistryWebhook#status}
 
 ---
 
@@ -1601,7 +1603,7 @@ tags: typing.Mapping[str]
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#tags ContainerRegistryWebhook#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#tags | ContainerRegistryWebhook#tags}
 
 ---
 
@@ -1615,7 +1617,7 @@ timeouts: ContainerRegistryWebhookTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#timeouts ContainerRegistryWebhook#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#timeouts | ContainerRegistryWebhook#timeouts}
 
 ---
 
@@ -1638,10 +1640,10 @@ containerRegistryWebhook.ContainerRegistryWebhookTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#create ContainerRegistryWebhook#create}. |
-| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#delete ContainerRegistryWebhook#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#read ContainerRegistryWebhook#read}. |
-| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#update ContainerRegistryWebhook#update}. |
+| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#create \| ContainerRegistryWebhook#create}. |
+| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#delete \| ContainerRegistryWebhook#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#read \| ContainerRegistryWebhook#read}. |
+| <code><a href="#@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#update \| ContainerRegistryWebhook#update}. |
 
 ---
 
@@ -1653,7 +1655,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#create ContainerRegistryWebhook#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#create | ContainerRegistryWebhook#create}.
 
 ---
 
@@ -1665,7 +1667,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#delete ContainerRegistryWebhook#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#delete | ContainerRegistryWebhook#delete}.
 
 ---
 
@@ -1677,7 +1679,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#read ContainerRegistryWebhook#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#read | ContainerRegistryWebhook#read}.
 
 ---
 
@@ -1689,13 +1691,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#update ContainerRegistryWebhook#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_webhook#update | ContainerRegistryWebhook#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ContainerRegistryWebhookTimeoutsOutputReference <a name="ContainerRegistryWebhookTimeoutsOutputReference" id="@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerRegistryWebhook.ContainerRegistryWebhookTimeoutsOutputReference.Initializer"></a>
 

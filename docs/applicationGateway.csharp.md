@@ -4,7 +4,9 @@
 
 ### ApplicationGateway <a name="ApplicationGateway" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway azurerm_application_gateway}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway | azurerm_application_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGateway.Initializer"></a>
 
@@ -1078,7 +1080,7 @@ The construct id used in the generated config for the ApplicationGateway to impo
 
 The id of the existing ApplicationGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2130,7 +2132,7 @@ public double MinCapacity { get; set; }
 
 Minimum capacity for autoscaling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#min_capacity ApplicationGateway#min_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#min_capacity | ApplicationGateway#min_capacity}
 
 ---
 
@@ -2144,7 +2146,7 @@ public double MaxCapacity { get; set; }
 
 Maximum capacity for autoscaling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#max_capacity ApplicationGateway#max_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#max_capacity | ApplicationGateway#max_capacity}
 
 ---
 
@@ -2192,7 +2194,7 @@ public string Name { get; set; }
 
 The name of the Backend Settings Collection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -2206,7 +2208,7 @@ public double Port { get; set; }
 
 The port which should be used for this Backend Settings Collection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#port ApplicationGateway#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#port | ApplicationGateway#port}
 
 ---
 
@@ -2220,7 +2222,7 @@ public string Protocol { get; set; }
 
 The Protocol which should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol ApplicationGateway#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol | ApplicationGateway#protocol}
 
 ---
 
@@ -2234,7 +2236,7 @@ public bool|IResolvable ClientIpPreservationEnabled { get; set; }
 
 Whether client IP preservation is enabled for this Backend Settings Collection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#client_ip_preservation_enabled ApplicationGateway#client_ip_preservation_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#client_ip_preservation_enabled | ApplicationGateway#client_ip_preservation_enabled}
 
 ---
 
@@ -2248,7 +2250,7 @@ public string HostName { get; set; }
 
 Host header to be sent to the backend servers. Can only be set when `protocol` is `Tls`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_name ApplicationGateway#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_name | ApplicationGateway#host_name}
 
 ---
 
@@ -2262,7 +2264,7 @@ public string ProbeName { get; set; }
 
 The name of an associated Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#probe_name ApplicationGateway#probe_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#probe_name | ApplicationGateway#probe_name}
 
 ---
 
@@ -2276,7 +2278,7 @@ public double TimeoutInSeconds { get; set; }
 
 The connection timeout in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#timeout_in_seconds ApplicationGateway#timeout_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#timeout_in_seconds | ApplicationGateway#timeout_in_seconds}
 
 ---
 
@@ -2290,7 +2292,7 @@ public string[] TrustedRootCertificateNames { get; set; }
 
 A list of `trusted_root_certificate` names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_root_certificate_names ApplicationGateway#trusted_root_certificate_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_root_certificate_names | ApplicationGateway#trusted_root_certificate_names}
 
 ---
 
@@ -2328,7 +2330,7 @@ public string Name { get; set; }
 
 The name of the Backend Address Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -2342,7 +2344,7 @@ public string[] Fqdns { get; set; }
 
 A list of FQDNs which should be part of the Backend Address Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#fqdns ApplicationGateway#fqdns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#fqdns | ApplicationGateway#fqdns}
 
 ---
 
@@ -2356,7 +2358,7 @@ public string[] IpAddresses { get; set; }
 
 A list of IP Addresses which should be part of the Backend Address Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ip_addresses ApplicationGateway#ip_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ip_addresses | ApplicationGateway#ip_addresses}
 
 ---
 
@@ -2420,7 +2422,7 @@ public string CookieBasedAffinity { get; set; }
 
 Whether Cookie-Based Affinity is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#cookie_based_affinity ApplicationGateway#cookie_based_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#cookie_based_affinity | ApplicationGateway#cookie_based_affinity}
 
 ---
 
@@ -2434,7 +2436,7 @@ public string Name { get; set; }
 
 The name of the Backend HTTP Settings Collection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -2448,7 +2450,7 @@ public double Port { get; set; }
 
 The port which should be used for this Backend HTTP Settings Collection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#port ApplicationGateway#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#port | ApplicationGateway#port}
 
 ---
 
@@ -2462,7 +2464,7 @@ public string Protocol { get; set; }
 
 The Protocol which should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol ApplicationGateway#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol | ApplicationGateway#protocol}
 
 ---
 
@@ -2476,7 +2478,7 @@ public string AffinityCookieName { get; set; }
 
 The name of the affinity cookie.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#affinity_cookie_name ApplicationGateway#affinity_cookie_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#affinity_cookie_name | ApplicationGateway#affinity_cookie_name}
 
 ---
 
@@ -2490,7 +2492,7 @@ public bool|IResolvable CertificateChainValidationEnabled { get; set; }
 
 Whether to validate the certificate chain and expiry on the backend HTTPS servers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#certificate_chain_validation_enabled ApplicationGateway#certificate_chain_validation_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#certificate_chain_validation_enabled | ApplicationGateway#certificate_chain_validation_enabled}
 
 ---
 
@@ -2504,7 +2506,7 @@ public ApplicationGatewayBackendHttpSettingsConnectionDraining ConnectionDrainin
 
 connection_draining block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#connection_draining ApplicationGateway#connection_draining}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#connection_draining | ApplicationGateway#connection_draining}
 
 ---
 
@@ -2518,7 +2520,7 @@ public bool|IResolvable DedicatedBackendConnectionEnabled { get; set; }
 
 Whether to use a dedicated backend connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#dedicated_backend_connection_enabled ApplicationGateway#dedicated_backend_connection_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#dedicated_backend_connection_enabled | ApplicationGateway#dedicated_backend_connection_enabled}
 
 ---
 
@@ -2532,7 +2534,7 @@ public string HostName { get; set; }
 
 Host header to be sent to the backend servers. Cannot be set if `pick_host_name_from_backend_address` is set to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_name ApplicationGateway#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_name | ApplicationGateway#host_name}
 
 ---
 
@@ -2546,7 +2548,7 @@ public string Path { get; set; }
 
 The Path which should be used as a prefix for all HTTP requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#path ApplicationGateway#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#path | ApplicationGateway#path}
 
 ---
 
@@ -2560,7 +2562,7 @@ public bool|IResolvable PickHostNameFromBackendAddress { get; set; }
 
 Whether host header should be picked from the host name of the backend server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#pick_host_name_from_backend_address ApplicationGateway#pick_host_name_from_backend_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#pick_host_name_from_backend_address | ApplicationGateway#pick_host_name_from_backend_address}
 
 ---
 
@@ -2574,7 +2576,7 @@ public string ProbeName { get; set; }
 
 The name of an associated HTTP Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#probe_name ApplicationGateway#probe_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#probe_name | ApplicationGateway#probe_name}
 
 ---
 
@@ -2588,7 +2590,7 @@ public double RequestTimeout { get; set; }
 
 The request timeout in seconds, which must be between 1 and 86400 seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_timeout ApplicationGateway#request_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_timeout | ApplicationGateway#request_timeout}
 
 ---
 
@@ -2602,7 +2604,7 @@ public string SniName { get; set; }
 
 The Server Name Indication (SNI) hostname to send to the backend servers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#sni_name ApplicationGateway#sni_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#sni_name | ApplicationGateway#sni_name}
 
 ---
 
@@ -2616,7 +2618,7 @@ public bool|IResolvable SniValidationEnabled { get; set; }
 
 Whether to enable Server Name Indication (SNI) validation on the backend HTTPS servers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#sni_validation_enabled ApplicationGateway#sni_validation_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#sni_validation_enabled | ApplicationGateway#sni_validation_enabled}
 
 ---
 
@@ -2630,7 +2632,7 @@ public string[] TrustedRootCertificateNames { get; set; }
 
 A list of `trusted_root_certificate` names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_root_certificate_names ApplicationGateway#trusted_root_certificate_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_root_certificate_names | ApplicationGateway#trusted_root_certificate_names}
 
 ---
 
@@ -2666,7 +2668,7 @@ public double DrainTimeoutSec { get; set; }
 
 The number of seconds connection draining is active.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#drain_timeout_sec ApplicationGateway#drain_timeout_sec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#drain_timeout_sec | ApplicationGateway#drain_timeout_sec}
 
 ---
 
@@ -2680,7 +2682,7 @@ public bool|IResolvable Enabled { get; set; }
 
 If connection draining is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#enabled ApplicationGateway#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#enabled | ApplicationGateway#enabled}
 
 ---
 
@@ -2768,7 +2770,7 @@ new ApplicationGatewayConfig {
 | <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayConfig.property.global">Global</a></code> | <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayGlobal">ApplicationGatewayGlobal</a></code> | global block. |
 | <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayConfig.property.http2Enabled">Http2Enabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether HTTP2 is enabled on the Application Gateway resource. |
 | <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayConfig.property.httpListener">HttpListener</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayHttpListener">ApplicationGatewayHttpListener</a>[]</code> | http_listener block. |
-| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#id ApplicationGateway#id}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#id \| ApplicationGateway#id}. |
 | <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayConfig.property.identity">Identity</a></code> | <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayIdentity">ApplicationGatewayIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayConfig.property.listener">Listener</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayListener">ApplicationGatewayListener</a>[]</code> | listener block. |
 | <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayConfig.property.privateLinkConfiguration">PrivateLinkConfiguration</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateLinkConfiguration">ApplicationGatewayPrivateLinkConfiguration</a>[]</code> | private_link_configuration block. |
@@ -2870,7 +2872,7 @@ public IResolvable|ApplicationGatewayBackendAddressPool[] BackendAddressPool { g
 
 backend_address_pool block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_address_pool ApplicationGateway#backend_address_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_address_pool | ApplicationGateway#backend_address_pool}
 
 ---
 
@@ -2884,7 +2886,7 @@ public IResolvable|ApplicationGatewayFrontendIpConfiguration[] FrontendIpConfigu
 
 frontend_ip_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_ip_configuration ApplicationGateway#frontend_ip_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_ip_configuration | ApplicationGateway#frontend_ip_configuration}
 
 ---
 
@@ -2898,7 +2900,7 @@ public IResolvable|ApplicationGatewayFrontendPort[] FrontendPort { get; set; }
 
 frontend_port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_port ApplicationGateway#frontend_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_port | ApplicationGateway#frontend_port}
 
 ---
 
@@ -2912,7 +2914,7 @@ public IResolvable|ApplicationGatewayGatewayIpConfiguration[] GatewayIpConfigura
 
 gateway_ip_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#gateway_ip_configuration ApplicationGateway#gateway_ip_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#gateway_ip_configuration | ApplicationGateway#gateway_ip_configuration}
 
 ---
 
@@ -2926,7 +2928,7 @@ public string Location { get; set; }
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#location ApplicationGateway#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#location | ApplicationGateway#location}
 
 ---
 
@@ -2940,7 +2942,7 @@ public string Name { get; set; }
 
 The name of the Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -2954,7 +2956,7 @@ public string ResourceGroupName { get; set; }
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#resource_group_name ApplicationGateway#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#resource_group_name | ApplicationGateway#resource_group_name}
 
 ---
 
@@ -2968,7 +2970,7 @@ public ApplicationGatewaySku Sku { get; set; }
 
 sku block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#sku ApplicationGateway#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#sku | ApplicationGateway#sku}
 
 ---
 
@@ -2982,7 +2984,7 @@ public ApplicationGatewayAutoscaleConfiguration AutoscaleConfiguration { get; se
 
 autoscale_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#autoscale_configuration ApplicationGateway#autoscale_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#autoscale_configuration | ApplicationGateway#autoscale_configuration}
 
 ---
 
@@ -2996,7 +2998,7 @@ public IResolvable|ApplicationGatewayBackend[] Backend { get; set; }
 
 backend block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend ApplicationGateway#backend}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend | ApplicationGateway#backend}
 
 ---
 
@@ -3010,7 +3012,7 @@ public IResolvable|ApplicationGatewayBackendHttpSettings[] BackendHttpSettings {
 
 backend_http_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_http_settings ApplicationGateway#backend_http_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_http_settings | ApplicationGateway#backend_http_settings}
 
 ---
 
@@ -3024,7 +3026,7 @@ public IResolvable|ApplicationGatewayCustomErrorConfiguration[] CustomErrorConfi
 
 custom_error_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#custom_error_configuration ApplicationGateway#custom_error_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#custom_error_configuration | ApplicationGateway#custom_error_configuration}
 
 ---
 
@@ -3038,7 +3040,7 @@ public bool|IResolvable FipsEnabled { get; set; }
 
 Whether FIPS is enabled on the Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#fips_enabled ApplicationGateway#fips_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#fips_enabled | ApplicationGateway#fips_enabled}
 
 ---
 
@@ -3052,7 +3054,7 @@ public string FirewallPolicyId { get; set; }
 
 The ID of the Web Application Firewall Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#firewall_policy_id ApplicationGateway#firewall_policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#firewall_policy_id | ApplicationGateway#firewall_policy_id}
 
 ---
 
@@ -3066,7 +3068,7 @@ public bool|IResolvable ForceFirewallPolicyAssociation { get; set; }
 
 Whether the Firewall Policy is associated with the Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#force_firewall_policy_association ApplicationGateway#force_firewall_policy_association}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#force_firewall_policy_association | ApplicationGateway#force_firewall_policy_association}
 
 ---
 
@@ -3080,7 +3082,7 @@ public ApplicationGatewayGlobal Global { get; set; }
 
 global block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#global ApplicationGateway#global}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#global | ApplicationGateway#global}
 
 ---
 
@@ -3094,7 +3096,7 @@ public bool|IResolvable Http2Enabled { get; set; }
 
 Whether HTTP2 is enabled on the Application Gateway resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#http2_enabled ApplicationGateway#http2_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#http2_enabled | ApplicationGateway#http2_enabled}
 
 ---
 
@@ -3108,7 +3110,7 @@ public IResolvable|ApplicationGatewayHttpListener[] HttpListener { get; set; }
 
 http_listener block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#http_listener ApplicationGateway#http_listener}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#http_listener | ApplicationGateway#http_listener}
 
 ---
 
@@ -3120,7 +3122,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#id ApplicationGateway#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#id | ApplicationGateway#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -3137,7 +3139,7 @@ public ApplicationGatewayIdentity Identity { get; set; }
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#identity ApplicationGateway#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#identity | ApplicationGateway#identity}
 
 ---
 
@@ -3151,7 +3153,7 @@ public IResolvable|ApplicationGatewayListener[] Listener { get; set; }
 
 listener block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#listener ApplicationGateway#listener}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#listener | ApplicationGateway#listener}
 
 ---
 
@@ -3165,7 +3167,7 @@ public IResolvable|ApplicationGatewayPrivateLinkConfiguration[] PrivateLinkConfi
 
 private_link_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_link_configuration ApplicationGateway#private_link_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_link_configuration | ApplicationGateway#private_link_configuration}
 
 ---
 
@@ -3179,7 +3181,7 @@ public IResolvable|ApplicationGatewayProbe[] Probe { get; set; }
 
 probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#probe ApplicationGateway#probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#probe | ApplicationGateway#probe}
 
 ---
 
@@ -3193,7 +3195,7 @@ public IResolvable|ApplicationGatewayRedirectConfiguration[] RedirectConfigurati
 
 redirect_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#redirect_configuration ApplicationGateway#redirect_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#redirect_configuration | ApplicationGateway#redirect_configuration}
 
 ---
 
@@ -3207,7 +3209,7 @@ public IResolvable|ApplicationGatewayRequestRoutingRule[] RequestRoutingRule { g
 
 request_routing_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_routing_rule ApplicationGateway#request_routing_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_routing_rule | ApplicationGateway#request_routing_rule}
 
 ---
 
@@ -3221,7 +3223,7 @@ public IResolvable|ApplicationGatewayRewriteRuleSet[] RewriteRuleSet { get; set;
 
 rewrite_rule_set block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rewrite_rule_set ApplicationGateway#rewrite_rule_set}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rewrite_rule_set | ApplicationGateway#rewrite_rule_set}
 
 ---
 
@@ -3235,7 +3237,7 @@ public IResolvable|ApplicationGatewayRoutingRule[] RoutingRule { get; set; }
 
 routing_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#routing_rule ApplicationGateway#routing_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#routing_rule | ApplicationGateway#routing_rule}
 
 ---
 
@@ -3249,7 +3251,7 @@ public IResolvable|ApplicationGatewaySslCertificate[] SslCertificate { get; set;
 
 ssl_certificate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_certificate ApplicationGateway#ssl_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_certificate | ApplicationGateway#ssl_certificate}
 
 ---
 
@@ -3263,7 +3265,7 @@ public ApplicationGatewaySslPolicy SslPolicy { get; set; }
 
 ssl_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_policy ApplicationGateway#ssl_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_policy | ApplicationGateway#ssl_policy}
 
 ---
 
@@ -3277,7 +3279,7 @@ public IResolvable|ApplicationGatewaySslProfile[] SslProfile { get; set; }
 
 ssl_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_profile ApplicationGateway#ssl_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_profile | ApplicationGateway#ssl_profile}
 
 ---
 
@@ -3291,7 +3293,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#tags ApplicationGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#tags | ApplicationGateway#tags}
 
 ---
 
@@ -3305,7 +3307,7 @@ public ApplicationGatewayTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#timeouts ApplicationGateway#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#timeouts | ApplicationGateway#timeouts}
 
 ---
 
@@ -3319,7 +3321,7 @@ public IResolvable|ApplicationGatewayTrustedClientCertificate[] TrustedClientCer
 
 trusted_client_certificate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_client_certificate ApplicationGateway#trusted_client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_client_certificate | ApplicationGateway#trusted_client_certificate}
 
 ---
 
@@ -3333,7 +3335,7 @@ public IResolvable|ApplicationGatewayTrustedRootCertificate[] TrustedRootCertifi
 
 trusted_root_certificate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_root_certificate ApplicationGateway#trusted_root_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_root_certificate | ApplicationGateway#trusted_root_certificate}
 
 ---
 
@@ -3347,7 +3349,7 @@ public IResolvable|ApplicationGatewayUrlPathMap[] UrlPathMap { get; set; }
 
 url_path_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#url_path_map ApplicationGateway#url_path_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#url_path_map | ApplicationGateway#url_path_map}
 
 ---
 
@@ -3361,7 +3363,7 @@ public ApplicationGatewayWafConfiguration WafConfiguration { get; set; }
 
 waf_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#waf_configuration ApplicationGateway#waf_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#waf_configuration | ApplicationGateway#waf_configuration}
 
 ---
 
@@ -3375,7 +3377,7 @@ public string[] Zones { get; set; }
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#zones ApplicationGateway#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#zones | ApplicationGateway#zones}
 
 ---
 
@@ -3411,7 +3413,7 @@ public string CustomErrorPageUrl { get; set; }
 
 Error page URL of the Application Gateway custom error.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#custom_error_page_url ApplicationGateway#custom_error_page_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#custom_error_page_url | ApplicationGateway#custom_error_page_url}
 
 ---
 
@@ -3425,7 +3427,7 @@ public string StatusCode { get; set; }
 
 Status code of the Application Gateway custom error.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#status_code ApplicationGateway#status_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#status_code | ApplicationGateway#status_code}
 
 ---
 
@@ -3469,7 +3471,7 @@ public string Name { get; set; }
 
 The name of the Frontend IP Configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -3483,7 +3485,7 @@ public string PrivateIpAddress { get; set; }
 
 The Private IP Address to use for the Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_ip_address ApplicationGateway#private_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_ip_address | ApplicationGateway#private_ip_address}
 
 ---
 
@@ -3497,7 +3499,7 @@ public string PrivateIpAddressAllocation { get; set; }
 
 The Allocation Method for the Private IP Address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_ip_address_allocation ApplicationGateway#private_ip_address_allocation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_ip_address_allocation | ApplicationGateway#private_ip_address_allocation}
 
 ---
 
@@ -3511,7 +3513,7 @@ public string PrivateLinkConfigurationName { get; set; }
 
 The name of the Private Link configuration to use for this frontend IP configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_link_configuration_name ApplicationGateway#private_link_configuration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_link_configuration_name | ApplicationGateway#private_link_configuration_name}
 
 ---
 
@@ -3527,7 +3529,7 @@ The ID of a Public IP Address which the Application Gateway should use.
 
 The allocation method for the Public IP Address depends on the `sku` of this Application Gateway. Refer to the [Azure documentation for public IP addresses](https://learn.microsoft.com/azure/virtual-network/public-ip-addresses#application-gateways) for details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#public_ip_address_id ApplicationGateway#public_ip_address_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#public_ip_address_id | ApplicationGateway#public_ip_address_id}
 
 ---
 
@@ -3541,7 +3543,7 @@ public string SubnetId { get; set; }
 
 The ID of the Subnet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#subnet_id ApplicationGateway#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#subnet_id | ApplicationGateway#subnet_id}
 
 ---
 
@@ -3577,7 +3579,7 @@ public string Name { get; set; }
 
 The name of the Frontend Port.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -3591,7 +3593,7 @@ public double Port { get; set; }
 
 The port used for this Frontend Port.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#port ApplicationGateway#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#port | ApplicationGateway#port}
 
 ---
 
@@ -3627,7 +3629,7 @@ public string Name { get; set; }
 
 The Name of this Gateway IP Configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -3641,7 +3643,7 @@ public string SubnetId { get; set; }
 
 The ID of the Subnet which the Application Gateway should be connected to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#subnet_id ApplicationGateway#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#subnet_id | ApplicationGateway#subnet_id}
 
 ---
 
@@ -3677,7 +3679,7 @@ public bool|IResolvable RequestBufferingEnabled { get; set; }
 
 Whether Application Gateway's Request buffer is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_buffering_enabled ApplicationGateway#request_buffering_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_buffering_enabled | ApplicationGateway#request_buffering_enabled}
 
 ---
 
@@ -3691,7 +3693,7 @@ public bool|IResolvable ResponseBufferingEnabled { get; set; }
 
 Whether Application Gateway's Response buffer is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#response_buffering_enabled ApplicationGateway#response_buffering_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#response_buffering_enabled | ApplicationGateway#response_buffering_enabled}
 
 ---
 
@@ -3745,7 +3747,7 @@ public string FrontendIpConfigurationName { get; set; }
 
 The Name of the Frontend IP Configuration used for this HTTP Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_ip_configuration_name ApplicationGateway#frontend_ip_configuration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_ip_configuration_name | ApplicationGateway#frontend_ip_configuration_name}
 
 ---
 
@@ -3759,7 +3761,7 @@ public string FrontendPortName { get; set; }
 
 The name of the Frontend Port to use for this HTTP Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_port_name ApplicationGateway#frontend_port_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_port_name | ApplicationGateway#frontend_port_name}
 
 ---
 
@@ -3773,7 +3775,7 @@ public string Name { get; set; }
 
 The Name of the HTTP Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -3787,7 +3789,7 @@ public string Protocol { get; set; }
 
 The Protocol to use for this HTTP Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol ApplicationGateway#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol | ApplicationGateway#protocol}
 
 ---
 
@@ -3801,7 +3803,7 @@ public IResolvable|ApplicationGatewayHttpListenerCustomErrorConfiguration[] Cust
 
 custom_error_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#custom_error_configuration ApplicationGateway#custom_error_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#custom_error_configuration | ApplicationGateway#custom_error_configuration}
 
 ---
 
@@ -3815,7 +3817,7 @@ public string FirewallPolicyId { get; set; }
 
 The ID of the Web Application Firewall Policy which should be used for this HTTP Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#firewall_policy_id ApplicationGateway#firewall_policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#firewall_policy_id | ApplicationGateway#firewall_policy_id}
 
 ---
 
@@ -3829,7 +3831,7 @@ public string HostName { get; set; }
 
 The Hostname which should be used for this HTTP Listener. Setting this value changes Listener Type to 'Multi site'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_name ApplicationGateway#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_name | ApplicationGateway#host_name}
 
 ---
 
@@ -3843,7 +3845,7 @@ public string[] HostNames { get; set; }
 
 A list of Hostnames which should be used for this HTTP Listener. It allows special wildcard characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_names ApplicationGateway#host_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_names | ApplicationGateway#host_names}
 
 ---
 
@@ -3857,7 +3859,7 @@ public bool|IResolvable RequireSni { get; set; }
 
 Whether Server Name Indication should be required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#require_sni ApplicationGateway#require_sni}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#require_sni | ApplicationGateway#require_sni}
 
 ---
 
@@ -3871,7 +3873,7 @@ public string SslCertificateName { get; set; }
 
 The name of the associated SSL Certificate which should be used for this HTTP Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_certificate_name ApplicationGateway#ssl_certificate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_certificate_name | ApplicationGateway#ssl_certificate_name}
 
 ---
 
@@ -3885,7 +3887,7 @@ public string SslProfileName { get; set; }
 
 The name of the associated SSL Profile which should be used for this HTTP Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_profile_name ApplicationGateway#ssl_profile_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_profile_name | ApplicationGateway#ssl_profile_name}
 
 ---
 
@@ -3921,7 +3923,7 @@ public string CustomErrorPageUrl { get; set; }
 
 Error page URL of the Application Gateway custom error.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#custom_error_page_url ApplicationGateway#custom_error_page_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#custom_error_page_url | ApplicationGateway#custom_error_page_url}
 
 ---
 
@@ -3935,7 +3937,7 @@ public string StatusCode { get; set; }
 
 Status code of the Application Gateway custom error.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#status_code ApplicationGateway#status_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#status_code | ApplicationGateway#status_code}
 
 ---
 
@@ -3971,7 +3973,7 @@ public string Type { get; set; }
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#type ApplicationGateway#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#type | ApplicationGateway#type}
 
 ---
 
@@ -3985,7 +3987,7 @@ public string[] IdentityIds { get; set; }
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#identity_ids ApplicationGateway#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#identity_ids | ApplicationGateway#identity_ids}
 
 ---
 
@@ -4031,7 +4033,7 @@ public string FrontendIpConfigurationName { get; set; }
 
 The Name of the Frontend IP Configuration used for this Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_ip_configuration_name ApplicationGateway#frontend_ip_configuration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_ip_configuration_name | ApplicationGateway#frontend_ip_configuration_name}
 
 ---
 
@@ -4045,7 +4047,7 @@ public string FrontendPortName { get; set; }
 
 The name of the Frontend Port used for this Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_port_name ApplicationGateway#frontend_port_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#frontend_port_name | ApplicationGateway#frontend_port_name}
 
 ---
 
@@ -4059,7 +4061,7 @@ public string Name { get; set; }
 
 The Name of the Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -4073,7 +4075,7 @@ public string Protocol { get; set; }
 
 The Protocol to use for this Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol ApplicationGateway#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol | ApplicationGateway#protocol}
 
 ---
 
@@ -4087,7 +4089,7 @@ public string[] HostNames { get; set; }
 
 A list of Hostnames which should be used for this Listener. It allows special wildcard characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_names ApplicationGateway#host_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host_names | ApplicationGateway#host_names}
 
 ---
 
@@ -4101,7 +4103,7 @@ public string SslCertificateName { get; set; }
 
 The name of the associated SSL Certificate which should be used for this Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_certificate_name ApplicationGateway#ssl_certificate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_certificate_name | ApplicationGateway#ssl_certificate_name}
 
 ---
 
@@ -4115,7 +4117,7 @@ public string SslProfileName { get; set; }
 
 The name of the associated SSL Profile which should be used for this Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_profile_name ApplicationGateway#ssl_profile_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_profile_name | ApplicationGateway#ssl_profile_name}
 
 ---
 
@@ -4164,7 +4166,7 @@ public IResolvable|ApplicationGatewayPrivateLinkConfigurationIpConfiguration[] I
 
 ip_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ip_configuration ApplicationGateway#ip_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ip_configuration | ApplicationGateway#ip_configuration}
 
 ---
 
@@ -4178,7 +4180,7 @@ public string Name { get; set; }
 
 The name of the Private Link configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -4220,7 +4222,7 @@ public string Name { get; set; }
 
 The name of the IP configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -4234,7 +4236,7 @@ public bool|IResolvable Primary { get; set; }
 
 Whether this is the Primary IP Configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#primary ApplicationGateway#primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#primary | ApplicationGateway#primary}
 
 ---
 
@@ -4248,7 +4250,7 @@ public string PrivateIpAddressAllocation { get; set; }
 
 The allocation method used for the Private IP Address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_ip_address_allocation ApplicationGateway#private_ip_address_allocation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_ip_address_allocation | ApplicationGateway#private_ip_address_allocation}
 
 ---
 
@@ -4262,7 +4264,7 @@ public string SubnetId { get; set; }
 
 The ID of the subnet the Private Link configuration should connect to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#subnet_id ApplicationGateway#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#subnet_id | ApplicationGateway#subnet_id}
 
 ---
 
@@ -4276,7 +4278,7 @@ public string PrivateIpAddress { get; set; }
 
 The Static IP Address which should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_ip_address ApplicationGateway#private_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#private_ip_address | ApplicationGateway#private_ip_address}
 
 ---
 
@@ -4332,7 +4334,7 @@ public double Interval { get; set; }
 
 The interval between two consecutive probes in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#interval ApplicationGateway#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#interval | ApplicationGateway#interval}
 
 ---
 
@@ -4346,7 +4348,7 @@ public string Name { get; set; }
 
 The name of the Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -4360,7 +4362,7 @@ public string Protocol { get; set; }
 
 The protocol used for this Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol ApplicationGateway#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#protocol | ApplicationGateway#protocol}
 
 ---
 
@@ -4374,7 +4376,7 @@ public double Timeout { get; set; }
 
 The timeout in seconds used for this Probe, which indicates when a Probe becomes unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#timeout ApplicationGateway#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#timeout | ApplicationGateway#timeout}
 
 ---
 
@@ -4388,7 +4390,7 @@ public double UnhealthyThreshold { get; set; }
 
 The unhealthy threshold for this Probe, which indicates the amount of retries which should be attempted before a node is deemed unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#unhealthy_threshold ApplicationGateway#unhealthy_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#unhealthy_threshold | ApplicationGateway#unhealthy_threshold}
 
 ---
 
@@ -4404,7 +4406,7 @@ The hostname used for this Probe.
 
 If the Application Gateway is configured for a single site, by default the hostname should be specified as `127.0.0.1`, unless otherwise configured in a custom Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host ApplicationGateway#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#host | ApplicationGateway#host}
 
 ---
 
@@ -4418,7 +4420,7 @@ public ApplicationGatewayProbeMatch Match { get; set; }
 
 match block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#match ApplicationGateway#match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#match | ApplicationGateway#match}
 
 ---
 
@@ -4432,7 +4434,7 @@ public double MinimumServers { get; set; }
 
 The minimum number of servers that are always marked as healthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#minimum_servers ApplicationGateway#minimum_servers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#minimum_servers | ApplicationGateway#minimum_servers}
 
 ---
 
@@ -4446,7 +4448,7 @@ public string Path { get; set; }
 
 The relative URL path of the Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#path ApplicationGateway#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#path | ApplicationGateway#path}
 
 ---
 
@@ -4460,7 +4462,7 @@ public bool|IResolvable PickHostNameFromBackendHttpSettings { get; set; }
 
 Whether the host header should be picked from the backend HTTP settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#pick_host_name_from_backend_http_settings ApplicationGateway#pick_host_name_from_backend_http_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#pick_host_name_from_backend_http_settings | ApplicationGateway#pick_host_name_from_backend_http_settings}
 
 ---
 
@@ -4474,7 +4476,7 @@ public double Port { get; set; }
 
 Custom port which will be used for probing the backend servers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#port ApplicationGateway#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#port | ApplicationGateway#port}
 
 ---
 
@@ -4488,7 +4490,7 @@ public bool|IResolvable ProxyProtocolHeaderEnabled { get; set; }
 
 Whether the proxy protocol header is enabled for this Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#proxy_protocol_header_enabled ApplicationGateway#proxy_protocol_header_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#proxy_protocol_header_enabled | ApplicationGateway#proxy_protocol_header_enabled}
 
 ---
 
@@ -4524,7 +4526,7 @@ public string[] StatusCode { get; set; }
 
 A list of allowed status codes for this Health Probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#status_code ApplicationGateway#status_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#status_code | ApplicationGateway#status_code}
 
 ---
 
@@ -4538,7 +4540,7 @@ public string Body { get; set; }
 
 A snippet from the Response Body which must be present in the Response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#body ApplicationGateway#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#body | ApplicationGateway#body}
 
 ---
 
@@ -4582,7 +4584,7 @@ public string Name { get; set; }
 
 Unique name of the redirect configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -4596,7 +4598,7 @@ public string RedirectType { get; set; }
 
 The type of redirect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#redirect_type ApplicationGateway#redirect_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#redirect_type | ApplicationGateway#redirect_type}
 
 ---
 
@@ -4610,7 +4612,7 @@ public bool|IResolvable IncludePath { get; set; }
 
 Whether to include the path in the redirected URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#include_path ApplicationGateway#include_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#include_path | ApplicationGateway#include_path}
 
 ---
 
@@ -4624,7 +4626,7 @@ public bool|IResolvable IncludeQueryString { get; set; }
 
 Whether to include the query string in the redirected URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#include_query_string ApplicationGateway#include_query_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#include_query_string | ApplicationGateway#include_query_string}
 
 ---
 
@@ -4638,7 +4640,7 @@ public string TargetListenerName { get; set; }
 
 The name of the listener to redirect to. Cannot be set if `target_url` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#target_listener_name ApplicationGateway#target_listener_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#target_listener_name | ApplicationGateway#target_listener_name}
 
 ---
 
@@ -4652,7 +4654,7 @@ public string TargetUrl { get; set; }
 
 The URL to redirect the request to. Cannot be set if `target_listener_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#target_url ApplicationGateway#target_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#target_url | ApplicationGateway#target_url}
 
 ---
 
@@ -4702,7 +4704,7 @@ public string HttpListenerName { get; set; }
 
 The Name of the HTTP Listener which should be used for this Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#http_listener_name ApplicationGateway#http_listener_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#http_listener_name | ApplicationGateway#http_listener_name}
 
 ---
 
@@ -4716,7 +4718,7 @@ public string Name { get; set; }
 
 The Name of this Request Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -4730,7 +4732,7 @@ public string RuleType { get; set; }
 
 The Type of Routing that should be used for this Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_type ApplicationGateway#rule_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_type | ApplicationGateway#rule_type}
 
 ---
 
@@ -4746,7 +4748,7 @@ The Name of the Backend Address Pool which should be used for this Routing Rule.
 
 Cannot be set if `redirect_configuration_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_address_pool_name ApplicationGateway#backend_address_pool_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_address_pool_name | ApplicationGateway#backend_address_pool_name}
 
 ---
 
@@ -4762,7 +4764,7 @@ The Name of the Backend HTTP Settings Collection which should be used for this R
 
 Cannot be set if `redirect_configuration_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_http_settings_name ApplicationGateway#backend_http_settings_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_http_settings_name | ApplicationGateway#backend_http_settings_name}
 
 ---
 
@@ -4776,7 +4778,7 @@ public double Priority { get; set; }
 
 Rule evaluation order can be dictated by specifying an integer value from `1` to `20000` with `1` being the highest priority and `20000` being the lowest priority.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#priority ApplicationGateway#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#priority | ApplicationGateway#priority}
 
 ---
 
@@ -4792,7 +4794,7 @@ The Name of the Redirect Configuration which should be used for this Routing Rul
 
 Cannot be set if either `backend_address_pool_name` or `backend_http_settings_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#redirect_configuration_name ApplicationGateway#redirect_configuration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#redirect_configuration_name | ApplicationGateway#redirect_configuration_name}
 
 ---
 
@@ -4808,7 +4810,7 @@ The Name of the Rewrite Rule Set which should be used for this Routing Rule.
 
 Only valid for v2 SKUs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rewrite_rule_set_name ApplicationGateway#rewrite_rule_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rewrite_rule_set_name | ApplicationGateway#rewrite_rule_set_name}
 
 ---
 
@@ -4822,7 +4824,7 @@ public string UrlPathMapName { get; set; }
 
 The Name of the URL Path Map which should be associated with this Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#url_path_map_name ApplicationGateway#url_path_map_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#url_path_map_name | ApplicationGateway#url_path_map_name}
 
 ---
 
@@ -4858,7 +4860,7 @@ public string Name { get; set; }
 
 Unique name of the rewrite rule set block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -4872,7 +4874,7 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRule[] RewriteRule { g
 
 rewrite_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rewrite_rule ApplicationGateway#rewrite_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rewrite_rule | ApplicationGateway#rewrite_rule}
 
 ---
 
@@ -4916,7 +4918,7 @@ public string Name { get; set; }
 
 Unique name of the rewrite rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -4930,7 +4932,7 @@ public double RuleSequence { get; set; }
 
 Rule sequence of the rewrite rule that determines the order of execution in a set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_sequence ApplicationGateway#rule_sequence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_sequence | ApplicationGateway#rule_sequence}
 
 ---
 
@@ -4944,7 +4946,7 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRuleCondition[] Condit
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#condition ApplicationGateway#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#condition | ApplicationGateway#condition}
 
 ---
 
@@ -4958,7 +4960,7 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfi
 
 request_header_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_header_configuration ApplicationGateway#request_header_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_header_configuration | ApplicationGateway#request_header_configuration}
 
 ---
 
@@ -4972,7 +4974,7 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConf
 
 response_header_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#response_header_configuration ApplicationGateway#response_header_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#response_header_configuration | ApplicationGateway#response_header_configuration}
 
 ---
 
@@ -4986,7 +4988,7 @@ public ApplicationGatewayRewriteRuleSetRewriteRuleUrl Url { get; set; }
 
 url block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#url ApplicationGateway#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#url | ApplicationGateway#url}
 
 ---
 
@@ -5026,7 +5028,7 @@ public string Pattern { get; set; }
 
 The pattern, either fixed string or regular expression, that evaluates the truthfulness of the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#pattern ApplicationGateway#pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#pattern | ApplicationGateway#pattern}
 
 ---
 
@@ -5040,7 +5042,7 @@ public string Variable { get; set; }
 
 The [variable](https://learn.microsoft.com/azure/application-gateway/rewrite-http-headers#server-variables) of the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#variable ApplicationGateway#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#variable | ApplicationGateway#variable}
 
 ---
 
@@ -5054,7 +5056,7 @@ public bool|IResolvable IgnoreCase { get; set; }
 
 Perform a case in-sensitive comparison.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ignore_case ApplicationGateway#ignore_case}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ignore_case | ApplicationGateway#ignore_case}
 
 ---
 
@@ -5068,7 +5070,7 @@ public bool|IResolvable Negate { get; set; }
 
 Negate the result of the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#negate ApplicationGateway#negate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#negate | ApplicationGateway#negate}
 
 ---
 
@@ -5104,7 +5106,7 @@ public string HeaderName { get; set; }
 
 Header name of the header configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#header_name ApplicationGateway#header_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#header_name | ApplicationGateway#header_name}
 
 ---
 
@@ -5118,7 +5120,7 @@ public string HeaderValue { get; set; }
 
 Header value of the header configuration. To delete a request header set this property to an empty string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#header_value ApplicationGateway#header_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#header_value | ApplicationGateway#header_value}
 
 ---
 
@@ -5154,7 +5156,7 @@ public string HeaderName { get; set; }
 
 Header name of the header configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#header_name ApplicationGateway#header_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#header_name | ApplicationGateway#header_name}
 
 ---
 
@@ -5168,7 +5170,7 @@ public string HeaderValue { get; set; }
 
 Header value of the header configuration. To delete a response header set this property to an empty string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#header_value ApplicationGateway#header_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#header_value | ApplicationGateway#header_value}
 
 ---
 
@@ -5208,7 +5210,7 @@ public string Components { get; set; }
 
 The components used to rewrite the URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#components ApplicationGateway#components}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#components | ApplicationGateway#components}
 
 ---
 
@@ -5222,7 +5224,7 @@ public string Path { get; set; }
 
 The URL path to rewrite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#path ApplicationGateway#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#path | ApplicationGateway#path}
 
 ---
 
@@ -5236,7 +5238,7 @@ public string QueryString { get; set; }
 
 The query string to rewrite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#query_string ApplicationGateway#query_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#query_string | ApplicationGateway#query_string}
 
 ---
 
@@ -5250,7 +5252,7 @@ public bool|IResolvable Reroute { get; set; }
 
 Whether the URL path map should be reevaluated after this rewrite has been applied. [More info on rewrite configuration](https://learn.microsoft.com/azure/application-gateway/rewrite-http-headers-url#rewrite-configuration).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#reroute ApplicationGateway#reroute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#reroute | ApplicationGateway#reroute}
 
 ---
 
@@ -5292,7 +5294,7 @@ public string BackendAddressPoolName { get; set; }
 
 The Name of the Backend Address Pool which should be used for this Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_address_pool_name ApplicationGateway#backend_address_pool_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_address_pool_name | ApplicationGateway#backend_address_pool_name}
 
 ---
 
@@ -5306,7 +5308,7 @@ public string BackendName { get; set; }
 
 The Name of the Backend Settings which should be used for this Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_name ApplicationGateway#backend_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_name | ApplicationGateway#backend_name}
 
 ---
 
@@ -5320,7 +5322,7 @@ public string ListenerName { get; set; }
 
 The Name of the Listener which should be used for this Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#listener_name ApplicationGateway#listener_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#listener_name | ApplicationGateway#listener_name}
 
 ---
 
@@ -5334,7 +5336,7 @@ public string Name { get; set; }
 
 The Name of this Routing Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -5348,7 +5350,7 @@ public double Priority { get; set; }
 
 The routing rule priority, indicating the order in which rules are evaluated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#priority ApplicationGateway#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#priority | ApplicationGateway#priority}
 
 ---
 
@@ -5386,7 +5388,7 @@ public string Name { get; set; }
 
 The Name of the SKU to use for this Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -5400,7 +5402,7 @@ public string Tier { get; set; }
 
 The Tier of the SKU to use for this Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#tier ApplicationGateway#tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#tier | ApplicationGateway#tier}
 
 ---
 
@@ -5416,7 +5418,7 @@ The Capacity of the SKU to use for this Application Gateway.
 
 When using a V1 SKU this value must be between `1` and `32`, and `1` to `125` for a V2 SKU. When using a `Basic` SKU this property must be between `1` and `2`. This property is optional if `autoscale_configuration` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#capacity ApplicationGateway#capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#capacity | ApplicationGateway#capacity}
 
 ---
 
@@ -5456,7 +5458,7 @@ public string Name { get; set; }
 
 The Name of the SSL certificate that is unique within this Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -5470,7 +5472,7 @@ public string Data { get; set; }
 
 The base64-encoded PFX certificate data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#data ApplicationGateway#data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#data | ApplicationGateway#data}
 
 ---
 
@@ -5486,7 +5488,7 @@ The Secret ID of the (base-64 encoded unencrypted PFX) `Secret` or `Certificate`
 
 You need to enable soft delete for Key Vault to use this feature.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#key_vault_secret_id ApplicationGateway#key_vault_secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#key_vault_secret_id | ApplicationGateway#key_vault_secret_id}
 
 ---
 
@@ -5500,7 +5502,7 @@ public string Password { get; set; }
 
 Password for the PFX file specified in data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#password ApplicationGateway#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#password | ApplicationGateway#password}
 
 ---
 
@@ -5542,7 +5544,7 @@ public string[] CipherSuites { get; set; }
 
 A list of accepted cipher suites.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#cipher_suites ApplicationGateway#cipher_suites}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#cipher_suites | ApplicationGateway#cipher_suites}
 
 ---
 
@@ -5556,7 +5558,7 @@ public string[] DisabledProtocols { get; set; }
 
 A list of SSL Protocols which should be disabled on this Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#disabled_protocols ApplicationGateway#disabled_protocols}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#disabled_protocols | ApplicationGateway#disabled_protocols}
 
 ---
 
@@ -5570,7 +5572,7 @@ public string MinProtocolVersion { get; set; }
 
 The minimal TLS version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#min_protocol_version ApplicationGateway#min_protocol_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#min_protocol_version | ApplicationGateway#min_protocol_version}
 
 ---
 
@@ -5584,7 +5586,7 @@ public string PolicyName { get; set; }
 
 The Name of the Policy e.g. AppGwSslPolicy20170401S. Not compatible with `disabled_protocols`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#policy_name ApplicationGateway#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#policy_name | ApplicationGateway#policy_name}
 
 ---
 
@@ -5598,7 +5600,7 @@ public string PolicyType { get; set; }
 
 The Type of the Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#policy_type ApplicationGateway#policy_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#policy_type | ApplicationGateway#policy_type}
 
 ---
 
@@ -5642,7 +5644,7 @@ public string Name { get; set; }
 
 The name of the SSL Profile that is unique within this Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -5656,7 +5658,7 @@ public string ClientAuthenticationMode { get; set; }
 
 The client authentication mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#client_authentication_mode ApplicationGateway#client_authentication_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#client_authentication_mode | ApplicationGateway#client_authentication_mode}
 
 ---
 
@@ -5670,7 +5672,7 @@ public ApplicationGatewaySslProfileSslPolicy SslPolicy { get; set; }
 
 ssl_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_policy ApplicationGateway#ssl_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#ssl_policy | ApplicationGateway#ssl_policy}
 
 ---
 
@@ -5684,7 +5686,7 @@ public string[] TrustedClientCertificateNames { get; set; }
 
 The names of the Trusted Client Certificates that will be used to authenticate requests from clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_client_certificate_names ApplicationGateway#trusted_client_certificate_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#trusted_client_certificate_names | ApplicationGateway#trusted_client_certificate_names}
 
 ---
 
@@ -5698,7 +5700,7 @@ public bool|IResolvable VerifyClientCertificateIssuerDn { get; set; }
 
 Whether client certificate issuer DN should be verified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#verify_client_certificate_issuer_dn ApplicationGateway#verify_client_certificate_issuer_dn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#verify_client_certificate_issuer_dn | ApplicationGateway#verify_client_certificate_issuer_dn}
 
 ---
 
@@ -5712,7 +5714,7 @@ public string VerifyClientCertificateRevocation { get; set; }
 
 The method to check client certificate revocation status.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#verify_client_certificate_revocation ApplicationGateway#verify_client_certificate_revocation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#verify_client_certificate_revocation | ApplicationGateway#verify_client_certificate_revocation}
 
 ---
 
@@ -5754,7 +5756,7 @@ public string[] CipherSuites { get; set; }
 
 A list of accepted cipher suites.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#cipher_suites ApplicationGateway#cipher_suites}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#cipher_suites | ApplicationGateway#cipher_suites}
 
 ---
 
@@ -5768,7 +5770,7 @@ public string[] DisabledProtocols { get; set; }
 
 A list of SSL Protocols which should be disabled on this Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#disabled_protocols ApplicationGateway#disabled_protocols}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#disabled_protocols | ApplicationGateway#disabled_protocols}
 
 ---
 
@@ -5782,7 +5784,7 @@ public string MinProtocolVersion { get; set; }
 
 The minimal TLS version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#min_protocol_version ApplicationGateway#min_protocol_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#min_protocol_version | ApplicationGateway#min_protocol_version}
 
 ---
 
@@ -5796,7 +5798,7 @@ public string PolicyName { get; set; }
 
 The Name of the Policy e.g. AppGwSslPolicy20170401S. Not compatible with `disabled_protocols`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#policy_name ApplicationGateway#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#policy_name | ApplicationGateway#policy_name}
 
 ---
 
@@ -5810,7 +5812,7 @@ public string PolicyType { get; set; }
 
 The Type of the Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#policy_type ApplicationGateway#policy_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#policy_type | ApplicationGateway#policy_type}
 
 ---
 
@@ -5833,10 +5835,10 @@ new ApplicationGatewayTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#create ApplicationGateway#create}. |
-| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#delete ApplicationGateway#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#read ApplicationGateway#read}. |
-| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#update ApplicationGateway#update}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#create \| ApplicationGateway#create}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#delete \| ApplicationGateway#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#read \| ApplicationGateway#read}. |
+| <code><a href="#@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#update \| ApplicationGateway#update}. |
 
 ---
 
@@ -5848,7 +5850,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#create ApplicationGateway#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#create | ApplicationGateway#create}.
 
 ---
 
@@ -5860,7 +5862,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#delete ApplicationGateway#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#delete | ApplicationGateway#delete}.
 
 ---
 
@@ -5872,7 +5874,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#read ApplicationGateway#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#read | ApplicationGateway#read}.
 
 ---
 
@@ -5884,7 +5886,7 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#update ApplicationGateway#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#update | ApplicationGateway#update}.
 
 ---
 
@@ -5920,7 +5922,7 @@ public string Data { get; set; }
 
 The base-64 encoded certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#data ApplicationGateway#data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#data | ApplicationGateway#data}
 
 ---
 
@@ -5934,7 +5936,7 @@ public string Name { get; set; }
 
 The name of the Trusted Client Certificate that is unique within this Application Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -5972,7 +5974,7 @@ public string Name { get; set; }
 
 The Name of the Trusted Root Certificate to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -5986,7 +5988,7 @@ public string Data { get; set; }
 
 The contents of the Trusted Root Certificate which should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#data ApplicationGateway#data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#data | ApplicationGateway#data}
 
 ---
 
@@ -6002,7 +6004,7 @@ The Secret ID of the (base-64 encoded unencrypted PFX) `Secret` or `Certificate`
 
 You need to enable soft delete for the Key Vault to use this feature.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#key_vault_secret_id ApplicationGateway#key_vault_secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#key_vault_secret_id | ApplicationGateway#key_vault_secret_id}
 
 ---
 
@@ -6046,7 +6048,7 @@ public string Name { get; set; }
 
 The Name of the URL Path Map.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -6060,7 +6062,7 @@ public IResolvable|ApplicationGatewayUrlPathMapPathRule[] PathRule { get; set; }
 
 path_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#path_rule ApplicationGateway#path_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#path_rule | ApplicationGateway#path_rule}
 
 ---
 
@@ -6076,7 +6078,7 @@ The Name of the Default Backend Address Pool which should be used for this URL P
 
 Cannot be set if `default_redirect_configuration_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#default_backend_address_pool_name ApplicationGateway#default_backend_address_pool_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#default_backend_address_pool_name | ApplicationGateway#default_backend_address_pool_name}
 
 ---
 
@@ -6092,7 +6094,7 @@ The Name of the Default Backend HTTP Settings Collection which should be used fo
 
 Cannot be set if `default_redirect_configuration_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#default_backend_http_settings_name ApplicationGateway#default_backend_http_settings_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#default_backend_http_settings_name | ApplicationGateway#default_backend_http_settings_name}
 
 ---
 
@@ -6108,7 +6110,7 @@ The Name of the Default Redirect Configuration which should be used for this URL
 
 Cannot be set if either `default_backend_address_pool_name` or `default_backend_http_settings_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#default_redirect_configuration_name ApplicationGateway#default_redirect_configuration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#default_redirect_configuration_name | ApplicationGateway#default_redirect_configuration_name}
 
 ---
 
@@ -6124,7 +6126,7 @@ The Name of the Default Rewrite Rule Set which should be used for this URL Path 
 
 Only valid for v2 SKUs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#default_rewrite_rule_set_name ApplicationGateway#default_rewrite_rule_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#default_rewrite_rule_set_name | ApplicationGateway#default_rewrite_rule_set_name}
 
 ---
 
@@ -6170,7 +6172,7 @@ public string Name { get; set; }
 
 The Name of the Path Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name | ApplicationGateway#name}
 
 ---
 
@@ -6184,7 +6186,7 @@ public string[] Paths { get; set; }
 
 A list of Paths used in this Path Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#paths ApplicationGateway#paths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#paths | ApplicationGateway#paths}
 
 ---
 
@@ -6200,7 +6202,7 @@ The Name of the Backend Address Pool to use for this Path Rule.
 
 Cannot be set if `redirect_configuration_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_address_pool_name ApplicationGateway#backend_address_pool_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_address_pool_name | ApplicationGateway#backend_address_pool_name}
 
 ---
 
@@ -6216,7 +6218,7 @@ The Name of the Backend HTTP Settings Collection to use for this Path Rule.
 
 Cannot be set if `redirect_configuration_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_http_settings_name ApplicationGateway#backend_http_settings_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#backend_http_settings_name | ApplicationGateway#backend_http_settings_name}
 
 ---
 
@@ -6230,7 +6232,7 @@ public string FirewallPolicyId { get; set; }
 
 The ID of the Web Application Firewall Policy which should be used as an HTTP Listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#firewall_policy_id ApplicationGateway#firewall_policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#firewall_policy_id | ApplicationGateway#firewall_policy_id}
 
 ---
 
@@ -6246,7 +6248,7 @@ The Name of a Redirect Configuration to use for this Path Rule.
 
 Cannot be set if `backend_address_pool_name` or `backend_http_settings_name` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#redirect_configuration_name ApplicationGateway#redirect_configuration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#redirect_configuration_name | ApplicationGateway#redirect_configuration_name}
 
 ---
 
@@ -6262,7 +6264,7 @@ The Name of the Rewrite Rule Set which should be used for this URL Path Map.
 
 Only valid for v2 SKUs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rewrite_rule_set_name ApplicationGateway#rewrite_rule_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rewrite_rule_set_name | ApplicationGateway#rewrite_rule_set_name}
 
 ---
 
@@ -6312,7 +6314,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether the Web Application Firewall is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#enabled ApplicationGateway#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#enabled | ApplicationGateway#enabled}
 
 ---
 
@@ -6326,7 +6328,7 @@ public string FirewallMode { get; set; }
 
 The Web Application Firewall Mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#firewall_mode ApplicationGateway#firewall_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#firewall_mode | ApplicationGateway#firewall_mode}
 
 ---
 
@@ -6340,7 +6342,7 @@ public string RuleSetVersion { get; set; }
 
 The Version of the Rule Set used for this Web Application Firewall.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_set_version ApplicationGateway#rule_set_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_set_version | ApplicationGateway#rule_set_version}
 
 ---
 
@@ -6354,7 +6356,7 @@ public IResolvable|ApplicationGatewayWafConfigurationDisabledRuleGroup[] Disable
 
 disabled_rule_group block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#disabled_rule_group ApplicationGateway#disabled_rule_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#disabled_rule_group | ApplicationGateway#disabled_rule_group}
 
 ---
 
@@ -6368,7 +6370,7 @@ public IResolvable|ApplicationGatewayWafConfigurationExclusion[] Exclusion { get
 
 exclusion block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#exclusion ApplicationGateway#exclusion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#exclusion | ApplicationGateway#exclusion}
 
 ---
 
@@ -6382,7 +6384,7 @@ public double FileUploadLimitMb { get; set; }
 
 The File Upload Limit in MB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#file_upload_limit_mb ApplicationGateway#file_upload_limit_mb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#file_upload_limit_mb | ApplicationGateway#file_upload_limit_mb}
 
 ---
 
@@ -6396,7 +6398,7 @@ public double MaxRequestBodySizeKb { get; set; }
 
 The Maximum Request Body Size in KB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#max_request_body_size_kb ApplicationGateway#max_request_body_size_kb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#max_request_body_size_kb | ApplicationGateway#max_request_body_size_kb}
 
 ---
 
@@ -6410,7 +6412,7 @@ public bool|IResolvable RequestBodyCheck { get; set; }
 
 Whether Request Body Inspection is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_body_check ApplicationGateway#request_body_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_body_check | ApplicationGateway#request_body_check}
 
 ---
 
@@ -6424,7 +6426,7 @@ public string RuleSetType { get; set; }
 
 The Type of the Rule Set used for this Web Application Firewall.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_set_type ApplicationGateway#rule_set_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_set_type | ApplicationGateway#rule_set_type}
 
 ---
 
@@ -6460,7 +6462,7 @@ public string RuleGroupName { get; set; }
 
 The rule group where specific rules should be disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_group_name ApplicationGateway#rule_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_group_name | ApplicationGateway#rule_group_name}
 
 ---
 
@@ -6476,7 +6478,7 @@ A list of rules which should be disabled in that group.
 
 Disables all rules in the specified group if `rules` is not specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rules ApplicationGateway#rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rules | ApplicationGateway#rules}
 
 ---
 
@@ -6514,7 +6516,7 @@ public string MatchVariable { get; set; }
 
 Match variable of the exclusion rule to exclude header, cookie or GET arguments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#match_variable ApplicationGateway#match_variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#match_variable | ApplicationGateway#match_variable}
 
 ---
 
@@ -6528,7 +6530,7 @@ public string Selector { get; set; }
 
 String value which will be used for the filter operation. If empty will exclude all traffic on this `match_variable`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#selector ApplicationGateway#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#selector | ApplicationGateway#selector}
 
 ---
 
@@ -6544,13 +6546,15 @@ Operator which will be used to search in the variable content.
 
 If empty will exclude all traffic on this `match_variable`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#selector_match_operator ApplicationGateway#selector_match_operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#selector_match_operator | ApplicationGateway#selector_match_operator}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApplicationGatewayAutoscaleConfigurationOutputReference <a name="ApplicationGatewayAutoscaleConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayAutoscaleConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayAutoscaleConfigurationOutputReference.Initializer"></a>
 
@@ -6852,6 +6856,8 @@ public ApplicationGatewayAutoscaleConfiguration InternalValue { get; }
 
 ### ApplicationGatewayBackendAddressPoolList <a name="ApplicationGatewayBackendAddressPoolList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendAddressPoolList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendAddressPoolList.Initializer"></a>
 
 ```csharp
@@ -7011,6 +7017,8 @@ public IResolvable|ApplicationGatewayBackendAddressPool[] InternalValue { get; }
 
 
 ### ApplicationGatewayBackendAddressPoolOutputReference <a name="ApplicationGatewayBackendAddressPoolOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendAddressPoolOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendAddressPoolOutputReference.Initializer"></a>
 
@@ -7370,6 +7378,8 @@ public IResolvable|ApplicationGatewayBackendAddressPool InternalValue { get; }
 
 ### ApplicationGatewayBackendHttpSettingsConnectionDrainingOutputReference <a name="ApplicationGatewayBackendHttpSettingsConnectionDrainingOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendHttpSettingsConnectionDrainingOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendHttpSettingsConnectionDrainingOutputReference.Initializer"></a>
 
 ```csharp
@@ -7663,6 +7673,8 @@ public ApplicationGatewayBackendHttpSettingsConnectionDraining InternalValue { g
 
 ### ApplicationGatewayBackendHttpSettingsList <a name="ApplicationGatewayBackendHttpSettingsList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendHttpSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendHttpSettingsList.Initializer"></a>
 
 ```csharp
@@ -7822,6 +7834,8 @@ public IResolvable|ApplicationGatewayBackendHttpSettings[] InternalValue { get; 
 
 
 ### ApplicationGatewayBackendHttpSettingsOutputReference <a name="ApplicationGatewayBackendHttpSettingsOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendHttpSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendHttpSettingsOutputReference.Initializer"></a>
 
@@ -8561,6 +8575,8 @@ public IResolvable|ApplicationGatewayBackendHttpSettings InternalValue { get; }
 
 ### ApplicationGatewayBackendList <a name="ApplicationGatewayBackendList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendList.Initializer"></a>
 
 ```csharp
@@ -8720,6 +8736,8 @@ public IResolvable|ApplicationGatewayBackend[] InternalValue { get; }
 
 
 ### ApplicationGatewayBackendOutputReference <a name="ApplicationGatewayBackendOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayBackendOutputReference.Initializer"></a>
 
@@ -9221,6 +9239,8 @@ public IResolvable|ApplicationGatewayBackend InternalValue { get; }
 
 ### ApplicationGatewayCustomErrorConfigurationList <a name="ApplicationGatewayCustomErrorConfigurationList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayCustomErrorConfigurationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayCustomErrorConfigurationList.Initializer"></a>
 
 ```csharp
@@ -9380,6 +9400,8 @@ public IResolvable|ApplicationGatewayCustomErrorConfiguration[] InternalValue { 
 
 
 ### ApplicationGatewayCustomErrorConfigurationOutputReference <a name="ApplicationGatewayCustomErrorConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayCustomErrorConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayCustomErrorConfigurationOutputReference.Initializer"></a>
 
@@ -9703,6 +9725,8 @@ public IResolvable|ApplicationGatewayCustomErrorConfiguration InternalValue { ge
 
 ### ApplicationGatewayFrontendIpConfigurationList <a name="ApplicationGatewayFrontendIpConfigurationList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayFrontendIpConfigurationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayFrontendIpConfigurationList.Initializer"></a>
 
 ```csharp
@@ -9862,6 +9886,8 @@ public IResolvable|ApplicationGatewayFrontendIpConfiguration[] InternalValue { g
 
 
 ### ApplicationGatewayFrontendIpConfigurationOutputReference <a name="ApplicationGatewayFrontendIpConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayFrontendIpConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayFrontendIpConfigurationOutputReference.Initializer"></a>
 
@@ -10319,6 +10345,8 @@ public IResolvable|ApplicationGatewayFrontendIpConfiguration InternalValue { get
 
 ### ApplicationGatewayFrontendPortList <a name="ApplicationGatewayFrontendPortList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayFrontendPortList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayFrontendPortList.Initializer"></a>
 
 ```csharp
@@ -10478,6 +10506,8 @@ public IResolvable|ApplicationGatewayFrontendPort[] InternalValue { get; }
 
 
 ### ApplicationGatewayFrontendPortOutputReference <a name="ApplicationGatewayFrontendPortOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayFrontendPortOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayFrontendPortOutputReference.Initializer"></a>
 
@@ -10801,6 +10831,8 @@ public IResolvable|ApplicationGatewayFrontendPort InternalValue { get; }
 
 ### ApplicationGatewayGatewayIpConfigurationList <a name="ApplicationGatewayGatewayIpConfigurationList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayGatewayIpConfigurationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayGatewayIpConfigurationList.Initializer"></a>
 
 ```csharp
@@ -10960,6 +10992,8 @@ public IResolvable|ApplicationGatewayGatewayIpConfiguration[] InternalValue { ge
 
 
 ### ApplicationGatewayGatewayIpConfigurationOutputReference <a name="ApplicationGatewayGatewayIpConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayGatewayIpConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayGatewayIpConfigurationOutputReference.Initializer"></a>
 
@@ -11283,6 +11317,8 @@ public IResolvable|ApplicationGatewayGatewayIpConfiguration InternalValue { get;
 
 ### ApplicationGatewayGlobalOutputReference <a name="ApplicationGatewayGlobalOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayGlobalOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayGlobalOutputReference.Initializer"></a>
 
 ```csharp
@@ -11576,6 +11612,8 @@ public ApplicationGatewayGlobal InternalValue { get; }
 
 ### ApplicationGatewayHttpListenerCustomErrorConfigurationList <a name="ApplicationGatewayHttpListenerCustomErrorConfigurationList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayHttpListenerCustomErrorConfigurationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayHttpListenerCustomErrorConfigurationList.Initializer"></a>
 
 ```csharp
@@ -11735,6 +11773,8 @@ public IResolvable|ApplicationGatewayHttpListenerCustomErrorConfiguration[] Inte
 
 
 ### ApplicationGatewayHttpListenerCustomErrorConfigurationOutputReference <a name="ApplicationGatewayHttpListenerCustomErrorConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayHttpListenerCustomErrorConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayHttpListenerCustomErrorConfigurationOutputReference.Initializer"></a>
 
@@ -12058,6 +12098,8 @@ public IResolvable|ApplicationGatewayHttpListenerCustomErrorConfiguration Intern
 
 ### ApplicationGatewayHttpListenerList <a name="ApplicationGatewayHttpListenerList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayHttpListenerList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayHttpListenerList.Initializer"></a>
 
 ```csharp
@@ -12217,6 +12259,8 @@ public IResolvable|ApplicationGatewayHttpListener[] InternalValue { get; }
 
 
 ### ApplicationGatewayHttpListenerOutputReference <a name="ApplicationGatewayHttpListenerOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayHttpListenerOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayHttpListenerOutputReference.Initializer"></a>
 
@@ -12844,6 +12888,8 @@ public IResolvable|ApplicationGatewayHttpListener InternalValue { get; }
 
 ### ApplicationGatewayIdentityOutputReference <a name="ApplicationGatewayIdentityOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayIdentityOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayIdentityOutputReference.Initializer"></a>
 
 ```csharp
@@ -13166,6 +13212,8 @@ public ApplicationGatewayIdentity InternalValue { get; }
 
 ### ApplicationGatewayListenerList <a name="ApplicationGatewayListenerList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayListenerList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayListenerList.Initializer"></a>
 
 ```csharp
@@ -13325,6 +13373,8 @@ public IResolvable|ApplicationGatewayListener[] InternalValue { get; }
 
 
 ### ApplicationGatewayListenerOutputReference <a name="ApplicationGatewayListenerOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayListenerOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayListenerOutputReference.Initializer"></a>
 
@@ -13823,6 +13873,8 @@ public IResolvable|ApplicationGatewayListener InternalValue { get; }
 
 ### ApplicationGatewayPrivateEndpointConnectionList <a name="ApplicationGatewayPrivateEndpointConnectionList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateEndpointConnectionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateEndpointConnectionList.Initializer"></a>
 
 ```csharp
@@ -13971,6 +14023,8 @@ public string Fqn { get; }
 
 
 ### ApplicationGatewayPrivateEndpointConnectionOutputReference <a name="ApplicationGatewayPrivateEndpointConnectionOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateEndpointConnectionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateEndpointConnectionOutputReference.Initializer"></a>
 
@@ -14261,6 +14315,8 @@ public ApplicationGatewayPrivateEndpointConnection InternalValue { get; }
 
 ### ApplicationGatewayPrivateLinkConfigurationIpConfigurationList <a name="ApplicationGatewayPrivateLinkConfigurationIpConfigurationList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateLinkConfigurationIpConfigurationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateLinkConfigurationIpConfigurationList.Initializer"></a>
 
 ```csharp
@@ -14420,6 +14476,8 @@ public IResolvable|ApplicationGatewayPrivateLinkConfigurationIpConfiguration[] I
 
 
 ### ApplicationGatewayPrivateLinkConfigurationIpConfigurationOutputReference <a name="ApplicationGatewayPrivateLinkConfigurationIpConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateLinkConfigurationIpConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateLinkConfigurationIpConfigurationOutputReference.Initializer"></a>
 
@@ -14805,6 +14863,8 @@ public IResolvable|ApplicationGatewayPrivateLinkConfigurationIpConfiguration Int
 
 ### ApplicationGatewayPrivateLinkConfigurationList <a name="ApplicationGatewayPrivateLinkConfigurationList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateLinkConfigurationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateLinkConfigurationList.Initializer"></a>
 
 ```csharp
@@ -14964,6 +15024,8 @@ public IResolvable|ApplicationGatewayPrivateLinkConfiguration[] InternalValue { 
 
 
 ### ApplicationGatewayPrivateLinkConfigurationOutputReference <a name="ApplicationGatewayPrivateLinkConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateLinkConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayPrivateLinkConfigurationOutputReference.Initializer"></a>
 
@@ -15300,6 +15362,8 @@ public IResolvable|ApplicationGatewayPrivateLinkConfiguration InternalValue { ge
 
 ### ApplicationGatewayProbeList <a name="ApplicationGatewayProbeList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayProbeList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayProbeList.Initializer"></a>
 
 ```csharp
@@ -15459,6 +15523,8 @@ public IResolvable|ApplicationGatewayProbe[] InternalValue { get; }
 
 
 ### ApplicationGatewayProbeMatchOutputReference <a name="ApplicationGatewayProbeMatchOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayProbeMatchOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayProbeMatchOutputReference.Initializer"></a>
 
@@ -15759,6 +15825,8 @@ public ApplicationGatewayProbeMatch InternalValue { get; }
 
 
 ### ApplicationGatewayProbeOutputReference <a name="ApplicationGatewayProbeOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayProbeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayProbeOutputReference.Initializer"></a>
 
@@ -16364,6 +16432,8 @@ public IResolvable|ApplicationGatewayProbe InternalValue { get; }
 
 ### ApplicationGatewayRedirectConfigurationList <a name="ApplicationGatewayRedirectConfigurationList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRedirectConfigurationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRedirectConfigurationList.Initializer"></a>
 
 ```csharp
@@ -16523,6 +16593,8 @@ public IResolvable|ApplicationGatewayRedirectConfiguration[] InternalValue { get
 
 
 ### ApplicationGatewayRedirectConfigurationOutputReference <a name="ApplicationGatewayRedirectConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRedirectConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRedirectConfigurationOutputReference.Initializer"></a>
 
@@ -16973,6 +17045,8 @@ public IResolvable|ApplicationGatewayRedirectConfiguration InternalValue { get; 
 
 ### ApplicationGatewayRequestRoutingRuleList <a name="ApplicationGatewayRequestRoutingRuleList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRequestRoutingRuleList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRequestRoutingRuleList.Initializer"></a>
 
 ```csharp
@@ -17132,6 +17206,8 @@ public IResolvable|ApplicationGatewayRequestRoutingRule[] InternalValue { get; }
 
 
 ### ApplicationGatewayRequestRoutingRuleOutputReference <a name="ApplicationGatewayRequestRoutingRuleOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRequestRoutingRuleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRequestRoutingRuleOutputReference.Initializer"></a>
 
@@ -17717,6 +17793,8 @@ public IResolvable|ApplicationGatewayRequestRoutingRule InternalValue { get; }
 
 ### ApplicationGatewayRewriteRuleSetList <a name="ApplicationGatewayRewriteRuleSetList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetList.Initializer"></a>
 
 ```csharp
@@ -17876,6 +17954,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSet[] InternalValue { get; }
 
 
 ### ApplicationGatewayRewriteRuleSetOutputReference <a name="ApplicationGatewayRewriteRuleSetOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetOutputReference.Initializer"></a>
 
@@ -18219,6 +18299,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSet InternalValue { get; }
 
 ### ApplicationGatewayRewriteRuleSetRewriteRuleConditionList <a name="ApplicationGatewayRewriteRuleSetRewriteRuleConditionList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleConditionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleConditionList.Initializer"></a>
 
 ```csharp
@@ -18378,6 +18460,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRuleCondition[] Intern
 
 
 ### ApplicationGatewayRewriteRuleSetRewriteRuleConditionOutputReference <a name="ApplicationGatewayRewriteRuleSetRewriteRuleConditionOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleConditionOutputReference.Initializer"></a>
 
@@ -18748,6 +18832,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRuleCondition Internal
 
 ### ApplicationGatewayRewriteRuleSetRewriteRuleList <a name="ApplicationGatewayRewriteRuleSetRewriteRuleList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleList.Initializer"></a>
 
 ```csharp
@@ -18907,6 +18993,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRule[] InternalValue {
 
 
 ### ApplicationGatewayRewriteRuleSetRewriteRuleOutputReference <a name="ApplicationGatewayRewriteRuleSetRewriteRuleOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleOutputReference.Initializer"></a>
 
@@ -19387,6 +19475,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRule InternalValue { g
 
 ### ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationList <a name="ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationList.Initializer"></a>
 
 ```csharp
@@ -19546,6 +19636,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfi
 
 
 ### ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationOutputReference <a name="ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfigurationOutputReference.Initializer"></a>
 
@@ -19858,6 +19950,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRuleRequestHeaderConfi
 
 ### ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationList <a name="ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationList.Initializer"></a>
 
 ```csharp
@@ -20017,6 +20111,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConf
 
 
 ### ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationOutputReference <a name="ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConfigurationOutputReference.Initializer"></a>
 
@@ -20328,6 +20424,8 @@ public IResolvable|ApplicationGatewayRewriteRuleSetRewriteRuleResponseHeaderConf
 
 
 ### ApplicationGatewayRewriteRuleSetRewriteRuleUrlOutputReference <a name="ApplicationGatewayRewriteRuleSetRewriteRuleUrlOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleUrlOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRewriteRuleSetRewriteRuleUrlOutputReference.Initializer"></a>
 
@@ -20694,6 +20792,8 @@ public ApplicationGatewayRewriteRuleSetRewriteRuleUrl InternalValue { get; }
 
 ### ApplicationGatewayRoutingRuleList <a name="ApplicationGatewayRoutingRuleList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRoutingRuleList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRoutingRuleList.Initializer"></a>
 
 ```csharp
@@ -20853,6 +20953,8 @@ public IResolvable|ApplicationGatewayRoutingRule[] InternalValue { get; }
 
 
 ### ApplicationGatewayRoutingRuleOutputReference <a name="ApplicationGatewayRoutingRuleOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRoutingRuleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayRoutingRuleOutputReference.Initializer"></a>
 
@@ -21275,6 +21377,8 @@ public IResolvable|ApplicationGatewayRoutingRule InternalValue { get; }
 
 ### ApplicationGatewaySkuOutputReference <a name="ApplicationGatewaySkuOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySkuOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySkuOutputReference.Initializer"></a>
 
 ```csharp
@@ -21597,6 +21701,8 @@ public ApplicationGatewaySku InternalValue { get; }
 
 ### ApplicationGatewaySslCertificateList <a name="ApplicationGatewaySslCertificateList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslCertificateList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslCertificateList.Initializer"></a>
 
 ```csharp
@@ -21756,6 +21862,8 @@ public IResolvable|ApplicationGatewaySslCertificate[] InternalValue { get; }
 
 
 ### ApplicationGatewaySslCertificateOutputReference <a name="ApplicationGatewaySslCertificateOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslCertificateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslCertificateOutputReference.Initializer"></a>
 
@@ -22155,6 +22263,8 @@ public IResolvable|ApplicationGatewaySslCertificate InternalValue { get; }
 
 ### ApplicationGatewaySslPolicyOutputReference <a name="ApplicationGatewaySslPolicyOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslPolicyOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslPolicyOutputReference.Initializer"></a>
 
 ```csharp
@@ -22549,6 +22659,8 @@ public ApplicationGatewaySslPolicy InternalValue { get; }
 
 ### ApplicationGatewaySslProfileList <a name="ApplicationGatewaySslProfileList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslProfileList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslProfileList.Initializer"></a>
 
 ```csharp
@@ -22708,6 +22820,8 @@ public IResolvable|ApplicationGatewaySslProfile[] InternalValue { get; }
 
 
 ### ApplicationGatewaySslProfileOutputReference <a name="ApplicationGatewaySslProfileOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslProfileOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslProfileOutputReference.Initializer"></a>
 
@@ -23167,6 +23281,8 @@ public IResolvable|ApplicationGatewaySslProfile InternalValue { get; }
 
 ### ApplicationGatewaySslProfileSslPolicyOutputReference <a name="ApplicationGatewaySslProfileSslPolicyOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslProfileSslPolicyOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewaySslProfileSslPolicyOutputReference.Initializer"></a>
 
 ```csharp
@@ -23561,6 +23677,8 @@ public ApplicationGatewaySslProfileSslPolicy InternalValue { get; }
 
 ### ApplicationGatewayTimeoutsOutputReference <a name="ApplicationGatewayTimeoutsOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeoutsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTimeoutsOutputReference.Initializer"></a>
 
 ```csharp
@@ -23926,6 +24044,8 @@ public IResolvable|ApplicationGatewayTimeouts InternalValue { get; }
 
 ### ApplicationGatewayTrustedClientCertificateList <a name="ApplicationGatewayTrustedClientCertificateList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTrustedClientCertificateList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTrustedClientCertificateList.Initializer"></a>
 
 ```csharp
@@ -24085,6 +24205,8 @@ public IResolvable|ApplicationGatewayTrustedClientCertificate[] InternalValue { 
 
 
 ### ApplicationGatewayTrustedClientCertificateOutputReference <a name="ApplicationGatewayTrustedClientCertificateOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTrustedClientCertificateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTrustedClientCertificateOutputReference.Initializer"></a>
 
@@ -24408,6 +24530,8 @@ public IResolvable|ApplicationGatewayTrustedClientCertificate InternalValue { ge
 
 ### ApplicationGatewayTrustedRootCertificateList <a name="ApplicationGatewayTrustedRootCertificateList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTrustedRootCertificateList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTrustedRootCertificateList.Initializer"></a>
 
 ```csharp
@@ -24567,6 +24691,8 @@ public IResolvable|ApplicationGatewayTrustedRootCertificate[] InternalValue { ge
 
 
 ### ApplicationGatewayTrustedRootCertificateOutputReference <a name="ApplicationGatewayTrustedRootCertificateOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTrustedRootCertificateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayTrustedRootCertificateOutputReference.Initializer"></a>
 
@@ -24926,6 +25052,8 @@ public IResolvable|ApplicationGatewayTrustedRootCertificate InternalValue { get;
 
 ### ApplicationGatewayUrlPathMapList <a name="ApplicationGatewayUrlPathMapList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayUrlPathMapList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayUrlPathMapList.Initializer"></a>
 
 ```csharp
@@ -25085,6 +25213,8 @@ public IResolvable|ApplicationGatewayUrlPathMap[] InternalValue { get; }
 
 
 ### ApplicationGatewayUrlPathMapOutputReference <a name="ApplicationGatewayUrlPathMapOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayUrlPathMapOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayUrlPathMapOutputReference.Initializer"></a>
 
@@ -25581,6 +25711,8 @@ public IResolvable|ApplicationGatewayUrlPathMap InternalValue { get; }
 
 ### ApplicationGatewayUrlPathMapPathRuleList <a name="ApplicationGatewayUrlPathMapPathRuleList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayUrlPathMapPathRuleList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayUrlPathMapPathRuleList.Initializer"></a>
 
 ```csharp
@@ -25740,6 +25872,8 @@ public IResolvable|ApplicationGatewayUrlPathMapPathRule[] InternalValue { get; }
 
 
 ### ApplicationGatewayUrlPathMapPathRuleOutputReference <a name="ApplicationGatewayUrlPathMapPathRuleOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayUrlPathMapPathRuleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayUrlPathMapPathRuleOutputReference.Initializer"></a>
 
@@ -26252,6 +26386,8 @@ public IResolvable|ApplicationGatewayUrlPathMapPathRule InternalValue { get; }
 
 ### ApplicationGatewayWafConfigurationDisabledRuleGroupList <a name="ApplicationGatewayWafConfigurationDisabledRuleGroupList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationDisabledRuleGroupList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationDisabledRuleGroupList.Initializer"></a>
 
 ```csharp
@@ -26411,6 +26547,8 @@ public IResolvable|ApplicationGatewayWafConfigurationDisabledRuleGroup[] Interna
 
 
 ### ApplicationGatewayWafConfigurationDisabledRuleGroupOutputReference <a name="ApplicationGatewayWafConfigurationDisabledRuleGroupOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationDisabledRuleGroupOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationDisabledRuleGroupOutputReference.Initializer"></a>
 
@@ -26730,6 +26868,8 @@ public IResolvable|ApplicationGatewayWafConfigurationDisabledRuleGroup InternalV
 
 ### ApplicationGatewayWafConfigurationExclusionList <a name="ApplicationGatewayWafConfigurationExclusionList" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationExclusionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationExclusionList.Initializer"></a>
 
 ```csharp
@@ -26889,6 +27029,8 @@ public IResolvable|ApplicationGatewayWafConfigurationExclusion[] InternalValue {
 
 
 ### ApplicationGatewayWafConfigurationExclusionOutputReference <a name="ApplicationGatewayWafConfigurationExclusionOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationExclusionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationExclusionOutputReference.Initializer"></a>
 
@@ -27236,6 +27378,8 @@ public IResolvable|ApplicationGatewayWafConfigurationExclusion InternalValue { g
 
 
 ### ApplicationGatewayWafConfigurationOutputReference <a name="ApplicationGatewayWafConfigurationOutputReference" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.applicationGateway.ApplicationGatewayWafConfigurationOutputReference.Initializer"></a>
 

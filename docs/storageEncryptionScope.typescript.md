@@ -4,7 +4,9 @@
 
 ### StorageEncryptionScope <a name="StorageEncryptionScope" id="@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScope"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope azurerm_storage_encryption_scope}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope | azurerm_storage_encryption_scope}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScope.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the StorageEncryptionScope to 
 
 The id of the existing StorageEncryptionScope that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -938,7 +940,7 @@ const storageEncryptionScopeConfig: storageEncryptionScope.StorageEncryptionScop
 | <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeConfig.property.name">name</a></code> | <code>string</code> | The name which should be used for this Storage Encryption Scope. |
 | <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeConfig.property.source">source</a></code> | <code>string</code> | The source of the Storage Encryption Scope. |
 | <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeConfig.property.storageAccountId">storageAccountId</a></code> | <code>string</code> | The ID of the Storage Account where this Storage Encryption Scope is created. |
-| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#id StorageEncryptionScope#id}. |
+| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#id \| StorageEncryptionScope#id}. |
 | <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeConfig.property.infrastructureEncryptionRequired">infrastructureEncryptionRequired</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether to enable infrastructure encryption. |
 | <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeConfig.property.keyVaultKeyId">keyVaultKeyId</a></code> | <code>string</code> | The ID of the Key Vault Key. |
 | <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeouts">StorageEncryptionScopeTimeouts</a></code> | timeouts block. |
@@ -1025,7 +1027,7 @@ public readonly name: string;
 
 The name which should be used for this Storage Encryption Scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#name StorageEncryptionScope#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#name | StorageEncryptionScope#name}
 
 ---
 
@@ -1039,7 +1041,7 @@ public readonly source: string;
 
 The source of the Storage Encryption Scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#source StorageEncryptionScope#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#source | StorageEncryptionScope#source}
 
 ---
 
@@ -1053,7 +1055,7 @@ public readonly storageAccountId: string;
 
 The ID of the Storage Account where this Storage Encryption Scope is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#storage_account_id StorageEncryptionScope#storage_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#storage_account_id | StorageEncryptionScope#storage_account_id}
 
 ---
 
@@ -1065,7 +1067,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#id StorageEncryptionScope#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#id | StorageEncryptionScope#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1082,7 +1084,7 @@ public readonly infrastructureEncryptionRequired: boolean | IResolvable;
 
 Whether to enable infrastructure encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#infrastructure_encryption_required StorageEncryptionScope#infrastructure_encryption_required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#infrastructure_encryption_required | StorageEncryptionScope#infrastructure_encryption_required}
 
 ---
 
@@ -1096,7 +1098,7 @@ public readonly keyVaultKeyId: string;
 
 The ID of the Key Vault Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#key_vault_key_id StorageEncryptionScope#key_vault_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#key_vault_key_id | StorageEncryptionScope#key_vault_key_id}
 
 ---
 
@@ -1110,7 +1112,7 @@ public readonly timeouts: StorageEncryptionScopeTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#timeouts StorageEncryptionScope#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#timeouts | StorageEncryptionScope#timeouts}
 
 ---
 
@@ -1128,10 +1130,10 @@ const storageEncryptionScopeTimeouts: storageEncryptionScope.StorageEncryptionSc
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#create StorageEncryptionScope#create}. |
-| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#delete StorageEncryptionScope#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#read StorageEncryptionScope#read}. |
-| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#update StorageEncryptionScope#update}. |
+| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#create \| StorageEncryptionScope#create}. |
+| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#delete \| StorageEncryptionScope#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#read \| StorageEncryptionScope#read}. |
+| <code><a href="#@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#update \| StorageEncryptionScope#update}. |
 
 ---
 
@@ -1143,7 +1145,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#create StorageEncryptionScope#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#create | StorageEncryptionScope#create}.
 
 ---
 
@@ -1155,7 +1157,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#delete StorageEncryptionScope#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#delete | StorageEncryptionScope#delete}.
 
 ---
 
@@ -1167,7 +1169,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#read StorageEncryptionScope#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#read | StorageEncryptionScope#read}.
 
 ---
 
@@ -1179,13 +1181,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#update StorageEncryptionScope#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_encryption_scope#update | StorageEncryptionScope#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StorageEncryptionScopeTimeoutsOutputReference <a name="StorageEncryptionScopeTimeoutsOutputReference" id="@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.storageEncryptionScope.StorageEncryptionScopeTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### ContainerGroup <a name="ContainerGroup" id="@cdktn/provider-azurerm.containerGroup.ContainerGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group azurerm_container_group}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group | azurerm_container_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer"></a>
 
@@ -67,15 +69,15 @@ ContainerGroup.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.dnsConfig">dnsConfig</a></code> | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupDnsConfig">ContainerGroupDnsConfig</a></code> | dns_config block. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.dnsNameLabel">dnsNameLabel</a></code> | <code>java.lang.String</code> | The DNS label/name for the Container Group's IP. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.dnsNameLabelReusePolicy">dnsNameLabelReusePolicy</a></code> | <code>java.lang.String</code> | The value representing the security enum. `Noreuse`, `ResourceGroupReuse`, `SubscriptionReuse`, `TenantReuse` or `Unsecure`. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.exposedPort">exposedPort</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort">ContainerGroupExposedPort</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exposed_port ContainerGroup#exposed_port}. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#id ContainerGroup#id}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.exposedPort">exposedPort</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort">ContainerGroupExposedPort</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exposed_port \| ContainerGroup#exposed_port}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#id \| ContainerGroup#id}. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupIdentity">ContainerGroupIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.imageRegistryCredential">imageRegistryCredential</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupImageRegistryCredential">ContainerGroupImageRegistryCredential</a>></code> | image_registry_credential block. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.initContainer">initContainer</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainer">ContainerGroupInitContainer</a>></code> | init_container block. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.ipAddressType">ipAddressType</a></code> | <code>java.lang.String</code> | The IP address type of the container. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.keyVaultKeyId">keyVaultKeyId</a></code> | <code>java.lang.String</code> | The Key Vault Key URI for CMK encryption. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.keyVaultUserAssignedIdentityId">keyVaultUserAssignedIdentityId</a></code> | <code>java.lang.String</code> | The User Assigned Identity that has access to the Key Vault Key. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.networkProfileId">networkProfileId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#network_profile_id ContainerGroup#network_profile_id}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.networkProfileId">networkProfileId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#network_profile_id \| ContainerGroup#network_profile_id}. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.priority">priority</a></code> | <code>java.lang.String</code> | The priority of the Container Group. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.restartPolicy">restartPolicy</a></code> | <code>java.lang.String</code> | Restart policy for the Container Group. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroup.Initializer.parameter.sku">sku</a></code> | <code>java.lang.String</code> | The SKU of the Container Group. |
@@ -152,7 +154,7 @@ Must be unique amongst siblings in the same scope
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#container ContainerGroup#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#container | ContainerGroup#container}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#location ContainerGroup#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#location | ContainerGroup#location}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name ContainerGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name | ContainerGroup#name}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The OS for the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#os_type ContainerGroup#os_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#os_type | ContainerGroup#os_type}
 
 ---
 
@@ -192,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#resource_group_name ContainerGroup#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#resource_group_name | ContainerGroup#resource_group_name}
 
 ---
 
@@ -202,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 diagnostics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#diagnostics ContainerGroup#diagnostics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#diagnostics | ContainerGroup#diagnostics}
 
 ---
 
@@ -212,7 +214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 dns_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_config ContainerGroup#dns_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_config | ContainerGroup#dns_config}
 
 ---
 
@@ -222,7 +224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The DNS label/name for the Container Group's IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_name_label ContainerGroup#dns_name_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_name_label | ContainerGroup#dns_name_label}
 
 ---
 
@@ -232,7 +234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value representing the security enum. `Noreuse`, `ResourceGroupReuse`, `SubscriptionReuse`, `TenantReuse` or `Unsecure`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_name_label_reuse_policy ContainerGroup#dns_name_label_reuse_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_name_label_reuse_policy | ContainerGroup#dns_name_label_reuse_policy}
 
 ---
 
@@ -240,7 +242,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort">ContainerGroupExposedPort</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exposed_port ContainerGroup#exposed_port}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exposed_port | ContainerGroup#exposed_port}.
 
 ---
 
@@ -248,7 +250,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#id ContainerGroup#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#id | ContainerGroup#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -261,7 +263,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#identity ContainerGroup#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#identity | ContainerGroup#identity}
 
 ---
 
@@ -271,7 +273,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 image_registry_credential block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#image_registry_credential ContainerGroup#image_registry_credential}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#image_registry_credential | ContainerGroup#image_registry_credential}
 
 ---
 
@@ -281,7 +283,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 init_container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#init_container ContainerGroup#init_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#init_container | ContainerGroup#init_container}
 
 ---
 
@@ -293,7 +295,7 @@ The IP address type of the container.
 
 `Public`, `Private` or `None`. If set to `Private`, `subnet_ids` also needs to be set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#ip_address_type ContainerGroup#ip_address_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#ip_address_type | ContainerGroup#ip_address_type}
 
 ---
 
@@ -303,7 +305,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Key Vault Key URI for CMK encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#key_vault_key_id ContainerGroup#key_vault_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#key_vault_key_id | ContainerGroup#key_vault_key_id}
 
 ---
 
@@ -315,7 +317,7 @@ The User Assigned Identity that has access to the Key Vault Key.
 
 If not specified, the RP principal named "Azure Container Instance Service" will be used instead. Make sure the identity has the proper `key_permissions` set, at least with `Get`, `UnwrapKey`, `WrapKey` and `GetRotationPolicy`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#key_vault_user_assigned_identity_id ContainerGroup#key_vault_user_assigned_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#key_vault_user_assigned_identity_id | ContainerGroup#key_vault_user_assigned_identity_id}
 
 ---
 
@@ -323,7 +325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#network_profile_id ContainerGroup#network_profile_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#network_profile_id | ContainerGroup#network_profile_id}.
 
 ---
 
@@ -333,7 +335,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The priority of the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#priority ContainerGroup#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#priority | ContainerGroup#priority}
 
 ---
 
@@ -343,7 +345,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Restart policy for the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#restart_policy ContainerGroup#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#restart_policy | ContainerGroup#restart_policy}
 
 ---
 
@@ -353,7 +355,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The SKU of the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#sku ContainerGroup#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#sku | ContainerGroup#sku}
 
 ---
 
@@ -363,7 +365,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The subnet resource IDs for a Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#subnet_ids ContainerGroup#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#subnet_ids | ContainerGroup#subnet_ids}
 
 ---
 
@@ -373,7 +375,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#tags ContainerGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#tags | ContainerGroup#tags}
 
 ---
 
@@ -383,7 +385,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeouts ContainerGroup#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeouts | ContainerGroup#timeouts}
 
 ---
 
@@ -393,7 +395,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#zones ContainerGroup#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#zones | ContainerGroup#zones}
 
 ---
 
@@ -1121,7 +1123,7 @@ The construct id used in the generated config for the ContainerGroup to import.
 
 The id of the existing ContainerGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1951,15 +1953,15 @@ ContainerGroupConfig.builder()
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.dnsConfig">dnsConfig</a></code> | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupDnsConfig">ContainerGroupDnsConfig</a></code> | dns_config block. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.dnsNameLabel">dnsNameLabel</a></code> | <code>java.lang.String</code> | The DNS label/name for the Container Group's IP. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.dnsNameLabelReusePolicy">dnsNameLabelReusePolicy</a></code> | <code>java.lang.String</code> | The value representing the security enum. `Noreuse`, `ResourceGroupReuse`, `SubscriptionReuse`, `TenantReuse` or `Unsecure`. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.exposedPort">exposedPort</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort">ContainerGroupExposedPort</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exposed_port ContainerGroup#exposed_port}. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#id ContainerGroup#id}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.exposedPort">exposedPort</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort">ContainerGroupExposedPort</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exposed_port \| ContainerGroup#exposed_port}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#id \| ContainerGroup#id}. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupIdentity">ContainerGroupIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.imageRegistryCredential">imageRegistryCredential</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupImageRegistryCredential">ContainerGroupImageRegistryCredential</a>></code> | image_registry_credential block. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.initContainer">initContainer</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainer">ContainerGroupInitContainer</a>></code> | init_container block. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.ipAddressType">ipAddressType</a></code> | <code>java.lang.String</code> | The IP address type of the container. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.keyVaultKeyId">keyVaultKeyId</a></code> | <code>java.lang.String</code> | The Key Vault Key URI for CMK encryption. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.keyVaultUserAssignedIdentityId">keyVaultUserAssignedIdentityId</a></code> | <code>java.lang.String</code> | The User Assigned Identity that has access to the Key Vault Key. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.networkProfileId">networkProfileId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#network_profile_id ContainerGroup#network_profile_id}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.networkProfileId">networkProfileId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#network_profile_id \| ContainerGroup#network_profile_id}. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.priority">priority</a></code> | <code>java.lang.String</code> | The priority of the Container Group. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.restartPolicy">restartPolicy</a></code> | <code>java.lang.String</code> | Restart policy for the Container Group. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupConfig.property.sku">sku</a></code> | <code>java.lang.String</code> | The SKU of the Container Group. |
@@ -2050,7 +2052,7 @@ public IResolvable|java.util.List<ContainerGroupContainer> getContainer();
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#container ContainerGroup#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#container | ContainerGroup#container}
 
 ---
 
@@ -2064,7 +2066,7 @@ public java.lang.String getLocation();
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#location ContainerGroup#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#location | ContainerGroup#location}
 
 ---
 
@@ -2078,7 +2080,7 @@ public java.lang.String getName();
 
 The name of the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name ContainerGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name | ContainerGroup#name}
 
 ---
 
@@ -2092,7 +2094,7 @@ public java.lang.String getOsType();
 
 The OS for the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#os_type ContainerGroup#os_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#os_type | ContainerGroup#os_type}
 
 ---
 
@@ -2106,7 +2108,7 @@ public java.lang.String getResourceGroupName();
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#resource_group_name ContainerGroup#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#resource_group_name | ContainerGroup#resource_group_name}
 
 ---
 
@@ -2120,7 +2122,7 @@ public ContainerGroupDiagnostics getDiagnostics();
 
 diagnostics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#diagnostics ContainerGroup#diagnostics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#diagnostics | ContainerGroup#diagnostics}
 
 ---
 
@@ -2134,7 +2136,7 @@ public ContainerGroupDnsConfig getDnsConfig();
 
 dns_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_config ContainerGroup#dns_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_config | ContainerGroup#dns_config}
 
 ---
 
@@ -2148,7 +2150,7 @@ public java.lang.String getDnsNameLabel();
 
 The DNS label/name for the Container Group's IP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_name_label ContainerGroup#dns_name_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_name_label | ContainerGroup#dns_name_label}
 
 ---
 
@@ -2162,7 +2164,7 @@ public java.lang.String getDnsNameLabelReusePolicy();
 
 The value representing the security enum. `Noreuse`, `ResourceGroupReuse`, `SubscriptionReuse`, `TenantReuse` or `Unsecure`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_name_label_reuse_policy ContainerGroup#dns_name_label_reuse_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#dns_name_label_reuse_policy | ContainerGroup#dns_name_label_reuse_policy}
 
 ---
 
@@ -2174,7 +2176,7 @@ public IResolvable|java.util.List<ContainerGroupExposedPort> getExposedPort();
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort">ContainerGroupExposedPort</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exposed_port ContainerGroup#exposed_port}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exposed_port | ContainerGroup#exposed_port}.
 
 ---
 
@@ -2186,7 +2188,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#id ContainerGroup#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#id | ContainerGroup#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2203,7 +2205,7 @@ public ContainerGroupIdentity getIdentity();
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#identity ContainerGroup#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#identity | ContainerGroup#identity}
 
 ---
 
@@ -2217,7 +2219,7 @@ public IResolvable|java.util.List<ContainerGroupImageRegistryCredential> getImag
 
 image_registry_credential block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#image_registry_credential ContainerGroup#image_registry_credential}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#image_registry_credential | ContainerGroup#image_registry_credential}
 
 ---
 
@@ -2231,7 +2233,7 @@ public IResolvable|java.util.List<ContainerGroupInitContainer> getInitContainer(
 
 init_container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#init_container ContainerGroup#init_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#init_container | ContainerGroup#init_container}
 
 ---
 
@@ -2247,7 +2249,7 @@ The IP address type of the container.
 
 `Public`, `Private` or `None`. If set to `Private`, `subnet_ids` also needs to be set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#ip_address_type ContainerGroup#ip_address_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#ip_address_type | ContainerGroup#ip_address_type}
 
 ---
 
@@ -2261,7 +2263,7 @@ public java.lang.String getKeyVaultKeyId();
 
 The Key Vault Key URI for CMK encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#key_vault_key_id ContainerGroup#key_vault_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#key_vault_key_id | ContainerGroup#key_vault_key_id}
 
 ---
 
@@ -2277,7 +2279,7 @@ The User Assigned Identity that has access to the Key Vault Key.
 
 If not specified, the RP principal named "Azure Container Instance Service" will be used instead. Make sure the identity has the proper `key_permissions` set, at least with `Get`, `UnwrapKey`, `WrapKey` and `GetRotationPolicy`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#key_vault_user_assigned_identity_id ContainerGroup#key_vault_user_assigned_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#key_vault_user_assigned_identity_id | ContainerGroup#key_vault_user_assigned_identity_id}
 
 ---
 
@@ -2289,7 +2291,7 @@ public java.lang.String getNetworkProfileId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#network_profile_id ContainerGroup#network_profile_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#network_profile_id | ContainerGroup#network_profile_id}.
 
 ---
 
@@ -2303,7 +2305,7 @@ public java.lang.String getPriority();
 
 The priority of the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#priority ContainerGroup#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#priority | ContainerGroup#priority}
 
 ---
 
@@ -2317,7 +2319,7 @@ public java.lang.String getRestartPolicy();
 
 Restart policy for the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#restart_policy ContainerGroup#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#restart_policy | ContainerGroup#restart_policy}
 
 ---
 
@@ -2331,7 +2333,7 @@ public java.lang.String getSku();
 
 The SKU of the Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#sku ContainerGroup#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#sku | ContainerGroup#sku}
 
 ---
 
@@ -2345,7 +2347,7 @@ public java.util.List<java.lang.String> getSubnetIds();
 
 The subnet resource IDs for a Container Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#subnet_ids ContainerGroup#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#subnet_ids | ContainerGroup#subnet_ids}
 
 ---
 
@@ -2359,7 +2361,7 @@ public java.util.Map<java.lang.String, java.lang.String> getTags();
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#tags ContainerGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#tags | ContainerGroup#tags}
 
 ---
 
@@ -2373,7 +2375,7 @@ public ContainerGroupTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeouts ContainerGroup#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeouts | ContainerGroup#timeouts}
 
 ---
 
@@ -2387,7 +2389,7 @@ public java.util.List<java.lang.String> getZones();
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#zones ContainerGroup#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#zones | ContainerGroup#zones}
 
 ---
 
@@ -2447,7 +2449,7 @@ public java.lang.Number getCpu();
 
 The required number of CPU cores of the containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#cpu ContainerGroup#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#cpu | ContainerGroup#cpu}
 
 ---
 
@@ -2461,7 +2463,7 @@ public java.lang.String getImage();
 
 The container image name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#image ContainerGroup#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#image | ContainerGroup#image}
 
 ---
 
@@ -2475,7 +2477,7 @@ public java.lang.Number getMemory();
 
 The required memory of the containers in GB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#memory ContainerGroup#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#memory | ContainerGroup#memory}
 
 ---
 
@@ -2489,7 +2491,7 @@ public java.lang.String getName();
 
 The name of the Container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name ContainerGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name | ContainerGroup#name}
 
 ---
 
@@ -2503,7 +2505,7 @@ public java.util.List<java.lang.String> getCommands();
 
 A list of commands which should be run on the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#commands ContainerGroup#commands}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#commands | ContainerGroup#commands}
 
 ---
 
@@ -2517,7 +2519,7 @@ public java.lang.Number getCpuLimit();
 
 The upper limit of the number of CPU cores of the containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#cpu_limit ContainerGroup#cpu_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#cpu_limit | ContainerGroup#cpu_limit}
 
 ---
 
@@ -2531,7 +2533,7 @@ public java.util.Map<java.lang.String, java.lang.String> getEnvironmentVariables
 
 A list of environment variables to be set on the container. Specified as a map of name/value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#environment_variables ContainerGroup#environment_variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#environment_variables | ContainerGroup#environment_variables}
 
 ---
 
@@ -2545,7 +2547,7 @@ public ContainerGroupContainerLivenessProbe getLivenessProbe();
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#liveness_probe ContainerGroup#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#liveness_probe | ContainerGroup#liveness_probe}
 
 ---
 
@@ -2559,7 +2561,7 @@ public java.lang.Number getMemoryLimit();
 
 The upper limit of the memory of the containers in GB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#memory_limit ContainerGroup#memory_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#memory_limit | ContainerGroup#memory_limit}
 
 ---
 
@@ -2573,7 +2575,7 @@ public IResolvable|java.util.List<ContainerGroupContainerPorts> getPorts();
 
 ports block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#ports ContainerGroup#ports}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#ports | ContainerGroup#ports}
 
 ---
 
@@ -2587,7 +2589,7 @@ public ContainerGroupContainerReadinessProbe getReadinessProbe();
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#readiness_probe ContainerGroup#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#readiness_probe | ContainerGroup#readiness_probe}
 
 ---
 
@@ -2601,7 +2603,7 @@ public java.util.Map<java.lang.String, java.lang.String> getSecureEnvironmentVar
 
 A list of sensitive environment variables to be set on the container. Specified as a map of name/value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#secure_environment_variables ContainerGroup#secure_environment_variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#secure_environment_variables | ContainerGroup#secure_environment_variables}
 
 ---
 
@@ -2615,7 +2617,7 @@ public IResolvable|java.util.List<ContainerGroupContainerSecurity> getSecurity()
 
 security block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#security ContainerGroup#security}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#security | ContainerGroup#security}
 
 ---
 
@@ -2629,7 +2631,7 @@ public IResolvable|java.util.List<ContainerGroupContainerVolume> getVolume();
 
 volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#volume ContainerGroup#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#volume | ContainerGroup#volume}
 
 ---
 
@@ -2675,7 +2677,7 @@ public java.util.List<java.lang.String> getExec();
 
 Commands to be run to validate container readiness.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exec ContainerGroup#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exec | ContainerGroup#exec}
 
 ---
 
@@ -2689,7 +2691,7 @@ public java.lang.Number getFailureThreshold();
 
 How many times to try the probe before restarting the container (liveness probe) or marking the container as unhealthy (readiness probe).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#failure_threshold ContainerGroup#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#failure_threshold | ContainerGroup#failure_threshold}
 
 ---
 
@@ -2703,7 +2705,7 @@ public IResolvable|java.util.List<ContainerGroupContainerLivenessProbeHttpGet> g
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_get ContainerGroup#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_get | ContainerGroup#http_get}
 
 ---
 
@@ -2717,7 +2719,7 @@ public java.lang.Number getInitialDelaySeconds();
 
 Number of seconds after the container has started before liveness or readiness probes are initiated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#initial_delay_seconds ContainerGroup#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#initial_delay_seconds | ContainerGroup#initial_delay_seconds}
 
 ---
 
@@ -2731,7 +2733,7 @@ public java.lang.Number getPeriodSeconds();
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#period_seconds ContainerGroup#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#period_seconds | ContainerGroup#period_seconds}
 
 ---
 
@@ -2745,7 +2747,7 @@ public java.lang.Number getSuccessThreshold();
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#success_threshold ContainerGroup#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#success_threshold | ContainerGroup#success_threshold}
 
 ---
 
@@ -2759,7 +2761,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Number of seconds after which the probe times out.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeout_seconds ContainerGroup#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeout_seconds | ContainerGroup#timeout_seconds}
 
 ---
 
@@ -2799,7 +2801,7 @@ public java.util.Map<java.lang.String, java.lang.String> getHttpHeaders();
 
 A map of HTTP headers used to access on the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_headers ContainerGroup#http_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_headers | ContainerGroup#http_headers}
 
 ---
 
@@ -2813,7 +2815,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#path ContainerGroup#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#path | ContainerGroup#path}
 
 ---
 
@@ -2827,7 +2829,7 @@ public java.lang.Number getPort();
 
 Number of the port to access on the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port ContainerGroup#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port | ContainerGroup#port}
 
 ---
 
@@ -2841,7 +2843,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#scheme ContainerGroup#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#scheme | ContainerGroup#scheme}
 
 ---
 
@@ -2877,7 +2879,7 @@ public java.lang.Number getPort();
 
 The port number the container will expose.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port ContainerGroup#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port | ContainerGroup#port}
 
 ---
 
@@ -2891,7 +2893,7 @@ public java.lang.String getProtocol();
 
 The network protocol associated with port.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#protocol ContainerGroup#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#protocol | ContainerGroup#protocol}
 
 ---
 
@@ -2937,7 +2939,7 @@ public java.util.List<java.lang.String> getExec();
 
 Commands to be run to validate container readiness.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exec ContainerGroup#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exec | ContainerGroup#exec}
 
 ---
 
@@ -2951,7 +2953,7 @@ public java.lang.Number getFailureThreshold();
 
 How many times to try the probe before restarting the container (liveness probe) or marking the container as unhealthy (readiness probe).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#failure_threshold ContainerGroup#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#failure_threshold | ContainerGroup#failure_threshold}
 
 ---
 
@@ -2965,7 +2967,7 @@ public IResolvable|java.util.List<ContainerGroupContainerReadinessProbeHttpGet> 
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_get ContainerGroup#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_get | ContainerGroup#http_get}
 
 ---
 
@@ -2979,7 +2981,7 @@ public java.lang.Number getInitialDelaySeconds();
 
 Number of seconds after the container has started before liveness or readiness probes are initiated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#initial_delay_seconds ContainerGroup#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#initial_delay_seconds | ContainerGroup#initial_delay_seconds}
 
 ---
 
@@ -2993,7 +2995,7 @@ public java.lang.Number getPeriodSeconds();
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#period_seconds ContainerGroup#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#period_seconds | ContainerGroup#period_seconds}
 
 ---
 
@@ -3007,7 +3009,7 @@ public java.lang.Number getSuccessThreshold();
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#success_threshold ContainerGroup#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#success_threshold | ContainerGroup#success_threshold}
 
 ---
 
@@ -3021,7 +3023,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Number of seconds after which the probe times out.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeout_seconds ContainerGroup#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeout_seconds | ContainerGroup#timeout_seconds}
 
 ---
 
@@ -3061,7 +3063,7 @@ public java.util.Map<java.lang.String, java.lang.String> getHttpHeaders();
 
 A map of HTTP headers used to access on the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_headers ContainerGroup#http_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_headers | ContainerGroup#http_headers}
 
 ---
 
@@ -3075,7 +3077,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#path ContainerGroup#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#path | ContainerGroup#path}
 
 ---
 
@@ -3089,7 +3091,7 @@ public java.lang.Number getPort();
 
 Number of the port to access on the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port ContainerGroup#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port | ContainerGroup#port}
 
 ---
 
@@ -3103,7 +3105,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#scheme ContainerGroup#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#scheme | ContainerGroup#scheme}
 
 ---
 
@@ -3137,7 +3139,7 @@ public java.lang.Boolean|IResolvable getPrivilegeEnabled();
 
 Whether the container's permission is elevated to privileged.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#privilege_enabled ContainerGroup#privilege_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#privilege_enabled | ContainerGroup#privilege_enabled}
 
 ---
 
@@ -3172,7 +3174,7 @@ ContainerGroupContainerVolume.builder()
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolume.property.readOnly">readOnly</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether the volume is to be mounted as read only. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolume.property.secret">secret</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | A map of secrets that will be mounted as files in the volume. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolume.property.shareName">shareName</a></code> | <code>java.lang.String</code> | The Azure Storage Share that is to be mounted as a volume. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolume.property.storageAccountKey">storageAccountKey</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_key ContainerGroup#storage_account_key}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolume.property.storageAccountKey">storageAccountKey</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_key \| ContainerGroup#storage_account_key}. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolume.property.storageAccountName">storageAccountName</a></code> | <code>java.lang.String</code> | The Azure Storage Account from which the volume is to be mounted. |
 
 ---
@@ -3187,7 +3189,7 @@ public java.lang.String getMountPath();
 
 The path on which this volume is to be mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#mount_path ContainerGroup#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#mount_path | ContainerGroup#mount_path}
 
 ---
 
@@ -3201,7 +3203,7 @@ public java.lang.String getName();
 
 The name of the volume mount.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name ContainerGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name | ContainerGroup#name}
 
 ---
 
@@ -3215,7 +3217,7 @@ public java.lang.Boolean|IResolvable getEmptyDir();
 
 Boolean as to whether the mounted volume should be an empty directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#empty_dir ContainerGroup#empty_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#empty_dir | ContainerGroup#empty_dir}
 
 ---
 
@@ -3229,7 +3231,7 @@ public ContainerGroupContainerVolumeGitRepo getGitRepo();
 
 git_repo block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#git_repo ContainerGroup#git_repo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#git_repo | ContainerGroup#git_repo}
 
 ---
 
@@ -3243,7 +3245,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether the volume is to be mounted as read only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#read_only ContainerGroup#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#read_only | ContainerGroup#read_only}
 
 ---
 
@@ -3257,7 +3259,7 @@ public java.util.Map<java.lang.String, java.lang.String> getSecret();
 
 A map of secrets that will be mounted as files in the volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#secret ContainerGroup#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#secret | ContainerGroup#secret}
 
 ---
 
@@ -3271,7 +3273,7 @@ public java.lang.String getShareName();
 
 The Azure Storage Share that is to be mounted as a volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#share_name ContainerGroup#share_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#share_name | ContainerGroup#share_name}
 
 ---
 
@@ -3283,7 +3285,7 @@ public java.lang.String getStorageAccountKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_key ContainerGroup#storage_account_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_key | ContainerGroup#storage_account_key}.
 
 ---
 
@@ -3297,7 +3299,7 @@ public java.lang.String getStorageAccountName();
 
 The Azure Storage Account from which the volume is to be mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_name ContainerGroup#storage_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_name | ContainerGroup#storage_account_name}
 
 ---
 
@@ -3335,7 +3337,7 @@ public java.lang.String getUrl();
 
 The Git repository to be cloned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#url ContainerGroup#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#url | ContainerGroup#url}
 
 ---
 
@@ -3349,7 +3351,7 @@ public java.lang.String getDirectory();
 
 The directory into which the repository should be cloned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#directory ContainerGroup#directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#directory | ContainerGroup#directory}
 
 ---
 
@@ -3363,7 +3365,7 @@ public java.lang.String getRevision();
 
 The commit hash of the revision to be cloned. If unspecified, the HEAD revision is cloned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#revision ContainerGroup#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#revision | ContainerGroup#revision}
 
 ---
 
@@ -3397,7 +3399,7 @@ public ContainerGroupDiagnosticsLogAnalytics getLogAnalytics();
 
 log_analytics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#log_analytics ContainerGroup#log_analytics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#log_analytics | ContainerGroup#log_analytics}
 
 ---
 
@@ -3437,7 +3439,7 @@ public java.lang.String getWorkspaceId();
 
 The Workspace ID of the Log Analytics Workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#workspace_id ContainerGroup#workspace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#workspace_id | ContainerGroup#workspace_id}
 
 ---
 
@@ -3451,7 +3453,7 @@ public java.lang.String getWorkspaceKey();
 
 The Workspace Key of the Log Analytics Workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#workspace_key ContainerGroup#workspace_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#workspace_key | ContainerGroup#workspace_key}
 
 ---
 
@@ -3465,7 +3467,7 @@ public java.lang.String getLogType();
 
 The log type which should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#log_type ContainerGroup#log_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#log_type | ContainerGroup#log_type}
 
 ---
 
@@ -3479,7 +3481,7 @@ public java.util.Map<java.lang.String, java.lang.String> getMetadata();
 
 Any metadata required for Log Analytics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#metadata ContainerGroup#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#metadata | ContainerGroup#metadata}
 
 ---
 
@@ -3517,7 +3519,7 @@ public java.util.List<java.lang.String> getNameservers();
 
 A list of nameservers the containers will search out to resolve requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#nameservers ContainerGroup#nameservers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#nameservers | ContainerGroup#nameservers}
 
 ---
 
@@ -3531,7 +3533,7 @@ public java.util.List<java.lang.String> getOptions();
 
 A list of [resolver configuration options](https://man7.org/linux/man-pages/man5/resolv.conf.5.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#options ContainerGroup#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#options | ContainerGroup#options}
 
 ---
 
@@ -3545,7 +3547,7 @@ public java.util.List<java.lang.String> getSearchDomains();
 
 A list of search domains that DNS requests will search along.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#search_domains ContainerGroup#search_domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#search_domains | ContainerGroup#search_domains}
 
 ---
 
@@ -3566,8 +3568,8 @@ ContainerGroupExposedPort.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort.property.port">port</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port ContainerGroup#port}. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort.property.protocol">protocol</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#protocol ContainerGroup#protocol}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort.property.port">port</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port \| ContainerGroup#port}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPort.property.protocol">protocol</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#protocol \| ContainerGroup#protocol}. |
 
 ---
 
@@ -3579,7 +3581,7 @@ public java.lang.Number getPort();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port ContainerGroup#port}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#port | ContainerGroup#port}.
 
 ---
 
@@ -3591,7 +3593,7 @@ public java.lang.String getProtocol();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#protocol ContainerGroup#protocol}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#protocol | ContainerGroup#protocol}.
 
 ---
 
@@ -3627,7 +3629,7 @@ public java.lang.String getType();
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#type ContainerGroup#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#type | ContainerGroup#type}
 
 ---
 
@@ -3641,7 +3643,7 @@ public java.util.List<java.lang.String> getIdentityIds();
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#identity_ids ContainerGroup#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#identity_ids | ContainerGroup#identity_ids}
 
 ---
 
@@ -3681,7 +3683,7 @@ public java.lang.String getServer();
 
 The address to use to connect to the registry without protocol (`https`/`http`). For example: `myacr.acr.io`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#server ContainerGroup#server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#server | ContainerGroup#server}
 
 ---
 
@@ -3695,7 +3697,7 @@ public java.lang.String getPassword();
 
 The password with which to connect to the registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#password ContainerGroup#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#password | ContainerGroup#password}
 
 ---
 
@@ -3709,7 +3711,7 @@ public java.lang.String getUserAssignedIdentityId();
 
 The identity ID for the private registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#user_assigned_identity_id ContainerGroup#user_assigned_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#user_assigned_identity_id | ContainerGroup#user_assigned_identity_id}
 
 ---
 
@@ -3723,7 +3725,7 @@ public java.lang.String getUsername();
 
 The username with which to connect to the registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#username ContainerGroup#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#username | ContainerGroup#username}
 
 ---
 
@@ -3769,7 +3771,7 @@ public java.lang.String getImage();
 
 The container image name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#image ContainerGroup#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#image | ContainerGroup#image}
 
 ---
 
@@ -3783,7 +3785,7 @@ public java.lang.String getName();
 
 The name of the Container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name ContainerGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name | ContainerGroup#name}
 
 ---
 
@@ -3797,7 +3799,7 @@ public java.util.List<java.lang.String> getCommands();
 
 A list of commands which should be run on the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#commands ContainerGroup#commands}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#commands | ContainerGroup#commands}
 
 ---
 
@@ -3811,7 +3813,7 @@ public java.util.Map<java.lang.String, java.lang.String> getEnvironmentVariables
 
 A list of environment variables to be set on the container. Specified as a map of name/value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#environment_variables ContainerGroup#environment_variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#environment_variables | ContainerGroup#environment_variables}
 
 ---
 
@@ -3825,7 +3827,7 @@ public java.util.Map<java.lang.String, java.lang.String> getSecureEnvironmentVar
 
 A list of sensitive environment variables to be set on the container. Specified as a map of name/value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#secure_environment_variables ContainerGroup#secure_environment_variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#secure_environment_variables | ContainerGroup#secure_environment_variables}
 
 ---
 
@@ -3839,7 +3841,7 @@ public IResolvable|java.util.List<ContainerGroupInitContainerSecurity> getSecuri
 
 security block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#security ContainerGroup#security}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#security | ContainerGroup#security}
 
 ---
 
@@ -3853,7 +3855,7 @@ public IResolvable|java.util.List<ContainerGroupInitContainerVolume> getVolume()
 
 volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#volume ContainerGroup#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#volume | ContainerGroup#volume}
 
 ---
 
@@ -3887,7 +3889,7 @@ public java.lang.Boolean|IResolvable getPrivilegeEnabled();
 
 Whether the container's permission is elevated to privileged.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#privilege_enabled ContainerGroup#privilege_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#privilege_enabled | ContainerGroup#privilege_enabled}
 
 ---
 
@@ -3922,7 +3924,7 @@ ContainerGroupInitContainerVolume.builder()
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolume.property.readOnly">readOnly</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether the volume is to be mounted as read only. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolume.property.secret">secret</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | A map of secrets that will be mounted as files in the volume. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolume.property.shareName">shareName</a></code> | <code>java.lang.String</code> | The Azure Storage Share that is to be mounted as a volume. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolume.property.storageAccountKey">storageAccountKey</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_key ContainerGroup#storage_account_key}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolume.property.storageAccountKey">storageAccountKey</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_key \| ContainerGroup#storage_account_key}. |
 | <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolume.property.storageAccountName">storageAccountName</a></code> | <code>java.lang.String</code> | The Azure Storage Account from which the volume is to be mounted. |
 
 ---
@@ -3937,7 +3939,7 @@ public java.lang.String getMountPath();
 
 The path on which this volume is to be mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#mount_path ContainerGroup#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#mount_path | ContainerGroup#mount_path}
 
 ---
 
@@ -3951,7 +3953,7 @@ public java.lang.String getName();
 
 The name of the volume mount.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name ContainerGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#name | ContainerGroup#name}
 
 ---
 
@@ -3965,7 +3967,7 @@ public java.lang.Boolean|IResolvable getEmptyDir();
 
 Boolean as to whether the mounted volume should be an empty directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#empty_dir ContainerGroup#empty_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#empty_dir | ContainerGroup#empty_dir}
 
 ---
 
@@ -3979,7 +3981,7 @@ public ContainerGroupInitContainerVolumeGitRepo getGitRepo();
 
 git_repo block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#git_repo ContainerGroup#git_repo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#git_repo | ContainerGroup#git_repo}
 
 ---
 
@@ -3993,7 +3995,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether the volume is to be mounted as read only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#read_only ContainerGroup#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#read_only | ContainerGroup#read_only}
 
 ---
 
@@ -4007,7 +4009,7 @@ public java.util.Map<java.lang.String, java.lang.String> getSecret();
 
 A map of secrets that will be mounted as files in the volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#secret ContainerGroup#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#secret | ContainerGroup#secret}
 
 ---
 
@@ -4021,7 +4023,7 @@ public java.lang.String getShareName();
 
 The Azure Storage Share that is to be mounted as a volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#share_name ContainerGroup#share_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#share_name | ContainerGroup#share_name}
 
 ---
 
@@ -4033,7 +4035,7 @@ public java.lang.String getStorageAccountKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_key ContainerGroup#storage_account_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_key | ContainerGroup#storage_account_key}.
 
 ---
 
@@ -4047,7 +4049,7 @@ public java.lang.String getStorageAccountName();
 
 The Azure Storage Account from which the volume is to be mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_name ContainerGroup#storage_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#storage_account_name | ContainerGroup#storage_account_name}
 
 ---
 
@@ -4085,7 +4087,7 @@ public java.lang.String getUrl();
 
 The Git repository to be cloned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#url ContainerGroup#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#url | ContainerGroup#url}
 
 ---
 
@@ -4099,7 +4101,7 @@ public java.lang.String getDirectory();
 
 The directory into which the repository should be cloned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#directory ContainerGroup#directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#directory | ContainerGroup#directory}
 
 ---
 
@@ -4113,7 +4115,7 @@ public java.lang.String getRevision();
 
 The commit hash of the revision to be cloned. If unspecified, the HEAD revision is cloned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#revision ContainerGroup#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#revision | ContainerGroup#revision}
 
 ---
 
@@ -4136,10 +4138,10 @@ ContainerGroupTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#create ContainerGroup#create}. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#delete ContainerGroup#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#read ContainerGroup#read}. |
-| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#update ContainerGroup#update}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#create \| ContainerGroup#create}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#delete \| ContainerGroup#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#read \| ContainerGroup#read}. |
+| <code><a href="#@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#update \| ContainerGroup#update}. |
 
 ---
 
@@ -4151,7 +4153,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#create ContainerGroup#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#create | ContainerGroup#create}.
 
 ---
 
@@ -4163,7 +4165,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#delete ContainerGroup#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#delete | ContainerGroup#delete}.
 
 ---
 
@@ -4175,7 +4177,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#read ContainerGroup#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#read | ContainerGroup#read}.
 
 ---
 
@@ -4187,13 +4189,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#update ContainerGroup#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#update | ContainerGroup#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ContainerGroupContainerList <a name="ContainerGroupContainerList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerList.Initializer"></a>
 
@@ -4355,6 +4359,8 @@ public IResolvable|java.util.List<ContainerGroupContainer> getInternalValue();
 
 ### ContainerGroupContainerLivenessProbeHttpGetList <a name="ContainerGroupContainerLivenessProbeHttpGetList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerLivenessProbeHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerLivenessProbeHttpGetList.Initializer"></a>
 
 ```java
@@ -4514,6 +4520,8 @@ public IResolvable|java.util.List<ContainerGroupContainerLivenessProbeHttpGet> g
 
 
 ### ContainerGroupContainerLivenessProbeHttpGetOutputReference <a name="ContainerGroupContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -4897,6 +4905,8 @@ public IResolvable|ContainerGroupContainerLivenessProbeHttpGet getInternalValue(
 
 
 ### ContainerGroupContainerLivenessProbeOutputReference <a name="ContainerGroupContainerLivenessProbeOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -5362,6 +5372,8 @@ public ContainerGroupContainerLivenessProbe getInternalValue();
 
 
 ### ContainerGroupContainerOutputReference <a name="ContainerGroupContainerOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerOutputReference.Initializer"></a>
 
@@ -6073,6 +6085,8 @@ public IResolvable|ContainerGroupContainer getInternalValue();
 
 ### ContainerGroupContainerPortsList <a name="ContainerGroupContainerPortsList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerPortsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerPortsList.Initializer"></a>
 
 ```java
@@ -6232,6 +6246,8 @@ public IResolvable|java.util.List<ContainerGroupContainerPorts> getInternalValue
 
 
 ### ContainerGroupContainerPortsOutputReference <a name="ContainerGroupContainerPortsOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerPortsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerPortsOutputReference.Initializer"></a>
 
@@ -6558,6 +6574,8 @@ public IResolvable|ContainerGroupContainerPorts getInternalValue();
 
 ### ContainerGroupContainerReadinessProbeHttpGetList <a name="ContainerGroupContainerReadinessProbeHttpGetList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerReadinessProbeHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerReadinessProbeHttpGetList.Initializer"></a>
 
 ```java
@@ -6717,6 +6735,8 @@ public IResolvable|java.util.List<ContainerGroupContainerReadinessProbeHttpGet> 
 
 
 ### ContainerGroupContainerReadinessProbeHttpGetOutputReference <a name="ContainerGroupContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -7100,6 +7120,8 @@ public IResolvable|ContainerGroupContainerReadinessProbeHttpGet getInternalValue
 
 
 ### ContainerGroupContainerReadinessProbeOutputReference <a name="ContainerGroupContainerReadinessProbeOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -7566,6 +7588,8 @@ public ContainerGroupContainerReadinessProbe getInternalValue();
 
 ### ContainerGroupContainerSecurityList <a name="ContainerGroupContainerSecurityList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerSecurityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerSecurityList.Initializer"></a>
 
 ```java
@@ -7725,6 +7749,8 @@ public IResolvable|java.util.List<ContainerGroupContainerSecurity> getInternalVa
 
 
 ### ContainerGroupContainerSecurityOutputReference <a name="ContainerGroupContainerSecurityOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerSecurityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerSecurityOutputReference.Initializer"></a>
 
@@ -8014,6 +8040,8 @@ public IResolvable|ContainerGroupContainerSecurity getInternalValue();
 
 
 ### ContainerGroupContainerVolumeGitRepoOutputReference <a name="ContainerGroupContainerVolumeGitRepoOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolumeGitRepoOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolumeGitRepoOutputReference.Initializer"></a>
 
@@ -8344,6 +8372,8 @@ public ContainerGroupContainerVolumeGitRepo getInternalValue();
 
 ### ContainerGroupContainerVolumeList <a name="ContainerGroupContainerVolumeList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolumeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolumeList.Initializer"></a>
 
 ```java
@@ -8503,6 +8533,8 @@ public IResolvable|java.util.List<ContainerGroupContainerVolume> getInternalValu
 
 
 ### ContainerGroupContainerVolumeOutputReference <a name="ContainerGroupContainerVolumeOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolumeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupContainerVolumeOutputReference.Initializer"></a>
 
@@ -9031,6 +9063,8 @@ public IResolvable|ContainerGroupContainerVolume getInternalValue();
 
 ### ContainerGroupDiagnosticsLogAnalyticsOutputReference <a name="ContainerGroupDiagnosticsLogAnalyticsOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupDiagnosticsLogAnalyticsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupDiagnosticsLogAnalyticsOutputReference.Initializer"></a>
 
 ```java
@@ -9382,6 +9416,8 @@ public ContainerGroupDiagnosticsLogAnalytics getInternalValue();
 
 ### ContainerGroupDiagnosticsOutputReference <a name="ContainerGroupDiagnosticsOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupDiagnosticsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupDiagnosticsOutputReference.Initializer"></a>
 
 ```java
@@ -9665,6 +9701,8 @@ public ContainerGroupDiagnostics getInternalValue();
 
 
 ### ContainerGroupDnsConfigOutputReference <a name="ContainerGroupDnsConfigOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupDnsConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupDnsConfigOutputReference.Initializer"></a>
 
@@ -9995,6 +10033,8 @@ public ContainerGroupDnsConfig getInternalValue();
 
 ### ContainerGroupExposedPortList <a name="ContainerGroupExposedPortList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPortList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPortList.Initializer"></a>
 
 ```java
@@ -10154,6 +10194,8 @@ public IResolvable|java.util.List<ContainerGroupExposedPort> getInternalValue();
 
 
 ### ContainerGroupExposedPortOutputReference <a name="ContainerGroupExposedPortOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPortOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupExposedPortOutputReference.Initializer"></a>
 
@@ -10480,6 +10522,8 @@ public IResolvable|ContainerGroupExposedPort getInternalValue();
 
 ### ContainerGroupIdentityOutputReference <a name="ContainerGroupIdentityOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupIdentityOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupIdentityOutputReference.Initializer"></a>
 
 ```java
@@ -10802,6 +10846,8 @@ public ContainerGroupIdentity getInternalValue();
 
 ### ContainerGroupImageRegistryCredentialList <a name="ContainerGroupImageRegistryCredentialList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupImageRegistryCredentialList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupImageRegistryCredentialList.Initializer"></a>
 
 ```java
@@ -10961,6 +11007,8 @@ public IResolvable|java.util.List<ContainerGroupImageRegistryCredential> getInte
 
 
 ### ContainerGroupImageRegistryCredentialOutputReference <a name="ContainerGroupImageRegistryCredentialOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupImageRegistryCredentialOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupImageRegistryCredentialOutputReference.Initializer"></a>
 
@@ -11338,6 +11386,8 @@ public IResolvable|ContainerGroupImageRegistryCredential getInternalValue();
 
 ### ContainerGroupInitContainerList <a name="ContainerGroupInitContainerList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerList.Initializer"></a>
 
 ```java
@@ -11497,6 +11547,8 @@ public IResolvable|java.util.List<ContainerGroupInitContainer> getInternalValue(
 
 
 ### ContainerGroupInitContainerOutputReference <a name="ContainerGroupInitContainerOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerOutputReference.Initializer"></a>
 
@@ -11980,6 +12032,8 @@ public IResolvable|ContainerGroupInitContainer getInternalValue();
 
 ### ContainerGroupInitContainerSecurityList <a name="ContainerGroupInitContainerSecurityList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerSecurityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerSecurityList.Initializer"></a>
 
 ```java
@@ -12139,6 +12193,8 @@ public IResolvable|java.util.List<ContainerGroupInitContainerSecurity> getIntern
 
 
 ### ContainerGroupInitContainerSecurityOutputReference <a name="ContainerGroupInitContainerSecurityOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerSecurityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerSecurityOutputReference.Initializer"></a>
 
@@ -12428,6 +12484,8 @@ public IResolvable|ContainerGroupInitContainerSecurity getInternalValue();
 
 
 ### ContainerGroupInitContainerVolumeGitRepoOutputReference <a name="ContainerGroupInitContainerVolumeGitRepoOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolumeGitRepoOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolumeGitRepoOutputReference.Initializer"></a>
 
@@ -12758,6 +12816,8 @@ public ContainerGroupInitContainerVolumeGitRepo getInternalValue();
 
 ### ContainerGroupInitContainerVolumeList <a name="ContainerGroupInitContainerVolumeList" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolumeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolumeList.Initializer"></a>
 
 ```java
@@ -12917,6 +12977,8 @@ public IResolvable|java.util.List<ContainerGroupInitContainerVolume> getInternal
 
 
 ### ContainerGroupInitContainerVolumeOutputReference <a name="ContainerGroupInitContainerVolumeOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolumeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupInitContainerVolumeOutputReference.Initializer"></a>
 
@@ -13444,6 +13506,8 @@ public IResolvable|ContainerGroupInitContainerVolume getInternalValue();
 
 
 ### ContainerGroupTimeoutsOutputReference <a name="ContainerGroupTimeoutsOutputReference" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.containerGroup.ContainerGroupTimeoutsOutputReference.Initializer"></a>
 

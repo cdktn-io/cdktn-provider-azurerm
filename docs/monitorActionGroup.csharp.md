@@ -4,7 +4,9 @@
 
 ### MonitorActionGroup <a name="MonitorActionGroup" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group azurerm_monitor_action_group}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group | azurerm_monitor_action_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroup.Initializer"></a>
 
@@ -792,7 +794,7 @@ The construct id used in the generated config for the MonitorActionGroup to impo
 
 The id of the existing MonitorActionGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1439,7 +1441,7 @@ public string Name { get; set; }
 
 The name of the ARM role receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -1453,7 +1455,7 @@ public string RoleId { get; set; }
 
 The arm role ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#role_id MonitorActionGroup#role_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#role_id | MonitorActionGroup#role_id}
 
 ---
 
@@ -1467,7 +1469,7 @@ public bool|IResolvable UseCommonAlertSchema { get; set; }
 
 Enables or disables the common alert schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema MonitorActionGroup#use_common_alert_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema | MonitorActionGroup#use_common_alert_schema}
 
 ---
 
@@ -1513,7 +1515,7 @@ public string AutomationAccountId { get; set; }
 
 The Automation Account ID which holds this runbook and authenticates to Azure resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#automation_account_id MonitorActionGroup#automation_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#automation_account_id | MonitorActionGroup#automation_account_id}
 
 ---
 
@@ -1527,7 +1529,7 @@ public bool|IResolvable IsGlobalRunbook { get; set; }
 
 Whether this instance is global runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#is_global_runbook MonitorActionGroup#is_global_runbook}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#is_global_runbook | MonitorActionGroup#is_global_runbook}
 
 ---
 
@@ -1541,7 +1543,7 @@ public string Name { get; set; }
 
 The name of the Automation Runbook receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -1555,7 +1557,7 @@ public string RunbookName { get; set; }
 
 The name for this runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#runbook_name MonitorActionGroup#runbook_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#runbook_name | MonitorActionGroup#runbook_name}
 
 ---
 
@@ -1569,7 +1571,7 @@ public string ServiceUri { get; set; }
 
 The URI where webhooks should be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#service_uri MonitorActionGroup#service_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#service_uri | MonitorActionGroup#service_uri}
 
 ---
 
@@ -1583,7 +1585,7 @@ public string WebhookResourceId { get; set; }
 
 The resource ID for webhook linked to this runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#webhook_resource_id MonitorActionGroup#webhook_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#webhook_resource_id | MonitorActionGroup#webhook_resource_id}
 
 ---
 
@@ -1597,7 +1599,7 @@ public bool|IResolvable UseCommonAlertSchema { get; set; }
 
 Enables or disables the common alert schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema MonitorActionGroup#use_common_alert_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema | MonitorActionGroup#use_common_alert_schema}
 
 ---
 
@@ -1633,7 +1635,7 @@ public string EmailAddress { get; set; }
 
 The email address of the user signed into the mobile app who will receive push notifications from this receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#email_address MonitorActionGroup#email_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#email_address | MonitorActionGroup#email_address}
 
 ---
 
@@ -1647,7 +1649,7 @@ public string Name { get; set; }
 
 The name of the Azure app push receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -1689,7 +1691,7 @@ public string FunctionAppResourceId { get; set; }
 
 The Azure resource ID of the Function App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#function_app_resource_id MonitorActionGroup#function_app_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#function_app_resource_id | MonitorActionGroup#function_app_resource_id}
 
 ---
 
@@ -1703,7 +1705,7 @@ public string FunctionName { get; set; }
 
 The function name in the Function App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#function_name MonitorActionGroup#function_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#function_name | MonitorActionGroup#function_name}
 
 ---
 
@@ -1717,7 +1719,7 @@ public string HttpTriggerUrl { get; set; }
 
 The HTTP trigger URL where HTTP request sent to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#http_trigger_url MonitorActionGroup#http_trigger_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#http_trigger_url | MonitorActionGroup#http_trigger_url}
 
 ---
 
@@ -1731,7 +1733,7 @@ public string Name { get; set; }
 
 The name of the Azure Function receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -1745,7 +1747,7 @@ public bool|IResolvable UseCommonAlertSchema { get; set; }
 
 Enables or disables the common alert schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema MonitorActionGroup#use_common_alert_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema | MonitorActionGroup#use_common_alert_schema}
 
 ---
 
@@ -1807,7 +1809,7 @@ new MonitorActionGroupConfig {
 | <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupConfig.property.emailReceiver">EmailReceiver</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEmailReceiver">MonitorActionGroupEmailReceiver</a>[]</code> | email_receiver block. |
 | <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupConfig.property.enabled">Enabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether this action group is enabled. |
 | <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupConfig.property.eventHubReceiver">EventHubReceiver</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEventHubReceiver">MonitorActionGroupEventHubReceiver</a>[]</code> | event_hub_receiver block. |
-| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#id MonitorActionGroup#id}. |
+| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#id \| MonitorActionGroup#id}. |
 | <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupConfig.property.itsmReceiver">ItsmReceiver</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupItsmReceiver">MonitorActionGroupItsmReceiver</a>[]</code> | itsm_receiver block. |
 | <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupConfig.property.location">Location</a></code> | <code>string</code> | The Azure Region where the Action Group should exist. |
 | <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupConfig.property.logicAppReceiver">LogicAppReceiver</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupLogicAppReceiver">MonitorActionGroupLogicAppReceiver</a>[]</code> | logic_app_receiver block. |
@@ -1899,7 +1901,7 @@ public string Name { get; set; }
 
 The name of the Action Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -1913,7 +1915,7 @@ public string ResourceGroupName { get; set; }
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#resource_group_name MonitorActionGroup#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#resource_group_name | MonitorActionGroup#resource_group_name}
 
 ---
 
@@ -1927,7 +1929,7 @@ public string ShortName { get; set; }
 
 The short name of the action group. This will be used in SMS messages.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#short_name MonitorActionGroup#short_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#short_name | MonitorActionGroup#short_name}
 
 ---
 
@@ -1941,7 +1943,7 @@ public IResolvable|MonitorActionGroupArmRoleReceiver[] ArmRoleReceiver { get; se
 
 arm_role_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#arm_role_receiver MonitorActionGroup#arm_role_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#arm_role_receiver | MonitorActionGroup#arm_role_receiver}
 
 ---
 
@@ -1955,7 +1957,7 @@ public IResolvable|MonitorActionGroupAutomationRunbookReceiver[] AutomationRunbo
 
 automation_runbook_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#automation_runbook_receiver MonitorActionGroup#automation_runbook_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#automation_runbook_receiver | MonitorActionGroup#automation_runbook_receiver}
 
 ---
 
@@ -1969,7 +1971,7 @@ public IResolvable|MonitorActionGroupAzureAppPushReceiver[] AzureAppPushReceiver
 
 azure_app_push_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#azure_app_push_receiver MonitorActionGroup#azure_app_push_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#azure_app_push_receiver | MonitorActionGroup#azure_app_push_receiver}
 
 ---
 
@@ -1983,7 +1985,7 @@ public IResolvable|MonitorActionGroupAzureFunctionReceiver[] AzureFunctionReceiv
 
 azure_function_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#azure_function_receiver MonitorActionGroup#azure_function_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#azure_function_receiver | MonitorActionGroup#azure_function_receiver}
 
 ---
 
@@ -1997,7 +1999,7 @@ public IResolvable|MonitorActionGroupEmailReceiver[] EmailReceiver { get; set; }
 
 email_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#email_receiver MonitorActionGroup#email_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#email_receiver | MonitorActionGroup#email_receiver}
 
 ---
 
@@ -2013,7 +2015,7 @@ Whether this action group is enabled.
 
 If an action group is not enabled, then none of its receivers will receive communications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#enabled MonitorActionGroup#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#enabled | MonitorActionGroup#enabled}
 
 ---
 
@@ -2027,7 +2029,7 @@ public IResolvable|MonitorActionGroupEventHubReceiver[] EventHubReceiver { get; 
 
 event_hub_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#event_hub_receiver MonitorActionGroup#event_hub_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#event_hub_receiver | MonitorActionGroup#event_hub_receiver}
 
 ---
 
@@ -2039,7 +2041,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#id MonitorActionGroup#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#id | MonitorActionGroup#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2056,7 +2058,7 @@ public IResolvable|MonitorActionGroupItsmReceiver[] ItsmReceiver { get; set; }
 
 itsm_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#itsm_receiver MonitorActionGroup#itsm_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#itsm_receiver | MonitorActionGroup#itsm_receiver}
 
 ---
 
@@ -2070,7 +2072,7 @@ public string Location { get; set; }
 
 The Azure Region where the Action Group should exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#location MonitorActionGroup#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#location | MonitorActionGroup#location}
 
 ---
 
@@ -2084,7 +2086,7 @@ public IResolvable|MonitorActionGroupLogicAppReceiver[] LogicAppReceiver { get; 
 
 logic_app_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#logic_app_receiver MonitorActionGroup#logic_app_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#logic_app_receiver | MonitorActionGroup#logic_app_receiver}
 
 ---
 
@@ -2098,7 +2100,7 @@ public IResolvable|MonitorActionGroupSmsReceiver[] SmsReceiver { get; set; }
 
 sms_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#sms_receiver MonitorActionGroup#sms_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#sms_receiver | MonitorActionGroup#sms_receiver}
 
 ---
 
@@ -2112,7 +2114,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#tags MonitorActionGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#tags | MonitorActionGroup#tags}
 
 ---
 
@@ -2126,7 +2128,7 @@ public MonitorActionGroupTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#timeouts MonitorActionGroup#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#timeouts | MonitorActionGroup#timeouts}
 
 ---
 
@@ -2140,7 +2142,7 @@ public IResolvable|MonitorActionGroupVoiceReceiver[] VoiceReceiver { get; set; }
 
 voice_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#voice_receiver MonitorActionGroup#voice_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#voice_receiver | MonitorActionGroup#voice_receiver}
 
 ---
 
@@ -2154,7 +2156,7 @@ public IResolvable|MonitorActionGroupWebhookReceiver[] WebhookReceiver { get; se
 
 webhook_receiver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#webhook_receiver MonitorActionGroup#webhook_receiver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#webhook_receiver | MonitorActionGroup#webhook_receiver}
 
 ---
 
@@ -2192,7 +2194,7 @@ public string EmailAddress { get; set; }
 
 The email address of this receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#email_address MonitorActionGroup#email_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#email_address | MonitorActionGroup#email_address}
 
 ---
 
@@ -2206,7 +2208,7 @@ public string Name { get; set; }
 
 The name of the email receiver. Names must be unique (case-insensitive) across all receivers within an action group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -2220,7 +2222,7 @@ public bool|IResolvable UseCommonAlertSchema { get; set; }
 
 Enables or disables the common alert schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema MonitorActionGroup#use_common_alert_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema | MonitorActionGroup#use_common_alert_schema}
 
 ---
 
@@ -2264,7 +2266,7 @@ public string EventHubName { get; set; }
 
 The name of the specific Event Hub queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#event_hub_name MonitorActionGroup#event_hub_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#event_hub_name | MonitorActionGroup#event_hub_name}
 
 ---
 
@@ -2278,7 +2280,7 @@ public string EventHubNamespace { get; set; }
 
 The namespace name of the Event Hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#event_hub_namespace MonitorActionGroup#event_hub_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#event_hub_namespace | MonitorActionGroup#event_hub_namespace}
 
 ---
 
@@ -2292,7 +2294,7 @@ public string Name { get; set; }
 
 The name of the EventHub Receiver, must be unique within action group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -2306,7 +2308,7 @@ public string SubscriptionId { get; set; }
 
 The ID for the subscription containing this Event Hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#subscription_id MonitorActionGroup#subscription_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#subscription_id | MonitorActionGroup#subscription_id}
 
 ---
 
@@ -2320,7 +2322,7 @@ public string TenantId { get; set; }
 
 The Tenant ID for the subscription containing this Event Hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#tenant_id MonitorActionGroup#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#tenant_id | MonitorActionGroup#tenant_id}
 
 ---
 
@@ -2334,7 +2336,7 @@ public bool|IResolvable UseCommonAlertSchema { get; set; }
 
 Whether to use common alert schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema MonitorActionGroup#use_common_alert_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema | MonitorActionGroup#use_common_alert_schema}
 
 ---
 
@@ -2376,7 +2378,7 @@ public string ConnectionId { get; set; }
 
 The unique connection identifier of the ITSM connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#connection_id MonitorActionGroup#connection_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#connection_id | MonitorActionGroup#connection_id}
 
 ---
 
@@ -2390,7 +2392,7 @@ public string Name { get; set; }
 
 The name of the ITSM receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -2404,7 +2406,7 @@ public string Region { get; set; }
 
 The region of the workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#region MonitorActionGroup#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#region | MonitorActionGroup#region}
 
 ---
 
@@ -2420,7 +2422,7 @@ A JSON blob for the configurations of the ITSM action.
 
 CreateMultipleWorkItems option will be part of this blob as well.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#ticket_configuration MonitorActionGroup#ticket_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#ticket_configuration | MonitorActionGroup#ticket_configuration}
 
 ---
 
@@ -2434,7 +2436,7 @@ public string WorkspaceId { get; set; }
 
 The Azure Log Analytics Workspace ID where this connection is defined. Format is `<subscription id>|<workspace id>`, for example `00000000-0000-0000-0000-000000000000|00000000-0000-0000-0000-000000000000`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#workspace_id MonitorActionGroup#workspace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#workspace_id | MonitorActionGroup#workspace_id}
 
 ---
 
@@ -2474,7 +2476,7 @@ public string CallbackUrl { get; set; }
 
 The callback URL where HTTP request sent to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#callback_url MonitorActionGroup#callback_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#callback_url | MonitorActionGroup#callback_url}
 
 ---
 
@@ -2488,7 +2490,7 @@ public string Name { get; set; }
 
 The name of the Logic App receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -2502,7 +2504,7 @@ public string ResourceId { get; set; }
 
 The Azure resource ID of the Logic App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#resource_id MonitorActionGroup#resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#resource_id | MonitorActionGroup#resource_id}
 
 ---
 
@@ -2516,7 +2518,7 @@ public bool|IResolvable UseCommonAlertSchema { get; set; }
 
 Enables or disables the common alert schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema MonitorActionGroup#use_common_alert_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema | MonitorActionGroup#use_common_alert_schema}
 
 ---
 
@@ -2554,7 +2556,7 @@ public string CountryCode { get; set; }
 
 The country code of the SMS receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#country_code MonitorActionGroup#country_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#country_code | MonitorActionGroup#country_code}
 
 ---
 
@@ -2568,7 +2570,7 @@ public string Name { get; set; }
 
 The name of the SMS receiver. Names must be unique (case-insensitive) across all receivers within an action group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -2582,7 +2584,7 @@ public string PhoneNumber { get; set; }
 
 The phone number of the SMS receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#phone_number MonitorActionGroup#phone_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#phone_number | MonitorActionGroup#phone_number}
 
 ---
 
@@ -2605,10 +2607,10 @@ new MonitorActionGroupTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#create MonitorActionGroup#create}. |
-| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#delete MonitorActionGroup#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#read MonitorActionGroup#read}. |
-| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#update MonitorActionGroup#update}. |
+| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#create \| MonitorActionGroup#create}. |
+| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#delete \| MonitorActionGroup#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#read \| MonitorActionGroup#read}. |
+| <code><a href="#@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#update \| MonitorActionGroup#update}. |
 
 ---
 
@@ -2620,7 +2622,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#create MonitorActionGroup#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#create | MonitorActionGroup#create}.
 
 ---
 
@@ -2632,7 +2634,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#delete MonitorActionGroup#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#delete | MonitorActionGroup#delete}.
 
 ---
 
@@ -2644,7 +2646,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#read MonitorActionGroup#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#read | MonitorActionGroup#read}.
 
 ---
 
@@ -2656,7 +2658,7 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#update MonitorActionGroup#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#update | MonitorActionGroup#update}.
 
 ---
 
@@ -2694,7 +2696,7 @@ public string CountryCode { get; set; }
 
 The country code of the voice receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#country_code MonitorActionGroup#country_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#country_code | MonitorActionGroup#country_code}
 
 ---
 
@@ -2708,7 +2710,7 @@ public string Name { get; set; }
 
 The name of the voice receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -2722,7 +2724,7 @@ public string PhoneNumber { get; set; }
 
 The phone number of the voice receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#phone_number MonitorActionGroup#phone_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#phone_number | MonitorActionGroup#phone_number}
 
 ---
 
@@ -2762,7 +2764,7 @@ public string Name { get; set; }
 
 The name of the webhook receiver. Names must be unique (case-insensitive) across all receivers within an action group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name MonitorActionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#name | MonitorActionGroup#name}
 
 ---
 
@@ -2776,7 +2778,7 @@ public string ServiceUri { get; set; }
 
 The URI where webhooks should be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#service_uri MonitorActionGroup#service_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#service_uri | MonitorActionGroup#service_uri}
 
 ---
 
@@ -2790,7 +2792,7 @@ public MonitorActionGroupWebhookReceiverAadAuth AadAuth { get; set; }
 
 aad_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#aad_auth MonitorActionGroup#aad_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#aad_auth | MonitorActionGroup#aad_auth}
 
 ---
 
@@ -2804,7 +2806,7 @@ public bool|IResolvable UseCommonAlertSchema { get; set; }
 
 Enables or disables the common alert schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema MonitorActionGroup#use_common_alert_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#use_common_alert_schema | MonitorActionGroup#use_common_alert_schema}
 
 ---
 
@@ -2842,7 +2844,7 @@ public string ObjectId { get; set; }
 
 The webhook application object ID for AAD auth.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#object_id MonitorActionGroup#object_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#object_id | MonitorActionGroup#object_id}
 
 ---
 
@@ -2856,7 +2858,7 @@ public string IdentifierUri { get; set; }
 
 The identifier URI for AAD auth.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#identifier_uri MonitorActionGroup#identifier_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#identifier_uri | MonitorActionGroup#identifier_uri}
 
 ---
 
@@ -2870,13 +2872,15 @@ public string TenantId { get; set; }
 
 The tenant ID for AAD auth.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#tenant_id MonitorActionGroup#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_action_group#tenant_id | MonitorActionGroup#tenant_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MonitorActionGroupArmRoleReceiverList <a name="MonitorActionGroupArmRoleReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupArmRoleReceiverList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupArmRoleReceiverList.Initializer"></a>
 
@@ -3037,6 +3041,8 @@ public IResolvable|MonitorActionGroupArmRoleReceiver[] InternalValue { get; }
 
 
 ### MonitorActionGroupArmRoleReceiverOutputReference <a name="MonitorActionGroupArmRoleReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupArmRoleReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupArmRoleReceiverOutputReference.Initializer"></a>
 
@@ -3378,6 +3384,8 @@ public IResolvable|MonitorActionGroupArmRoleReceiver InternalValue { get; }
 
 ### MonitorActionGroupAutomationRunbookReceiverList <a name="MonitorActionGroupAutomationRunbookReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAutomationRunbookReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAutomationRunbookReceiverList.Initializer"></a>
 
 ```csharp
@@ -3537,6 +3545,8 @@ public IResolvable|MonitorActionGroupAutomationRunbookReceiver[] InternalValue {
 
 
 ### MonitorActionGroupAutomationRunbookReceiverOutputReference <a name="MonitorActionGroupAutomationRunbookReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAutomationRunbookReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAutomationRunbookReceiverOutputReference.Initializer"></a>
 
@@ -3966,6 +3976,8 @@ public IResolvable|MonitorActionGroupAutomationRunbookReceiver InternalValue { g
 
 ### MonitorActionGroupAzureAppPushReceiverList <a name="MonitorActionGroupAzureAppPushReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAzureAppPushReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAzureAppPushReceiverList.Initializer"></a>
 
 ```csharp
@@ -4125,6 +4137,8 @@ public IResolvable|MonitorActionGroupAzureAppPushReceiver[] InternalValue { get;
 
 
 ### MonitorActionGroupAzureAppPushReceiverOutputReference <a name="MonitorActionGroupAzureAppPushReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAzureAppPushReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAzureAppPushReceiverOutputReference.Initializer"></a>
 
@@ -4437,6 +4451,8 @@ public IResolvable|MonitorActionGroupAzureAppPushReceiver InternalValue { get; }
 
 ### MonitorActionGroupAzureFunctionReceiverList <a name="MonitorActionGroupAzureFunctionReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAzureFunctionReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAzureFunctionReceiverList.Initializer"></a>
 
 ```csharp
@@ -4596,6 +4612,8 @@ public IResolvable|MonitorActionGroupAzureFunctionReceiver[] InternalValue { get
 
 
 ### MonitorActionGroupAzureFunctionReceiverOutputReference <a name="MonitorActionGroupAzureFunctionReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAzureFunctionReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupAzureFunctionReceiverOutputReference.Initializer"></a>
 
@@ -4981,6 +4999,8 @@ public IResolvable|MonitorActionGroupAzureFunctionReceiver InternalValue { get; 
 
 ### MonitorActionGroupEmailReceiverList <a name="MonitorActionGroupEmailReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEmailReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEmailReceiverList.Initializer"></a>
 
 ```csharp
@@ -5140,6 +5160,8 @@ public IResolvable|MonitorActionGroupEmailReceiver[] InternalValue { get; }
 
 
 ### MonitorActionGroupEmailReceiverOutputReference <a name="MonitorActionGroupEmailReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEmailReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEmailReceiverOutputReference.Initializer"></a>
 
@@ -5481,6 +5503,8 @@ public IResolvable|MonitorActionGroupEmailReceiver InternalValue { get; }
 
 ### MonitorActionGroupEventHubReceiverList <a name="MonitorActionGroupEventHubReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEventHubReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEventHubReceiverList.Initializer"></a>
 
 ```csharp
@@ -5640,6 +5664,8 @@ public IResolvable|MonitorActionGroupEventHubReceiver[] InternalValue { get; }
 
 
 ### MonitorActionGroupEventHubReceiverOutputReference <a name="MonitorActionGroupEventHubReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEventHubReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupEventHubReceiverOutputReference.Initializer"></a>
 
@@ -6061,6 +6087,8 @@ public IResolvable|MonitorActionGroupEventHubReceiver InternalValue { get; }
 
 ### MonitorActionGroupItsmReceiverList <a name="MonitorActionGroupItsmReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupItsmReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupItsmReceiverList.Initializer"></a>
 
 ```csharp
@@ -6220,6 +6248,8 @@ public IResolvable|MonitorActionGroupItsmReceiver[] InternalValue { get; }
 
 
 ### MonitorActionGroupItsmReceiverOutputReference <a name="MonitorActionGroupItsmReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupItsmReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupItsmReceiverOutputReference.Initializer"></a>
 
@@ -6598,6 +6628,8 @@ public IResolvable|MonitorActionGroupItsmReceiver InternalValue { get; }
 
 ### MonitorActionGroupLogicAppReceiverList <a name="MonitorActionGroupLogicAppReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupLogicAppReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupLogicAppReceiverList.Initializer"></a>
 
 ```csharp
@@ -6757,6 +6789,8 @@ public IResolvable|MonitorActionGroupLogicAppReceiver[] InternalValue { get; }
 
 
 ### MonitorActionGroupLogicAppReceiverOutputReference <a name="MonitorActionGroupLogicAppReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupLogicAppReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupLogicAppReceiverOutputReference.Initializer"></a>
 
@@ -7120,6 +7154,8 @@ public IResolvable|MonitorActionGroupLogicAppReceiver InternalValue { get; }
 
 ### MonitorActionGroupSmsReceiverList <a name="MonitorActionGroupSmsReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupSmsReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupSmsReceiverList.Initializer"></a>
 
 ```csharp
@@ -7279,6 +7315,8 @@ public IResolvable|MonitorActionGroupSmsReceiver[] InternalValue { get; }
 
 
 ### MonitorActionGroupSmsReceiverOutputReference <a name="MonitorActionGroupSmsReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupSmsReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupSmsReceiverOutputReference.Initializer"></a>
 
@@ -7612,6 +7650,8 @@ public IResolvable|MonitorActionGroupSmsReceiver InternalValue { get; }
 
 
 ### MonitorActionGroupTimeoutsOutputReference <a name="MonitorActionGroupTimeoutsOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupTimeoutsOutputReference.Initializer"></a>
 
@@ -7978,6 +8018,8 @@ public IResolvable|MonitorActionGroupTimeouts InternalValue { get; }
 
 ### MonitorActionGroupVoiceReceiverList <a name="MonitorActionGroupVoiceReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupVoiceReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupVoiceReceiverList.Initializer"></a>
 
 ```csharp
@@ -8137,6 +8179,8 @@ public IResolvable|MonitorActionGroupVoiceReceiver[] InternalValue { get; }
 
 
 ### MonitorActionGroupVoiceReceiverOutputReference <a name="MonitorActionGroupVoiceReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupVoiceReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupVoiceReceiverOutputReference.Initializer"></a>
 
@@ -8471,6 +8515,8 @@ public IResolvable|MonitorActionGroupVoiceReceiver InternalValue { get; }
 
 ### MonitorActionGroupWebhookReceiverAadAuthOutputReference <a name="MonitorActionGroupWebhookReceiverAadAuthOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupWebhookReceiverAadAuthOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupWebhookReceiverAadAuthOutputReference.Initializer"></a>
 
 ```csharp
@@ -8800,6 +8846,8 @@ public MonitorActionGroupWebhookReceiverAadAuth InternalValue { get; }
 
 ### MonitorActionGroupWebhookReceiverList <a name="MonitorActionGroupWebhookReceiverList" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupWebhookReceiverList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupWebhookReceiverList.Initializer"></a>
 
 ```csharp
@@ -8959,6 +9007,8 @@ public IResolvable|MonitorActionGroupWebhookReceiver[] InternalValue { get; }
 
 
 ### MonitorActionGroupWebhookReceiverOutputReference <a name="MonitorActionGroupWebhookReceiverOutputReference" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupWebhookReceiverOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.monitorActionGroup.MonitorActionGroupWebhookReceiverOutputReference.Initializer"></a>
 

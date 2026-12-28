@@ -4,7 +4,9 @@
 
 ### AvailabilitySet <a name="AvailabilitySet" id="@cdktn/provider-azurerm.availabilitySet.AvailabilitySet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set azurerm_availability_set}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set | azurerm_availability_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.availabilitySet.AvailabilitySet.Initializer"></a>
 
@@ -586,7 +588,7 @@ The construct id used in the generated config for the AvailabilitySet to import.
 
 The id of the existing AvailabilitySet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1043,7 +1045,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/availabilityse
 | <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetConfig.property.location">Location</a></code> | <code>*string</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetConfig.property.name">Name</a></code> | <code>*string</code> | The name of the Availability Set. |
 | <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
-| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#id AvailabilitySet#id}. |
+| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#id \| AvailabilitySet#id}. |
 | <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetConfig.property.managed">Managed</a></code> | <code>interface{}</code> | Whether the Availability Set is managed. |
 | <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetConfig.property.platformFaultDomainCount">PlatformFaultDomainCount</a></code> | <code>*f64</code> | The number of fault domains that are used. |
 | <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetConfig.property.platformUpdateDomainCount">PlatformUpdateDomainCount</a></code> | <code>*f64</code> | The number of update domains that are used. |
@@ -1133,7 +1135,7 @@ Location *string
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#location AvailabilitySet#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#location | AvailabilitySet#location}
 
 ---
 
@@ -1147,7 +1149,7 @@ Name *string
 
 The name of the Availability Set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#name AvailabilitySet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#name | AvailabilitySet#name}
 
 ---
 
@@ -1161,7 +1163,7 @@ ResourceGroupName *string
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#resource_group_name AvailabilitySet#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#resource_group_name | AvailabilitySet#resource_group_name}
 
 ---
 
@@ -1173,7 +1175,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#id AvailabilitySet#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#id | AvailabilitySet#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1190,7 +1192,7 @@ Managed interface{}
 
 Whether the Availability Set is managed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#managed AvailabilitySet#managed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#managed | AvailabilitySet#managed}
 
 ---
 
@@ -1204,7 +1206,7 @@ PlatformFaultDomainCount *f64
 
 The number of fault domains that are used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#platform_fault_domain_count AvailabilitySet#platform_fault_domain_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#platform_fault_domain_count | AvailabilitySet#platform_fault_domain_count}
 
 ---
 
@@ -1218,7 +1220,7 @@ PlatformUpdateDomainCount *f64
 
 The number of update domains that are used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#platform_update_domain_count AvailabilitySet#platform_update_domain_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#platform_update_domain_count | AvailabilitySet#platform_update_domain_count}
 
 ---
 
@@ -1232,7 +1234,7 @@ ProximityPlacementGroupId *string
 
 The ID of the Proximity Placement Group to which this Virtual Machine should be assigned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#proximity_placement_group_id AvailabilitySet#proximity_placement_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#proximity_placement_group_id | AvailabilitySet#proximity_placement_group_id}
 
 ---
 
@@ -1246,7 +1248,7 @@ Tags *map[string]*string
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#tags AvailabilitySet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#tags | AvailabilitySet#tags}
 
 ---
 
@@ -1260,7 +1262,7 @@ Timeouts AvailabilitySetTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#timeouts AvailabilitySet#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#timeouts | AvailabilitySet#timeouts}
 
 ---
 
@@ -1283,10 +1285,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/availabilityse
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#create AvailabilitySet#create}. |
-| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#delete AvailabilitySet#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#read AvailabilitySet#read}. |
-| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#update AvailabilitySet#update}. |
+| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#create \| AvailabilitySet#create}. |
+| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#delete \| AvailabilitySet#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#read \| AvailabilitySet#read}. |
+| <code><a href="#@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#update \| AvailabilitySet#update}. |
 
 ---
 
@@ -1298,7 +1300,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#create AvailabilitySet#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#create | AvailabilitySet#create}.
 
 ---
 
@@ -1310,7 +1312,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#delete AvailabilitySet#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#delete | AvailabilitySet#delete}.
 
 ---
 
@@ -1322,7 +1324,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#read AvailabilitySet#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#read | AvailabilitySet#read}.
 
 ---
 
@@ -1334,13 +1336,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#update AvailabilitySet#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/availability_set#update | AvailabilitySet#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AvailabilitySetTimeoutsOutputReference <a name="AvailabilitySetTimeoutsOutputReference" id="@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.availabilitySet.AvailabilitySetTimeoutsOutputReference.Initializer"></a>
 

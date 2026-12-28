@@ -4,7 +4,9 @@
 
 ### RedisCache <a name="RedisCache" id="@cdktn/provider-azurerm.redisCache.RedisCache"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache azurerm_redis_cache}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache | azurerm_redis_cache}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.redisCache.RedisCache.Initializer"></a>
 
@@ -702,7 +704,7 @@ The construct id used in the generated config for the RedisCache to import.
 
 The id of the existing RedisCache that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1562,7 +1564,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/rediscache"
 | <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheConfig.property.resourceGroupName">ResourceGroupName</a></code> | <code>*string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheConfig.property.skuName">SkuName</a></code> | <code>*string</code> | The SKU of Redis to use. |
 | <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheConfig.property.accessKeysAuthenticationEnabled">AccessKeysAuthenticationEnabled</a></code> | <code>interface{}</code> | Whether access key authentication is enabled. `active_directory_authentication_enabled` must be set to `true` to disable access key authentication. |
-| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#id RedisCache#id}. |
+| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#id \| RedisCache#id}. |
 | <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheConfig.property.identity">Identity</a></code> | <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheIdentity">RedisCacheIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheConfig.property.minimumTlsVersion">MinimumTlsVersion</a></code> | <code>*string</code> | The minimum TLS version. |
 | <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheConfig.property.nonSslPortEnabled">NonSslPortEnabled</a></code> | <code>interface{}</code> | Enable the non-SSL port (6379) - disabled by default. |
@@ -1662,7 +1664,7 @@ Capacity *f64
 
 The size of the Redis Cache to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#capacity RedisCache#capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#capacity | RedisCache#capacity}
 
 ---
 
@@ -1676,7 +1678,7 @@ Family *string
 
 The SKU family/pricing group to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#family RedisCache#family}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#family | RedisCache#family}
 
 ---
 
@@ -1690,7 +1692,7 @@ Location *string
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#location RedisCache#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#location | RedisCache#location}
 
 ---
 
@@ -1704,7 +1706,7 @@ Name *string
 
 The name of the Redis instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#name RedisCache#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#name | RedisCache#name}
 
 ---
 
@@ -1718,7 +1720,7 @@ ResourceGroupName *string
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#resource_group_name RedisCache#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#resource_group_name | RedisCache#resource_group_name}
 
 ---
 
@@ -1732,7 +1734,7 @@ SkuName *string
 
 The SKU of Redis to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#sku_name RedisCache#sku_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#sku_name | RedisCache#sku_name}
 
 ---
 
@@ -1746,7 +1748,7 @@ AccessKeysAuthenticationEnabled interface{}
 
 Whether access key authentication is enabled. `active_directory_authentication_enabled` must be set to `true` to disable access key authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#access_keys_authentication_enabled RedisCache#access_keys_authentication_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#access_keys_authentication_enabled | RedisCache#access_keys_authentication_enabled}
 
 ---
 
@@ -1758,7 +1760,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#id RedisCache#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#id | RedisCache#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1775,7 +1777,7 @@ Identity RedisCacheIdentity
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#identity RedisCache#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#identity | RedisCache#identity}
 
 ---
 
@@ -1789,7 +1791,7 @@ MinimumTlsVersion *string
 
 The minimum TLS version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#minimum_tls_version RedisCache#minimum_tls_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#minimum_tls_version | RedisCache#minimum_tls_version}
 
 ---
 
@@ -1803,7 +1805,7 @@ NonSslPortEnabled interface{}
 
 Enable the non-SSL port (6379) - disabled by default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#non_ssl_port_enabled RedisCache#non_ssl_port_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#non_ssl_port_enabled | RedisCache#non_ssl_port_enabled}
 
 ---
 
@@ -1817,7 +1819,7 @@ PatchSchedule interface{}
 
 patch_schedule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#patch_schedule RedisCache#patch_schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#patch_schedule | RedisCache#patch_schedule}
 
 ---
 
@@ -1833,7 +1835,7 @@ The Static IP Address to assign to the Redis Cache when hosted inside the Virtua
 
 This argument implies the use of `subnet_id`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#private_static_ip_address RedisCache#private_static_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#private_static_ip_address | RedisCache#private_static_ip_address}
 
 ---
 
@@ -1849,7 +1851,7 @@ Whether public network access is allowed for this Redis Cache.
 
 `true` means this resource could be accessed by both public and Private Endpoint. `false` means only Private Endpoint access is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#public_network_access_enabled RedisCache#public_network_access_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#public_network_access_enabled | RedisCache#public_network_access_enabled}
 
 ---
 
@@ -1863,7 +1865,7 @@ RedisConfiguration RedisCacheRedisConfiguration
 
 redis_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#redis_configuration RedisCache#redis_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#redis_configuration | RedisCache#redis_configuration}
 
 ---
 
@@ -1877,7 +1879,7 @@ RedisVersion *string
 
 Redis version. Only major version needed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#redis_version RedisCache#redis_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#redis_version | RedisCache#redis_version}
 
 ---
 
@@ -1891,7 +1893,7 @@ ReplicasPerMaster *f64
 
 Amount of replicas to create per master for this Redis Cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#replicas_per_master RedisCache#replicas_per_master}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#replicas_per_master | RedisCache#replicas_per_master}
 
 ---
 
@@ -1907,7 +1909,7 @@ Amount of replicas to create per primary for this Redis Cache.
 
 If both `replicas_per_primary` and `replicas_per_master` are set, they need to be equal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#replicas_per_primary RedisCache#replicas_per_primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#replicas_per_primary | RedisCache#replicas_per_primary}
 
 ---
 
@@ -1921,7 +1923,7 @@ ShardCount *f64
 
 *Only available when using the Premium SKU* The number of Shards to create on the Redis Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#shard_count RedisCache#shard_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#shard_count | RedisCache#shard_count}
 
 ---
 
@@ -1937,7 +1939,7 @@ SubnetId *string
 
 This Subnet must only contain Azure Cache for Redis instances without any other type of resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#subnet_id RedisCache#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#subnet_id | RedisCache#subnet_id}
 
 ---
 
@@ -1951,7 +1953,7 @@ Tags *map[string]*string
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#tags RedisCache#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#tags | RedisCache#tags}
 
 ---
 
@@ -1965,7 +1967,7 @@ TenantSettings *map[string]*string
 
 A mapping of tenant settings to assign to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#tenant_settings RedisCache#tenant_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#tenant_settings | RedisCache#tenant_settings}
 
 ---
 
@@ -1979,7 +1981,7 @@ Timeouts RedisCacheTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#timeouts RedisCache#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#timeouts | RedisCache#timeouts}
 
 ---
 
@@ -1993,7 +1995,7 @@ Zones *[]*string
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#zones RedisCache#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#zones | RedisCache#zones}
 
 ---
 
@@ -2029,7 +2031,7 @@ Type *string
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#type RedisCache#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#type | RedisCache#type}
 
 ---
 
@@ -2043,7 +2045,7 @@ IdentityIds *[]*string
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#identity_ids RedisCache#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#identity_ids | RedisCache#identity_ids}
 
 ---
 
@@ -2081,7 +2083,7 @@ DayOfWeek *string
 
 The Weekday name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#day_of_week RedisCache#day_of_week}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#day_of_week | RedisCache#day_of_week}
 
 ---
 
@@ -2095,7 +2097,7 @@ MaintenanceWindow *string
 
 The ISO 8601 timespan which specifies the amount of time the Redis Cache can be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maintenance_window RedisCache#maintenance_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maintenance_window | RedisCache#maintenance_window}
 
 ---
 
@@ -2109,7 +2111,7 @@ StartHourUtc *f64
 
 The Start Hour for maintenance in UTC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#start_hour_utc RedisCache#start_hour_utc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#start_hour_utc | RedisCache#start_hour_utc}
 
 ---
 
@@ -2173,7 +2175,7 @@ ActiveDirectoryAuthenticationEnabled interface{}
 
 Enable Microsoft Entra (AAD) authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#active_directory_authentication_enabled RedisCache#active_directory_authentication_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#active_directory_authentication_enabled | RedisCache#active_directory_authentication_enabled}
 
 ---
 
@@ -2187,7 +2189,7 @@ AofBackupEnabled interface{}
 
 Enable or disable AOF persistence for this Redis Cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#aof_backup_enabled RedisCache#aof_backup_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#aof_backup_enabled | RedisCache#aof_backup_enabled}
 
 ---
 
@@ -2201,7 +2203,7 @@ AofStorageConnectionString0 *string
 
 First Storage Account connection string for AOF persistence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#aof_storage_connection_string_0 RedisCache#aof_storage_connection_string_0}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#aof_storage_connection_string_0 | RedisCache#aof_storage_connection_string_0}
 
 ---
 
@@ -2215,7 +2217,7 @@ AofStorageConnectionString1 *string
 
 Second Storage Account connection string for AOF persistence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#aof_storage_connection_string_1 RedisCache#aof_storage_connection_string_1}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#aof_storage_connection_string_1 | RedisCache#aof_storage_connection_string_1}
 
 ---
 
@@ -2229,7 +2231,7 @@ AuthenticationEnabled interface{}
 
 If set to `false`, the Redis instance will be accessible without authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#authentication_enabled RedisCache#authentication_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#authentication_enabled | RedisCache#authentication_enabled}
 
 ---
 
@@ -2243,7 +2245,7 @@ DataPersistenceAuthenticationMethod *string
 
 Preferred auth method to communicate to Storage Account used for data persistence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#data_persistence_authentication_method RedisCache#data_persistence_authentication_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#data_persistence_authentication_method | RedisCache#data_persistence_authentication_method}
 
 ---
 
@@ -2257,7 +2259,7 @@ MaxfragmentationmemoryReserved *f64
 
 Value in megabytes reserved to accommodate for memory fragmentation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maxfragmentationmemory_reserved RedisCache#maxfragmentationmemory_reserved}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maxfragmentationmemory_reserved | RedisCache#maxfragmentationmemory_reserved}
 
 ---
 
@@ -2271,7 +2273,7 @@ MaxmemoryDelta *f64
 
 The max-memory delta for this Redis instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maxmemory_delta RedisCache#maxmemory_delta}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maxmemory_delta | RedisCache#maxmemory_delta}
 
 ---
 
@@ -2285,7 +2287,7 @@ MaxmemoryPolicy *string
 
 How Redis will select what to remove when `maxmemory` is reached.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maxmemory_policy RedisCache#maxmemory_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maxmemory_policy | RedisCache#maxmemory_policy}
 
 ---
 
@@ -2299,7 +2301,7 @@ MaxmemoryReserved *f64
 
 Value in megabytes reserved for non-cache usage e.g. failover.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maxmemory_reserved RedisCache#maxmemory_reserved}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#maxmemory_reserved | RedisCache#maxmemory_reserved}
 
 ---
 
@@ -2315,7 +2317,7 @@ Keyspace notifications allows clients to subscribe to Pub/Sub channels to receiv
 
 [Reference](https://redis.io/topics/notifications#configuration).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#notify_keyspace_events RedisCache#notify_keyspace_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#notify_keyspace_events | RedisCache#notify_keyspace_events}
 
 ---
 
@@ -2329,7 +2331,7 @@ RdbBackupEnabled interface{}
 
 Whether Backup is Enabled. Only supported on Premium SKUs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#rdb_backup_enabled RedisCache#rdb_backup_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#rdb_backup_enabled | RedisCache#rdb_backup_enabled}
 
 ---
 
@@ -2343,7 +2345,7 @@ RdbBackupFrequency *f64
 
 The Backup Frequency in Minutes. Only supported on Premium SKUs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#rdb_backup_frequency RedisCache#rdb_backup_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#rdb_backup_frequency | RedisCache#rdb_backup_frequency}
 
 ---
 
@@ -2357,7 +2359,7 @@ RdbBackupMaxSnapshotCount *f64
 
 The maximum number of snapshots to create as a backup. Only supported for Premium SKUs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#rdb_backup_max_snapshot_count RedisCache#rdb_backup_max_snapshot_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#rdb_backup_max_snapshot_count | RedisCache#rdb_backup_max_snapshot_count}
 
 ---
 
@@ -2371,7 +2373,7 @@ RdbStorageConnectionString *string
 
 The Connection String to the Storage Account. Only supported for Premium SKUs. In the format: `DefaultEndpointsProtocol=https;BlobEndpoint=${azurerm_storage_account.example.primary_blob_endpoint};AccountName=${azurerm_storage_account.example.name};AccountKey=${azurerm_storage_account.example.primary_access_key}`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#rdb_storage_connection_string RedisCache#rdb_storage_connection_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#rdb_storage_connection_string | RedisCache#rdb_storage_connection_string}
 
 ---
 
@@ -2385,7 +2387,7 @@ StorageAccountSubscriptionId *string
 
 The ID of the Subscription containing the Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#storage_account_subscription_id RedisCache#storage_account_subscription_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#storage_account_subscription_id | RedisCache#storage_account_subscription_id}
 
 ---
 
@@ -2408,10 +2410,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/rediscache"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#create RedisCache#create}. |
-| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#delete RedisCache#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#read RedisCache#read}. |
-| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#update RedisCache#update}. |
+| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#create \| RedisCache#create}. |
+| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#delete \| RedisCache#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#read \| RedisCache#read}. |
+| <code><a href="#@cdktn/provider-azurerm.redisCache.RedisCacheTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#update \| RedisCache#update}. |
 
 ---
 
@@ -2423,7 +2425,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#create RedisCache#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#create | RedisCache#create}.
 
 ---
 
@@ -2435,7 +2437,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#delete RedisCache#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#delete | RedisCache#delete}.
 
 ---
 
@@ -2447,7 +2449,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#read RedisCache#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#read | RedisCache#read}.
 
 ---
 
@@ -2459,13 +2461,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#update RedisCache#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redis_cache#update | RedisCache#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RedisCacheIdentityOutputReference <a name="RedisCacheIdentityOutputReference" id="@cdktn/provider-azurerm.redisCache.RedisCacheIdentityOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.redisCache.RedisCacheIdentityOutputReference.Initializer"></a>
 
@@ -2789,6 +2793,8 @@ func InternalValue() RedisCacheIdentity
 
 ### RedisCachePatchScheduleList <a name="RedisCachePatchScheduleList" id="@cdktn/provider-azurerm.redisCache.RedisCachePatchScheduleList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.redisCache.RedisCachePatchScheduleList.Initializer"></a>
 
 ```go
@@ -2948,6 +2954,8 @@ func InternalValue() interface{}
 
 
 ### RedisCachePatchScheduleOutputReference <a name="RedisCachePatchScheduleOutputReference" id="@cdktn/provider-azurerm.redisCache.RedisCachePatchScheduleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.redisCache.RedisCachePatchScheduleOutputReference.Initializer"></a>
 
@@ -3295,6 +3303,8 @@ func InternalValue() interface{}
 
 
 ### RedisCacheRedisConfigurationOutputReference <a name="RedisCacheRedisConfigurationOutputReference" id="@cdktn/provider-azurerm.redisCache.RedisCacheRedisConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.redisCache.RedisCacheRedisConfigurationOutputReference.Initializer"></a>
 
@@ -4019,6 +4029,8 @@ func InternalValue() RedisCacheRedisConfiguration
 
 
 ### RedisCacheTimeoutsOutputReference <a name="RedisCacheTimeoutsOutputReference" id="@cdktn/provider-azurerm.redisCache.RedisCacheTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.redisCache.RedisCacheTimeoutsOutputReference.Initializer"></a>
 

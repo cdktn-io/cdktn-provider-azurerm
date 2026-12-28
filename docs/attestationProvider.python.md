@@ -4,7 +4,9 @@
 
 ### AttestationProvider <a name="AttestationProvider" id="@cdktn/provider-azurerm.attestationProvider.AttestationProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider azurerm_attestation_provider}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider | azurerm_attestation_provider}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.attestationProvider.AttestationProvider.Initializer"></a>
 
@@ -49,7 +51,7 @@ attestationProvider.AttestationProvider(
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProvider.Initializer.parameter.location">location</a></code> | <code>str</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProvider.Initializer.parameter.name">name</a></code> | <code>str</code> | The name which should be used for this Attestation Provider. |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProvider.Initializer.parameter.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
-| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProvider.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#id AttestationProvider#id}. |
+| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProvider.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#id \| AttestationProvider#id}. |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProvider.Initializer.parameter.openEnclavePolicyBase64">open_enclave_policy_base64</a></code> | <code>str</code> | The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy. |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProvider.Initializer.parameter.policySigningCertificateData">policy_signing_certificate_data</a></code> | <code>str</code> | A valid X.509 certificate (Section 4 of [RFC4648](https://tools.ietf.org/html/rfc4648)). |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProvider.Initializer.parameter.sevSnpPolicyBase64">sev_snp_policy_base64</a></code> | <code>str</code> | The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy. |
@@ -126,7 +128,7 @@ Must be unique amongst siblings in the same scope
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#location AttestationProvider#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#location | AttestationProvider#location}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name which should be used for this Attestation Provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#name AttestationProvider#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#name | AttestationProvider#name}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#resource_group_name AttestationProvider#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#resource_group_name | AttestationProvider#resource_group_name}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#id AttestationProvider#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#id | AttestationProvider#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -167,7 +169,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#open_enclave_policy_base64 AttestationProvider#open_enclave_policy_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#open_enclave_policy_base64 | AttestationProvider#open_enclave_policy_base64}
 
 ---
 
@@ -177,7 +179,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A valid X.509 certificate (Section 4 of [RFC4648](https://tools.ietf.org/html/rfc4648)).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#policy_signing_certificate_data AttestationProvider#policy_signing_certificate_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#policy_signing_certificate_data | AttestationProvider#policy_signing_certificate_data}
 
 ---
 
@@ -187,7 +189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#sev_snp_policy_base64 AttestationProvider#sev_snp_policy_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#sev_snp_policy_base64 | AttestationProvider#sev_snp_policy_base64}
 
 ---
 
@@ -197,7 +199,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#sgx_enclave_policy_base64 AttestationProvider#sgx_enclave_policy_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#sgx_enclave_policy_base64 | AttestationProvider#sgx_enclave_policy_base64}
 
 ---
 
@@ -207,7 +209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#tags AttestationProvider#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#tags | AttestationProvider#tags}
 
 ---
 
@@ -217,7 +219,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#timeouts AttestationProvider#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#timeouts | AttestationProvider#timeouts}
 
 ---
 
@@ -227,7 +229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#tpm_policy_base64 AttestationProvider#tpm_policy_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#tpm_policy_base64 | AttestationProvider#tpm_policy_base64}
 
 ---
 
@@ -673,7 +675,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#create AttestationProvider#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#create | AttestationProvider#create}.
 
 ---
 
@@ -681,7 +683,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#delete AttestationProvider#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#delete | AttestationProvider#delete}.
 
 ---
 
@@ -689,7 +691,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#read AttestationProvider#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#read | AttestationProvider#read}.
 
 ---
 
@@ -697,7 +699,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#update AttestationProvider#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#update | AttestationProvider#update}.
 
 ---
 
@@ -863,7 +865,7 @@ The construct id used in the generated config for the AttestationProvider to imp
 
 The id of the existing AttestationProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1365,7 +1367,7 @@ attestationProvider.AttestationProviderConfig(
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderConfig.property.location">location</a></code> | <code>str</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderConfig.property.name">name</a></code> | <code>str</code> | The name which should be used for this Attestation Provider. |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderConfig.property.resourceGroupName">resource_group_name</a></code> | <code>str</code> | The name of the resource group in which to create the resource. |
-| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#id AttestationProvider#id}. |
+| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#id \| AttestationProvider#id}. |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderConfig.property.openEnclavePolicyBase64">open_enclave_policy_base64</a></code> | <code>str</code> | The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy. |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderConfig.property.policySigningCertificateData">policy_signing_certificate_data</a></code> | <code>str</code> | A valid X.509 certificate (Section 4 of [RFC4648](https://tools.ietf.org/html/rfc4648)). |
 | <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderConfig.property.sevSnpPolicyBase64">sev_snp_policy_base64</a></code> | <code>str</code> | The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy. |
@@ -1456,7 +1458,7 @@ location: str
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#location AttestationProvider#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#location | AttestationProvider#location}
 
 ---
 
@@ -1470,7 +1472,7 @@ name: str
 
 The name which should be used for this Attestation Provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#name AttestationProvider#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#name | AttestationProvider#name}
 
 ---
 
@@ -1484,7 +1486,7 @@ resource_group_name: str
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#resource_group_name AttestationProvider#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#resource_group_name | AttestationProvider#resource_group_name}
 
 ---
 
@@ -1496,7 +1498,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#id AttestationProvider#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#id | AttestationProvider#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1513,7 +1515,7 @@ open_enclave_policy_base64: str
 
 The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#open_enclave_policy_base64 AttestationProvider#open_enclave_policy_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#open_enclave_policy_base64 | AttestationProvider#open_enclave_policy_base64}
 
 ---
 
@@ -1527,7 +1529,7 @@ policy_signing_certificate_data: str
 
 A valid X.509 certificate (Section 4 of [RFC4648](https://tools.ietf.org/html/rfc4648)).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#policy_signing_certificate_data AttestationProvider#policy_signing_certificate_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#policy_signing_certificate_data | AttestationProvider#policy_signing_certificate_data}
 
 ---
 
@@ -1541,7 +1543,7 @@ sev_snp_policy_base64: str
 
 The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#sev_snp_policy_base64 AttestationProvider#sev_snp_policy_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#sev_snp_policy_base64 | AttestationProvider#sev_snp_policy_base64}
 
 ---
 
@@ -1555,7 +1557,7 @@ sgx_enclave_policy_base64: str
 
 The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#sgx_enclave_policy_base64 AttestationProvider#sgx_enclave_policy_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#sgx_enclave_policy_base64 | AttestationProvider#sgx_enclave_policy_base64}
 
 ---
 
@@ -1569,7 +1571,7 @@ tags: typing.Mapping[str]
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#tags AttestationProvider#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#tags | AttestationProvider#tags}
 
 ---
 
@@ -1583,7 +1585,7 @@ timeouts: AttestationProviderTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#timeouts AttestationProvider#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#timeouts | AttestationProvider#timeouts}
 
 ---
 
@@ -1597,7 +1599,7 @@ tpm_policy_base64: str
 
 The base64 URI Encoded RFC 7519 JWT that should be used for the Attestation Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#tpm_policy_base64 AttestationProvider#tpm_policy_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#tpm_policy_base64 | AttestationProvider#tpm_policy_base64}
 
 ---
 
@@ -1620,10 +1622,10 @@ attestationProvider.AttestationProviderTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#create AttestationProvider#create}. |
-| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#delete AttestationProvider#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#read AttestationProvider#read}. |
-| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#update AttestationProvider#update}. |
+| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#create \| AttestationProvider#create}. |
+| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#delete \| AttestationProvider#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#read \| AttestationProvider#read}. |
+| <code><a href="#@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#update \| AttestationProvider#update}. |
 
 ---
 
@@ -1635,7 +1637,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#create AttestationProvider#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#create | AttestationProvider#create}.
 
 ---
 
@@ -1647,7 +1649,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#delete AttestationProvider#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#delete | AttestationProvider#delete}.
 
 ---
 
@@ -1659,7 +1661,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#read AttestationProvider#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#read | AttestationProvider#read}.
 
 ---
 
@@ -1671,13 +1673,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#update AttestationProvider#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/attestation_provider#update | AttestationProvider#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AttestationProviderTimeoutsOutputReference <a name="AttestationProviderTimeoutsOutputReference" id="@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.attestationProvider.AttestationProviderTimeoutsOutputReference.Initializer"></a>
 

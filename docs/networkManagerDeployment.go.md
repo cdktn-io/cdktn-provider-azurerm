@@ -4,7 +4,9 @@
 
 ### NetworkManagerDeployment <a name="NetworkManagerDeployment" id="@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeployment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment azurerm_network_manager_deployment}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment | azurerm_network_manager_deployment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeployment.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the NetworkManagerDeployment t
 
 The id of the existing NetworkManagerDeployment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -947,7 +949,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/networkmanager
 | <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentConfig.property.location">Location</a></code> | <code>*string</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentConfig.property.networkManagerId">NetworkManagerId</a></code> | <code>*string</code> | The ID of the Network Manager. |
 | <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentConfig.property.scopeAccess">ScopeAccess</a></code> | <code>*string</code> | The configuration deployment type. |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#id NetworkManagerDeployment#id}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#id \| NetworkManagerDeployment#id}. |
 | <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeouts">NetworkManagerDeploymentTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentConfig.property.triggers">Triggers</a></code> | <code>*map[string]*string</code> | A mapping of key-value pairs that can be used to keep the deployment up with the Network Manager configurations and rules. |
 
@@ -1033,7 +1035,7 @@ ConfigurationIds *[]*string
 
 A list of Network Manager Configuration IDs which should be aligned with `scope_access`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#configuration_ids NetworkManagerDeployment#configuration_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#configuration_ids | NetworkManagerDeployment#configuration_ids}
 
 ---
 
@@ -1047,7 +1049,7 @@ Location *string
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#location NetworkManagerDeployment#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#location | NetworkManagerDeployment#location}
 
 ---
 
@@ -1061,7 +1063,7 @@ NetworkManagerId *string
 
 The ID of the Network Manager.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#network_manager_id NetworkManagerDeployment#network_manager_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#network_manager_id | NetworkManagerDeployment#network_manager_id}
 
 ---
 
@@ -1075,7 +1077,7 @@ ScopeAccess *string
 
 The configuration deployment type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#scope_access NetworkManagerDeployment#scope_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#scope_access | NetworkManagerDeployment#scope_access}
 
 ---
 
@@ -1087,7 +1089,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#id NetworkManagerDeployment#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#id | NetworkManagerDeployment#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1104,7 +1106,7 @@ Timeouts NetworkManagerDeploymentTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#timeouts NetworkManagerDeployment#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#timeouts | NetworkManagerDeployment#timeouts}
 
 ---
 
@@ -1118,7 +1120,7 @@ Triggers *map[string]*string
 
 A mapping of key-value pairs that can be used to keep the deployment up with the Network Manager configurations and rules.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#triggers NetworkManagerDeployment#triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#triggers | NetworkManagerDeployment#triggers}
 
 ---
 
@@ -1141,10 +1143,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/networkmanager
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#create NetworkManagerDeployment#create}. |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#delete NetworkManagerDeployment#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#read NetworkManagerDeployment#read}. |
-| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#update NetworkManagerDeployment#update}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#create \| NetworkManagerDeployment#create}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#delete \| NetworkManagerDeployment#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#read \| NetworkManagerDeployment#read}. |
+| <code><a href="#@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#update \| NetworkManagerDeployment#update}. |
 
 ---
 
@@ -1156,7 +1158,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#create NetworkManagerDeployment#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#create | NetworkManagerDeployment#create}.
 
 ---
 
@@ -1168,7 +1170,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#delete NetworkManagerDeployment#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#delete | NetworkManagerDeployment#delete}.
 
 ---
 
@@ -1180,7 +1182,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#read NetworkManagerDeployment#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#read | NetworkManagerDeployment#read}.
 
 ---
 
@@ -1192,13 +1194,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#update NetworkManagerDeployment#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_deployment#update | NetworkManagerDeployment#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkManagerDeploymentTimeoutsOutputReference <a name="NetworkManagerDeploymentTimeoutsOutputReference" id="@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.networkManagerDeployment.NetworkManagerDeploymentTimeoutsOutputReference.Initializer"></a>
 

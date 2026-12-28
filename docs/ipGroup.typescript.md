@@ -4,7 +4,9 @@
 
 ### IpGroup <a name="IpGroup" id="@cdktn/provider-azurerm.ipGroup.IpGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group azurerm_ip_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group | azurerm_ip_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.ipGroup.IpGroup.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the IpGroup to import.
 
 The id of the existing IpGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -961,7 +963,7 @@ const ipGroupConfig: ipGroup.IpGroupConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupConfig.property.name">name</a></code> | <code>string</code> | The name of the IP group. |
 | <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupConfig.property.cidrs">cidrs</a></code> | <code>string[]</code> | A list of CIDRs or IP addresses. |
-| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#id IpGroup#id}. |
+| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#id \| IpGroup#id}. |
 | <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupTimeouts">IpGroupTimeouts</a></code> | timeouts block. |
 
@@ -1047,7 +1049,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#location IpGroup#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#location | IpGroup#location}
 
 ---
 
@@ -1061,7 +1063,7 @@ public readonly name: string;
 
 The name of the IP group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#name IpGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#name | IpGroup#name}
 
 ---
 
@@ -1075,7 +1077,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#resource_group_name IpGroup#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#resource_group_name | IpGroup#resource_group_name}
 
 ---
 
@@ -1089,7 +1091,7 @@ public readonly cidrs: string[];
 
 A list of CIDRs or IP addresses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#cidrs IpGroup#cidrs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#cidrs | IpGroup#cidrs}
 
 ---
 
@@ -1101,7 +1103,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#id IpGroup#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#id | IpGroup#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1118,7 +1120,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#tags IpGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#tags | IpGroup#tags}
 
 ---
 
@@ -1132,7 +1134,7 @@ public readonly timeouts: IpGroupTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#timeouts IpGroup#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#timeouts | IpGroup#timeouts}
 
 ---
 
@@ -1150,10 +1152,10 @@ const ipGroupTimeouts: ipGroup.IpGroupTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#create IpGroup#create}. |
-| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#delete IpGroup#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#read IpGroup#read}. |
-| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#update IpGroup#update}. |
+| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#create \| IpGroup#create}. |
+| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#delete \| IpGroup#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#read \| IpGroup#read}. |
+| <code><a href="#@cdktn/provider-azurerm.ipGroup.IpGroupTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#update \| IpGroup#update}. |
 
 ---
 
@@ -1165,7 +1167,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#create IpGroup#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#create | IpGroup#create}.
 
 ---
 
@@ -1177,7 +1179,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#delete IpGroup#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#delete | IpGroup#delete}.
 
 ---
 
@@ -1189,7 +1191,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#read IpGroup#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#read | IpGroup#read}.
 
 ---
 
@@ -1201,13 +1203,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#update IpGroup#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group#update | IpGroup#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IpGroupTimeoutsOutputReference <a name="IpGroupTimeoutsOutputReference" id="@cdktn/provider-azurerm.ipGroup.IpGroupTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.ipGroup.IpGroupTimeoutsOutputReference.Initializer"></a>
 

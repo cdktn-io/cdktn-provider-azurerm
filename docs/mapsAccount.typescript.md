@@ -4,7 +4,9 @@
 
 ### MapsAccount <a name="MapsAccount" id="@cdktn/provider-azurerm.mapsAccount.MapsAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account azurerm_maps_account}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account | azurerm_maps_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mapsAccount.MapsAccount.Initializer"></a>
 
@@ -625,7 +627,7 @@ The construct id used in the generated config for the MapsAccount to import.
 
 The id of the existing MapsAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1122,7 +1124,7 @@ const mapsAccountConfig: mapsAccount.MapsAccountConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountConfig.property.skuName">skuName</a></code> | <code>string</code> | The SKU of the Azure Maps Account. |
 | <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountConfig.property.cors">cors</a></code> | <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountCors">MapsAccountCors</a></code> | cors block. |
 | <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountConfig.property.dataStore">dataStore</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountDataStore">MapsAccountDataStore</a>[]</code> | data_store block. |
-| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#id MapsAccount#id}. |
+| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#id \| MapsAccount#id}. |
 | <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountConfig.property.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountIdentity">MapsAccountIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountConfig.property.localAuthenticationEnabled">localAuthenticationEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether local authentication is enabled for this Azure Maps Account. |
 | <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
@@ -1210,7 +1212,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#location MapsAccount#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#location | MapsAccount#location}
 
 ---
 
@@ -1224,7 +1226,7 @@ public readonly name: string;
 
 The name of the Azure Maps Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#name MapsAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#name | MapsAccount#name}
 
 ---
 
@@ -1238,7 +1240,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#resource_group_name MapsAccount#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#resource_group_name | MapsAccount#resource_group_name}
 
 ---
 
@@ -1252,7 +1254,7 @@ public readonly skuName: string;
 
 The SKU of the Azure Maps Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#sku_name MapsAccount#sku_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#sku_name | MapsAccount#sku_name}
 
 ---
 
@@ -1266,7 +1268,7 @@ public readonly cors: MapsAccountCors;
 
 cors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#cors MapsAccount#cors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#cors | MapsAccount#cors}
 
 ---
 
@@ -1280,7 +1282,7 @@ public readonly dataStore: IResolvable | MapsAccountDataStore[];
 
 data_store block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#data_store MapsAccount#data_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#data_store | MapsAccount#data_store}
 
 ---
 
@@ -1292,7 +1294,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#id MapsAccount#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#id | MapsAccount#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1309,7 +1311,7 @@ public readonly identity: MapsAccountIdentity;
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#identity MapsAccount#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#identity | MapsAccount#identity}
 
 ---
 
@@ -1325,7 +1327,7 @@ Whether local authentication is enabled for this Azure Maps Account.
 
 When `false`, all authentication to the Azure Maps data-plane REST API is disabled, except Azure AD authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#local_authentication_enabled MapsAccount#local_authentication_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#local_authentication_enabled | MapsAccount#local_authentication_enabled}
 
 ---
 
@@ -1339,7 +1341,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#tags MapsAccount#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#tags | MapsAccount#tags}
 
 ---
 
@@ -1353,7 +1355,7 @@ public readonly timeouts: MapsAccountTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#timeouts MapsAccount#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#timeouts | MapsAccount#timeouts}
 
 ---
 
@@ -1385,7 +1387,7 @@ public readonly allowedOrigins: string[];
 
 A list of origins that should be allowed to make cross-origin calls.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#allowed_origins MapsAccount#allowed_origins}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#allowed_origins | MapsAccount#allowed_origins}
 
 ---
 
@@ -1418,7 +1420,7 @@ public readonly uniqueName: string;
 
 The name given to the linked Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#unique_name MapsAccount#unique_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#unique_name | MapsAccount#unique_name}
 
 ---
 
@@ -1432,7 +1434,7 @@ public readonly storageAccountId: string;
 
 The ID of the Storage Account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#storage_account_id MapsAccount#storage_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#storage_account_id | MapsAccount#storage_account_id}
 
 ---
 
@@ -1465,7 +1467,7 @@ public readonly type: string;
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#type MapsAccount#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#type | MapsAccount#type}
 
 ---
 
@@ -1479,7 +1481,7 @@ public readonly identityIds: string[];
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#identity_ids MapsAccount#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#identity_ids | MapsAccount#identity_ids}
 
 ---
 
@@ -1497,10 +1499,10 @@ const mapsAccountTimeouts: mapsAccount.MapsAccountTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#create MapsAccount#create}. |
-| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#delete MapsAccount#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#read MapsAccount#read}. |
-| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#update MapsAccount#update}. |
+| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#create \| MapsAccount#create}. |
+| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#delete \| MapsAccount#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#read \| MapsAccount#read}. |
+| <code><a href="#@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#update \| MapsAccount#update}. |
 
 ---
 
@@ -1512,7 +1514,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#create MapsAccount#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#create | MapsAccount#create}.
 
 ---
 
@@ -1524,7 +1526,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#delete MapsAccount#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#delete | MapsAccount#delete}.
 
 ---
 
@@ -1536,7 +1538,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#read MapsAccount#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#read | MapsAccount#read}.
 
 ---
 
@@ -1548,13 +1550,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#update MapsAccount#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#update | MapsAccount#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MapsAccountCorsOutputReference <a name="MapsAccountCorsOutputReference" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountCorsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountCorsOutputReference.Initializer"></a>
 
@@ -1827,6 +1831,8 @@ public readonly internalValue: MapsAccountCors;
 
 ### MapsAccountDataStoreList <a name="MapsAccountDataStoreList" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountDataStoreList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountDataStoreList.Initializer"></a>
 
 ```typescript
@@ -1986,6 +1992,8 @@ public readonly internalValue: IResolvable | MapsAccountDataStore[];
 
 
 ### MapsAccountDataStoreOutputReference <a name="MapsAccountDataStoreOutputReference" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountDataStoreOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountDataStoreOutputReference.Initializer"></a>
 
@@ -2304,6 +2312,8 @@ public readonly internalValue: IResolvable | MapsAccountDataStore;
 
 
 ### MapsAccountIdentityOutputReference <a name="MapsAccountIdentityOutputReference" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountIdentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountIdentityOutputReference.Initializer"></a>
 
@@ -2626,6 +2636,8 @@ public readonly internalValue: MapsAccountIdentity;
 
 
 ### MapsAccountTimeoutsOutputReference <a name="MapsAccountTimeoutsOutputReference" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mapsAccount.MapsAccountTimeoutsOutputReference.Initializer"></a>
 

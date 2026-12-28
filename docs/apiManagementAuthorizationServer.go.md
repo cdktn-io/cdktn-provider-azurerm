@@ -4,7 +4,9 @@
 
 ### ApiManagementAuthorizationServer <a name="ApiManagementAuthorizationServer" id="@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServer"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server azurerm_api_management_authorization_server}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server | azurerm_api_management_authorization_server}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServer.Initializer"></a>
 
@@ -634,7 +636,7 @@ The construct id used in the generated config for the ApiManagementAuthorization
 
 The id of the existing ApiManagementAuthorizationServer that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1341,7 +1343,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/apimanagementa
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.apiManagementName">ApiManagementName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#api_management_name ApiManagementAuthorizationServer#api_management_name}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.apiManagementName">ApiManagementName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#api_management_name \| ApiManagementAuthorizationServer#api_management_name}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.authorizationEndpoint">AuthorizationEndpoint</a></code> | <code>*string</code> | The OAuth Authorization Endpoint. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.authorizationMethods">AuthorizationMethods</a></code> | <code>*[]*string</code> | The HTTP Verbs supported by the Authorization Endpoint. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.clientId">ClientId</a></code> | <code>*string</code> | The Client/App ID registered with this Authorization Server. |
@@ -1355,7 +1357,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/apimanagementa
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.clientSecret">ClientSecret</a></code> | <code>*string</code> | The Client/App Secret registered with this Authorization Server. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.defaultScope">DefaultScope</a></code> | <code>*string</code> | The Default Scope used when requesting an Access Token, specified as a string containing space-delimited values. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.description">Description</a></code> | <code>*string</code> | A description of the Authorization Server, which may contain HTML formatting tags. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#id ApiManagementAuthorizationServer#id}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#id \| ApiManagementAuthorizationServer#id}. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.resourceOwnerPassword">ResourceOwnerPassword</a></code> | <code>*string</code> | The password associated with the Resource Owner. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.resourceOwnerUsername">ResourceOwnerUsername</a></code> | <code>*string</code> | The username associated with the Resource Owner. |
 | <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerConfig.property.supportState">SupportState</a></code> | <code>interface{}</code> | Whether this Authorization Server supports State. |
@@ -1443,7 +1445,7 @@ ApiManagementName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#api_management_name ApiManagementAuthorizationServer#api_management_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#api_management_name | ApiManagementAuthorizationServer#api_management_name}.
 
 ---
 
@@ -1457,7 +1459,7 @@ AuthorizationEndpoint *string
 
 The OAuth Authorization Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#authorization_endpoint ApiManagementAuthorizationServer#authorization_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#authorization_endpoint | ApiManagementAuthorizationServer#authorization_endpoint}
 
 ---
 
@@ -1471,7 +1473,7 @@ AuthorizationMethods *[]*string
 
 The HTTP Verbs supported by the Authorization Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#authorization_methods ApiManagementAuthorizationServer#authorization_methods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#authorization_methods | ApiManagementAuthorizationServer#authorization_methods}
 
 ---
 
@@ -1485,7 +1487,7 @@ ClientId *string
 
 The Client/App ID registered with this Authorization Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#client_id ApiManagementAuthorizationServer#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#client_id | ApiManagementAuthorizationServer#client_id}
 
 ---
 
@@ -1499,7 +1501,7 @@ ClientRegistrationEndpoint *string
 
 The URI of page where Client/App Registration is performed for this Authorization Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#client_registration_endpoint ApiManagementAuthorizationServer#client_registration_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#client_registration_endpoint | ApiManagementAuthorizationServer#client_registration_endpoint}
 
 ---
 
@@ -1513,7 +1515,7 @@ DisplayName *string
 
 The user-friendly name of this Authorization Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#display_name ApiManagementAuthorizationServer#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#display_name | ApiManagementAuthorizationServer#display_name}
 
 ---
 
@@ -1527,7 +1529,7 @@ GrantTypes *[]*string
 
 Form of Authorization Grants required when requesting an Access Token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#grant_types ApiManagementAuthorizationServer#grant_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#grant_types | ApiManagementAuthorizationServer#grant_types}
 
 ---
 
@@ -1541,7 +1543,7 @@ Name *string
 
 The name of this Authorization Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#name ApiManagementAuthorizationServer#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#name | ApiManagementAuthorizationServer#name}
 
 ---
 
@@ -1555,7 +1557,7 @@ ResourceGroupName *string
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#resource_group_name ApiManagementAuthorizationServer#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#resource_group_name | ApiManagementAuthorizationServer#resource_group_name}
 
 ---
 
@@ -1569,7 +1571,7 @@ BearerTokenSendingMethods *[]*string
 
 The mechanism by which Access Tokens are passed to the API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#bearer_token_sending_methods ApiManagementAuthorizationServer#bearer_token_sending_methods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#bearer_token_sending_methods | ApiManagementAuthorizationServer#bearer_token_sending_methods}
 
 ---
 
@@ -1583,7 +1585,7 @@ ClientAuthenticationMethod *[]*string
 
 The Authentication Methods supported by the Token endpoint of this Authorization Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#client_authentication_method ApiManagementAuthorizationServer#client_authentication_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#client_authentication_method | ApiManagementAuthorizationServer#client_authentication_method}
 
 ---
 
@@ -1597,7 +1599,7 @@ ClientSecret *string
 
 The Client/App Secret registered with this Authorization Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#client_secret ApiManagementAuthorizationServer#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#client_secret | ApiManagementAuthorizationServer#client_secret}
 
 ---
 
@@ -1611,7 +1613,7 @@ DefaultScope *string
 
 The Default Scope used when requesting an Access Token, specified as a string containing space-delimited values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#default_scope ApiManagementAuthorizationServer#default_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#default_scope | ApiManagementAuthorizationServer#default_scope}
 
 ---
 
@@ -1625,7 +1627,7 @@ Description *string
 
 A description of the Authorization Server, which may contain HTML formatting tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#description ApiManagementAuthorizationServer#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#description | ApiManagementAuthorizationServer#description}
 
 ---
 
@@ -1637,7 +1639,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#id ApiManagementAuthorizationServer#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#id | ApiManagementAuthorizationServer#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1654,7 +1656,7 @@ ResourceOwnerPassword *string
 
 The password associated with the Resource Owner.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#resource_owner_password ApiManagementAuthorizationServer#resource_owner_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#resource_owner_password | ApiManagementAuthorizationServer#resource_owner_password}
 
 ---
 
@@ -1668,7 +1670,7 @@ ResourceOwnerUsername *string
 
 The username associated with the Resource Owner.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#resource_owner_username ApiManagementAuthorizationServer#resource_owner_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#resource_owner_username | ApiManagementAuthorizationServer#resource_owner_username}
 
 ---
 
@@ -1684,7 +1686,7 @@ Whether this Authorization Server supports State.
 
 If this is set to `true` the client may use the state parameter to raise protocol security.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#support_state ApiManagementAuthorizationServer#support_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#support_state | ApiManagementAuthorizationServer#support_state}
 
 ---
 
@@ -1698,7 +1700,7 @@ Timeouts ApiManagementAuthorizationServerTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#timeouts ApiManagementAuthorizationServer#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#timeouts | ApiManagementAuthorizationServer#timeouts}
 
 ---
 
@@ -1712,7 +1714,7 @@ TokenBodyParameter interface{}
 
 token_body_parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#token_body_parameter ApiManagementAuthorizationServer#token_body_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#token_body_parameter | ApiManagementAuthorizationServer#token_body_parameter}
 
 ---
 
@@ -1726,7 +1728,7 @@ TokenEndpoint *string
 
 The OAuth Token Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#token_endpoint ApiManagementAuthorizationServer#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#token_endpoint | ApiManagementAuthorizationServer#token_endpoint}
 
 ---
 
@@ -1749,10 +1751,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/apimanagementa
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#create ApiManagementAuthorizationServer#create}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#delete ApiManagementAuthorizationServer#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#read ApiManagementAuthorizationServer#read}. |
-| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#update ApiManagementAuthorizationServer#update}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#create \| ApiManagementAuthorizationServer#create}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#delete \| ApiManagementAuthorizationServer#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#read \| ApiManagementAuthorizationServer#read}. |
+| <code><a href="#@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#update \| ApiManagementAuthorizationServer#update}. |
 
 ---
 
@@ -1764,7 +1766,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#create ApiManagementAuthorizationServer#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#create | ApiManagementAuthorizationServer#create}.
 
 ---
 
@@ -1776,7 +1778,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#delete ApiManagementAuthorizationServer#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#delete | ApiManagementAuthorizationServer#delete}.
 
 ---
 
@@ -1788,7 +1790,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#read ApiManagementAuthorizationServer#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#read | ApiManagementAuthorizationServer#read}.
 
 ---
 
@@ -1800,7 +1802,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#update ApiManagementAuthorizationServer#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#update | ApiManagementAuthorizationServer#update}.
 
 ---
 
@@ -1836,7 +1838,7 @@ Name *string
 
 The Name of the Parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#name ApiManagementAuthorizationServer#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#name | ApiManagementAuthorizationServer#name}
 
 ---
 
@@ -1850,13 +1852,15 @@ Value *string
 
 The Value of the Parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#value ApiManagementAuthorizationServer#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_authorization_server#value | ApiManagementAuthorizationServer#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiManagementAuthorizationServerTimeoutsOutputReference <a name="ApiManagementAuthorizationServerTimeoutsOutputReference" id="@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTimeoutsOutputReference.Initializer"></a>
 
@@ -2223,6 +2227,8 @@ func InternalValue() interface{}
 
 ### ApiManagementAuthorizationServerTokenBodyParameterList <a name="ApiManagementAuthorizationServerTokenBodyParameterList" id="@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTokenBodyParameterList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTokenBodyParameterList.Initializer"></a>
 
 ```go
@@ -2382,6 +2388,8 @@ func InternalValue() interface{}
 
 
 ### ApiManagementAuthorizationServerTokenBodyParameterOutputReference <a name="ApiManagementAuthorizationServerTokenBodyParameterOutputReference" id="@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTokenBodyParameterOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.apiManagementAuthorizationServer.ApiManagementAuthorizationServerTokenBodyParameterOutputReference.Initializer"></a>
 

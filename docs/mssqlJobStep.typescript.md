@@ -4,7 +4,9 @@
 
 ### MssqlJobStep <a name="MssqlJobStep" id="@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStep"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step azurerm_mssql_job_step}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step | azurerm_mssql_job_step}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStep.Initializer"></a>
 
@@ -613,7 +615,7 @@ The construct id used in the generated config for the MssqlJobStep to import.
 
 The id of the existing MssqlJobStep that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1142,7 +1144,7 @@ const mssqlJobStepConfig: mssqlJobStep.MssqlJobStepConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepConfig.property.jobTargetGroupId">jobTargetGroupId</a></code> | <code>string</code> | The ID of the Elastic Job Target Group. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepConfig.property.name">name</a></code> | <code>string</code> | The name which should be used for this Elastic Job Step. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepConfig.property.sqlScript">sqlScript</a></code> | <code>string</code> | The T-SQL script to be executed by this Elastic Job Step. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#id MssqlJobStep#id}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#id \| MssqlJobStep#id}. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepConfig.property.initialRetryIntervalSeconds">initialRetryIntervalSeconds</a></code> | <code>number</code> | The initial retry interval in seconds. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepConfig.property.jobCredentialId">jobCredentialId</a></code> | <code>string</code> | The ID of the Elastic Job Credential to use when executing this Elastic Job Step. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepConfig.property.maximumRetryIntervalSeconds">maximumRetryIntervalSeconds</a></code> | <code>number</code> | The maximum retry interval in seconds. |
@@ -1234,7 +1236,7 @@ public readonly jobId: string;
 
 The ID of the Elastic Job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_id MssqlJobStep#job_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_id | MssqlJobStep#job_id}
 
 ---
 
@@ -1248,7 +1250,7 @@ public readonly jobStepIndex: number;
 
 The index at which to insert this Elastic Job Step into the Elastic Job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_step_index MssqlJobStep#job_step_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_step_index | MssqlJobStep#job_step_index}
 
 ---
 
@@ -1262,7 +1264,7 @@ public readonly jobTargetGroupId: string;
 
 The ID of the Elastic Job Target Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_target_group_id MssqlJobStep#job_target_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_target_group_id | MssqlJobStep#job_target_group_id}
 
 ---
 
@@ -1276,7 +1278,7 @@ public readonly name: string;
 
 The name which should be used for this Elastic Job Step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#name MssqlJobStep#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#name | MssqlJobStep#name}
 
 ---
 
@@ -1290,7 +1292,7 @@ public readonly sqlScript: string;
 
 The T-SQL script to be executed by this Elastic Job Step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#sql_script MssqlJobStep#sql_script}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#sql_script | MssqlJobStep#sql_script}
 
 ---
 
@@ -1302,7 +1304,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#id MssqlJobStep#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#id | MssqlJobStep#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1319,7 +1321,7 @@ public readonly initialRetryIntervalSeconds: number;
 
 The initial retry interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#initial_retry_interval_seconds MssqlJobStep#initial_retry_interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#initial_retry_interval_seconds | MssqlJobStep#initial_retry_interval_seconds}
 
 ---
 
@@ -1335,7 +1337,7 @@ The ID of the Elastic Job Credential to use when executing this Elastic Job Step
 
 Omit this argument to run the step under the Job Agent's Managed Identity (user-assigned).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_credential_id MssqlJobStep#job_credential_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_credential_id | MssqlJobStep#job_credential_id}
 
 ---
 
@@ -1349,7 +1351,7 @@ public readonly maximumRetryIntervalSeconds: number;
 
 The maximum retry interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#maximum_retry_interval_seconds MssqlJobStep#maximum_retry_interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#maximum_retry_interval_seconds | MssqlJobStep#maximum_retry_interval_seconds}
 
 ---
 
@@ -1363,7 +1365,7 @@ public readonly outputTarget: MssqlJobStepOutputTarget;
 
 output_target block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#output_target MssqlJobStep#output_target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#output_target | MssqlJobStep#output_target}
 
 ---
 
@@ -1377,7 +1379,7 @@ public readonly retryAttempts: number;
 
 The number of retry attempts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#retry_attempts MssqlJobStep#retry_attempts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#retry_attempts | MssqlJobStep#retry_attempts}
 
 ---
 
@@ -1391,7 +1393,7 @@ public readonly retryIntervalBackoffMultiplier: number;
 
 The multiplier for time between retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#retry_interval_backoff_multiplier MssqlJobStep#retry_interval_backoff_multiplier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#retry_interval_backoff_multiplier | MssqlJobStep#retry_interval_backoff_multiplier}
 
 ---
 
@@ -1405,7 +1407,7 @@ public readonly timeouts: MssqlJobStepTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#timeouts MssqlJobStep#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#timeouts | MssqlJobStep#timeouts}
 
 ---
 
@@ -1419,7 +1421,7 @@ public readonly timeoutSeconds: number;
 
 The execution timeout in seconds for this Elastic Job Step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#timeout_seconds MssqlJobStep#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#timeout_seconds | MssqlJobStep#timeout_seconds}
 
 ---
 
@@ -1454,7 +1456,7 @@ public readonly mssqlDatabaseId: string;
 
 The ID of the output database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#mssql_database_id MssqlJobStep#mssql_database_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#mssql_database_id | MssqlJobStep#mssql_database_id}
 
 ---
 
@@ -1468,7 +1470,7 @@ public readonly tableName: string;
 
 The name of the output table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#table_name MssqlJobStep#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#table_name | MssqlJobStep#table_name}
 
 ---
 
@@ -1482,7 +1484,7 @@ public readonly jobCredentialId: string;
 
 The ID of the Elastic Job Credential to use when connecting to the output destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_credential_id MssqlJobStep#job_credential_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_credential_id | MssqlJobStep#job_credential_id}
 
 ---
 
@@ -1496,7 +1498,7 @@ public readonly schemaName: string;
 
 The name of the output schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#schema_name MssqlJobStep#schema_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#schema_name | MssqlJobStep#schema_name}
 
 ---
 
@@ -1514,10 +1516,10 @@ const mssqlJobStepTimeouts: mssqlJobStep.MssqlJobStepTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#create MssqlJobStep#create}. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#delete MssqlJobStep#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#read MssqlJobStep#read}. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#update MssqlJobStep#update}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#create \| MssqlJobStep#create}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#delete \| MssqlJobStep#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#read \| MssqlJobStep#read}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#update \| MssqlJobStep#update}. |
 
 ---
 
@@ -1529,7 +1531,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#create MssqlJobStep#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#create | MssqlJobStep#create}.
 
 ---
 
@@ -1541,7 +1543,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#delete MssqlJobStep#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#delete | MssqlJobStep#delete}.
 
 ---
 
@@ -1553,7 +1555,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#read MssqlJobStep#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#read | MssqlJobStep#read}.
 
 ---
 
@@ -1565,13 +1567,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#update MssqlJobStep#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#update | MssqlJobStep#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MssqlJobStepOutputTargetOutputReference <a name="MssqlJobStepOutputTargetOutputReference" id="@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepOutputTargetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepOutputTargetOutputReference.Initializer"></a>
 
@@ -1923,6 +1927,8 @@ public readonly internalValue: MssqlJobStepOutputTarget;
 
 
 ### MssqlJobStepTimeoutsOutputReference <a name="MssqlJobStepTimeoutsOutputReference" id="@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mssqlJobStep.MssqlJobStepTimeoutsOutputReference.Initializer"></a>
 

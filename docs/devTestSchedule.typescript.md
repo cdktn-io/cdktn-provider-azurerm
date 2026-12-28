@@ -4,7 +4,9 @@
 
 ### DevTestSchedule <a name="DevTestSchedule" id="@cdktn/provider-azurerm.devTestSchedule.DevTestSchedule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule azurerm_dev_test_schedule}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule | azurerm_dev_test_schedule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.devTestSchedule.DevTestSchedule.Initializer"></a>
 
@@ -638,7 +640,7 @@ The construct id used in the generated config for the DevTestSchedule to import.
 
 The id of the existing DevTestSchedule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1166,12 +1168,12 @@ const devTestScheduleConfig: devTestSchedule.DevTestScheduleConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.location">location</a></code> | <code>string</code> | The Azure Region in which to provision the resource. |
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.name">name</a></code> | <code>string</code> | The name of the Dev Test Lab schedule. For instance for task_type `LabVmsStartupTask` the name needs to be `LabVmAutoStart`. |
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.notificationSettings">notificationSettings</a></code> | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleNotificationSettings">DevTestScheduleNotificationSettings</a></code> | notification_settings block. |
-| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#resource_group_name DevTestSchedule#resource_group_name}. |
+| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#resource_group_name \| DevTestSchedule#resource_group_name}. |
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.taskType">taskType</a></code> | <code>string</code> | The task type of the schedule. |
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.timeZoneId">timeZoneId</a></code> | <code>string</code> | The time zone ID (e.g. Pacific Standard time). |
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.dailyRecurrence">dailyRecurrence</a></code> | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleDailyRecurrence">DevTestScheduleDailyRecurrence</a></code> | daily_recurrence block. |
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.hourlyRecurrence">hourlyRecurrence</a></code> | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleHourlyRecurrence">DevTestScheduleHourlyRecurrence</a></code> | hourly_recurrence block. |
-| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#id DevTestSchedule#id}. |
+| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#id \| DevTestSchedule#id}. |
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.status">status</a></code> | <code>string</code> | The status of this schedule. |
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeouts">DevTestScheduleTimeouts</a></code> | timeouts block. |
@@ -1259,7 +1261,7 @@ public readonly labName: string;
 
 The name of the Dev Test Lab.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#lab_name DevTestSchedule#lab_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#lab_name | DevTestSchedule#lab_name}
 
 ---
 
@@ -1273,7 +1275,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#location DevTestSchedule#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#location | DevTestSchedule#location}
 
 ---
 
@@ -1287,7 +1289,7 @@ public readonly name: string;
 
 The name of the Dev Test Lab schedule. For instance for task_type `LabVmsStartupTask` the name needs to be `LabVmAutoStart`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#name DevTestSchedule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#name | DevTestSchedule#name}
 
 ---
 
@@ -1301,7 +1303,7 @@ public readonly notificationSettings: DevTestScheduleNotificationSettings;
 
 notification_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#notification_settings DevTestSchedule#notification_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#notification_settings | DevTestSchedule#notification_settings}
 
 ---
 
@@ -1313,7 +1315,7 @@ public readonly resourceGroupName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#resource_group_name DevTestSchedule#resource_group_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#resource_group_name | DevTestSchedule#resource_group_name}.
 
 ---
 
@@ -1327,7 +1329,7 @@ public readonly taskType: string;
 
 The task type of the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#task_type DevTestSchedule#task_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#task_type | DevTestSchedule#task_type}
 
 ---
 
@@ -1341,7 +1343,7 @@ public readonly timeZoneId: string;
 
 The time zone ID (e.g. Pacific Standard time).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time_zone_id DevTestSchedule#time_zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time_zone_id | DevTestSchedule#time_zone_id}
 
 ---
 
@@ -1355,7 +1357,7 @@ public readonly dailyRecurrence: DevTestScheduleDailyRecurrence;
 
 daily_recurrence block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#daily_recurrence DevTestSchedule#daily_recurrence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#daily_recurrence | DevTestSchedule#daily_recurrence}
 
 ---
 
@@ -1369,7 +1371,7 @@ public readonly hourlyRecurrence: DevTestScheduleHourlyRecurrence;
 
 hourly_recurrence block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#hourly_recurrence DevTestSchedule#hourly_recurrence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#hourly_recurrence | DevTestSchedule#hourly_recurrence}
 
 ---
 
@@ -1381,7 +1383,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#id DevTestSchedule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#id | DevTestSchedule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1398,7 +1400,7 @@ public readonly status: string;
 
 The status of this schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#status DevTestSchedule#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#status | DevTestSchedule#status}
 
 ---
 
@@ -1412,7 +1414,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#tags DevTestSchedule#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#tags | DevTestSchedule#tags}
 
 ---
 
@@ -1426,7 +1428,7 @@ public readonly timeouts: DevTestScheduleTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#timeouts DevTestSchedule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#timeouts | DevTestSchedule#timeouts}
 
 ---
 
@@ -1440,7 +1442,7 @@ public readonly weeklyRecurrence: DevTestScheduleWeeklyRecurrence;
 
 weekly_recurrence block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#weekly_recurrence DevTestSchedule#weekly_recurrence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#weekly_recurrence | DevTestSchedule#weekly_recurrence}
 
 ---
 
@@ -1472,7 +1474,7 @@ public readonly time: string;
 
 The time each day when the schedule takes effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time DevTestSchedule#time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time | DevTestSchedule#time}
 
 ---
 
@@ -1504,7 +1506,7 @@ public readonly minute: number;
 
 Minutes of the hour the schedule will run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#minute DevTestSchedule#minute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#minute | DevTestSchedule#minute}
 
 ---
 
@@ -1538,7 +1540,7 @@ public readonly status: string;
 
 The status of the notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#status DevTestSchedule#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#status | DevTestSchedule#status}
 
 ---
 
@@ -1552,7 +1554,7 @@ public readonly timeInMinutes: number;
 
 Time in minutes before event at which notification will be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time_in_minutes DevTestSchedule#time_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time_in_minutes | DevTestSchedule#time_in_minutes}
 
 ---
 
@@ -1566,7 +1568,7 @@ public readonly webhookUrl: string;
 
 The webhook URL to which the notification will be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#webhook_url DevTestSchedule#webhook_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#webhook_url | DevTestSchedule#webhook_url}
 
 ---
 
@@ -1584,10 +1586,10 @@ const devTestScheduleTimeouts: devTestSchedule.DevTestScheduleTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#create DevTestSchedule#create}. |
-| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#delete DevTestSchedule#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#read DevTestSchedule#read}. |
-| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#update DevTestSchedule#update}. |
+| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#create \| DevTestSchedule#create}. |
+| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#delete \| DevTestSchedule#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#read \| DevTestSchedule#read}. |
+| <code><a href="#@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#update \| DevTestSchedule#update}. |
 
 ---
 
@@ -1599,7 +1601,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#create DevTestSchedule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#create | DevTestSchedule#create}.
 
 ---
 
@@ -1611,7 +1613,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#delete DevTestSchedule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#delete | DevTestSchedule#delete}.
 
 ---
 
@@ -1623,7 +1625,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#read DevTestSchedule#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#read | DevTestSchedule#read}.
 
 ---
 
@@ -1635,7 +1637,7 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#update DevTestSchedule#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#update | DevTestSchedule#update}.
 
 ---
 
@@ -1668,7 +1670,7 @@ public readonly time: string;
 
 The time when the schedule takes effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time DevTestSchedule#time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time | DevTestSchedule#time}
 
 ---
 
@@ -1682,13 +1684,15 @@ public readonly weekDays: string[];
 
 A list of days that this schedule takes effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#week_days DevTestSchedule#week_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#week_days | DevTestSchedule#week_days}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DevTestScheduleDailyRecurrenceOutputReference <a name="DevTestScheduleDailyRecurrenceOutputReference" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleDailyRecurrenceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleDailyRecurrenceOutputReference.Initializer"></a>
 
@@ -1961,6 +1965,8 @@ public readonly internalValue: DevTestScheduleDailyRecurrence;
 
 ### DevTestScheduleHourlyRecurrenceOutputReference <a name="DevTestScheduleHourlyRecurrenceOutputReference" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleHourlyRecurrenceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleHourlyRecurrenceOutputReference.Initializer"></a>
 
 ```typescript
@@ -2231,6 +2237,8 @@ public readonly internalValue: DevTestScheduleHourlyRecurrence;
 
 
 ### DevTestScheduleNotificationSettingsOutputReference <a name="DevTestScheduleNotificationSettingsOutputReference" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleNotificationSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleNotificationSettingsOutputReference.Initializer"></a>
 
@@ -2567,6 +2575,8 @@ public readonly internalValue: DevTestScheduleNotificationSettings;
 
 
 ### DevTestScheduleTimeoutsOutputReference <a name="DevTestScheduleTimeoutsOutputReference" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleTimeoutsOutputReference.Initializer"></a>
 
@@ -2932,6 +2942,8 @@ public readonly internalValue: IResolvable | DevTestScheduleTimeouts;
 
 
 ### DevTestScheduleWeeklyRecurrenceOutputReference <a name="DevTestScheduleWeeklyRecurrenceOutputReference" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleWeeklyRecurrenceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.devTestSchedule.DevTestScheduleWeeklyRecurrenceOutputReference.Initializer"></a>
 

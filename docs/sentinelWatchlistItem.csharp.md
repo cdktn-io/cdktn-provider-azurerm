@@ -4,7 +4,9 @@
 
 ### SentinelWatchlistItem <a name="SentinelWatchlistItem" id="@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItem"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item azurerm_sentinel_watchlist_item}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item | azurerm_sentinel_watchlist_item}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItem.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the SentinelWatchlistItem to i
 
 The id of the existing SentinelWatchlistItem that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -899,7 +901,7 @@ new SentinelWatchlistItemConfig {
 | <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemConfig.property.properties">Properties</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | The key-value pairs of the Sentinel Watchlist Item. |
 | <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemConfig.property.watchlistId">WatchlistId</a></code> | <code>string</code> | The ID of the Sentinel Watchlist that this Item resides in. |
-| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#id SentinelWatchlistItem#id}. |
+| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#id \| SentinelWatchlistItem#id}. |
 | <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemConfig.property.name">Name</a></code> | <code>string</code> | The name in UUID format which should be used for this Sentinel Watchlist Item. |
 | <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeouts">SentinelWatchlistItemTimeouts</a></code> | timeouts block. |
 
@@ -985,7 +987,7 @@ public System.Collections.Generic.IDictionary<string, string> Properties { get; 
 
 The key-value pairs of the Sentinel Watchlist Item.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#properties SentinelWatchlistItem#properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#properties | SentinelWatchlistItem#properties}
 
 ---
 
@@ -999,7 +1001,7 @@ public string WatchlistId { get; set; }
 
 The ID of the Sentinel Watchlist that this Item resides in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#watchlist_id SentinelWatchlistItem#watchlist_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#watchlist_id | SentinelWatchlistItem#watchlist_id}
 
 ---
 
@@ -1011,7 +1013,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#id SentinelWatchlistItem#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#id | SentinelWatchlistItem#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1028,7 +1030,7 @@ public string Name { get; set; }
 
 The name in UUID format which should be used for this Sentinel Watchlist Item.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#name SentinelWatchlistItem#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#name | SentinelWatchlistItem#name}
 
 ---
 
@@ -1042,7 +1044,7 @@ public SentinelWatchlistItemTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#timeouts SentinelWatchlistItem#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#timeouts | SentinelWatchlistItem#timeouts}
 
 ---
 
@@ -1065,10 +1067,10 @@ new SentinelWatchlistItemTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#create SentinelWatchlistItem#create}. |
-| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#delete SentinelWatchlistItem#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#read SentinelWatchlistItem#read}. |
-| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#update SentinelWatchlistItem#update}. |
+| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#create \| SentinelWatchlistItem#create}. |
+| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#delete \| SentinelWatchlistItem#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#read \| SentinelWatchlistItem#read}. |
+| <code><a href="#@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#update \| SentinelWatchlistItem#update}. |
 
 ---
 
@@ -1080,7 +1082,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#create SentinelWatchlistItem#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#create | SentinelWatchlistItem#create}.
 
 ---
 
@@ -1092,7 +1094,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#delete SentinelWatchlistItem#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#delete | SentinelWatchlistItem#delete}.
 
 ---
 
@@ -1104,7 +1106,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#read SentinelWatchlistItem#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#read | SentinelWatchlistItem#read}.
 
 ---
 
@@ -1116,13 +1118,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#update SentinelWatchlistItem#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_watchlist_item#update | SentinelWatchlistItem#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SentinelWatchlistItemTimeoutsOutputReference <a name="SentinelWatchlistItemTimeoutsOutputReference" id="@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.sentinelWatchlistItem.SentinelWatchlistItemTimeoutsOutputReference.Initializer"></a>
 

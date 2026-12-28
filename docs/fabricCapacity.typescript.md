@@ -4,7 +4,9 @@
 
 ### FabricCapacity <a name="FabricCapacity" id="@cdktn/provider-azurerm.fabricCapacity.FabricCapacity"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity azurerm_fabric_capacity}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity | azurerm_fabric_capacity}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.fabricCapacity.FabricCapacity.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the FabricCapacity to import.
 
 The id of the existing FabricCapacity that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -975,7 +977,7 @@ const fabricCapacityConfig: fabricCapacity.FabricCapacityConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityConfig.property.sku">sku</a></code> | <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacitySku">FabricCapacitySku</a></code> | sku block. |
 | <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityConfig.property.administrationMembers">administrationMembers</a></code> | <code>string[]</code> | An array of administrator user identities. The member must be an Entra user or a Service Principal. |
-| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#id FabricCapacity#id}. |
+| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#id \| FabricCapacity#id}. |
 | <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeouts">FabricCapacityTimeouts</a></code> | timeouts block. |
 
@@ -1061,7 +1063,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#location FabricCapacity#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#location | FabricCapacity#location}
 
 ---
 
@@ -1075,7 +1077,7 @@ public readonly name: string;
 
 The name which should be used for the Fabric Capacity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#name FabricCapacity#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#name | FabricCapacity#name}
 
 ---
 
@@ -1089,7 +1091,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#resource_group_name FabricCapacity#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#resource_group_name | FabricCapacity#resource_group_name}
 
 ---
 
@@ -1103,7 +1105,7 @@ public readonly sku: FabricCapacitySku;
 
 sku block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#sku FabricCapacity#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#sku | FabricCapacity#sku}
 
 ---
 
@@ -1117,7 +1119,7 @@ public readonly administrationMembers: string[];
 
 An array of administrator user identities. The member must be an Entra user or a Service Principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#administration_members FabricCapacity#administration_members}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#administration_members | FabricCapacity#administration_members}
 
 ---
 
@@ -1129,7 +1131,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#id FabricCapacity#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#id | FabricCapacity#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1146,7 +1148,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#tags FabricCapacity#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#tags | FabricCapacity#tags}
 
 ---
 
@@ -1160,7 +1162,7 @@ public readonly timeouts: FabricCapacityTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#timeouts FabricCapacity#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#timeouts | FabricCapacity#timeouts}
 
 ---
 
@@ -1193,7 +1195,7 @@ public readonly name: string;
 
 The name of the SKU to use for the Fabric Capacity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#name FabricCapacity#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#name | FabricCapacity#name}
 
 ---
 
@@ -1207,7 +1209,7 @@ public readonly tier: string;
 
 The tier of the SKU to use for the Fabric Capacity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#tier FabricCapacity#tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#tier | FabricCapacity#tier}
 
 ---
 
@@ -1225,10 +1227,10 @@ const fabricCapacityTimeouts: fabricCapacity.FabricCapacityTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#create FabricCapacity#create}. |
-| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#delete FabricCapacity#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#read FabricCapacity#read}. |
-| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#update FabricCapacity#update}. |
+| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#create \| FabricCapacity#create}. |
+| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#delete \| FabricCapacity#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#read \| FabricCapacity#read}. |
+| <code><a href="#@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#update \| FabricCapacity#update}. |
 
 ---
 
@@ -1240,7 +1242,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#create FabricCapacity#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#create | FabricCapacity#create}.
 
 ---
 
@@ -1252,7 +1254,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#delete FabricCapacity#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#delete | FabricCapacity#delete}.
 
 ---
 
@@ -1264,7 +1266,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#read FabricCapacity#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#read | FabricCapacity#read}.
 
 ---
 
@@ -1276,13 +1278,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#update FabricCapacity#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#update | FabricCapacity#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### FabricCapacitySkuOutputReference <a name="FabricCapacitySkuOutputReference" id="@cdktn/provider-azurerm.fabricCapacity.FabricCapacitySkuOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.fabricCapacity.FabricCapacitySkuOutputReference.Initializer"></a>
 
@@ -1576,6 +1580,8 @@ public readonly internalValue: FabricCapacitySku;
 
 
 ### FabricCapacityTimeoutsOutputReference <a name="FabricCapacityTimeoutsOutputReference" id="@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.fabricCapacity.FabricCapacityTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### BotChannelsRegistration <a name="BotChannelsRegistration" id="@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration azurerm_bot_channels_registration}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration | azurerm_bot_channels_registration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistration.Initializer"></a>
 
@@ -642,7 +644,7 @@ The construct id used in the generated config for the BotChannelsRegistration to
 
 The id of the existing BotChannelsRegistration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1363,7 +1365,7 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/botchannelsreg
 | <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationConfig.property.displayName">DisplayName</a></code> | <code>*string</code> | The name of the Bot Channels Registration will be displayed as. |
 | <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationConfig.property.endpoint">Endpoint</a></code> | <code>*string</code> | The Bot Channels Registration endpoint. |
 | <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationConfig.property.iconUrl">IconUrl</a></code> | <code>*string</code> | The icon URL to visually identify the Bot Channels Registration. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#id BotChannelsRegistration#id}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#id \| BotChannelsRegistration#id}. |
 | <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationConfig.property.microsoftAppTenantId">MicrosoftAppTenantId</a></code> | <code>*string</code> | The Microsoft Application Tenant ID for the Bot Channels Registration. |
 | <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationConfig.property.microsoftAppUserAssignedIdentityId">MicrosoftAppUserAssignedIdentityId</a></code> | <code>*string</code> | The ID of Microsoft Application User Assigned Identity for the Bot Channels Registration. |
 | <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationConfig.property.publicNetworkAccessEnabled">PublicNetworkAccessEnabled</a></code> | <code>interface{}</code> | Whether the Bot Channels Registration is in an isolated network. |
@@ -1453,7 +1455,7 @@ Location *string
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#location BotChannelsRegistration#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#location | BotChannelsRegistration#location}
 
 ---
 
@@ -1467,7 +1469,7 @@ MicrosoftAppId *string
 
 The Microsoft Application ID for the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#microsoft_app_id BotChannelsRegistration#microsoft_app_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#microsoft_app_id | BotChannelsRegistration#microsoft_app_id}
 
 ---
 
@@ -1481,7 +1483,7 @@ MicrosoftAppType *string
 
 The Microsoft Application Type for the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#microsoft_app_type BotChannelsRegistration#microsoft_app_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#microsoft_app_type | BotChannelsRegistration#microsoft_app_type}
 
 ---
 
@@ -1495,7 +1497,7 @@ Name *string
 
 The name of the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#name BotChannelsRegistration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#name | BotChannelsRegistration#name}
 
 ---
 
@@ -1509,7 +1511,7 @@ ResourceGroupName *string
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#resource_group_name BotChannelsRegistration#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#resource_group_name | BotChannelsRegistration#resource_group_name}
 
 ---
 
@@ -1523,7 +1525,7 @@ Sku *string
 
 The SKU of the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#sku BotChannelsRegistration#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#sku | BotChannelsRegistration#sku}
 
 ---
 
@@ -1537,7 +1539,7 @@ CmkKeyVaultUrl *string
 
 The CMK Key Vault Key URL to encrypt the Bot Channels Registration with the Customer Managed Encryption Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#cmk_key_vault_url BotChannelsRegistration#cmk_key_vault_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#cmk_key_vault_url | BotChannelsRegistration#cmk_key_vault_url}
 
 ---
 
@@ -1551,7 +1553,7 @@ Description *string
 
 The description of the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#description BotChannelsRegistration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#description | BotChannelsRegistration#description}
 
 ---
 
@@ -1565,7 +1567,7 @@ DeveloperAppInsightsApiKey *string
 
 The Application Insights API Key to associate with the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#developer_app_insights_api_key BotChannelsRegistration#developer_app_insights_api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#developer_app_insights_api_key | BotChannelsRegistration#developer_app_insights_api_key}
 
 ---
 
@@ -1579,7 +1581,7 @@ DeveloperAppInsightsApplicationId *string
 
 The Application Insights Application ID to associate with the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#developer_app_insights_application_id BotChannelsRegistration#developer_app_insights_application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#developer_app_insights_application_id | BotChannelsRegistration#developer_app_insights_application_id}
 
 ---
 
@@ -1593,7 +1595,7 @@ DeveloperAppInsightsKey *string
 
 The Application Insights Key to associate with the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#developer_app_insights_key BotChannelsRegistration#developer_app_insights_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#developer_app_insights_key | BotChannelsRegistration#developer_app_insights_key}
 
 ---
 
@@ -1607,7 +1609,7 @@ DisplayName *string
 
 The name of the Bot Channels Registration will be displayed as.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#display_name BotChannelsRegistration#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#display_name | BotChannelsRegistration#display_name}
 
 ---
 
@@ -1621,7 +1623,7 @@ Endpoint *string
 
 The Bot Channels Registration endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#endpoint BotChannelsRegistration#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#endpoint | BotChannelsRegistration#endpoint}
 
 ---
 
@@ -1635,7 +1637,7 @@ IconUrl *string
 
 The icon URL to visually identify the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#icon_url BotChannelsRegistration#icon_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#icon_url | BotChannelsRegistration#icon_url}
 
 ---
 
@@ -1647,7 +1649,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#id BotChannelsRegistration#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#id | BotChannelsRegistration#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1664,7 +1666,7 @@ MicrosoftAppTenantId *string
 
 The Microsoft Application Tenant ID for the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#microsoft_app_tenant_id BotChannelsRegistration#microsoft_app_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#microsoft_app_tenant_id | BotChannelsRegistration#microsoft_app_tenant_id}
 
 ---
 
@@ -1678,7 +1680,7 @@ MicrosoftAppUserAssignedIdentityId *string
 
 The ID of Microsoft Application User Assigned Identity for the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#microsoft_app_user_assigned_identity_id BotChannelsRegistration#microsoft_app_user_assigned_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#microsoft_app_user_assigned_identity_id | BotChannelsRegistration#microsoft_app_user_assigned_identity_id}
 
 ---
 
@@ -1692,7 +1694,7 @@ PublicNetworkAccessEnabled interface{}
 
 Whether the Bot Channels Registration is in an isolated network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#public_network_access_enabled BotChannelsRegistration#public_network_access_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#public_network_access_enabled | BotChannelsRegistration#public_network_access_enabled}
 
 ---
 
@@ -1706,7 +1708,7 @@ StreamingEndpointEnabled interface{}
 
 Whether the streaming endpoint is enabled for the Bot Channels Registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#streaming_endpoint_enabled BotChannelsRegistration#streaming_endpoint_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#streaming_endpoint_enabled | BotChannelsRegistration#streaming_endpoint_enabled}
 
 ---
 
@@ -1720,7 +1722,7 @@ Tags *map[string]*string
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#tags BotChannelsRegistration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#tags | BotChannelsRegistration#tags}
 
 ---
 
@@ -1734,7 +1736,7 @@ Timeouts BotChannelsRegistrationTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#timeouts BotChannelsRegistration#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#timeouts | BotChannelsRegistration#timeouts}
 
 ---
 
@@ -1757,10 +1759,10 @@ import "github.com/cdktn-io/cdktn-provider-azurerm-go/azurerm/v19/botchannelsreg
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#create BotChannelsRegistration#create}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#delete BotChannelsRegistration#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#read BotChannelsRegistration#read}. |
-| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#update BotChannelsRegistration#update}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#create \| BotChannelsRegistration#create}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#delete \| BotChannelsRegistration#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#read \| BotChannelsRegistration#read}. |
+| <code><a href="#@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#update \| BotChannelsRegistration#update}. |
 
 ---
 
@@ -1772,7 +1774,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#create BotChannelsRegistration#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#create | BotChannelsRegistration#create}.
 
 ---
 
@@ -1784,7 +1786,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#delete BotChannelsRegistration#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#delete | BotChannelsRegistration#delete}.
 
 ---
 
@@ -1796,7 +1798,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#read BotChannelsRegistration#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#read | BotChannelsRegistration#read}.
 
 ---
 
@@ -1808,13 +1810,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#update BotChannelsRegistration#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channels_registration#update | BotChannelsRegistration#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BotChannelsRegistrationTimeoutsOutputReference <a name="BotChannelsRegistrationTimeoutsOutputReference" id="@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.botChannelsRegistration.BotChannelsRegistrationTimeoutsOutputReference.Initializer"></a>
 

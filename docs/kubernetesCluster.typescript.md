@@ -4,7 +4,9 @@
 
 ### KubernetesCluster <a name="KubernetesCluster" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster azurerm_kubernetes_cluster}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster | azurerm_kubernetes_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesCluster.Initializer"></a>
 
@@ -1306,7 +1308,7 @@ The construct id used in the generated config for the KubernetesCluster to impor
 
 The id of the existing KubernetesCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2978,7 +2980,7 @@ const kubernetesClusterAciConnectorLinux: kubernetesCluster.KubernetesClusterAci
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAciConnectorLinux.property.subnetName">subnetName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_name KubernetesCluster#subnet_name}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAciConnectorLinux.property.subnetName">subnetName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_name \| KubernetesCluster#subnet_name}. |
 
 ---
 
@@ -2990,7 +2992,7 @@ public readonly subnetName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_name KubernetesCluster#subnet_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_name | KubernetesCluster#subnet_name}.
 
 ---
 
@@ -3035,7 +3037,7 @@ public readonly authorizedIpRanges: string[];
 
 Set of authorized IP ranges to allow access to API server, e.g. [`198.51.100.0/24`].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#authorized_ip_ranges KubernetesCluster#authorized_ip_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#authorized_ip_ranges | KubernetesCluster#authorized_ip_ranges}
 
 ---
 
@@ -3049,7 +3051,7 @@ public readonly subnetId: string;
 
 The ID of the Subnet where the API server endpoint is delegated to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_id KubernetesCluster#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_id | KubernetesCluster#subnet_id}
 
 ---
 
@@ -3063,7 +3065,7 @@ public readonly virtualNetworkIntegrationEnabled: boolean | IResolvable;
 
 Whether to enable Virtual Network integration for the API Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#virtual_network_integration_enabled KubernetesCluster#virtual_network_integration_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#virtual_network_integration_enabled | KubernetesCluster#virtual_network_integration_enabled}
 
 ---
 
@@ -3114,7 +3116,7 @@ public readonly balanceSimilarNodeGroups: boolean | IResolvable;
 
 Detect similar node groups and balance the number of nodes between them.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#balance_similar_node_groups KubernetesCluster#balance_similar_node_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#balance_similar_node_groups | KubernetesCluster#balance_similar_node_groups}
 
 ---
 
@@ -3128,7 +3130,7 @@ public readonly daemonsetEvictionForEmptyNodesEnabled: boolean | IResolvable;
 
 Whether DaemonSet pods will be gracefully terminated from empty nodes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#daemonset_eviction_for_empty_nodes_enabled KubernetesCluster#daemonset_eviction_for_empty_nodes_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#daemonset_eviction_for_empty_nodes_enabled | KubernetesCluster#daemonset_eviction_for_empty_nodes_enabled}
 
 ---
 
@@ -3142,7 +3144,7 @@ public readonly daemonsetEvictionForOccupiedNodesEnabled: boolean | IResolvable;
 
 Whether DaemonSet pods will be gracefully terminated from non-empty nodes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#daemonset_eviction_for_occupied_nodes_enabled KubernetesCluster#daemonset_eviction_for_occupied_nodes_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#daemonset_eviction_for_occupied_nodes_enabled | KubernetesCluster#daemonset_eviction_for_occupied_nodes_enabled}
 
 ---
 
@@ -3156,7 +3158,7 @@ public readonly emptyBulkDeleteMax: string;
 
 Maximum number of empty nodes that can be deleted at the same time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#empty_bulk_delete_max KubernetesCluster#empty_bulk_delete_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#empty_bulk_delete_max | KubernetesCluster#empty_bulk_delete_max}
 
 ---
 
@@ -3170,7 +3172,7 @@ public readonly expander: string;
 
 Expander to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#expander KubernetesCluster#expander}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#expander | KubernetesCluster#expander}
 
 ---
 
@@ -3184,7 +3186,7 @@ public readonly ignoreDaemonsetsUtilizationEnabled: boolean | IResolvable;
 
 Whether DaemonSet pods will be ignored when calculating resource utilization for scale down.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ignore_daemonsets_utilization_enabled KubernetesCluster#ignore_daemonsets_utilization_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ignore_daemonsets_utilization_enabled | KubernetesCluster#ignore_daemonsets_utilization_enabled}
 
 ---
 
@@ -3198,7 +3200,7 @@ public readonly maxGracefulTerminationSec: string;
 
 Maximum number of seconds the cluster autoscaler waits for pod termination when trying to scale down a node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_graceful_termination_sec KubernetesCluster#max_graceful_termination_sec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_graceful_termination_sec | KubernetesCluster#max_graceful_termination_sec}
 
 ---
 
@@ -3212,7 +3214,7 @@ public readonly maxNodeProvisioningTime: string;
 
 Maximum time the autoscaler waits for a node to be provisioned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_node_provisioning_time KubernetesCluster#max_node_provisioning_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_node_provisioning_time | KubernetesCluster#max_node_provisioning_time}
 
 ---
 
@@ -3226,7 +3228,7 @@ public readonly maxUnreadyNodes: number;
 
 Maximum Number of allowed unready nodes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_unready_nodes KubernetesCluster#max_unready_nodes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_unready_nodes | KubernetesCluster#max_unready_nodes}
 
 ---
 
@@ -3240,7 +3242,7 @@ public readonly maxUnreadyPercentage: number;
 
 Maximum percentage of unready nodes the cluster autoscaler will stop if the percentage is exceeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_unready_percentage KubernetesCluster#max_unready_percentage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_unready_percentage | KubernetesCluster#max_unready_percentage}
 
 ---
 
@@ -3254,7 +3256,7 @@ public readonly newPodScaleUpDelay: string;
 
 For scenarios like burst/batch scale where you don't want CA to act before the kubernetes scheduler could schedule all the pods, you can tell CA to ignore unscheduled pods before they're a certain age.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#new_pod_scale_up_delay KubernetesCluster#new_pod_scale_up_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#new_pod_scale_up_delay | KubernetesCluster#new_pod_scale_up_delay}
 
 ---
 
@@ -3268,7 +3270,7 @@ public readonly scaleDownDelayAfterAdd: string;
 
 How long after the scale up of AKS nodes the scale down evaluation resumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_delay_after_add KubernetesCluster#scale_down_delay_after_add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_delay_after_add | KubernetesCluster#scale_down_delay_after_add}
 
 ---
 
@@ -3282,7 +3284,7 @@ public readonly scaleDownDelayAfterDelete: string;
 
 How long after node deletion that scale down evaluation resumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_delay_after_delete KubernetesCluster#scale_down_delay_after_delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_delay_after_delete | KubernetesCluster#scale_down_delay_after_delete}
 
 ---
 
@@ -3296,7 +3298,7 @@ public readonly scaleDownDelayAfterFailure: string;
 
 How long after scale down failure that scale down evaluation resumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_delay_after_failure KubernetesCluster#scale_down_delay_after_failure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_delay_after_failure | KubernetesCluster#scale_down_delay_after_failure}
 
 ---
 
@@ -3310,7 +3312,7 @@ public readonly scaleDownUnneeded: string;
 
 How long a node should be unneeded before it is eligible for scale down.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_unneeded KubernetesCluster#scale_down_unneeded}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_unneeded | KubernetesCluster#scale_down_unneeded}
 
 ---
 
@@ -3324,7 +3326,7 @@ public readonly scaleDownUnready: string;
 
 How long an unready node should be unneeded before it is eligible for scale down.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_unready KubernetesCluster#scale_down_unready}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_unready | KubernetesCluster#scale_down_unready}
 
 ---
 
@@ -3338,7 +3340,7 @@ public readonly scaleDownUtilizationThreshold: string;
 
 Node utilization level, defined as sum of requested resources divided by capacity, below which a node can be considered for scale down.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_utilization_threshold KubernetesCluster#scale_down_utilization_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_utilization_threshold | KubernetesCluster#scale_down_utilization_threshold}
 
 ---
 
@@ -3352,7 +3354,7 @@ public readonly scanInterval: string;
 
 How often the AKS Cluster should be re-evaluated for scale up/down.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scan_interval KubernetesCluster#scan_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scan_interval | KubernetesCluster#scan_interval}
 
 ---
 
@@ -3366,7 +3368,7 @@ public readonly skipNodesWithLocalStorage: boolean | IResolvable;
 
 If `true` cluster autoscaler will never delete nodes with pods with local storage, for example, EmptyDir or HostPath.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#skip_nodes_with_local_storage KubernetesCluster#skip_nodes_with_local_storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#skip_nodes_with_local_storage | KubernetesCluster#skip_nodes_with_local_storage}
 
 ---
 
@@ -3380,7 +3382,7 @@ public readonly skipNodesWithSystemPods: boolean | IResolvable;
 
 If `true` cluster autoscaler will never delete nodes with pods from kube-system (except for DaemonSet or mirror pods).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#skip_nodes_with_system_pods KubernetesCluster#skip_nodes_with_system_pods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#skip_nodes_with_system_pods | KubernetesCluster#skip_nodes_with_system_pods}
 
 ---
 
@@ -3414,7 +3416,7 @@ public readonly adminGroupObjectIds: string[];
 
 A list of Object IDs of Azure Active Directory Groups which should have Admin Role on the Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_group_object_ids KubernetesCluster#admin_group_object_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_group_object_ids | KubernetesCluster#admin_group_object_ids}
 
 ---
 
@@ -3428,7 +3430,7 @@ public readonly azureRbacEnabled: boolean | IResolvable;
 
 Whether Role Based Access Control based on Azure AD is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#azure_rbac_enabled KubernetesCluster#azure_rbac_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#azure_rbac_enabled | KubernetesCluster#azure_rbac_enabled}
 
 ---
 
@@ -3444,7 +3446,7 @@ The Tenant ID used for Azure Active Directory Application.
 
 If this isn't specified the Tenant ID of the current Subscription is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#tenant_id KubernetesCluster#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#tenant_id | KubernetesCluster#tenant_id}
 
 ---
 
@@ -3477,7 +3479,7 @@ public readonly artifactSource: string;
 
 The artifact source. The source where the artifacts are downloaded from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#artifact_source KubernetesCluster#artifact_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#artifact_source | KubernetesCluster#artifact_source}
 
 ---
 
@@ -3491,7 +3493,7 @@ public readonly containerRegistryId: string;
 
 The resource ID of Azure Container Registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#container_registry_id KubernetesCluster#container_registry_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#container_registry_id | KubernetesCluster#container_registry_id}
 
 ---
 
@@ -3509,7 +3511,7 @@ const kubernetesClusterConfidentialComputing: kubernetesCluster.KubernetesCluste
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfidentialComputing.property.sgxQuoteHelperEnabled">sgxQuoteHelperEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#sgx_quote_helper_enabled KubernetesCluster#sgx_quote_helper_enabled}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfidentialComputing.property.sgxQuoteHelperEnabled">sgxQuoteHelperEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#sgx_quote_helper_enabled \| KubernetesCluster#sgx_quote_helper_enabled}. |
 
 ---
 
@@ -3521,7 +3523,7 @@ public readonly sgxQuoteHelperEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#sgx_quote_helper_enabled KubernetesCluster#sgx_quote_helper_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#sgx_quote_helper_enabled | KubernetesCluster#sgx_quote_helper_enabled}.
 
 ---
 
@@ -3557,7 +3559,7 @@ const kubernetesClusterConfig: kubernetesCluster.KubernetesClusterConfig = { ...
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.automaticUpgradeChannel">automaticUpgradeChannel</a></code> | <code>string</code> | The upgrade channel for this Kubernetes Cluster. Omitting this field sets this value to `none`. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.autoScalerProfile">autoScalerProfile</a></code> | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAutoScalerProfile">KubernetesClusterAutoScalerProfile</a></code> | auto_scaler_profile block. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.azureActiveDirectoryRoleBasedAccessControl">azureActiveDirectoryRoleBasedAccessControl</a></code> | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAzureActiveDirectoryRoleBasedAccessControl">KubernetesClusterAzureActiveDirectoryRoleBasedAccessControl</a></code> | azure_active_directory_role_based_access_control block. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.azurePolicyEnabled">azurePolicyEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#azure_policy_enabled KubernetesCluster#azure_policy_enabled}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.azurePolicyEnabled">azurePolicyEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#azure_policy_enabled \| KubernetesCluster#azure_policy_enabled}. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.bootstrapProfile">bootstrapProfile</a></code> | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterBootstrapProfile">KubernetesClusterBootstrapProfile</a></code> | bootstrap_profile block. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.confidentialComputing">confidentialComputing</a></code> | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfidentialComputing">KubernetesClusterConfidentialComputing</a></code> | confidential_computing block. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.costAnalysisEnabled">costAnalysisEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether cost analysis should be enabled for this Kubernetes Cluster. |
@@ -3566,9 +3568,9 @@ const kubernetesClusterConfig: kubernetesCluster.KubernetesClusterConfig = { ...
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.dnsPrefix">dnsPrefix</a></code> | <code>string</code> | DNS prefix specified when creating the managed cluster. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.dnsPrefixPrivateCluster">dnsPrefixPrivateCluster</a></code> | <code>string</code> | The DNS prefix to use with private clusters. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.edgeZone">edgeZone</a></code> | <code>string</code> | The Edge Zone within the Azure Region to deploy to. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.httpApplicationRoutingEnabled">httpApplicationRoutingEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#http_application_routing_enabled KubernetesCluster#http_application_routing_enabled}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.httpApplicationRoutingEnabled">httpApplicationRoutingEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#http_application_routing_enabled \| KubernetesCluster#http_application_routing_enabled}. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.httpProxyConfig">httpProxyConfig</a></code> | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterHttpProxyConfig">KubernetesClusterHttpProxyConfig</a></code> | http_proxy_config block. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#id KubernetesCluster#id}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#id \| KubernetesCluster#id}. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIdentity">KubernetesClusterIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.imageCleanerEnabled">imageCleanerEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether Image Cleaner is enabled. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.imageCleanerIntervalHours">imageCleanerIntervalHours</a></code> | <code>number</code> | The interval in hours when images should be cleaned up. |
@@ -3589,7 +3591,7 @@ const kubernetesClusterConfig: kubernetesCluster.KubernetesClusterConfig = { ...
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.nodeResourceGroup">nodeResourceGroup</a></code> | <code>string</code> | The name of the Resource Group where the Kubernetes Nodes should exist. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.oidcIssuerEnabled">oidcIssuerEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether to enable the [OIDC issuer feature](https://learn.microsoft.com/azure/aks/use-oidc-issuer). |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.omsAgent">omsAgent</a></code> | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgent">KubernetesClusterOmsAgent</a></code> | oms_agent block. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.openServiceMeshEnabled">openServiceMeshEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#open_service_mesh_enabled KubernetesCluster#open_service_mesh_enabled}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.openServiceMeshEnabled">openServiceMeshEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#open_service_mesh_enabled \| KubernetesCluster#open_service_mesh_enabled}. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.privateClusterEnabled">privateClusterEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether this Kubernetes Cluster should have its API server only exposed on internal IP addresses. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.privateClusterPublicFqdnEnabled">privateClusterPublicFqdnEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether a Public FQDN for this Private Cluster should be added. |
 | <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfig.property.privateDnsZoneId">privateDnsZoneId</a></code> | <code>string</code> | Either the ID of Private DNS Zone which should be delegated to this Cluster, `System` to have AKS manage this or `None`. |
@@ -3690,7 +3692,7 @@ public readonly defaultNodePool: KubernetesClusterDefaultNodePool;
 
 default_node_pool block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#default_node_pool KubernetesCluster#default_node_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#default_node_pool | KubernetesCluster#default_node_pool}
 
 ---
 
@@ -3704,7 +3706,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#location KubernetesCluster#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#location | KubernetesCluster#location}
 
 ---
 
@@ -3718,7 +3720,7 @@ public readonly name: string;
 
 The name of the Managed Kubernetes Cluster to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#name KubernetesCluster#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#name | KubernetesCluster#name}
 
 ---
 
@@ -3732,7 +3734,7 @@ public readonly nodeProvisioningProfile: KubernetesClusterNodeProvisioningProfil
 
 node_provisioning_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_provisioning_profile KubernetesCluster#node_provisioning_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_provisioning_profile | KubernetesCluster#node_provisioning_profile}
 
 ---
 
@@ -3746,7 +3748,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#resource_group_name KubernetesCluster#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#resource_group_name | KubernetesCluster#resource_group_name}
 
 ---
 
@@ -3760,7 +3762,7 @@ public readonly aciConnectorLinux: KubernetesClusterAciConnectorLinux;
 
 aci_connector_linux block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#aci_connector_linux KubernetesCluster#aci_connector_linux}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#aci_connector_linux | KubernetesCluster#aci_connector_linux}
 
 ---
 
@@ -3774,7 +3776,7 @@ public readonly aiToolchainOperatorEnabled: boolean | IResolvable;
 
 Whether the AI Toolchain Operator should be enabled for the Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ai_toolchain_operator_enabled KubernetesCluster#ai_toolchain_operator_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ai_toolchain_operator_enabled | KubernetesCluster#ai_toolchain_operator_enabled}
 
 ---
 
@@ -3788,7 +3790,7 @@ public readonly apiServerAccessProfile: KubernetesClusterApiServerAccessProfile;
 
 api_server_access_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#api_server_access_profile KubernetesCluster#api_server_access_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#api_server_access_profile | KubernetesCluster#api_server_access_profile}
 
 ---
 
@@ -3802,7 +3804,7 @@ public readonly automaticUpgradeChannel: string;
 
 The upgrade channel for this Kubernetes Cluster. Omitting this field sets this value to `none`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#automatic_upgrade_channel KubernetesCluster#automatic_upgrade_channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#automatic_upgrade_channel | KubernetesCluster#automatic_upgrade_channel}
 
 ---
 
@@ -3816,7 +3818,7 @@ public readonly autoScalerProfile: KubernetesClusterAutoScalerProfile;
 
 auto_scaler_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#auto_scaler_profile KubernetesCluster#auto_scaler_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#auto_scaler_profile | KubernetesCluster#auto_scaler_profile}
 
 ---
 
@@ -3830,7 +3832,7 @@ public readonly azureActiveDirectoryRoleBasedAccessControl: KubernetesClusterAzu
 
 azure_active_directory_role_based_access_control block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#azure_active_directory_role_based_access_control KubernetesCluster#azure_active_directory_role_based_access_control}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#azure_active_directory_role_based_access_control | KubernetesCluster#azure_active_directory_role_based_access_control}
 
 ---
 
@@ -3842,7 +3844,7 @@ public readonly azurePolicyEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#azure_policy_enabled KubernetesCluster#azure_policy_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#azure_policy_enabled | KubernetesCluster#azure_policy_enabled}.
 
 ---
 
@@ -3856,7 +3858,7 @@ public readonly bootstrapProfile: KubernetesClusterBootstrapProfile;
 
 bootstrap_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#bootstrap_profile KubernetesCluster#bootstrap_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#bootstrap_profile | KubernetesCluster#bootstrap_profile}
 
 ---
 
@@ -3870,7 +3872,7 @@ public readonly confidentialComputing: KubernetesClusterConfidentialComputing;
 
 confidential_computing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#confidential_computing KubernetesCluster#confidential_computing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#confidential_computing | KubernetesCluster#confidential_computing}
 
 ---
 
@@ -3886,7 +3888,7 @@ Whether cost analysis should be enabled for this Kubernetes Cluster.
 
 The `sku_tier` must be set to `Standard` or `Premium` to enable this feature. Enabling this will add Kubernetes Namespace and Deployment details to the Cost Analysis views in the Azure portal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cost_analysis_enabled KubernetesCluster#cost_analysis_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cost_analysis_enabled | KubernetesCluster#cost_analysis_enabled}
 
 ---
 
@@ -3900,7 +3902,7 @@ public readonly customCaTrustCertificatesBase64: string[];
 
 A list of up to 10 base64 encoded CA certificates that will be added to the trust store on nodes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#custom_ca_trust_certificates_base64 KubernetesCluster#custom_ca_trust_certificates_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#custom_ca_trust_certificates_base64 | KubernetesCluster#custom_ca_trust_certificates_base64}
 
 ---
 
@@ -3916,7 +3918,7 @@ The ID of the Disk Encryption Set which should be used for the Nodes and Volumes
 
 More information [can be found in the documentation](https://learn.microsoft.com/azure/aks/azure-disk-customer-managed-keys).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#disk_encryption_set_id KubernetesCluster#disk_encryption_set_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#disk_encryption_set_id | KubernetesCluster#disk_encryption_set_id}
 
 ---
 
@@ -3930,7 +3932,7 @@ public readonly dnsPrefix: string;
 
 DNS prefix specified when creating the managed cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_prefix KubernetesCluster#dns_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_prefix | KubernetesCluster#dns_prefix}
 
 ---
 
@@ -3944,7 +3946,7 @@ public readonly dnsPrefixPrivateCluster: string;
 
 The DNS prefix to use with private clusters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_prefix_private_cluster KubernetesCluster#dns_prefix_private_cluster}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_prefix_private_cluster | KubernetesCluster#dns_prefix_private_cluster}
 
 ---
 
@@ -3958,7 +3960,7 @@ public readonly edgeZone: string;
 
 The Edge Zone within the Azure Region to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#edge_zone KubernetesCluster#edge_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#edge_zone | KubernetesCluster#edge_zone}
 
 ---
 
@@ -3970,7 +3972,7 @@ public readonly httpApplicationRoutingEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#http_application_routing_enabled KubernetesCluster#http_application_routing_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#http_application_routing_enabled | KubernetesCluster#http_application_routing_enabled}.
 
 ---
 
@@ -3984,7 +3986,7 @@ public readonly httpProxyConfig: KubernetesClusterHttpProxyConfig;
 
 http_proxy_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#http_proxy_config KubernetesCluster#http_proxy_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#http_proxy_config | KubernetesCluster#http_proxy_config}
 
 ---
 
@@ -3996,7 +3998,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#id KubernetesCluster#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#id | KubernetesCluster#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -4013,7 +4015,7 @@ public readonly identity: KubernetesClusterIdentity;
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#identity KubernetesCluster#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#identity | KubernetesCluster#identity}
 
 ---
 
@@ -4027,7 +4029,7 @@ public readonly imageCleanerEnabled: boolean | IResolvable;
 
 Whether Image Cleaner is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#image_cleaner_enabled KubernetesCluster#image_cleaner_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#image_cleaner_enabled | KubernetesCluster#image_cleaner_enabled}
 
 ---
 
@@ -4041,7 +4043,7 @@ public readonly imageCleanerIntervalHours: number;
 
 The interval in hours when images should be cleaned up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#image_cleaner_interval_hours KubernetesCluster#image_cleaner_interval_hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#image_cleaner_interval_hours | KubernetesCluster#image_cleaner_interval_hours}
 
 ---
 
@@ -4055,7 +4057,7 @@ public readonly ingressApplicationGateway: KubernetesClusterIngressApplicationGa
 
 ingress_application_gateway block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ingress_application_gateway KubernetesCluster#ingress_application_gateway}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ingress_application_gateway | KubernetesCluster#ingress_application_gateway}
 
 ---
 
@@ -4069,7 +4071,7 @@ public readonly keyManagementService: KubernetesClusterKeyManagementService;
 
 key_management_service block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_management_service KubernetesCluster#key_management_service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_management_service | KubernetesCluster#key_management_service}
 
 ---
 
@@ -4083,7 +4085,7 @@ public readonly keyVaultSecretsProvider: KubernetesClusterKeyVaultSecretsProvide
 
 key_vault_secrets_provider block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_secrets_provider KubernetesCluster#key_vault_secrets_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_secrets_provider | KubernetesCluster#key_vault_secrets_provider}
 
 ---
 
@@ -4097,7 +4099,7 @@ public readonly kubeletIdentity: KubernetesClusterKubeletIdentity;
 
 kubelet_identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kubelet_identity KubernetesCluster#kubelet_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kubelet_identity | KubernetesCluster#kubelet_identity}
 
 ---
 
@@ -4113,7 +4115,7 @@ Version of Kubernetes specified when creating the AKS managed cluster.
 
 If not specified, the latest recommended version will be used at provisioning time (but won't auto-upgrade). AKS does not require an exact patch version to be specified, minor version aliases such as `1.22` are also supported. - The minor version's latest GA patch is automatically chosen in that case. More details can be found in [the documentation](https://learn.microsoft.com/azure/aks/supported-kubernetes-versions?tabs=azure-cli#alias-minor-version).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kubernetes_version KubernetesCluster#kubernetes_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kubernetes_version | KubernetesCluster#kubernetes_version}
 
 ---
 
@@ -4127,7 +4129,7 @@ public readonly linuxProfile: KubernetesClusterLinuxProfile;
 
 linux_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#linux_profile KubernetesCluster#linux_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#linux_profile | KubernetesCluster#linux_profile}
 
 ---
 
@@ -4141,7 +4143,7 @@ public readonly localAccountDisabled: boolean | IResolvable;
 
 If `true` local accounts will be disabled. See [the documentation](https://learn.microsoft.com/azure/aks/managed-aad#disable-local-accounts) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#local_account_disabled KubernetesCluster#local_account_disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#local_account_disabled | KubernetesCluster#local_account_disabled}
 
 ---
 
@@ -4155,7 +4157,7 @@ public readonly maintenanceWindow: KubernetesClusterMaintenanceWindow;
 
 maintenance_window block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#maintenance_window KubernetesCluster#maintenance_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#maintenance_window | KubernetesCluster#maintenance_window}
 
 ---
 
@@ -4169,7 +4171,7 @@ public readonly maintenanceWindowAutoUpgrade: KubernetesClusterMaintenanceWindow
 
 maintenance_window_auto_upgrade block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#maintenance_window_auto_upgrade KubernetesCluster#maintenance_window_auto_upgrade}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#maintenance_window_auto_upgrade | KubernetesCluster#maintenance_window_auto_upgrade}
 
 ---
 
@@ -4183,7 +4185,7 @@ public readonly maintenanceWindowNodeOs: KubernetesClusterMaintenanceWindowNodeO
 
 maintenance_window_node_os block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#maintenance_window_node_os KubernetesCluster#maintenance_window_node_os}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#maintenance_window_node_os | KubernetesCluster#maintenance_window_node_os}
 
 ---
 
@@ -4197,7 +4199,7 @@ public readonly microsoftDefender: KubernetesClusterMicrosoftDefender;
 
 microsoft_defender block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#microsoft_defender KubernetesCluster#microsoft_defender}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#microsoft_defender | KubernetesCluster#microsoft_defender}
 
 ---
 
@@ -4211,7 +4213,7 @@ public readonly monitorMetrics: KubernetesClusterMonitorMetrics;
 
 monitor_metrics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#monitor_metrics KubernetesCluster#monitor_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#monitor_metrics | KubernetesCluster#monitor_metrics}
 
 ---
 
@@ -4225,7 +4227,7 @@ public readonly networkProfile: KubernetesClusterNetworkProfile;
 
 network_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_profile KubernetesCluster#network_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_profile | KubernetesCluster#network_profile}
 
 ---
 
@@ -4239,7 +4241,7 @@ public readonly nodeOsUpgradeChannel: string;
 
 The upgrade channel for this Kubernetes Cluster Nodes' OS Image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_os_upgrade_channel KubernetesCluster#node_os_upgrade_channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_os_upgrade_channel | KubernetesCluster#node_os_upgrade_channel}
 
 ---
 
@@ -4253,7 +4255,7 @@ public readonly nodeResourceGroup: string;
 
 The name of the Resource Group where the Kubernetes Nodes should exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_resource_group KubernetesCluster#node_resource_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_resource_group | KubernetesCluster#node_resource_group}
 
 ---
 
@@ -4267,7 +4269,7 @@ public readonly oidcIssuerEnabled: boolean | IResolvable;
 
 Whether to enable the [OIDC issuer feature](https://learn.microsoft.com/azure/aks/use-oidc-issuer).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#oidc_issuer_enabled KubernetesCluster#oidc_issuer_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#oidc_issuer_enabled | KubernetesCluster#oidc_issuer_enabled}
 
 ---
 
@@ -4281,7 +4283,7 @@ public readonly omsAgent: KubernetesClusterOmsAgent;
 
 oms_agent block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#oms_agent KubernetesCluster#oms_agent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#oms_agent | KubernetesCluster#oms_agent}
 
 ---
 
@@ -4293,7 +4295,7 @@ public readonly openServiceMeshEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#open_service_mesh_enabled KubernetesCluster#open_service_mesh_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#open_service_mesh_enabled | KubernetesCluster#open_service_mesh_enabled}.
 
 ---
 
@@ -4309,7 +4311,7 @@ Whether this Kubernetes Cluster should have its API server only exposed on inter
 
 This provides a Private IP Address for the Kubernetes API on the Virtual Network where the Kubernetes Cluster is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#private_cluster_enabled KubernetesCluster#private_cluster_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#private_cluster_enabled | KubernetesCluster#private_cluster_enabled}
 
 ---
 
@@ -4323,7 +4325,7 @@ public readonly privateClusterPublicFqdnEnabled: boolean | IResolvable;
 
 Whether a Public FQDN for this Private Cluster should be added.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#private_cluster_public_fqdn_enabled KubernetesCluster#private_cluster_public_fqdn_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#private_cluster_public_fqdn_enabled | KubernetesCluster#private_cluster_public_fqdn_enabled}
 
 ---
 
@@ -4339,7 +4341,7 @@ Either the ID of Private DNS Zone which should be delegated to this Cluster, `Sy
 
 In case of `None` you will need to bring your own DNS server and set up resolving, otherwise, the cluster will have issues after provisioning.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#private_dns_zone_id KubernetesCluster#private_dns_zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#private_dns_zone_id | KubernetesCluster#private_dns_zone_id}
 
 ---
 
@@ -4353,7 +4355,7 @@ public readonly roleBasedAccessControlEnabled: boolean | IResolvable;
 
 Whether Role Based Access Control for the Kubernetes Cluster should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#role_based_access_control_enabled KubernetesCluster#role_based_access_control_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#role_based_access_control_enabled | KubernetesCluster#role_based_access_control_enabled}
 
 ---
 
@@ -4367,7 +4369,7 @@ public readonly runCommandEnabled: boolean | IResolvable;
 
 Whether to enable run command for the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#run_command_enabled KubernetesCluster#run_command_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#run_command_enabled | KubernetesCluster#run_command_enabled}
 
 ---
 
@@ -4381,7 +4383,7 @@ public readonly serviceMeshProfile: KubernetesClusterServiceMeshProfile;
 
 service_mesh_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#service_mesh_profile KubernetesCluster#service_mesh_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#service_mesh_profile | KubernetesCluster#service_mesh_profile}
 
 ---
 
@@ -4395,7 +4397,7 @@ public readonly servicePrincipal: KubernetesClusterServicePrincipal;
 
 service_principal block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#service_principal KubernetesCluster#service_principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#service_principal | KubernetesCluster#service_principal}
 
 ---
 
@@ -4409,7 +4411,7 @@ public readonly skuTier: string;
 
 The SKU Tier that should be used for this Kubernetes Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#sku_tier KubernetesCluster#sku_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#sku_tier | KubernetesCluster#sku_tier}
 
 ---
 
@@ -4423,7 +4425,7 @@ public readonly storageProfile: KubernetesClusterStorageProfile;
 
 storage_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#storage_profile KubernetesCluster#storage_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#storage_profile | KubernetesCluster#storage_profile}
 
 ---
 
@@ -4437,7 +4439,7 @@ public readonly supportPlan: string;
 
 The support plan which should be used for this Kubernetes Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#support_plan KubernetesCluster#support_plan}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#support_plan | KubernetesCluster#support_plan}
 
 ---
 
@@ -4451,7 +4453,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#tags KubernetesCluster#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#tags | KubernetesCluster#tags}
 
 ---
 
@@ -4465,7 +4467,7 @@ public readonly timeouts: KubernetesClusterTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#timeouts KubernetesCluster#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#timeouts | KubernetesCluster#timeouts}
 
 ---
 
@@ -4479,7 +4481,7 @@ public readonly upgradeOverride: KubernetesClusterUpgradeOverride;
 
 upgrade_override block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#upgrade_override KubernetesCluster#upgrade_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#upgrade_override | KubernetesCluster#upgrade_override}
 
 ---
 
@@ -4493,7 +4495,7 @@ public readonly webAppRouting: KubernetesClusterWebAppRouting;
 
 web_app_routing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#web_app_routing KubernetesCluster#web_app_routing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#web_app_routing | KubernetesCluster#web_app_routing}
 
 ---
 
@@ -4507,7 +4509,7 @@ public readonly windowsProfile: KubernetesClusterWindowsProfile;
 
 windows_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#windows_profile KubernetesCluster#windows_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#windows_profile | KubernetesCluster#windows_profile}
 
 ---
 
@@ -4521,7 +4523,7 @@ public readonly workloadAutoscalerProfile: KubernetesClusterWorkloadAutoscalerPr
 
 workload_autoscaler_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#workload_autoscaler_profile KubernetesCluster#workload_autoscaler_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#workload_autoscaler_profile | KubernetesCluster#workload_autoscaler_profile}
 
 ---
 
@@ -4535,7 +4537,7 @@ public readonly workloadIdentityEnabled: boolean | IResolvable;
 
 Whether Azure AD Workload Identity should be enabled for the Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#workload_identity_enabled KubernetesCluster#workload_identity_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#workload_identity_enabled | KubernetesCluster#workload_identity_enabled}
 
 ---
 
@@ -4604,7 +4606,7 @@ public readonly name: string;
 
 The name which should be used for the default Kubernetes Node Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#name KubernetesCluster#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#name | KubernetesCluster#name}
 
 ---
 
@@ -4618,7 +4620,7 @@ public readonly autoScalingEnabled: boolean | IResolvable;
 
 Whether [the Kubernetes Auto Scaler](https://learn.microsoft.com/azure/aks/cluster-autoscaler) should be enabled for this Node Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#auto_scaling_enabled KubernetesCluster#auto_scaling_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#auto_scaling_enabled | KubernetesCluster#auto_scaling_enabled}
 
 ---
 
@@ -4632,7 +4634,7 @@ public readonly capacityReservationGroupId: string;
 
 The ID of the Capacity Reservation Group within which this AKS Cluster should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#capacity_reservation_group_id KubernetesCluster#capacity_reservation_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#capacity_reservation_group_id | KubernetesCluster#capacity_reservation_group_id}
 
 ---
 
@@ -4648,7 +4650,7 @@ Whether the nodes in this Node Pool should have Federal Information Processing S
 
 `temporary_name_for_rotation` must be specified when changing this block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fips_enabled KubernetesCluster#fips_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fips_enabled | KubernetesCluster#fips_enabled}
 
 ---
 
@@ -4662,7 +4664,7 @@ public readonly gpuDriver: string;
 
 The driver type for GPU nodes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gpu_driver KubernetesCluster#gpu_driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gpu_driver | KubernetesCluster#gpu_driver}
 
 ---
 
@@ -4676,7 +4678,7 @@ public readonly gpuInstance: string;
 
 The GPU MIG instance profile for supported GPU VM SKU.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gpu_instance KubernetesCluster#gpu_instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gpu_instance | KubernetesCluster#gpu_instance}
 
 ---
 
@@ -4692,7 +4694,7 @@ Whether the nodes in the Default Node Pool should have host encryption enabled.
 
 `temporary_name_for_rotation` must be specified when changing this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#host_encryption_enabled KubernetesCluster#host_encryption_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#host_encryption_enabled | KubernetesCluster#host_encryption_enabled}
 
 ---
 
@@ -4706,7 +4708,7 @@ public readonly hostGroupId: string;
 
 The ID of the Host Group within which this AKS Cluster should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#host_group_id KubernetesCluster#host_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#host_group_id | KubernetesCluster#host_group_id}
 
 ---
 
@@ -4720,7 +4722,7 @@ public readonly kubeletConfig: KubernetesClusterDefaultNodePoolKubeletConfig;
 
 kubelet_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kubelet_config KubernetesCluster#kubelet_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kubelet_config | KubernetesCluster#kubelet_config}
 
 ---
 
@@ -4734,7 +4736,7 @@ public readonly kubeletDiskType: string;
 
 The type of disk used by kubelet. `temporary_name_for_rotation` must be specified when changing this block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kubelet_disk_type KubernetesCluster#kubelet_disk_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kubelet_disk_type | KubernetesCluster#kubelet_disk_type}
 
 ---
 
@@ -4748,7 +4750,7 @@ public readonly linuxOsConfig: KubernetesClusterDefaultNodePoolLinuxOsConfig;
 
 linux_os_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#linux_os_config KubernetesCluster#linux_os_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#linux_os_config | KubernetesCluster#linux_os_config}
 
 ---
 
@@ -4764,7 +4766,7 @@ The maximum number of nodes which should exist in this Node Pool.
 
 If specified this must be between `1` and `1000`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_count KubernetesCluster#max_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_count | KubernetesCluster#max_count}
 
 ---
 
@@ -4778,7 +4780,7 @@ public readonly maxPods: number;
 
 The maximum number of pods that can run on each agent. `temporary_name_for_rotation` must be specified when changing this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_pods KubernetesCluster#max_pods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_pods | KubernetesCluster#max_pods}
 
 ---
 
@@ -4794,7 +4796,7 @@ The minimum number of nodes which should exist in this Node Pool.
 
 If specified this must be between `1` and `1000`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#min_count KubernetesCluster#min_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#min_count | KubernetesCluster#min_count}
 
 ---
 
@@ -4810,7 +4812,7 @@ The initial number of nodes which should exist in this Node Pool.
 
 If specified this must be between `1` and `1000` and between `min_count` and `max_count`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_count KubernetesCluster#node_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_count | KubernetesCluster#node_count}
 
 ---
 
@@ -4824,7 +4826,7 @@ public readonly nodeLabels: {[ key: string ]: string};
 
 A map of Kubernetes labels which should be applied to nodes in the Default Node Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_labels KubernetesCluster#node_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_labels | KubernetesCluster#node_labels}
 
 ---
 
@@ -4838,7 +4840,7 @@ public readonly nodeNetworkProfile: KubernetesClusterDefaultNodePoolNodeNetworkP
 
 node_network_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_network_profile KubernetesCluster#node_network_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_network_profile | KubernetesCluster#node_network_profile}
 
 ---
 
@@ -4854,7 +4856,7 @@ Whether nodes in this Node Pool should have a Public IP Address.
 
 `temporary_name_for_rotation` must be specified when changing this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_public_ip_enabled KubernetesCluster#node_public_ip_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_public_ip_enabled | KubernetesCluster#node_public_ip_enabled}
 
 ---
 
@@ -4868,7 +4870,7 @@ public readonly nodePublicIpPrefixId: string;
 
 Resource ID for the Public IP Addresses Prefix for the nodes in this Node Pool. `node_public_ip_enabled` should be `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_public_ip_prefix_id KubernetesCluster#node_public_ip_prefix_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_public_ip_prefix_id | KubernetesCluster#node_public_ip_prefix_id}
 
 ---
 
@@ -4882,7 +4884,7 @@ public readonly onlyCriticalAddonsEnabled: boolean | IResolvable;
 
 Enabling this option will taint default node pool with `CriticalAddonsOnly=true:NoSchedule` taint. `temporary_name_for_rotation` must be specified when changing this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#only_critical_addons_enabled KubernetesCluster#only_critical_addons_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#only_critical_addons_enabled | KubernetesCluster#only_critical_addons_enabled}
 
 ---
 
@@ -4898,7 +4900,7 @@ Version of Kubernetes used for the Agents.
 
 If not specified, the default node pool will be created with the version specified by `kubernetes_version`. If both are unspecified, the latest recommended version will be used at provisioning time (but won't auto-upgrade). AKS does not require an exact patch version to be specified, minor version aliases such as `1.22` are also supported. - The minor version's latest GA patch is automatically chosen in that case. More details can be found in [the documentation](https://learn.microsoft.com/azure/aks/supported-kubernetes-versions?tabs=azure-cli#alias-minor-version).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#orchestrator_version KubernetesCluster#orchestrator_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#orchestrator_version | KubernetesCluster#orchestrator_version}
 
 ---
 
@@ -4914,7 +4916,7 @@ The size of the OS Disk which should be used for each agent in the Node Pool.
 
 `temporary_name_for_rotation` must be specified when attempting a change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#os_disk_size_gb KubernetesCluster#os_disk_size_gb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#os_disk_size_gb | KubernetesCluster#os_disk_size_gb}
 
 ---
 
@@ -4930,7 +4932,7 @@ The type of disk which should be used for the Operating System.
 
 `temporary_name_for_rotation` must be specified when attempting a change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#os_disk_type KubernetesCluster#os_disk_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#os_disk_type | KubernetesCluster#os_disk_type}
 
 ---
 
@@ -4946,7 +4948,7 @@ The OS SKU used by the agent pool.
 
 If not specified, changing between `AzureLinux` and `Ubuntu` does not replace the resource; otherwise `temporary_name_for_rotation` must be specified when attempting a change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#os_sku KubernetesCluster#os_sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#os_sku | KubernetesCluster#os_sku}
 
 ---
 
@@ -4960,7 +4962,7 @@ public readonly podSubnetId: string;
 
 The ID of the Subnet where the pods in the default Node Pool should exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#pod_subnet_id KubernetesCluster#pod_subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#pod_subnet_id | KubernetesCluster#pod_subnet_id}
 
 ---
 
@@ -4974,7 +4976,7 @@ public readonly proximityPlacementGroupId: string;
 
 The ID of the Proximity Placement Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#proximity_placement_group_id KubernetesCluster#proximity_placement_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#proximity_placement_group_id | KubernetesCluster#proximity_placement_group_id}
 
 ---
 
@@ -4988,7 +4990,7 @@ public readonly scaleDownMode: string;
 
 The autoscaling behaviour of the Kubernetes Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_mode KubernetesCluster#scale_down_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#scale_down_mode | KubernetesCluster#scale_down_mode}
 
 ---
 
@@ -5002,7 +5004,7 @@ public readonly security: KubernetesClusterDefaultNodePoolSecurity;
 
 security block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#security KubernetesCluster#security}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#security | KubernetesCluster#security}
 
 ---
 
@@ -5018,7 +5020,7 @@ The ID of the Snapshot which should be used to create this default Node Pool.
 
 `temporary_name_for_rotation` must be specified when changing this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#snapshot_id KubernetesCluster#snapshot_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#snapshot_id | KubernetesCluster#snapshot_id}
 
 ---
 
@@ -5032,7 +5034,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#tags KubernetesCluster#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#tags | KubernetesCluster#tags}
 
 ---
 
@@ -5046,7 +5048,7 @@ public readonly temporaryNameForRotation: string;
 
 The name of the temporary node pool used to cycle the default node pool for VM resizing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#temporary_name_for_rotation KubernetesCluster#temporary_name_for_rotation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#temporary_name_for_rotation | KubernetesCluster#temporary_name_for_rotation}
 
 ---
 
@@ -5060,7 +5062,7 @@ public readonly type: string;
 
 The type of Node Pool which should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#type KubernetesCluster#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#type | KubernetesCluster#type}
 
 ---
 
@@ -5076,7 +5078,7 @@ Used to specify whether the UltraSSD is enabled in the Default Node Pool.
 
 See [the documentation](https://learn.microsoft.com/azure/aks/use-ultra-disks) for more information. `temporary_name_for_rotation` must be specified when attempting a change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ultra_ssd_enabled KubernetesCluster#ultra_ssd_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ultra_ssd_enabled | KubernetesCluster#ultra_ssd_enabled}
 
 ---
 
@@ -5090,7 +5092,7 @@ public readonly upgradeSettings: KubernetesClusterDefaultNodePoolUpgradeSettings
 
 upgrade_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#upgrade_settings KubernetesCluster#upgrade_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#upgrade_settings | KubernetesCluster#upgrade_settings}
 
 ---
 
@@ -5104,7 +5106,7 @@ public readonly vmSize: string;
 
 The size of the Virtual Machine, such as `Standard_DS2_v2`. `temporary_name_for_rotation` must be specified when attempting a resize.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vm_size KubernetesCluster#vm_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vm_size | KubernetesCluster#vm_size}
 
 ---
 
@@ -5118,7 +5120,7 @@ public readonly vnetSubnetId: string;
 
 The ID of a Subnet where the Kubernetes Node Pool should exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vnet_subnet_id KubernetesCluster#vnet_subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vnet_subnet_id | KubernetesCluster#vnet_subnet_id}
 
 ---
 
@@ -5132,7 +5134,7 @@ public readonly workloadRuntime: string;
 
 The workload runtime used by the node pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#workload_runtime KubernetesCluster#workload_runtime}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#workload_runtime | KubernetesCluster#workload_runtime}
 
 ---
 
@@ -5146,7 +5148,7 @@ public readonly zones: string[];
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#zones KubernetesCluster#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#zones | KubernetesCluster#zones}
 
 ---
 
@@ -5187,7 +5189,7 @@ public readonly allowedUnsafeSysctls: string[];
 
 The allow list of unsafe sysctls command or patterns (ending in `*`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#allowed_unsafe_sysctls KubernetesCluster#allowed_unsafe_sysctls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#allowed_unsafe_sysctls | KubernetesCluster#allowed_unsafe_sysctls}
 
 ---
 
@@ -5201,7 +5203,7 @@ public readonly containerLogMaxFiles: number;
 
 The maximum number of container log files that can be present for a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#container_log_max_files KubernetesCluster#container_log_max_files}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#container_log_max_files | KubernetesCluster#container_log_max_files}
 
 ---
 
@@ -5215,7 +5217,7 @@ public readonly containerLogMaxSizeMb: number;
 
 The maximum size (e.g. 10MB) of container log file before it is rotated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#container_log_max_size_mb KubernetesCluster#container_log_max_size_mb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#container_log_max_size_mb | KubernetesCluster#container_log_max_size_mb}
 
 ---
 
@@ -5229,7 +5231,7 @@ public readonly cpuCfsQuotaEnabled: boolean | IResolvable;
 
 Whether CPU CFS quota enforcement for containers is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cpu_cfs_quota_enabled KubernetesCluster#cpu_cfs_quota_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cpu_cfs_quota_enabled | KubernetesCluster#cpu_cfs_quota_enabled}
 
 ---
 
@@ -5243,7 +5245,7 @@ public readonly cpuCfsQuotaPeriod: string;
 
 The CPU CFS quota period value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cpu_cfs_quota_period KubernetesCluster#cpu_cfs_quota_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cpu_cfs_quota_period | KubernetesCluster#cpu_cfs_quota_period}
 
 ---
 
@@ -5257,7 +5259,7 @@ public readonly cpuManagerPolicy: string;
 
 The CPU Manager policy to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cpu_manager_policy KubernetesCluster#cpu_manager_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cpu_manager_policy | KubernetesCluster#cpu_manager_policy}
 
 ---
 
@@ -5271,7 +5273,7 @@ public readonly imageGcHighThreshold: number;
 
 The percent of disk usage above which image garbage collection is always run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#image_gc_high_threshold KubernetesCluster#image_gc_high_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#image_gc_high_threshold | KubernetesCluster#image_gc_high_threshold}
 
 ---
 
@@ -5285,7 +5287,7 @@ public readonly imageGcLowThreshold: number;
 
 The percent of disk usage lower than which image garbage collection is never run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#image_gc_low_threshold KubernetesCluster#image_gc_low_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#image_gc_low_threshold | KubernetesCluster#image_gc_low_threshold}
 
 ---
 
@@ -5299,7 +5301,7 @@ public readonly podMaxPid: number;
 
 The maximum number of processes per pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#pod_max_pid KubernetesCluster#pod_max_pid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#pod_max_pid | KubernetesCluster#pod_max_pid}
 
 ---
 
@@ -5313,7 +5315,7 @@ public readonly topologyManagerPolicy: string;
 
 The Topology Manager policy to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#topology_manager_policy KubernetesCluster#topology_manager_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#topology_manager_policy | KubernetesCluster#topology_manager_policy}
 
 ---
 
@@ -5348,7 +5350,7 @@ public readonly swapFileSizeMb: number;
 
 The size of the swap file on each node in MB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#swap_file_size_mb KubernetesCluster#swap_file_size_mb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#swap_file_size_mb | KubernetesCluster#swap_file_size_mb}
 
 ---
 
@@ -5362,7 +5364,7 @@ public readonly sysctlConfig: KubernetesClusterDefaultNodePoolLinuxOsConfigSysct
 
 sysctl_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#sysctl_config KubernetesCluster#sysctl_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#sysctl_config | KubernetesCluster#sysctl_config}
 
 ---
 
@@ -5376,7 +5378,7 @@ public readonly transparentHugePage: string;
 
 The Transparent Huge Page configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#transparent_huge_page KubernetesCluster#transparent_huge_page}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#transparent_huge_page | KubernetesCluster#transparent_huge_page}
 
 ---
 
@@ -5390,7 +5392,7 @@ public readonly transparentHugePageDefrag: string;
 
 The defrag configuration for Transparent Huge Page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#transparent_huge_page_defrag KubernetesCluster#transparent_huge_page_defrag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#transparent_huge_page_defrag | KubernetesCluster#transparent_huge_page_defrag}
 
 ---
 
@@ -5450,7 +5452,7 @@ public readonly fsAioMaxNr: number;
 
 The sysctl setting fs.aio-max-nr.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fs_aio_max_nr KubernetesCluster#fs_aio_max_nr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fs_aio_max_nr | KubernetesCluster#fs_aio_max_nr}
 
 ---
 
@@ -5464,7 +5466,7 @@ public readonly fsFileMax: number;
 
 The sysctl setting fs.file-max.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fs_file_max KubernetesCluster#fs_file_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fs_file_max | KubernetesCluster#fs_file_max}
 
 ---
 
@@ -5478,7 +5480,7 @@ public readonly fsInotifyMaxUserWatches: number;
 
 The sysctl setting fs.inotify.max_user_watches.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fs_inotify_max_user_watches KubernetesCluster#fs_inotify_max_user_watches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fs_inotify_max_user_watches | KubernetesCluster#fs_inotify_max_user_watches}
 
 ---
 
@@ -5492,7 +5494,7 @@ public readonly fsNrOpen: number;
 
 The sysctl setting fs.nr_open.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fs_nr_open KubernetesCluster#fs_nr_open}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#fs_nr_open | KubernetesCluster#fs_nr_open}
 
 ---
 
@@ -5506,7 +5508,7 @@ public readonly kernelThreadsMax: number;
 
 The sysctl setting kernel.threads-max.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kernel_threads_max KubernetesCluster#kernel_threads_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#kernel_threads_max | KubernetesCluster#kernel_threads_max}
 
 ---
 
@@ -5520,7 +5522,7 @@ public readonly netCoreNetdevMaxBacklog: number;
 
 The sysctl setting net.core.netdev_max_backlog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_netdev_max_backlog KubernetesCluster#net_core_netdev_max_backlog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_netdev_max_backlog | KubernetesCluster#net_core_netdev_max_backlog}
 
 ---
 
@@ -5534,7 +5536,7 @@ public readonly netCoreOptmemMax: number;
 
 The sysctl setting net.core.optmem_max.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_optmem_max KubernetesCluster#net_core_optmem_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_optmem_max | KubernetesCluster#net_core_optmem_max}
 
 ---
 
@@ -5548,7 +5550,7 @@ public readonly netCoreRmemDefault: number;
 
 The sysctl setting net.core.rmem_default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_rmem_default KubernetesCluster#net_core_rmem_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_rmem_default | KubernetesCluster#net_core_rmem_default}
 
 ---
 
@@ -5562,7 +5564,7 @@ public readonly netCoreRmemMax: number;
 
 The sysctl setting net.core.rmem_max.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_rmem_max KubernetesCluster#net_core_rmem_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_rmem_max | KubernetesCluster#net_core_rmem_max}
 
 ---
 
@@ -5576,7 +5578,7 @@ public readonly netCoreSomaxconn: number;
 
 The sysctl setting net.core.somaxconn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_somaxconn KubernetesCluster#net_core_somaxconn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_somaxconn | KubernetesCluster#net_core_somaxconn}
 
 ---
 
@@ -5590,7 +5592,7 @@ public readonly netCoreWmemDefault: number;
 
 The sysctl setting net.core.wmem_default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_wmem_default KubernetesCluster#net_core_wmem_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_wmem_default | KubernetesCluster#net_core_wmem_default}
 
 ---
 
@@ -5604,7 +5606,7 @@ public readonly netCoreWmemMax: number;
 
 The sysctl setting net.core.wmem_max.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_wmem_max KubernetesCluster#net_core_wmem_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_core_wmem_max | KubernetesCluster#net_core_wmem_max}
 
 ---
 
@@ -5618,7 +5620,7 @@ public readonly netIpv4IpLocalPortRangeMax: number;
 
 The sysctl setting net.ipv4.ip_local_port_range max value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_ip_local_port_range_max KubernetesCluster#net_ipv4_ip_local_port_range_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_ip_local_port_range_max | KubernetesCluster#net_ipv4_ip_local_port_range_max}
 
 ---
 
@@ -5632,7 +5634,7 @@ public readonly netIpv4IpLocalPortRangeMin: number;
 
 The sysctl setting net.ipv4.ip_local_port_range min value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_ip_local_port_range_min KubernetesCluster#net_ipv4_ip_local_port_range_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_ip_local_port_range_min | KubernetesCluster#net_ipv4_ip_local_port_range_min}
 
 ---
 
@@ -5646,7 +5648,7 @@ public readonly netIpv4NeighDefaultGcThresh1: number;
 
 The sysctl setting net.ipv4.neigh.default.gc_thresh1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_neigh_default_gc_thresh1 KubernetesCluster#net_ipv4_neigh_default_gc_thresh1}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_neigh_default_gc_thresh1 | KubernetesCluster#net_ipv4_neigh_default_gc_thresh1}
 
 ---
 
@@ -5660,7 +5662,7 @@ public readonly netIpv4NeighDefaultGcThresh2: number;
 
 The sysctl setting net.ipv4.neigh.default.gc_thresh2.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_neigh_default_gc_thresh2 KubernetesCluster#net_ipv4_neigh_default_gc_thresh2}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_neigh_default_gc_thresh2 | KubernetesCluster#net_ipv4_neigh_default_gc_thresh2}
 
 ---
 
@@ -5674,7 +5676,7 @@ public readonly netIpv4NeighDefaultGcThresh3: number;
 
 The sysctl setting net.ipv4.neigh.default.gc_thresh3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_neigh_default_gc_thresh3 KubernetesCluster#net_ipv4_neigh_default_gc_thresh3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_neigh_default_gc_thresh3 | KubernetesCluster#net_ipv4_neigh_default_gc_thresh3}
 
 ---
 
@@ -5688,7 +5690,7 @@ public readonly netIpv4TcpFinTimeout: number;
 
 The sysctl setting net.ipv4.tcp_fin_timeout.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_fin_timeout KubernetesCluster#net_ipv4_tcp_fin_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_fin_timeout | KubernetesCluster#net_ipv4_tcp_fin_timeout}
 
 ---
 
@@ -5702,7 +5704,7 @@ public readonly netIpv4TcpKeepaliveIntvl: number;
 
 The sysctl setting net.ipv4.tcp_keepalive_intvl.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_keepalive_intvl KubernetesCluster#net_ipv4_tcp_keepalive_intvl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_keepalive_intvl | KubernetesCluster#net_ipv4_tcp_keepalive_intvl}
 
 ---
 
@@ -5716,7 +5718,7 @@ public readonly netIpv4TcpKeepaliveProbes: number;
 
 The sysctl setting net.ipv4.tcp_keepalive_probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_keepalive_probes KubernetesCluster#net_ipv4_tcp_keepalive_probes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_keepalive_probes | KubernetesCluster#net_ipv4_tcp_keepalive_probes}
 
 ---
 
@@ -5730,7 +5732,7 @@ public readonly netIpv4TcpKeepaliveTime: number;
 
 The sysctl setting net.ipv4.tcp_keepalive_time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_keepalive_time KubernetesCluster#net_ipv4_tcp_keepalive_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_keepalive_time | KubernetesCluster#net_ipv4_tcp_keepalive_time}
 
 ---
 
@@ -5744,7 +5746,7 @@ public readonly netIpv4TcpMaxSynBacklog: number;
 
 The sysctl setting net.ipv4.tcp_max_syn_backlog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_max_syn_backlog KubernetesCluster#net_ipv4_tcp_max_syn_backlog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_max_syn_backlog | KubernetesCluster#net_ipv4_tcp_max_syn_backlog}
 
 ---
 
@@ -5758,7 +5760,7 @@ public readonly netIpv4TcpMaxTwBuckets: number;
 
 The sysctl setting net.ipv4.tcp_max_tw_buckets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_max_tw_buckets KubernetesCluster#net_ipv4_tcp_max_tw_buckets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_max_tw_buckets | KubernetesCluster#net_ipv4_tcp_max_tw_buckets}
 
 ---
 
@@ -5772,7 +5774,7 @@ public readonly netIpv4TcpTwReuse: boolean | IResolvable;
 
 Whether sysctl setting net.ipv4.tcp_tw_reuse is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_tw_reuse KubernetesCluster#net_ipv4_tcp_tw_reuse}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_ipv4_tcp_tw_reuse | KubernetesCluster#net_ipv4_tcp_tw_reuse}
 
 ---
 
@@ -5786,7 +5788,7 @@ public readonly netNetfilterNfConntrackBuckets: number;
 
 The sysctl setting net.netfilter.nf_conntrack_buckets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_netfilter_nf_conntrack_buckets KubernetesCluster#net_netfilter_nf_conntrack_buckets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_netfilter_nf_conntrack_buckets | KubernetesCluster#net_netfilter_nf_conntrack_buckets}
 
 ---
 
@@ -5800,7 +5802,7 @@ public readonly netNetfilterNfConntrackMax: number;
 
 The sysctl setting net.netfilter.nf_conntrack_max.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_netfilter_nf_conntrack_max KubernetesCluster#net_netfilter_nf_conntrack_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#net_netfilter_nf_conntrack_max | KubernetesCluster#net_netfilter_nf_conntrack_max}
 
 ---
 
@@ -5814,7 +5816,7 @@ public readonly vmMaxMapCount: number;
 
 The sysctl setting vm.max_map_count.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vm_max_map_count KubernetesCluster#vm_max_map_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vm_max_map_count | KubernetesCluster#vm_max_map_count}
 
 ---
 
@@ -5828,7 +5830,7 @@ public readonly vmSwappiness: number;
 
 The sysctl setting vm.swappiness.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vm_swappiness KubernetesCluster#vm_swappiness}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vm_swappiness | KubernetesCluster#vm_swappiness}
 
 ---
 
@@ -5842,7 +5844,7 @@ public readonly vmVfsCachePressure: number;
 
 The sysctl setting vm.vfs_cache_pressure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vm_vfs_cache_pressure KubernetesCluster#vm_vfs_cache_pressure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vm_vfs_cache_pressure | KubernetesCluster#vm_vfs_cache_pressure}
 
 ---
 
@@ -5876,7 +5878,7 @@ public readonly allowedHostPorts: IResolvable | KubernetesClusterDefaultNodePool
 
 allowed_host_ports block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#allowed_host_ports KubernetesCluster#allowed_host_ports}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#allowed_host_ports | KubernetesCluster#allowed_host_ports}
 
 ---
 
@@ -5890,7 +5892,7 @@ public readonly applicationSecurityGroupIds: string[];
 
 A list of Application Security Group IDs which should be associated with this Node Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#application_security_group_ids KubernetesCluster#application_security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#application_security_group_ids | KubernetesCluster#application_security_group_ids}
 
 ---
 
@@ -5904,7 +5906,7 @@ public readonly nodePublicIpTags: {[ key: string ]: string};
 
 A mapping of tags to the instance-level public IPs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_public_ip_tags KubernetesCluster#node_public_ip_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_public_ip_tags | KubernetesCluster#node_public_ip_tags}
 
 ---
 
@@ -5938,7 +5940,7 @@ public readonly portEnd: number;
 
 The end of the port range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#port_end KubernetesCluster#port_end}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#port_end | KubernetesCluster#port_end}
 
 ---
 
@@ -5952,7 +5954,7 @@ public readonly portStart: number;
 
 The start of the port range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#port_start KubernetesCluster#port_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#port_start | KubernetesCluster#port_start}
 
 ---
 
@@ -5966,7 +5968,7 @@ public readonly protocol: string;
 
 The protocol of the port range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#protocol KubernetesCluster#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#protocol | KubernetesCluster#protocol}
 
 ---
 
@@ -5999,7 +6001,7 @@ public readonly secureBootEnabled: boolean | IResolvable;
 
 Whether to enable Secure Boot for this Node Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secure_boot_enabled KubernetesCluster#secure_boot_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secure_boot_enabled | KubernetesCluster#secure_boot_enabled}
 
 ---
 
@@ -6013,7 +6015,7 @@ public readonly vtpmEnabled: boolean | IResolvable;
 
 Whether to enable vTPM for this Node Pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vtpm_enabled KubernetesCluster#vtpm_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vtpm_enabled | KubernetesCluster#vtpm_enabled}
 
 ---
 
@@ -6048,7 +6050,7 @@ public readonly maxSurge: string;
 
 The maximum number or percentage of nodes which will be added to the Node Pool size during an upgrade.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_surge KubernetesCluster#max_surge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#max_surge | KubernetesCluster#max_surge}
 
 ---
 
@@ -6064,7 +6066,7 @@ The amount of time in minutes to wait on eviction of pods and graceful terminati
 
 This eviction wait time honours pod disruption budgets for upgrades. If this time is exceeded, the upgrade fails. Unsetting this after configuring it will force a new resource to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#drain_timeout_in_minutes KubernetesCluster#drain_timeout_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#drain_timeout_in_minutes | KubernetesCluster#drain_timeout_in_minutes}
 
 ---
 
@@ -6078,7 +6080,7 @@ public readonly nodeSoakDurationInMinutes: number;
 
 The amount of time in minutes to wait after draining a node and before reimaging and moving on to next node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_soak_duration_in_minutes KubernetesCluster#node_soak_duration_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#node_soak_duration_in_minutes | KubernetesCluster#node_soak_duration_in_minutes}
 
 ---
 
@@ -6094,7 +6096,7 @@ The action when a node is undrainable during upgrade.
 
 Unsetting this after configuring it will force a new resource to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#undrainable_node_behavior KubernetesCluster#undrainable_node_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#undrainable_node_behavior | KubernetesCluster#undrainable_node_behavior}
 
 ---
 
@@ -6129,7 +6131,7 @@ public readonly httpProxy: string;
 
 The proxy address to be used when communicating over HTTP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#http_proxy KubernetesCluster#http_proxy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#http_proxy | KubernetesCluster#http_proxy}
 
 ---
 
@@ -6143,7 +6145,7 @@ public readonly httpsProxy: string;
 
 The proxy address to be used when communicating over HTTPS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#https_proxy KubernetesCluster#https_proxy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#https_proxy | KubernetesCluster#https_proxy}
 
 ---
 
@@ -6157,7 +6159,7 @@ public readonly noProxy: string[];
 
 The list of domains that will not use the proxy for communication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#no_proxy KubernetesCluster#no_proxy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#no_proxy | KubernetesCluster#no_proxy}
 
 ---
 
@@ -6171,7 +6173,7 @@ public readonly trustedCa: string;
 
 The base64 encoded alternative CA certificate content in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#trusted_ca KubernetesCluster#trusted_ca}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#trusted_ca | KubernetesCluster#trusted_ca}
 
 ---
 
@@ -6204,7 +6206,7 @@ public readonly type: string;
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#type KubernetesCluster#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#type | KubernetesCluster#type}
 
 ---
 
@@ -6218,7 +6220,7 @@ public readonly identityIds: string[];
 
 A set of User Assigned Managed Identity IDs to assign to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#identity_ids KubernetesCluster#identity_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#identity_ids | KubernetesCluster#identity_ids}
 
 ---
 
@@ -6236,10 +6238,10 @@ const kubernetesClusterIngressApplicationGateway: kubernetesCluster.KubernetesCl
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGateway.property.gatewayId">gatewayId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gateway_id KubernetesCluster#gateway_id}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGateway.property.gatewayName">gatewayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gateway_name KubernetesCluster#gateway_name}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGateway.property.subnetCidr">subnetCidr</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_cidr KubernetesCluster#subnet_cidr}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGateway.property.subnetId">subnetId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_id KubernetesCluster#subnet_id}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGateway.property.gatewayId">gatewayId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gateway_id \| KubernetesCluster#gateway_id}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGateway.property.gatewayName">gatewayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gateway_name \| KubernetesCluster#gateway_name}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGateway.property.subnetCidr">subnetCidr</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_cidr \| KubernetesCluster#subnet_cidr}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGateway.property.subnetId">subnetId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_id \| KubernetesCluster#subnet_id}. |
 
 ---
 
@@ -6251,7 +6253,7 @@ public readonly gatewayId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gateway_id KubernetesCluster#gateway_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gateway_id | KubernetesCluster#gateway_id}.
 
 ---
 
@@ -6263,7 +6265,7 @@ public readonly gatewayName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gateway_name KubernetesCluster#gateway_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gateway_name | KubernetesCluster#gateway_name}.
 
 ---
 
@@ -6275,7 +6277,7 @@ public readonly subnetCidr: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_cidr KubernetesCluster#subnet_cidr}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_cidr | KubernetesCluster#subnet_cidr}.
 
 ---
 
@@ -6287,7 +6289,7 @@ public readonly subnetId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_id KubernetesCluster#subnet_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#subnet_id | KubernetesCluster#subnet_id}.
 
 ---
 
@@ -6334,7 +6336,7 @@ Identifier of Azure Key Vault Key.
 
 See [key identifier format](https://learn.microsoft.com/azure/key-vault/general/about-keys-secrets-certificates#vault-name-and-object-name) for more details. A versioned key ID uses the legacy KMS experience, while a versionless key ID uses the new KMS experience with automatic key rotation. For more details, visit [KMS data encryption concepts](https://learn.microsoft.com/azure/aks/kms-data-encryption-concepts).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_key_id KubernetesCluster#key_vault_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_key_id | KubernetesCluster#key_vault_key_id}
 
 ---
 
@@ -6348,7 +6350,7 @@ public readonly keyVaultId: string;
 
 The ID of the Key Vault in which the key is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_id KubernetesCluster#key_vault_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_id | KubernetesCluster#key_vault_id}
 
 ---
 
@@ -6364,7 +6366,7 @@ Network access of the Key Vault.
 
 `Public` means the Key Vault allows public access from all networks. `Private` means the Key Vault disables public access and enables Private Link.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_network_access KubernetesCluster#key_vault_network_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_network_access | KubernetesCluster#key_vault_network_access}
 
 ---
 
@@ -6382,8 +6384,8 @@ const kubernetesClusterKeyVaultSecretsProvider: kubernetesCluster.KubernetesClus
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProvider.property.secretRotationEnabled">secretRotationEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secret_rotation_enabled KubernetesCluster#secret_rotation_enabled}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProvider.property.secretRotationInterval">secretRotationInterval</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secret_rotation_interval KubernetesCluster#secret_rotation_interval}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProvider.property.secretRotationEnabled">secretRotationEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secret_rotation_enabled \| KubernetesCluster#secret_rotation_enabled}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProvider.property.secretRotationInterval">secretRotationInterval</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secret_rotation_interval \| KubernetesCluster#secret_rotation_interval}. |
 
 ---
 
@@ -6395,7 +6397,7 @@ public readonly secretRotationEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secret_rotation_enabled KubernetesCluster#secret_rotation_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secret_rotation_enabled | KubernetesCluster#secret_rotation_enabled}.
 
 ---
 
@@ -6407,7 +6409,7 @@ public readonly secretRotationInterval: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secret_rotation_interval KubernetesCluster#secret_rotation_interval}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#secret_rotation_interval | KubernetesCluster#secret_rotation_interval}.
 
 ---
 
@@ -6476,7 +6478,7 @@ The Client ID of the user-defined Managed Identity to be assigned to the Kubelet
 
 If not specified a Managed Identity is created automatically.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#client_id KubernetesCluster#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#client_id | KubernetesCluster#client_id}
 
 ---
 
@@ -6492,7 +6494,7 @@ The Object ID of the user-defined Managed Identity assigned to the Kubelets.
 
 If not specified a Managed Identity is created automatically.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#object_id KubernetesCluster#object_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#object_id | KubernetesCluster#object_id}
 
 ---
 
@@ -6508,7 +6510,7 @@ The ID of the User Assigned Identity assigned to the Kubelets.
 
 If not specified a Managed Identity is created automatically.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#user_assigned_identity_id KubernetesCluster#user_assigned_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#user_assigned_identity_id | KubernetesCluster#user_assigned_identity_id}
 
 ---
 
@@ -6541,7 +6543,7 @@ public readonly adminUsername: string;
 
 The Admin Username for the Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_username KubernetesCluster#admin_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_username | KubernetesCluster#admin_username}
 
 ---
 
@@ -6555,7 +6557,7 @@ public readonly sshKey: KubernetesClusterLinuxProfileSshKey;
 
 ssh_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ssh_key KubernetesCluster#ssh_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ssh_key | KubernetesCluster#ssh_key}
 
 ---
 
@@ -6587,7 +6589,7 @@ public readonly keyData: string;
 
 The Public SSH Key used to access the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_data KubernetesCluster#key_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_data | KubernetesCluster#key_data}
 
 ---
 
@@ -6620,7 +6622,7 @@ public readonly allowed: IResolvable | KubernetesClusterMaintenanceWindowAllowed
 
 allowed block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#allowed KubernetesCluster#allowed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#allowed | KubernetesCluster#allowed}
 
 ---
 
@@ -6634,7 +6636,7 @@ public readonly notAllowed: IResolvable | KubernetesClusterMaintenanceWindowNotA
 
 not_allowed block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#not_allowed KubernetesCluster#not_allowed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#not_allowed | KubernetesCluster#not_allowed}
 
 ---
 
@@ -6667,7 +6669,7 @@ public readonly day: string;
 
 A day in a week.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day KubernetesCluster#day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day | KubernetesCluster#day}
 
 ---
 
@@ -6683,7 +6685,7 @@ An array of hour slots in a day.
 
 For example, specifying `1` will allow maintenance from 1:00am to 2:00am. Specifying `1`, `2` will allow maintenance from 1:00am to 3:00am.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#hours KubernetesCluster#hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#hours | KubernetesCluster#hours}
 
 ---
 
@@ -6724,7 +6726,7 @@ public readonly duration: number;
 
 The duration of the window for maintenance to run in hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#duration KubernetesCluster#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#duration | KubernetesCluster#duration}
 
 ---
 
@@ -6738,7 +6740,7 @@ public readonly frequency: string;
 
 Frequency of maintenance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#frequency KubernetesCluster#frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#frequency | KubernetesCluster#frequency}
 
 ---
 
@@ -6752,7 +6754,7 @@ public readonly interval: number;
 
 The interval for maintenance runs. Depending on the frequency this interval is week or month based.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#interval KubernetesCluster#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#interval | KubernetesCluster#interval}
 
 ---
 
@@ -6768,7 +6770,7 @@ The day of the month for the maintenance run.
 
 Required in combination with AbsoluteMonthly frequency. Value between 0 and 31 (inclusive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day_of_month KubernetesCluster#day_of_month}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day_of_month | KubernetesCluster#day_of_month}
 
 ---
 
@@ -6782,7 +6784,7 @@ public readonly dayOfWeek: string;
 
 The day of the week for the maintenance run. Required in combination with weekly frequency.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day_of_week KubernetesCluster#day_of_week}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day_of_week | KubernetesCluster#day_of_week}
 
 ---
 
@@ -6796,7 +6798,7 @@ public readonly notAllowed: IResolvable | KubernetesClusterMaintenanceWindowAuto
 
 not_allowed block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#not_allowed KubernetesCluster#not_allowed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#not_allowed | KubernetesCluster#not_allowed}
 
 ---
 
@@ -6810,7 +6812,7 @@ public readonly startDate: string;
 
 The date on which the maintenance window begins to take effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start_date KubernetesCluster#start_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start_date | KubernetesCluster#start_date}
 
 ---
 
@@ -6824,7 +6826,7 @@ public readonly startTime: string;
 
 The time for maintenance to begin, based on the timezone determined by `utc_offset`. Format is `HH:mm`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start_time KubernetesCluster#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start_time | KubernetesCluster#start_time}
 
 ---
 
@@ -6838,7 +6840,7 @@ public readonly utcOffset: string;
 
 Used to determine the timezone for cluster maintenance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#utc_offset KubernetesCluster#utc_offset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#utc_offset | KubernetesCluster#utc_offset}
 
 ---
 
@@ -6854,7 +6856,7 @@ The instance of the allowed days specified in `day_of_week` on which the mainten
 
 Required in combination with relative monthly frequency.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#week_index KubernetesCluster#week_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#week_index | KubernetesCluster#week_index}
 
 ---
 
@@ -6887,7 +6889,7 @@ public readonly end: string;
 
 The end of a time span, formatted as an RFC3339 string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#end KubernetesCluster#end}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#end | KubernetesCluster#end}
 
 ---
 
@@ -6901,7 +6903,7 @@ public readonly start: string;
 
 The start of a time span, formatted as an RFC3339 string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start KubernetesCluster#start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start | KubernetesCluster#start}
 
 ---
 
@@ -6942,7 +6944,7 @@ public readonly duration: number;
 
 The duration of the window for maintenance to run in hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#duration KubernetesCluster#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#duration | KubernetesCluster#duration}
 
 ---
 
@@ -6956,7 +6958,7 @@ public readonly frequency: string;
 
 Frequency of maintenance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#frequency KubernetesCluster#frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#frequency | KubernetesCluster#frequency}
 
 ---
 
@@ -6970,7 +6972,7 @@ public readonly interval: number;
 
 The interval for maintenance runs. Depending on the frequency this interval is week or month based.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#interval KubernetesCluster#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#interval | KubernetesCluster#interval}
 
 ---
 
@@ -6986,7 +6988,7 @@ The day of the month for the maintenance run.
 
 Required in combination with AbsoluteMonthly frequency. Value between 0 and 31 (inclusive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day_of_month KubernetesCluster#day_of_month}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day_of_month | KubernetesCluster#day_of_month}
 
 ---
 
@@ -7000,7 +7002,7 @@ public readonly dayOfWeek: string;
 
 The day of the week for the maintenance run. Required in combination with weekly frequency.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day_of_week KubernetesCluster#day_of_week}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#day_of_week | KubernetesCluster#day_of_week}
 
 ---
 
@@ -7014,7 +7016,7 @@ public readonly notAllowed: IResolvable | KubernetesClusterMaintenanceWindowNode
 
 not_allowed block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#not_allowed KubernetesCluster#not_allowed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#not_allowed | KubernetesCluster#not_allowed}
 
 ---
 
@@ -7028,7 +7030,7 @@ public readonly startDate: string;
 
 The date on which the maintenance window begins to take effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start_date KubernetesCluster#start_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start_date | KubernetesCluster#start_date}
 
 ---
 
@@ -7042,7 +7044,7 @@ public readonly startTime: string;
 
 The time for maintenance to begin, based on the timezone determined by `utc_offset`. Format is `HH:mm`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start_time KubernetesCluster#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start_time | KubernetesCluster#start_time}
 
 ---
 
@@ -7056,7 +7058,7 @@ public readonly utcOffset: string;
 
 Used to determine the timezone for cluster maintenance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#utc_offset KubernetesCluster#utc_offset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#utc_offset | KubernetesCluster#utc_offset}
 
 ---
 
@@ -7070,7 +7072,7 @@ public readonly weekIndex: string;
 
 The week in the month used for the maintenance run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#week_index KubernetesCluster#week_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#week_index | KubernetesCluster#week_index}
 
 ---
 
@@ -7103,7 +7105,7 @@ public readonly end: string;
 
 The end of a time span, formatted as an RFC3339 string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#end KubernetesCluster#end}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#end | KubernetesCluster#end}
 
 ---
 
@@ -7117,7 +7119,7 @@ public readonly start: string;
 
 The start of a time span, formatted as an RFC3339 string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start KubernetesCluster#start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start | KubernetesCluster#start}
 
 ---
 
@@ -7150,7 +7152,7 @@ public readonly end: string;
 
 The end of a time span, formatted as an RFC3339 string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#end KubernetesCluster#end}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#end | KubernetesCluster#end}
 
 ---
 
@@ -7164,7 +7166,7 @@ public readonly start: string;
 
 The start of a time span, formatted as an RFC3339 string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start KubernetesCluster#start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start | KubernetesCluster#start}
 
 ---
 
@@ -7196,7 +7198,7 @@ public readonly logAnalyticsWorkspaceId: string;
 
 The ID of the Log Analytics Workspace where the audit logs collected by Microsoft Defender should be sent to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#log_analytics_workspace_id KubernetesCluster#log_analytics_workspace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#log_analytics_workspace_id | KubernetesCluster#log_analytics_workspace_id}
 
 ---
 
@@ -7229,7 +7231,7 @@ public readonly annotationsAllowed: string;
 
 A comma-separated list of Kubernetes annotation keys that will be used in the resource's labels metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#annotations_allowed KubernetesCluster#annotations_allowed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#annotations_allowed | KubernetesCluster#annotations_allowed}
 
 ---
 
@@ -7243,7 +7245,7 @@ public readonly labelsAllowed: string;
 
 A Comma-separated list of additional Kubernetes label keys that will be used in the resource's labels metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#labels_allowed KubernetesCluster#labels_allowed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#labels_allowed | KubernetesCluster#labels_allowed}
 
 ---
 
@@ -7290,7 +7292,7 @@ public readonly networkPlugin: string;
 
 Network plugin to use for networking.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_plugin KubernetesCluster#network_plugin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_plugin | KubernetesCluster#network_plugin}
 
 ---
 
@@ -7304,7 +7306,7 @@ public readonly advancedNetworking: KubernetesClusterNetworkProfileAdvancedNetwo
 
 advanced_networking block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#advanced_networking KubernetesCluster#advanced_networking}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#advanced_networking | KubernetesCluster#advanced_networking}
 
 ---
 
@@ -7318,7 +7320,7 @@ public readonly dnsServiceIp: string;
 
 IP address within the Kubernetes service address range that will be used by cluster service discovery (kube-dns).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_service_ip KubernetesCluster#dns_service_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_service_ip | KubernetesCluster#dns_service_ip}
 
 ---
 
@@ -7334,7 +7336,7 @@ A list of IP versions the Kubernetes Cluster will use to assign IP addresses to 
 
 `IPv4` must always be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ip_versions KubernetesCluster#ip_versions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ip_versions | KubernetesCluster#ip_versions}
 
 ---
 
@@ -7348,7 +7350,7 @@ public readonly loadBalancerProfile: KubernetesClusterNetworkProfileLoadBalancer
 
 load_balancer_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#load_balancer_profile KubernetesCluster#load_balancer_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#load_balancer_profile | KubernetesCluster#load_balancer_profile}
 
 ---
 
@@ -7362,7 +7364,7 @@ public readonly loadBalancerSku: string;
 
 The SKU of the Load Balancer used for this Kubernetes Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#load_balancer_sku KubernetesCluster#load_balancer_sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#load_balancer_sku | KubernetesCluster#load_balancer_sku}
 
 ---
 
@@ -7376,7 +7378,7 @@ public readonly natGatewayProfile: KubernetesClusterNetworkProfileNatGatewayProf
 
 nat_gateway_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#nat_gateway_profile KubernetesCluster#nat_gateway_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#nat_gateway_profile | KubernetesCluster#nat_gateway_profile}
 
 ---
 
@@ -7390,7 +7392,7 @@ public readonly networkDataPlane: string;
 
 The data plane used for building the Kubernetes network. Disabling this forces a new resource to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_data_plane KubernetesCluster#network_data_plane}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_data_plane | KubernetesCluster#network_data_plane}
 
 ---
 
@@ -7404,7 +7406,7 @@ public readonly networkMode: string;
 
 Network mode to be used with Azure CNI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_mode KubernetesCluster#network_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_mode | KubernetesCluster#network_mode}
 
 ---
 
@@ -7418,7 +7420,7 @@ public readonly networkPluginMode: string;
 
 The network plugin mode used for building the Kubernetes network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_plugin_mode KubernetesCluster#network_plugin_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_plugin_mode | KubernetesCluster#network_plugin_mode}
 
 ---
 
@@ -7434,7 +7436,7 @@ Sets up network policy to be used with Azure CNI.
 
 [Network policy allows us to control the traffic flow between pods](https://learn.microsoft.com/azure/aks/use-network-policies).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_policy KubernetesCluster#network_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#network_policy | KubernetesCluster#network_policy}
 
 ---
 
@@ -7448,7 +7450,7 @@ public readonly outboundType: string;
 
 The outbound (egress) routing method which should be used for this Kubernetes Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#outbound_type KubernetesCluster#outbound_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#outbound_type | KubernetesCluster#outbound_type}
 
 ---
 
@@ -7464,7 +7466,7 @@ The CIDR to use for pod IP addresses.
 
 This field can only be set when `network_plugin` is set to `kubenet` or `network_plugin_mode` is set to `overlay`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#pod_cidr KubernetesCluster#pod_cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#pod_cidr | KubernetesCluster#pod_cidr}
 
 ---
 
@@ -7480,7 +7482,7 @@ A list of CIDRs to use for pod IP addresses.
 
 For single-stack networking a single IPv4 CIDR is expected. For dual-stack networking an IPv4 and IPv6 CIDR are expected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#pod_cidrs KubernetesCluster#pod_cidrs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#pod_cidrs | KubernetesCluster#pod_cidrs}
 
 ---
 
@@ -7494,7 +7496,7 @@ public readonly serviceCidr: string;
 
 The Network Range used by the Kubernetes service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#service_cidr KubernetesCluster#service_cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#service_cidr | KubernetesCluster#service_cidr}
 
 ---
 
@@ -7510,7 +7512,7 @@ A list of CIDRs to use for Kubernetes services.
 
 For single-stack networking a single IPv4 CIDR is expected. For dual-stack networking an IPv4 and IPv6 CIDR are expected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#service_cidrs KubernetesCluster#service_cidrs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#service_cidrs | KubernetesCluster#service_cidrs}
 
 ---
 
@@ -7543,7 +7545,7 @@ public readonly observabilityEnabled: boolean | IResolvable;
 
 Whether observability is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#observability_enabled KubernetesCluster#observability_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#observability_enabled | KubernetesCluster#observability_enabled}
 
 ---
 
@@ -7559,7 +7561,7 @@ Whether security is enabled.
 
 This can only be enabled (set to `true`) when `network_plugin` is set to `azure` and `network_data_plane` is set to `cilium`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#security_enabled KubernetesCluster#security_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#security_enabled | KubernetesCluster#security_enabled}
 
 ---
 
@@ -7597,7 +7599,7 @@ public readonly backendPoolType: string;
 
 The type of the managed inbound Load Balancer Backend Pool. See [the documentation](https://learn.microsoft.com/azure/aks/load-balancer-standard#change-the-inbound-pool-type) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#backend_pool_type KubernetesCluster#backend_pool_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#backend_pool_type | KubernetesCluster#backend_pool_type}
 
 ---
 
@@ -7611,7 +7613,7 @@ public readonly idleTimeoutInMinutes: number;
 
 Desired outbound flow idle timeout in minutes for the cluster load balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#idle_timeout_in_minutes KubernetesCluster#idle_timeout_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#idle_timeout_in_minutes | KubernetesCluster#idle_timeout_in_minutes}
 
 ---
 
@@ -7625,7 +7627,7 @@ public readonly managedOutboundIpCount: number;
 
 Count of desired managed outbound IPs for the cluster load balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#managed_outbound_ip_count KubernetesCluster#managed_outbound_ip_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#managed_outbound_ip_count | KubernetesCluster#managed_outbound_ip_count}
 
 ---
 
@@ -7639,7 +7641,7 @@ public readonly managedOutboundIpv6Count: number;
 
 The desired number of IPv6 outbound IPs created and managed by Azure for the cluster load balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#managed_outbound_ipv6_count KubernetesCluster#managed_outbound_ipv6_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#managed_outbound_ipv6_count | KubernetesCluster#managed_outbound_ipv6_count}
 
 ---
 
@@ -7653,7 +7655,7 @@ public readonly outboundIpAddressIds: string[];
 
 The ID of the Public IP Addresses which should be used for outbound communication for the cluster load balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#outbound_ip_address_ids KubernetesCluster#outbound_ip_address_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#outbound_ip_address_ids | KubernetesCluster#outbound_ip_address_ids}
 
 ---
 
@@ -7667,7 +7669,7 @@ public readonly outboundIpPrefixIds: string[];
 
 The ID of the outbound Public IP Address Prefixes which should be used for the cluster load balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#outbound_ip_prefix_ids KubernetesCluster#outbound_ip_prefix_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#outbound_ip_prefix_ids | KubernetesCluster#outbound_ip_prefix_ids}
 
 ---
 
@@ -7681,7 +7683,7 @@ public readonly outboundPortsAllocated: number;
 
 Number of desired SNAT port for each VM in the clusters load balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#outbound_ports_allocated KubernetesCluster#outbound_ports_allocated}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#outbound_ports_allocated | KubernetesCluster#outbound_ports_allocated}
 
 ---
 
@@ -7714,7 +7716,7 @@ public readonly idleTimeoutInMinutes: number;
 
 Desired outbound flow idle timeout in minutes for the managed NAT gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#idle_timeout_in_minutes KubernetesCluster#idle_timeout_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#idle_timeout_in_minutes | KubernetesCluster#idle_timeout_in_minutes}
 
 ---
 
@@ -7728,7 +7730,7 @@ public readonly managedOutboundIpCount: number;
 
 Count of desired managed outbound IPs for the managed NAT gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#managed_outbound_ip_count KubernetesCluster#managed_outbound_ip_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#managed_outbound_ip_count | KubernetesCluster#managed_outbound_ip_count}
 
 ---
 
@@ -7746,8 +7748,8 @@ const kubernetesClusterNodeProvisioningProfile: kubernetesCluster.KubernetesClus
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNodeProvisioningProfile.property.defaultNodePools">defaultNodePools</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#default_node_pools KubernetesCluster#default_node_pools}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNodeProvisioningProfile.property.mode">mode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#mode KubernetesCluster#mode}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNodeProvisioningProfile.property.defaultNodePools">defaultNodePools</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#default_node_pools \| KubernetesCluster#default_node_pools}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNodeProvisioningProfile.property.mode">mode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#mode \| KubernetesCluster#mode}. |
 
 ---
 
@@ -7759,7 +7761,7 @@ public readonly defaultNodePools: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#default_node_pools KubernetesCluster#default_node_pools}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#default_node_pools | KubernetesCluster#default_node_pools}.
 
 ---
 
@@ -7771,7 +7773,7 @@ public readonly mode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#mode KubernetesCluster#mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#mode | KubernetesCluster#mode}.
 
 ---
 
@@ -7789,9 +7791,9 @@ const kubernetesClusterOmsAgent: kubernetesCluster.KubernetesClusterOmsAgent = {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgent.property.logAnalyticsWorkspaceId">logAnalyticsWorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#log_analytics_workspace_id KubernetesCluster#log_analytics_workspace_id}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgent.property.msiAuthForMonitoringEnabled">msiAuthForMonitoringEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#msi_auth_for_monitoring_enabled KubernetesCluster#msi_auth_for_monitoring_enabled}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgent.property.retinaFlowLogsEnabled">retinaFlowLogsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#retina_flow_logs_enabled KubernetesCluster#retina_flow_logs_enabled}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgent.property.logAnalyticsWorkspaceId">logAnalyticsWorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#log_analytics_workspace_id \| KubernetesCluster#log_analytics_workspace_id}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgent.property.msiAuthForMonitoringEnabled">msiAuthForMonitoringEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#msi_auth_for_monitoring_enabled \| KubernetesCluster#msi_auth_for_monitoring_enabled}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgent.property.retinaFlowLogsEnabled">retinaFlowLogsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#retina_flow_logs_enabled \| KubernetesCluster#retina_flow_logs_enabled}. |
 
 ---
 
@@ -7803,7 +7805,7 @@ public readonly logAnalyticsWorkspaceId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#log_analytics_workspace_id KubernetesCluster#log_analytics_workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#log_analytics_workspace_id | KubernetesCluster#log_analytics_workspace_id}.
 
 ---
 
@@ -7815,7 +7817,7 @@ public readonly msiAuthForMonitoringEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#msi_auth_for_monitoring_enabled KubernetesCluster#msi_auth_for_monitoring_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#msi_auth_for_monitoring_enabled | KubernetesCluster#msi_auth_for_monitoring_enabled}.
 
 ---
 
@@ -7827,7 +7829,7 @@ public readonly retinaFlowLogsEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#retina_flow_logs_enabled KubernetesCluster#retina_flow_logs_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#retina_flow_logs_enabled | KubernetesCluster#retina_flow_logs_enabled}.
 
 ---
 
@@ -7874,7 +7876,7 @@ public readonly mode: string;
 
 The mode of the service mesh.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#mode KubernetesCluster#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#mode | KubernetesCluster#mode}
 
 ---
 
@@ -7890,7 +7892,7 @@ One to two Istio control plane revisions for managing minor upgrades using the c
 
 For example, create the resource with `revisions` set to `["asm-1-27"]`. To start the canary upgrade, change `revisions` to `["asm-1-27", "asm-1-28"]`. To roll back the canary upgrade, revert to `["asm-1-27"]`. To confirm the upgrade, change to `["asm-1-28"]`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#revisions KubernetesCluster#revisions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#revisions | KubernetesCluster#revisions}
 
 ---
 
@@ -7904,7 +7906,7 @@ public readonly certificateAuthority: KubernetesClusterServiceMeshProfileCertifi
 
 certificate_authority block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#certificate_authority KubernetesCluster#certificate_authority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#certificate_authority | KubernetesCluster#certificate_authority}
 
 ---
 
@@ -7918,7 +7920,7 @@ public readonly externalIngressGatewayEnabled: boolean | IResolvable;
 
 Whether Istio External Ingress Gateway is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#external_ingress_gateway_enabled KubernetesCluster#external_ingress_gateway_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#external_ingress_gateway_enabled | KubernetesCluster#external_ingress_gateway_enabled}
 
 ---
 
@@ -7932,7 +7934,7 @@ public readonly internalIngressGatewayEnabled: boolean | IResolvable;
 
 Whether Istio Internal Ingress Gateway is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#internal_ingress_gateway_enabled KubernetesCluster#internal_ingress_gateway_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#internal_ingress_gateway_enabled | KubernetesCluster#internal_ingress_gateway_enabled}
 
 ---
 
@@ -7968,7 +7970,7 @@ public readonly certChainObjectName: string;
 
 The certificate chain object name in Azure Key Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cert_chain_object_name KubernetesCluster#cert_chain_object_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cert_chain_object_name | KubernetesCluster#cert_chain_object_name}
 
 ---
 
@@ -7982,7 +7984,7 @@ public readonly certObjectName: string;
 
 The intermediate certificate object name in Azure Key Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cert_object_name KubernetesCluster#cert_object_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#cert_object_name | KubernetesCluster#cert_object_name}
 
 ---
 
@@ -7996,7 +7998,7 @@ public readonly keyObjectName: string;
 
 The intermediate certificate private key object name in Azure Key Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_object_name KubernetesCluster#key_object_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_object_name | KubernetesCluster#key_object_name}
 
 ---
 
@@ -8010,7 +8012,7 @@ public readonly keyVaultId: string;
 
 The ID of the Key Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_id KubernetesCluster#key_vault_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_vault_id | KubernetesCluster#key_vault_id}
 
 ---
 
@@ -8024,7 +8026,7 @@ public readonly rootCertObjectName: string;
 
 The root certificate object name in Azure Key Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#root_cert_object_name KubernetesCluster#root_cert_object_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#root_cert_object_name | KubernetesCluster#root_cert_object_name}
 
 ---
 
@@ -8057,7 +8059,7 @@ public readonly clientId: string;
 
 The Client ID for the Service Principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#client_id KubernetesCluster#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#client_id | KubernetesCluster#client_id}
 
 ---
 
@@ -8071,7 +8073,7 @@ public readonly clientSecret: string;
 
 The Client Secret for the Service Principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#client_secret KubernetesCluster#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#client_secret | KubernetesCluster#client_secret}
 
 ---
 
@@ -8106,7 +8108,7 @@ public readonly blobDriverEnabled: boolean | IResolvable;
 
 Whether the Blob CSI driver is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#blob_driver_enabled KubernetesCluster#blob_driver_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#blob_driver_enabled | KubernetesCluster#blob_driver_enabled}
 
 ---
 
@@ -8120,7 +8122,7 @@ public readonly diskDriverEnabled: boolean | IResolvable;
 
 Whether the Disk CSI driver is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#disk_driver_enabled KubernetesCluster#disk_driver_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#disk_driver_enabled | KubernetesCluster#disk_driver_enabled}
 
 ---
 
@@ -8134,7 +8136,7 @@ public readonly fileDriverEnabled: boolean | IResolvable;
 
 Whether the File CSI driver is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#file_driver_enabled KubernetesCluster#file_driver_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#file_driver_enabled | KubernetesCluster#file_driver_enabled}
 
 ---
 
@@ -8148,7 +8150,7 @@ public readonly snapshotControllerEnabled: boolean | IResolvable;
 
 Whether the Snapshot Controller is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#snapshot_controller_enabled KubernetesCluster#snapshot_controller_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#snapshot_controller_enabled | KubernetesCluster#snapshot_controller_enabled}
 
 ---
 
@@ -8166,10 +8168,10 @@ const kubernetesClusterTimeouts: kubernetesCluster.KubernetesClusterTimeouts = {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#create KubernetesCluster#create}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#delete KubernetesCluster#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#read KubernetesCluster#read}. |
-| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#update KubernetesCluster#update}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#create \| KubernetesCluster#create}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#delete \| KubernetesCluster#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#read \| KubernetesCluster#read}. |
+| <code><a href="#@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#update \| KubernetesCluster#update}. |
 
 ---
 
@@ -8181,7 +8183,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#create KubernetesCluster#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#create | KubernetesCluster#create}.
 
 ---
 
@@ -8193,7 +8195,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#delete KubernetesCluster#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#delete | KubernetesCluster#delete}.
 
 ---
 
@@ -8205,7 +8207,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#read KubernetesCluster#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#read | KubernetesCluster#read}.
 
 ---
 
@@ -8217,7 +8219,7 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#update KubernetesCluster#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#update | KubernetesCluster#update}.
 
 ---
 
@@ -8250,7 +8252,7 @@ public readonly forceUpgradeEnabled: boolean | IResolvable;
 
 Whether to force upgrade the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#force_upgrade_enabled KubernetesCluster#force_upgrade_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#force_upgrade_enabled | KubernetesCluster#force_upgrade_enabled}
 
 ---
 
@@ -8264,7 +8266,7 @@ public readonly effectiveUntil: string;
 
 The duration, in RFC 3339 format (e.g., `2025-10-01T13:00:00Z`), the `upgrade_override` values are effective. This field must be set for the `upgrade_override` values to take effect. The date-time must be within the next 30 days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#effective_until KubernetesCluster#effective_until}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#effective_until | KubernetesCluster#effective_until}
 
 ---
 
@@ -8299,7 +8301,7 @@ The list of the DNS Zone IDs in which DNS entries are created for applications d
 
 If not using Bring-Your-Own DNS zones this property should be set to an empty list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_zone_ids KubernetesCluster#dns_zone_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_zone_ids | KubernetesCluster#dns_zone_ids}
 
 ---
 
@@ -8313,7 +8315,7 @@ public readonly defaultNginxController: string;
 
 The ingress type for the default `NginxIngressController` custom resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#default_nginx_controller KubernetesCluster#default_nginx_controller}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#default_nginx_controller | KubernetesCluster#default_nginx_controller}
 
 ---
 
@@ -8359,7 +8361,7 @@ public readonly adminPassword: string;
 
 The Admin Password for Windows VMs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_password KubernetesCluster#admin_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_password | KubernetesCluster#admin_password}
 
 ---
 
@@ -8373,7 +8375,7 @@ public readonly adminUsername: string;
 
 The Admin Username for Windows VMs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_username KubernetesCluster#admin_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_username | KubernetesCluster#admin_username}
 
 ---
 
@@ -8387,7 +8389,7 @@ public readonly gmsa: KubernetesClusterWindowsProfileGmsa;
 
 gmsa block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gmsa KubernetesCluster#gmsa}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#gmsa | KubernetesCluster#gmsa}
 
 ---
 
@@ -8401,7 +8403,7 @@ public readonly license: string;
 
 The type of on-premise license which should be used for Node Pool Windows Virtual Machine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#license KubernetesCluster#license}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#license | KubernetesCluster#license}
 
 ---
 
@@ -8436,7 +8438,7 @@ The DNS server for Windows gMSA.
 
 Set this to an empty string if you have configured the DNS server in the VNet which was used to create the managed cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_server KubernetesCluster#dns_server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_server | KubernetesCluster#dns_server}
 
 ---
 
@@ -8452,7 +8454,7 @@ The root domain name for Windows gMSA.
 
 Set this to an empty string if you have configured the DNS server in the VNet which was used to create the managed cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#root_domain KubernetesCluster#root_domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#root_domain | KubernetesCluster#root_domain}
 
 ---
 
@@ -8485,7 +8487,7 @@ public readonly kedaEnabled: boolean | IResolvable;
 
 Whether KEDA Autoscaler can be used for workloads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#keda_enabled KubernetesCluster#keda_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#keda_enabled | KubernetesCluster#keda_enabled}
 
 ---
 
@@ -8499,13 +8501,15 @@ public readonly verticalPodAutoscalerEnabled: boolean | IResolvable;
 
 Whether Vertical Pod Autoscaler should be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vertical_pod_autoscaler_enabled KubernetesCluster#vertical_pod_autoscaler_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#vertical_pod_autoscaler_enabled | KubernetesCluster#vertical_pod_autoscaler_enabled}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### KubernetesClusterAciConnectorLinuxConnectorIdentityList <a name="KubernetesClusterAciConnectorLinuxConnectorIdentityList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAciConnectorLinuxConnectorIdentityList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAciConnectorLinuxConnectorIdentityList.Initializer"></a>
 
@@ -8655,6 +8659,8 @@ public readonly fqn: string;
 
 
 ### KubernetesClusterAciConnectorLinuxConnectorIdentityOutputReference <a name="KubernetesClusterAciConnectorLinuxConnectorIdentityOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAciConnectorLinuxConnectorIdentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAciConnectorLinuxConnectorIdentityOutputReference.Initializer"></a>
 
@@ -8956,6 +8962,8 @@ public readonly internalValue: KubernetesClusterAciConnectorLinuxConnectorIdenti
 
 ### KubernetesClusterAciConnectorLinuxOutputReference <a name="KubernetesClusterAciConnectorLinuxOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAciConnectorLinuxOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAciConnectorLinuxOutputReference.Initializer"></a>
 
 ```typescript
@@ -9237,6 +9245,8 @@ public readonly internalValue: KubernetesClusterAciConnectorLinux;
 
 
 ### KubernetesClusterApiServerAccessProfileOutputReference <a name="KubernetesClusterApiServerAccessProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterApiServerAccessProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterApiServerAccessProfileOutputReference.Initializer"></a>
 
@@ -9573,6 +9583,8 @@ public readonly internalValue: KubernetesClusterApiServerAccessProfile;
 
 
 ### KubernetesClusterAutoScalerProfileOutputReference <a name="KubernetesClusterAutoScalerProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAutoScalerProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAutoScalerProfileOutputReference.Initializer"></a>
 
@@ -10403,6 +10415,8 @@ public readonly internalValue: KubernetesClusterAutoScalerProfile;
 
 ### KubernetesClusterAzureActiveDirectoryRoleBasedAccessControlOutputReference <a name="KubernetesClusterAzureActiveDirectoryRoleBasedAccessControlOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAzureActiveDirectoryRoleBasedAccessControlOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterAzureActiveDirectoryRoleBasedAccessControlOutputReference.Initializer"></a>
 
 ```typescript
@@ -10739,6 +10753,8 @@ public readonly internalValue: KubernetesClusterAzureActiveDirectoryRoleBasedAcc
 
 ### KubernetesClusterBootstrapProfileOutputReference <a name="KubernetesClusterBootstrapProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterBootstrapProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterBootstrapProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -11046,6 +11062,8 @@ public readonly internalValue: KubernetesClusterBootstrapProfile;
 
 ### KubernetesClusterConfidentialComputingOutputReference <a name="KubernetesClusterConfidentialComputingOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfidentialComputingOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterConfidentialComputingOutputReference.Initializer"></a>
 
 ```typescript
@@ -11316,6 +11334,8 @@ public readonly internalValue: KubernetesClusterConfidentialComputing;
 
 
 ### KubernetesClusterDefaultNodePoolKubeletConfigOutputReference <a name="KubernetesClusterDefaultNodePoolKubeletConfigOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolKubeletConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolKubeletConfigOutputReference.Initializer"></a>
 
@@ -11856,6 +11876,8 @@ public readonly internalValue: KubernetesClusterDefaultNodePoolKubeletConfig;
 
 ### KubernetesClusterDefaultNodePoolLinuxOsConfigOutputReference <a name="KubernetesClusterDefaultNodePoolLinuxOsConfigOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolLinuxOsConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolLinuxOsConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -12233,6 +12255,8 @@ public readonly internalValue: KubernetesClusterDefaultNodePoolLinuxOsConfig;
 
 
 ### KubernetesClusterDefaultNodePoolLinuxOsConfigSysctlConfigOutputReference <a name="KubernetesClusterDefaultNodePoolLinuxOsConfigSysctlConfigOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolLinuxOsConfigSysctlConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolLinuxOsConfigSysctlConfigOutputReference.Initializer"></a>
 
@@ -13324,6 +13348,8 @@ public readonly internalValue: KubernetesClusterDefaultNodePoolLinuxOsConfigSysc
 
 ### KubernetesClusterDefaultNodePoolNodeNetworkProfileAllowedHostPortsList <a name="KubernetesClusterDefaultNodePoolNodeNetworkProfileAllowedHostPortsList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolNodeNetworkProfileAllowedHostPortsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolNodeNetworkProfileAllowedHostPortsList.Initializer"></a>
 
 ```typescript
@@ -13483,6 +13509,8 @@ public readonly internalValue: IResolvable | KubernetesClusterDefaultNodePoolNod
 
 
 ### KubernetesClusterDefaultNodePoolNodeNetworkProfileAllowedHostPortsOutputReference <a name="KubernetesClusterDefaultNodePoolNodeNetworkProfileAllowedHostPortsOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolNodeNetworkProfileAllowedHostPortsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolNodeNetworkProfileAllowedHostPortsOutputReference.Initializer"></a>
 
@@ -13838,6 +13866,8 @@ public readonly internalValue: IResolvable | KubernetesClusterDefaultNodePoolNod
 
 ### KubernetesClusterDefaultNodePoolNodeNetworkProfileOutputReference <a name="KubernetesClusterDefaultNodePoolNodeNetworkProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolNodeNetworkProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolNodeNetworkProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -14186,6 +14216,8 @@ public readonly internalValue: KubernetesClusterDefaultNodePoolNodeNetworkProfil
 
 
 ### KubernetesClusterDefaultNodePoolOutputReference <a name="KubernetesClusterDefaultNodePoolOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolOutputReference.Initializer"></a>
 
@@ -15596,6 +15628,8 @@ public readonly internalValue: KubernetesClusterDefaultNodePool;
 
 ### KubernetesClusterDefaultNodePoolSecurityOutputReference <a name="KubernetesClusterDefaultNodePoolSecurityOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolSecurityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolSecurityOutputReference.Initializer"></a>
 
 ```typescript
@@ -15902,6 +15936,8 @@ public readonly internalValue: KubernetesClusterDefaultNodePoolSecurity;
 
 
 ### KubernetesClusterDefaultNodePoolUpgradeSettingsOutputReference <a name="KubernetesClusterDefaultNodePoolUpgradeSettingsOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolUpgradeSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterDefaultNodePoolUpgradeSettingsOutputReference.Initializer"></a>
 
@@ -16260,6 +16296,8 @@ public readonly internalValue: KubernetesClusterDefaultNodePoolUpgradeSettings;
 
 
 ### KubernetesClusterHttpProxyConfigOutputReference <a name="KubernetesClusterHttpProxyConfigOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterHttpProxyConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterHttpProxyConfigOutputReference.Initializer"></a>
 
@@ -16626,6 +16664,8 @@ public readonly internalValue: KubernetesClusterHttpProxyConfig;
 
 ### KubernetesClusterIdentityOutputReference <a name="KubernetesClusterIdentityOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIdentityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIdentityOutputReference.Initializer"></a>
 
 ```typescript
@@ -16948,6 +16988,8 @@ public readonly internalValue: KubernetesClusterIdentity;
 
 ### KubernetesClusterIngressApplicationGatewayIngressApplicationGatewayIdentityList <a name="KubernetesClusterIngressApplicationGatewayIngressApplicationGatewayIdentityList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGatewayIngressApplicationGatewayIdentityList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGatewayIngressApplicationGatewayIdentityList.Initializer"></a>
 
 ```typescript
@@ -17096,6 +17138,8 @@ public readonly fqn: string;
 
 
 ### KubernetesClusterIngressApplicationGatewayIngressApplicationGatewayIdentityOutputReference <a name="KubernetesClusterIngressApplicationGatewayIngressApplicationGatewayIdentityOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGatewayIngressApplicationGatewayIdentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGatewayIngressApplicationGatewayIdentityOutputReference.Initializer"></a>
 
@@ -17396,6 +17440,8 @@ public readonly internalValue: KubernetesClusterIngressApplicationGatewayIngress
 
 
 ### KubernetesClusterIngressApplicationGatewayOutputReference <a name="KubernetesClusterIngressApplicationGatewayOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGatewayOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterIngressApplicationGatewayOutputReference.Initializer"></a>
 
@@ -17784,6 +17830,8 @@ public readonly internalValue: KubernetesClusterIngressApplicationGateway;
 
 ### KubernetesClusterKeyManagementServiceOutputReference <a name="KubernetesClusterKeyManagementServiceOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyManagementServiceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyManagementServiceOutputReference.Initializer"></a>
 
 ```typescript
@@ -18113,6 +18161,8 @@ public readonly internalValue: KubernetesClusterKeyManagementService;
 
 ### KubernetesClusterKeyVaultSecretsProviderOutputReference <a name="KubernetesClusterKeyVaultSecretsProviderOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProviderOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProviderOutputReference.Initializer"></a>
 
 ```typescript
@@ -18431,6 +18481,8 @@ public readonly internalValue: KubernetesClusterKeyVaultSecretsProvider;
 
 ### KubernetesClusterKeyVaultSecretsProviderSecretIdentityList <a name="KubernetesClusterKeyVaultSecretsProviderSecretIdentityList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProviderSecretIdentityList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProviderSecretIdentityList.Initializer"></a>
 
 ```typescript
@@ -18579,6 +18631,8 @@ public readonly fqn: string;
 
 
 ### KubernetesClusterKeyVaultSecretsProviderSecretIdentityOutputReference <a name="KubernetesClusterKeyVaultSecretsProviderSecretIdentityOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProviderSecretIdentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKeyVaultSecretsProviderSecretIdentityOutputReference.Initializer"></a>
 
@@ -18880,6 +18934,8 @@ public readonly internalValue: KubernetesClusterKeyVaultSecretsProviderSecretIde
 
 ### KubernetesClusterKubeAdminConfigList <a name="KubernetesClusterKubeAdminConfigList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeAdminConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeAdminConfigList.Initializer"></a>
 
 ```typescript
@@ -19028,6 +19084,8 @@ public readonly fqn: string;
 
 
 ### KubernetesClusterKubeAdminConfigOutputReference <a name="KubernetesClusterKubeAdminConfigOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeAdminConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeAdminConfigOutputReference.Initializer"></a>
 
@@ -19362,6 +19420,8 @@ public readonly internalValue: KubernetesClusterKubeAdminConfig;
 
 ### KubernetesClusterKubeConfigList <a name="KubernetesClusterKubeConfigList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeConfigList.Initializer"></a>
 
 ```typescript
@@ -19510,6 +19570,8 @@ public readonly fqn: string;
 
 
 ### KubernetesClusterKubeConfigOutputReference <a name="KubernetesClusterKubeConfigOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeConfigOutputReference.Initializer"></a>
 
@@ -19843,6 +19905,8 @@ public readonly internalValue: KubernetesClusterKubeConfig;
 
 
 ### KubernetesClusterKubeletIdentityOutputReference <a name="KubernetesClusterKubeletIdentityOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeletIdentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterKubeletIdentityOutputReference.Initializer"></a>
 
@@ -20180,6 +20244,8 @@ public readonly internalValue: KubernetesClusterKubeletIdentity;
 
 ### KubernetesClusterLinuxProfileOutputReference <a name="KubernetesClusterLinuxProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterLinuxProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterLinuxProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -20486,6 +20552,8 @@ public readonly internalValue: KubernetesClusterLinuxProfile;
 
 ### KubernetesClusterLinuxProfileSshKeyOutputReference <a name="KubernetesClusterLinuxProfileSshKeyOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterLinuxProfileSshKeyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterLinuxProfileSshKeyOutputReference.Initializer"></a>
 
 ```typescript
@@ -20757,6 +20825,8 @@ public readonly internalValue: KubernetesClusterLinuxProfileSshKey;
 
 ### KubernetesClusterMaintenanceWindowAllowedList <a name="KubernetesClusterMaintenanceWindowAllowedList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAllowedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAllowedList.Initializer"></a>
 
 ```typescript
@@ -20916,6 +20986,8 @@ public readonly internalValue: IResolvable | KubernetesClusterMaintenanceWindowA
 
 
 ### KubernetesClusterMaintenanceWindowAllowedOutputReference <a name="KubernetesClusterMaintenanceWindowAllowedOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAllowedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAllowedOutputReference.Initializer"></a>
 
@@ -21228,6 +21300,8 @@ public readonly internalValue: IResolvable | KubernetesClusterMaintenanceWindowA
 
 ### KubernetesClusterMaintenanceWindowAutoUpgradeNotAllowedList <a name="KubernetesClusterMaintenanceWindowAutoUpgradeNotAllowedList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAutoUpgradeNotAllowedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAutoUpgradeNotAllowedList.Initializer"></a>
 
 ```typescript
@@ -21387,6 +21461,8 @@ public readonly internalValue: IResolvable | KubernetesClusterMaintenanceWindowA
 
 
 ### KubernetesClusterMaintenanceWindowAutoUpgradeNotAllowedOutputReference <a name="KubernetesClusterMaintenanceWindowAutoUpgradeNotAllowedOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAutoUpgradeNotAllowedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAutoUpgradeNotAllowedOutputReference.Initializer"></a>
 
@@ -21698,6 +21774,8 @@ public readonly internalValue: IResolvable | KubernetesClusterMaintenanceWindowA
 
 
 ### KubernetesClusterMaintenanceWindowAutoUpgradeOutputReference <a name="KubernetesClusterMaintenanceWindowAutoUpgradeOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAutoUpgradeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowAutoUpgradeOutputReference.Initializer"></a>
 
@@ -22230,6 +22308,8 @@ public readonly internalValue: KubernetesClusterMaintenanceWindowAutoUpgrade;
 
 ### KubernetesClusterMaintenanceWindowNodeOsNotAllowedList <a name="KubernetesClusterMaintenanceWindowNodeOsNotAllowedList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNodeOsNotAllowedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNodeOsNotAllowedList.Initializer"></a>
 
 ```typescript
@@ -22389,6 +22469,8 @@ public readonly internalValue: IResolvable | KubernetesClusterMaintenanceWindowN
 
 
 ### KubernetesClusterMaintenanceWindowNodeOsNotAllowedOutputReference <a name="KubernetesClusterMaintenanceWindowNodeOsNotAllowedOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNodeOsNotAllowedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNodeOsNotAllowedOutputReference.Initializer"></a>
 
@@ -22700,6 +22782,8 @@ public readonly internalValue: IResolvable | KubernetesClusterMaintenanceWindowN
 
 
 ### KubernetesClusterMaintenanceWindowNodeOsOutputReference <a name="KubernetesClusterMaintenanceWindowNodeOsOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNodeOsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNodeOsOutputReference.Initializer"></a>
 
@@ -23232,6 +23316,8 @@ public readonly internalValue: KubernetesClusterMaintenanceWindowNodeOs;
 
 ### KubernetesClusterMaintenanceWindowNotAllowedList <a name="KubernetesClusterMaintenanceWindowNotAllowedList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNotAllowedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNotAllowedList.Initializer"></a>
 
 ```typescript
@@ -23391,6 +23477,8 @@ public readonly internalValue: IResolvable | KubernetesClusterMaintenanceWindowN
 
 
 ### KubernetesClusterMaintenanceWindowNotAllowedOutputReference <a name="KubernetesClusterMaintenanceWindowNotAllowedOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNotAllowedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNotAllowedOutputReference.Initializer"></a>
 
@@ -23702,6 +23790,8 @@ public readonly internalValue: IResolvable | KubernetesClusterMaintenanceWindowN
 
 
 ### KubernetesClusterMaintenanceWindowOutputReference <a name="KubernetesClusterMaintenanceWindowOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowOutputReference.Initializer"></a>
 
@@ -24036,6 +24126,8 @@ public readonly internalValue: KubernetesClusterMaintenanceWindow;
 
 ### KubernetesClusterMicrosoftDefenderOutputReference <a name="KubernetesClusterMicrosoftDefenderOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMicrosoftDefenderOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMicrosoftDefenderOutputReference.Initializer"></a>
 
 ```typescript
@@ -24306,6 +24398,8 @@ public readonly internalValue: KubernetesClusterMicrosoftDefender;
 
 
 ### KubernetesClusterMonitorMetricsOutputReference <a name="KubernetesClusterMonitorMetricsOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMonitorMetricsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterMonitorMetricsOutputReference.Initializer"></a>
 
@@ -24614,6 +24708,8 @@ public readonly internalValue: KubernetesClusterMonitorMetrics;
 
 ### KubernetesClusterNetworkProfileAdvancedNetworkingOutputReference <a name="KubernetesClusterNetworkProfileAdvancedNetworkingOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNetworkProfileAdvancedNetworkingOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNetworkProfileAdvancedNetworkingOutputReference.Initializer"></a>
 
 ```typescript
@@ -24920,6 +25016,8 @@ public readonly internalValue: KubernetesClusterNetworkProfileAdvancedNetworking
 
 
 ### KubernetesClusterNetworkProfileLoadBalancerProfileOutputReference <a name="KubernetesClusterNetworkProfileLoadBalancerProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNetworkProfileLoadBalancerProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNetworkProfileLoadBalancerProfileOutputReference.Initializer"></a>
 
@@ -25384,6 +25482,8 @@ public readonly internalValue: KubernetesClusterNetworkProfileLoadBalancerProfil
 
 ### KubernetesClusterNetworkProfileNatGatewayProfileOutputReference <a name="KubernetesClusterNetworkProfileNatGatewayProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNetworkProfileNatGatewayProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNetworkProfileNatGatewayProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -25701,6 +25801,8 @@ public readonly internalValue: KubernetesClusterNetworkProfileNatGatewayProfile;
 
 
 ### KubernetesClusterNetworkProfileOutputReference <a name="KubernetesClusterNetworkProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNetworkProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNetworkProfileOutputReference.Initializer"></a>
 
@@ -26447,6 +26549,8 @@ public readonly internalValue: KubernetesClusterNetworkProfile;
 
 ### KubernetesClusterNodeProvisioningProfileOutputReference <a name="KubernetesClusterNodeProvisioningProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNodeProvisioningProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterNodeProvisioningProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -26754,6 +26858,8 @@ public readonly internalValue: KubernetesClusterNodeProvisioningProfile;
 
 ### KubernetesClusterOmsAgentOmsAgentIdentityList <a name="KubernetesClusterOmsAgentOmsAgentIdentityList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgentOmsAgentIdentityList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgentOmsAgentIdentityList.Initializer"></a>
 
 ```typescript
@@ -26902,6 +27008,8 @@ public readonly fqn: string;
 
 
 ### KubernetesClusterOmsAgentOmsAgentIdentityOutputReference <a name="KubernetesClusterOmsAgentOmsAgentIdentityOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgentOmsAgentIdentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgentOmsAgentIdentityOutputReference.Initializer"></a>
 
@@ -27202,6 +27310,8 @@ public readonly internalValue: KubernetesClusterOmsAgentOmsAgentIdentity;
 
 
 ### KubernetesClusterOmsAgentOutputReference <a name="KubernetesClusterOmsAgentOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterOmsAgentOutputReference.Initializer"></a>
 
@@ -27542,6 +27652,8 @@ public readonly internalValue: KubernetesClusterOmsAgent;
 
 
 ### KubernetesClusterServiceMeshProfileCertificateAuthorityOutputReference <a name="KubernetesClusterServiceMeshProfileCertificateAuthorityOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterServiceMeshProfileCertificateAuthorityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterServiceMeshProfileCertificateAuthorityOutputReference.Initializer"></a>
 
@@ -27901,6 +28013,8 @@ public readonly internalValue: KubernetesClusterServiceMeshProfileCertificateAut
 
 
 ### KubernetesClusterServiceMeshProfileOutputReference <a name="KubernetesClusterServiceMeshProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterServiceMeshProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterServiceMeshProfileOutputReference.Initializer"></a>
 
@@ -28295,6 +28409,8 @@ public readonly internalValue: KubernetesClusterServiceMeshProfile;
 
 ### KubernetesClusterServicePrincipalOutputReference <a name="KubernetesClusterServicePrincipalOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterServicePrincipalOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterServicePrincipalOutputReference.Initializer"></a>
 
 ```typescript
@@ -28587,6 +28703,8 @@ public readonly internalValue: KubernetesClusterServicePrincipal;
 
 
 ### KubernetesClusterStorageProfileOutputReference <a name="KubernetesClusterStorageProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterStorageProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterStorageProfileOutputReference.Initializer"></a>
 
@@ -28953,6 +29071,8 @@ public readonly internalValue: KubernetesClusterStorageProfile;
 
 ### KubernetesClusterTimeoutsOutputReference <a name="KubernetesClusterTimeoutsOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeoutsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterTimeoutsOutputReference.Initializer"></a>
 
 ```typescript
@@ -29318,6 +29438,8 @@ public readonly internalValue: IResolvable | KubernetesClusterTimeouts;
 
 ### KubernetesClusterUpgradeOverrideOutputReference <a name="KubernetesClusterUpgradeOverrideOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterUpgradeOverrideOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterUpgradeOverrideOutputReference.Initializer"></a>
 
 ```typescript
@@ -29617,6 +29739,8 @@ public readonly internalValue: KubernetesClusterUpgradeOverride;
 
 
 ### KubernetesClusterWebAppRoutingOutputReference <a name="KubernetesClusterWebAppRoutingOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWebAppRoutingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWebAppRoutingOutputReference.Initializer"></a>
 
@@ -29929,6 +30053,8 @@ public readonly internalValue: KubernetesClusterWebAppRouting;
 
 ### KubernetesClusterWebAppRoutingWebAppRoutingIdentityList <a name="KubernetesClusterWebAppRoutingWebAppRoutingIdentityList" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWebAppRoutingWebAppRoutingIdentityList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWebAppRoutingWebAppRoutingIdentityList.Initializer"></a>
 
 ```typescript
@@ -30077,6 +30203,8 @@ public readonly fqn: string;
 
 
 ### KubernetesClusterWebAppRoutingWebAppRoutingIdentityOutputReference <a name="KubernetesClusterWebAppRoutingWebAppRoutingIdentityOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWebAppRoutingWebAppRoutingIdentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWebAppRoutingWebAppRoutingIdentityOutputReference.Initializer"></a>
 
@@ -30378,6 +30506,8 @@ public readonly internalValue: KubernetesClusterWebAppRoutingWebAppRoutingIdenti
 
 ### KubernetesClusterWindowsProfileGmsaOutputReference <a name="KubernetesClusterWindowsProfileGmsaOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWindowsProfileGmsaOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWindowsProfileGmsaOutputReference.Initializer"></a>
 
 ```typescript
@@ -30670,6 +30800,8 @@ public readonly internalValue: KubernetesClusterWindowsProfileGmsa;
 
 
 ### KubernetesClusterWindowsProfileOutputReference <a name="KubernetesClusterWindowsProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWindowsProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWindowsProfileOutputReference.Initializer"></a>
 
@@ -31034,6 +31166,8 @@ public readonly internalValue: KubernetesClusterWindowsProfile;
 
 
 ### KubernetesClusterWorkloadAutoscalerProfileOutputReference <a name="KubernetesClusterWorkloadAutoscalerProfileOutputReference" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWorkloadAutoscalerProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.kubernetesCluster.KubernetesClusterWorkloadAutoscalerProfileOutputReference.Initializer"></a>
 

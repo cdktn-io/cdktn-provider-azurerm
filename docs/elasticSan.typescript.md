@@ -4,7 +4,9 @@
 
 ### ElasticSan <a name="ElasticSan" id="@cdktn/provider-azurerm.elasticSan.ElasticSan"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san azurerm_elastic_san}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san | azurerm_elastic_san}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.elasticSan.ElasticSan.Initializer"></a>
 
@@ -585,7 +587,7 @@ The construct id used in the generated config for the ElasticSan to import.
 
 The id of the existing ElasticSan that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1082,7 +1084,7 @@ const elasticSanConfig: elasticSan.ElasticSanConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | The name of the resource group in which to create the resource. |
 | <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanConfig.property.sku">sku</a></code> | <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanSku">ElasticSanSku</a></code> | sku block. |
 | <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanConfig.property.extendedSizeInTib">extendedSizeInTib</a></code> | <code>number</code> | The extended size of the Elastic SAN resource in TiB. |
-| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#id ElasticSan#id}. |
+| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#id \| ElasticSan#id}. |
 | <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
 | <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanTimeouts">ElasticSanTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanConfig.property.zones">zones</a></code> | <code>string[]</code> | A set of availability zones to deploy to. |
@@ -1169,7 +1171,7 @@ public readonly baseSizeInTib: number;
 
 The base size of the Elastic SAN resource in TiB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#base_size_in_tib ElasticSan#base_size_in_tib}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#base_size_in_tib | ElasticSan#base_size_in_tib}
 
 ---
 
@@ -1183,7 +1185,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#location ElasticSan#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#location | ElasticSan#location}
 
 ---
 
@@ -1197,7 +1199,7 @@ public readonly name: string;
 
 The name of this Elastic SAN resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#name ElasticSan#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#name | ElasticSan#name}
 
 ---
 
@@ -1211,7 +1213,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#resource_group_name ElasticSan#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#resource_group_name | ElasticSan#resource_group_name}
 
 ---
 
@@ -1225,7 +1227,7 @@ public readonly sku: ElasticSanSku;
 
 sku block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#sku ElasticSan#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#sku | ElasticSan#sku}
 
 ---
 
@@ -1239,7 +1241,7 @@ public readonly extendedSizeInTib: number;
 
 The extended size of the Elastic SAN resource in TiB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#extended_size_in_tib ElasticSan#extended_size_in_tib}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#extended_size_in_tib | ElasticSan#extended_size_in_tib}
 
 ---
 
@@ -1251,7 +1253,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#id ElasticSan#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#id | ElasticSan#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1268,7 +1270,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#tags ElasticSan#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#tags | ElasticSan#tags}
 
 ---
 
@@ -1282,7 +1284,7 @@ public readonly timeouts: ElasticSanTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#timeouts ElasticSan#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#timeouts | ElasticSan#timeouts}
 
 ---
 
@@ -1296,7 +1298,7 @@ public readonly zones: string[];
 
 A set of availability zones to deploy to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#zones ElasticSan#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#zones | ElasticSan#zones}
 
 ---
 
@@ -1329,7 +1331,7 @@ public readonly name: string;
 
 The SKU name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#name ElasticSan#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#name | ElasticSan#name}
 
 ---
 
@@ -1343,7 +1345,7 @@ public readonly tier: string;
 
 The SKU tier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#tier ElasticSan#tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#tier | ElasticSan#tier}
 
 ---
 
@@ -1361,10 +1363,10 @@ const elasticSanTimeouts: elasticSan.ElasticSanTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#create ElasticSan#create}. |
-| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#delete ElasticSan#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#read ElasticSan#read}. |
-| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#update ElasticSan#update}. |
+| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#create \| ElasticSan#create}. |
+| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#delete \| ElasticSan#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#read \| ElasticSan#read}. |
+| <code><a href="#@cdktn/provider-azurerm.elasticSan.ElasticSanTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#update \| ElasticSan#update}. |
 
 ---
 
@@ -1376,7 +1378,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#create ElasticSan#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#create | ElasticSan#create}.
 
 ---
 
@@ -1388,7 +1390,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#delete ElasticSan#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#delete | ElasticSan#delete}.
 
 ---
 
@@ -1400,7 +1402,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#read ElasticSan#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#read | ElasticSan#read}.
 
 ---
 
@@ -1412,13 +1414,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#update ElasticSan#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san#update | ElasticSan#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ElasticSanSkuOutputReference <a name="ElasticSanSkuOutputReference" id="@cdktn/provider-azurerm.elasticSan.ElasticSanSkuOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.elasticSan.ElasticSanSkuOutputReference.Initializer"></a>
 
@@ -1719,6 +1723,8 @@ public readonly internalValue: ElasticSanSku;
 
 
 ### ElasticSanTimeoutsOutputReference <a name="ElasticSanTimeoutsOutputReference" id="@cdktn/provider-azurerm.elasticSan.ElasticSanTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.elasticSan.ElasticSanTimeoutsOutputReference.Initializer"></a>
 

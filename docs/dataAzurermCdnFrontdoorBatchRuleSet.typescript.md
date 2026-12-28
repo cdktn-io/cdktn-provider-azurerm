@@ -4,7 +4,9 @@
 
 ### DataAzurermCdnFrontdoorBatchRuleSet <a name="DataAzurermCdnFrontdoorBatchRuleSet" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set azurerm_cdn_frontdoor_batch_rule_set}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set | azurerm_cdn_frontdoor_batch_rule_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSet.Initializer"></a>
 
@@ -449,7 +451,7 @@ The construct id used in the generated config for the DataAzurermCdnFrontdoorBat
 
 The id of the existing DataAzurermCdnFrontdoorBatchRuleSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -778,7 +780,7 @@ const dataAzurermCdnFrontdoorBatchRuleSetConfig: dataAzurermCdnFrontdoorBatchRul
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetConfig.property.name">name</a></code> | <code>string</code> | The name of the Front Door Batch Rule Set. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetConfig.property.profileName">profileName</a></code> | <code>string</code> | The name of the Front Door Profile. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetConfig.property.resourceGroupName">resourceGroupName</a></code> | <code>string</code> | The name of the resource group in which the resource is located. |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#id DataAzurermCdnFrontdoorBatchRuleSet#id}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#id \| DataAzurermCdnFrontdoorBatchRuleSet#id}. |
 | <code><a href="#@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetTimeouts">DataAzurermCdnFrontdoorBatchRuleSetTimeouts</a></code> | timeouts block. |
 
 ---
@@ -863,7 +865,7 @@ public readonly name: string;
 
 The name of the Front Door Batch Rule Set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#name DataAzurermCdnFrontdoorBatchRuleSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#name | DataAzurermCdnFrontdoorBatchRuleSet#name}
 
 ---
 
@@ -877,7 +879,7 @@ public readonly profileName: string;
 
 The name of the Front Door Profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#profile_name DataAzurermCdnFrontdoorBatchRuleSet#profile_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#profile_name | DataAzurermCdnFrontdoorBatchRuleSet#profile_name}
 
 ---
 
@@ -891,7 +893,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which the resource is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#resource_group_name DataAzurermCdnFrontdoorBatchRuleSet#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#resource_group_name | DataAzurermCdnFrontdoorBatchRuleSet#resource_group_name}
 
 ---
 
@@ -903,7 +905,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#id DataAzurermCdnFrontdoorBatchRuleSet#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#id | DataAzurermCdnFrontdoorBatchRuleSet#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -920,7 +922,7 @@ public readonly timeouts: DataAzurermCdnFrontdoorBatchRuleSetTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#timeouts DataAzurermCdnFrontdoorBatchRuleSet#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#timeouts | DataAzurermCdnFrontdoorBatchRuleSet#timeouts}
 
 ---
 
@@ -1257,7 +1259,7 @@ const dataAzurermCdnFrontdoorBatchRuleSetTimeouts: dataAzurermCdnFrontdoorBatchR
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#read DataAzurermCdnFrontdoorBatchRuleSet#read}. |
+| <code><a href="#@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#read \| DataAzurermCdnFrontdoorBatchRuleSet#read}. |
 
 ---
 
@@ -1269,13 +1271,15 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#read DataAzurermCdnFrontdoorBatchRuleSet#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/cdn_frontdoor_batch_rule_set#read | DataAzurermCdnFrontdoorBatchRuleSet#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsList.Initializer"></a>
 
@@ -1426,6 +1430,8 @@ public readonly fqn: string;
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyRequestHeaderList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyRequestHeaderList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyRequestHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyRequestHeaderList.Initializer"></a>
 
 ```typescript
@@ -1574,6 +1580,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyRequestHeaderOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyRequestHeaderOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyRequestHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyRequestHeaderOutputReference.Initializer"></a>
 
@@ -1875,6 +1883,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesActionsMo
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyResponseHeaderList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyResponseHeaderList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyResponseHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyResponseHeaderList.Initializer"></a>
 
 ```typescript
@@ -2023,6 +2033,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyResponseHeaderOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyResponseHeaderOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyResponseHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsModifyResponseHeaderOutputReference.Initializer"></a>
 
@@ -2323,6 +2335,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesActionsMo
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsOutputReference.Initializer"></a>
 
@@ -2646,6 +2660,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesActions;
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideCachingList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideCachingList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideCachingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideCachingList.Initializer"></a>
 
 ```typescript
@@ -2794,6 +2810,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideCachingOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideCachingOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideCachingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideCachingOutputReference.Initializer"></a>
 
@@ -3117,6 +3135,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRo
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideList.Initializer"></a>
 
 ```typescript
@@ -3266,6 +3286,8 @@ public readonly fqn: string;
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOriginGroupList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOriginGroupList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOriginGroupList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOriginGroupList.Initializer"></a>
 
 ```typescript
@@ -3414,6 +3436,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOriginGroupOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOriginGroupOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOriginGroupOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOriginGroupOutputReference.Initializer"></a>
 
@@ -3704,6 +3728,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRo
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRouteConfigurationOverrideOutputReference.Initializer"></a>
 
 ```typescript
@@ -3993,6 +4019,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesActionsRo
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRedirectList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRedirectList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRedirectList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRedirectList.Initializer"></a>
 
 ```typescript
@@ -4141,6 +4169,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRedirectOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRedirectOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRedirectOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRedirectOutputReference.Initializer"></a>
 
@@ -4475,6 +4505,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUr
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRewriteList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRewriteList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRewriteList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRewriteList.Initializer"></a>
 
 ```typescript
@@ -4623,6 +4655,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRewriteOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRewriteOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRewriteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUrlRewriteOutputReference.Initializer"></a>
 
@@ -4924,6 +4958,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesActionsUr
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsClientPortList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsClientPortList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsClientPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsClientPortList.Initializer"></a>
 
 ```typescript
@@ -5072,6 +5108,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsClientPortOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsClientPortOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsClientPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsClientPortOutputReference.Initializer"></a>
 
@@ -5362,6 +5400,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsDeviceTypeList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsDeviceTypeList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsDeviceTypeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsDeviceTypeList.Initializer"></a>
 
 ```typescript
@@ -5510,6 +5550,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsDeviceTypeOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsDeviceTypeOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsDeviceTypeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsDeviceTypeOutputReference.Initializer"></a>
 
@@ -5800,6 +5842,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHostNameList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHostNameList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHostNameList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHostNameList.Initializer"></a>
 
 ```typescript
@@ -5948,6 +5992,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHostNameOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHostNameOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHostNameOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHostNameOutputReference.Initializer"></a>
 
@@ -6249,6 +6295,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHttpVersionList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHttpVersionList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHttpVersionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHttpVersionList.Initializer"></a>
 
 ```typescript
@@ -6397,6 +6445,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHttpVersionOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHttpVersionOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHttpVersionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsHttpVersionOutputReference.Initializer"></a>
 
@@ -6687,6 +6737,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsList.Initializer"></a>
 
 ```typescript
@@ -6835,6 +6887,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsOutputReference.Initializer"></a>
 
@@ -7312,6 +7366,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsPostArgumentList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsPostArgumentList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsPostArgumentList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsPostArgumentList.Initializer"></a>
 
 ```typescript
@@ -7460,6 +7516,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsPostArgumentOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsPostArgumentOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsPostArgumentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsPostArgumentOutputReference.Initializer"></a>
 
@@ -7772,6 +7830,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsQueryStringList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsQueryStringList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsQueryStringList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsQueryStringList.Initializer"></a>
 
 ```typescript
@@ -7920,6 +7980,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsQueryStringOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsQueryStringOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsQueryStringOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsQueryStringOutputReference.Initializer"></a>
 
@@ -8221,6 +8283,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRemoteAddressList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRemoteAddressList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRemoteAddressList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRemoteAddressList.Initializer"></a>
 
 ```typescript
@@ -8369,6 +8433,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRemoteAddressOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRemoteAddressOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRemoteAddressOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRemoteAddressOutputReference.Initializer"></a>
 
@@ -8659,6 +8725,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestBodyList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestBodyList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestBodyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestBodyList.Initializer"></a>
 
 ```typescript
@@ -8807,6 +8875,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestBodyOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestBodyOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestBodyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestBodyOutputReference.Initializer"></a>
 
@@ -9108,6 +9178,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestCookiesList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestCookiesList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestCookiesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestCookiesList.Initializer"></a>
 
 ```typescript
@@ -9256,6 +9328,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestCookiesOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestCookiesOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestCookiesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestCookiesOutputReference.Initializer"></a>
 
@@ -9568,6 +9642,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFileExtensionList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFileExtensionList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFileExtensionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFileExtensionList.Initializer"></a>
 
 ```typescript
@@ -9716,6 +9792,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFileExtensionOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFileExtensionOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFileExtensionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFileExtensionOutputReference.Initializer"></a>
 
@@ -10017,6 +10095,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFilenameList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFilenameList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFilenameList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFilenameList.Initializer"></a>
 
 ```typescript
@@ -10165,6 +10245,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFilenameOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFilenameOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFilenameOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestFilenameOutputReference.Initializer"></a>
 
@@ -10466,6 +10548,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestHeaderList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestHeaderList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestHeaderList.Initializer"></a>
 
 ```typescript
@@ -10614,6 +10698,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestHeaderOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestHeaderOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestHeaderOutputReference.Initializer"></a>
 
@@ -10926,6 +11012,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestMethodList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestMethodList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestMethodList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestMethodList.Initializer"></a>
 
 ```typescript
@@ -11074,6 +11162,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestMethodOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestMethodOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestMethodOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestMethodOutputReference.Initializer"></a>
 
@@ -11364,6 +11454,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestPathList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestPathList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestPathList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestPathList.Initializer"></a>
 
 ```typescript
@@ -11512,6 +11604,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestPathOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestPathOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestPathOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestPathOutputReference.Initializer"></a>
 
@@ -11813,6 +11907,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestSchemeList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestSchemeList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestSchemeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestSchemeList.Initializer"></a>
 
 ```typescript
@@ -11961,6 +12057,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestSchemeOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestSchemeOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestSchemeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestSchemeOutputReference.Initializer"></a>
 
@@ -12251,6 +12349,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestUrlList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestUrlList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestUrlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestUrlList.Initializer"></a>
 
 ```typescript
@@ -12399,6 +12499,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestUrlOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestUrlOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestUrlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsRequestUrlOutputReference.Initializer"></a>
 
@@ -12700,6 +12802,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsServerPortList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsServerPortList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsServerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsServerPortList.Initializer"></a>
 
 ```typescript
@@ -12848,6 +12952,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsServerPortOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsServerPortOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsServerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsServerPortOutputReference.Initializer"></a>
 
@@ -13138,6 +13244,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSocketAddressList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSocketAddressList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSocketAddressList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSocketAddressList.Initializer"></a>
 
 ```typescript
@@ -13286,6 +13394,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSocketAddressOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSocketAddressOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSocketAddressOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSocketAddressOutputReference.Initializer"></a>
 
@@ -13576,6 +13686,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSslProtocolList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSslProtocolList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSslProtocolList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSslProtocolList.Initializer"></a>
 
 ```typescript
@@ -13724,6 +13836,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSslProtocolOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSslProtocolOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSslProtocolOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesConditionsSslProtocolOutputReference.Initializer"></a>
 
@@ -14014,6 +14128,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRulesCondition
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesList <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesList" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesList.Initializer"></a>
 
 ```typescript
@@ -14162,6 +14278,8 @@ public readonly fqn: string;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetRulesOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetRulesOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetRulesOutputReference.Initializer"></a>
 
@@ -14484,6 +14602,8 @@ public readonly internalValue: DataAzurermCdnFrontdoorBatchRuleSetRules;
 
 
 ### DataAzurermCdnFrontdoorBatchRuleSetTimeoutsOutputReference <a name="DataAzurermCdnFrontdoorBatchRuleSetTimeoutsOutputReference" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.dataAzurermCdnFrontdoorBatchRuleSet.DataAzurermCdnFrontdoorBatchRuleSetTimeoutsOutputReference.Initializer"></a>
 

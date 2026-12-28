@@ -4,7 +4,9 @@
 
 ### MssqlJobCredential <a name="MssqlJobCredential" id="@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredential"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential azurerm_mssql_job_credential}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential | azurerm_mssql_job_credential}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredential.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the MssqlJobCredential to impo
 
 The id of the existing MssqlJobCredential that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -969,7 +971,7 @@ const mssqlJobCredentialConfig: mssqlJobCredential.MssqlJobCredentialConfig = { 
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialConfig.property.jobAgentId">jobAgentId</a></code> | <code>string</code> | The ID of the Elastic Job Agent. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialConfig.property.name">name</a></code> | <code>string</code> | The name which should be used for this Elastic Job Credential. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialConfig.property.username">username</a></code> | <code>string</code> | The username to use for this Elastic Job credential. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#id MssqlJobCredential#id}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#id \| MssqlJobCredential#id}. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialConfig.property.password">password</a></code> | <code>string</code> | The password to use for this Elastic Job credential. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialConfig.property.passwordWo">passwordWo</a></code> | <code>string</code> | The password to use for this Elastic Job credential. |
 | <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialConfig.property.passwordWoVersion">passwordWoVersion</a></code> | <code>number</code> | An integer value used to trigger an update for `password_wo`. This property should be incremented when updating `password_wo`. |
@@ -1057,7 +1059,7 @@ public readonly jobAgentId: string;
 
 The ID of the Elastic Job Agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#job_agent_id MssqlJobCredential#job_agent_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#job_agent_id | MssqlJobCredential#job_agent_id}
 
 ---
 
@@ -1071,7 +1073,7 @@ public readonly name: string;
 
 The name which should be used for this Elastic Job Credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#name MssqlJobCredential#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#name | MssqlJobCredential#name}
 
 ---
 
@@ -1085,7 +1087,7 @@ public readonly username: string;
 
 The username to use for this Elastic Job credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#username MssqlJobCredential#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#username | MssqlJobCredential#username}
 
 ---
 
@@ -1097,7 +1099,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#id MssqlJobCredential#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#id | MssqlJobCredential#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1114,7 +1116,7 @@ public readonly password: string;
 
 The password to use for this Elastic Job credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#password MssqlJobCredential#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#password | MssqlJobCredential#password}
 
 ---
 
@@ -1128,7 +1130,7 @@ public readonly passwordWo: string;
 
 The password to use for this Elastic Job credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#password_wo MssqlJobCredential#password_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#password_wo | MssqlJobCredential#password_wo}
 
 ---
 
@@ -1142,7 +1144,7 @@ public readonly passwordWoVersion: number;
 
 An integer value used to trigger an update for `password_wo`. This property should be incremented when updating `password_wo`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#password_wo_version MssqlJobCredential#password_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#password_wo_version | MssqlJobCredential#password_wo_version}
 
 ---
 
@@ -1156,7 +1158,7 @@ public readonly timeouts: MssqlJobCredentialTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#timeouts MssqlJobCredential#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#timeouts | MssqlJobCredential#timeouts}
 
 ---
 
@@ -1174,10 +1176,10 @@ const mssqlJobCredentialTimeouts: mssqlJobCredential.MssqlJobCredentialTimeouts 
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#create MssqlJobCredential#create}. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#delete MssqlJobCredential#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#read MssqlJobCredential#read}. |
-| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#update MssqlJobCredential#update}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#create \| MssqlJobCredential#create}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#delete \| MssqlJobCredential#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#read \| MssqlJobCredential#read}. |
+| <code><a href="#@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#update \| MssqlJobCredential#update}. |
 
 ---
 
@@ -1189,7 +1191,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#create MssqlJobCredential#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#create | MssqlJobCredential#create}.
 
 ---
 
@@ -1201,7 +1203,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#delete MssqlJobCredential#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#delete | MssqlJobCredential#delete}.
 
 ---
 
@@ -1213,7 +1215,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#read MssqlJobCredential#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#read | MssqlJobCredential#read}.
 
 ---
 
@@ -1225,13 +1227,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#update MssqlJobCredential#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_credential#update | MssqlJobCredential#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MssqlJobCredentialTimeoutsOutputReference <a name="MssqlJobCredentialTimeoutsOutputReference" id="@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.mssqlJobCredential.MssqlJobCredentialTimeoutsOutputReference.Initializer"></a>
 

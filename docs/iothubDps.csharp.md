@@ -4,7 +4,9 @@
 
 ### IothubDps <a name="IothubDps" id="@cdktn/provider-azurerm.iothubDps.IothubDps"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps azurerm_iothub_dps}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps | azurerm_iothub_dps}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubDps.IothubDps.Initializer"></a>
 
@@ -632,7 +634,7 @@ The construct id used in the generated config for the IothubDps to import.
 
 The id of the existing IothubDps that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1171,7 +1173,7 @@ new IothubDpsConfig {
 | <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsConfig.property.sku">Sku</a></code> | <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsSku">IothubDpsSku</a></code> | sku block. |
 | <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsConfig.property.allocationPolicy">AllocationPolicy</a></code> | <code>string</code> | The allocation policy of the IoT Device Provisioning Service (`Hashed`, `GeoLatency` or `Static`). |
 | <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsConfig.property.dataResidencyEnabled">DataResidencyEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether the IoT Device Provisioning Service has data residency enabled, removing the cross geo-pair disaster recovery. |
-| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#id IothubDps#id}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#id \| IothubDps#id}. |
 | <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsConfig.property.ipFilterRule">IpFilterRule</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsIpFilterRule">IothubDpsIpFilterRule</a>[]</code> | ip_filter_rule block. |
 | <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsConfig.property.linkedHub">LinkedHub</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsLinkedHub">IothubDpsLinkedHub</a>[]</code> | linked_hub block. |
 | <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsConfig.property.publicNetworkAccessEnabled">PublicNetworkAccessEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether requests from Public Network are allowed. |
@@ -1260,7 +1262,7 @@ public string Location { get; set; }
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#location IothubDps#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#location | IothubDps#location}
 
 ---
 
@@ -1274,7 +1276,7 @@ public string Name { get; set; }
 
 The name of the Iot Device Provisioning Service resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#name IothubDps#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#name | IothubDps#name}
 
 ---
 
@@ -1288,7 +1290,7 @@ public string ResourceGroupName { get; set; }
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#resource_group_name IothubDps#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#resource_group_name | IothubDps#resource_group_name}
 
 ---
 
@@ -1302,7 +1304,7 @@ public IothubDpsSku Sku { get; set; }
 
 sku block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#sku IothubDps#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#sku | IothubDps#sku}
 
 ---
 
@@ -1316,7 +1318,7 @@ public string AllocationPolicy { get; set; }
 
 The allocation policy of the IoT Device Provisioning Service (`Hashed`, `GeoLatency` or `Static`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#allocation_policy IothubDps#allocation_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#allocation_policy | IothubDps#allocation_policy}
 
 ---
 
@@ -1330,7 +1332,7 @@ public bool|IResolvable DataResidencyEnabled { get; set; }
 
 Whether the IoT Device Provisioning Service has data residency enabled, removing the cross geo-pair disaster recovery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#data_residency_enabled IothubDps#data_residency_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#data_residency_enabled | IothubDps#data_residency_enabled}
 
 ---
 
@@ -1342,7 +1344,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#id IothubDps#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#id | IothubDps#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1359,7 +1361,7 @@ public IResolvable|IothubDpsIpFilterRule[] IpFilterRule { get; set; }
 
 ip_filter_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#ip_filter_rule IothubDps#ip_filter_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#ip_filter_rule | IothubDps#ip_filter_rule}
 
 ---
 
@@ -1373,7 +1375,7 @@ public IResolvable|IothubDpsLinkedHub[] LinkedHub { get; set; }
 
 linked_hub block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#linked_hub IothubDps#linked_hub}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#linked_hub | IothubDps#linked_hub}
 
 ---
 
@@ -1387,7 +1389,7 @@ public bool|IResolvable PublicNetworkAccessEnabled { get; set; }
 
 Whether requests from Public Network are allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#public_network_access_enabled IothubDps#public_network_access_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#public_network_access_enabled | IothubDps#public_network_access_enabled}
 
 ---
 
@@ -1401,7 +1403,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#tags IothubDps#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#tags | IothubDps#tags}
 
 ---
 
@@ -1415,7 +1417,7 @@ public IothubDpsTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#timeouts IothubDps#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#timeouts | IothubDps#timeouts}
 
 ---
 
@@ -1455,7 +1457,7 @@ public string Action { get; set; }
 
 The desired action for requests captured by this rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#action IothubDps#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#action | IothubDps#action}
 
 ---
 
@@ -1469,7 +1471,7 @@ public string IpMask { get; set; }
 
 The IP address range in CIDR notation for the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#ip_mask IothubDps#ip_mask}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#ip_mask | IothubDps#ip_mask}
 
 ---
 
@@ -1483,7 +1485,7 @@ public string Name { get; set; }
 
 The name of the filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#name IothubDps#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#name | IothubDps#name}
 
 ---
 
@@ -1497,7 +1499,7 @@ public string Target { get; set; }
 
 Target for requests captured by this rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#target IothubDps#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#target | IothubDps#target}
 
 ---
 
@@ -1537,7 +1539,7 @@ public string ConnectionString { get; set; }
 
 The connection string to connect to the IoT Hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#connection_string IothubDps#connection_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#connection_string | IothubDps#connection_string}
 
 ---
 
@@ -1551,7 +1553,7 @@ public string Location { get; set; }
 
 The location of the IoT hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#location IothubDps#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#location | IothubDps#location}
 
 ---
 
@@ -1565,7 +1567,7 @@ public double AllocationWeight { get; set; }
 
 The weight applied to the IoT Hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#allocation_weight IothubDps#allocation_weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#allocation_weight | IothubDps#allocation_weight}
 
 ---
 
@@ -1579,7 +1581,7 @@ public bool|IResolvable ApplyAllocationPolicy { get; set; }
 
 Whether to apply allocation policies to the IoT Hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#apply_allocation_policy IothubDps#apply_allocation_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#apply_allocation_policy | IothubDps#apply_allocation_policy}
 
 ---
 
@@ -1615,7 +1617,7 @@ public double Capacity { get; set; }
 
 The number of provisioned IoT Device Provisioning Service units.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#capacity IothubDps#capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#capacity | IothubDps#capacity}
 
 ---
 
@@ -1629,7 +1631,7 @@ public string Name { get; set; }
 
 The name of the SKU. Currently can only be set to `S1`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#name IothubDps#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#name | IothubDps#name}
 
 ---
 
@@ -1652,10 +1654,10 @@ new IothubDpsTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#create IothubDps#create}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#delete IothubDps#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#read IothubDps#read}. |
-| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#update IothubDps#update}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#create \| IothubDps#create}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#delete \| IothubDps#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#read \| IothubDps#read}. |
+| <code><a href="#@cdktn/provider-azurerm.iothubDps.IothubDpsTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#update \| IothubDps#update}. |
 
 ---
 
@@ -1667,7 +1669,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#create IothubDps#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#create | IothubDps#create}.
 
 ---
 
@@ -1679,7 +1681,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#delete IothubDps#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#delete | IothubDps#delete}.
 
 ---
 
@@ -1691,7 +1693,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#read IothubDps#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#read | IothubDps#read}.
 
 ---
 
@@ -1703,13 +1705,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#update IothubDps#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#update | IothubDps#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IothubDpsIpFilterRuleList <a name="IothubDpsIpFilterRuleList" id="@cdktn/provider-azurerm.iothubDps.IothubDpsIpFilterRuleList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubDps.IothubDpsIpFilterRuleList.Initializer"></a>
 
@@ -1870,6 +1874,8 @@ public IResolvable|IothubDpsIpFilterRule[] InternalValue { get; }
 
 
 ### IothubDpsIpFilterRuleOutputReference <a name="IothubDpsIpFilterRuleOutputReference" id="@cdktn/provider-azurerm.iothubDps.IothubDpsIpFilterRuleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubDps.IothubDpsIpFilterRuleOutputReference.Initializer"></a>
 
@@ -2233,6 +2239,8 @@ public IResolvable|IothubDpsIpFilterRule InternalValue { get; }
 
 ### IothubDpsLinkedHubList <a name="IothubDpsLinkedHubList" id="@cdktn/provider-azurerm.iothubDps.IothubDpsLinkedHubList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubDps.IothubDpsLinkedHubList.Initializer"></a>
 
 ```csharp
@@ -2392,6 +2400,8 @@ public IResolvable|IothubDpsLinkedHub[] InternalValue { get; }
 
 
 ### IothubDpsLinkedHubOutputReference <a name="IothubDpsLinkedHubOutputReference" id="@cdktn/provider-azurerm.iothubDps.IothubDpsLinkedHubOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubDps.IothubDpsLinkedHubOutputReference.Initializer"></a>
 
@@ -2773,6 +2783,8 @@ public IResolvable|IothubDpsLinkedHub InternalValue { get; }
 
 ### IothubDpsSkuOutputReference <a name="IothubDpsSkuOutputReference" id="@cdktn/provider-azurerm.iothubDps.IothubDpsSkuOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubDps.IothubDpsSkuOutputReference.Initializer"></a>
 
 ```csharp
@@ -3065,6 +3077,8 @@ public IothubDpsSku InternalValue { get; }
 
 
 ### IothubDpsTimeoutsOutputReference <a name="IothubDpsTimeoutsOutputReference" id="@cdktn/provider-azurerm.iothubDps.IothubDpsTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.iothubDps.IothubDpsTimeoutsOutputReference.Initializer"></a>
 

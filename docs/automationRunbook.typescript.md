@@ -4,7 +4,9 @@
 
 ### AutomationRunbook <a name="AutomationRunbook" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbook"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook azurerm_automation_runbook}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook | azurerm_automation_runbook}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbook.Initializer"></a>
 
@@ -646,7 +648,7 @@ The construct id used in the generated config for the AutomationRunbook to impor
 
 The id of the existing AutomationRunbook that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1246,8 +1248,8 @@ const automationRunbookConfig: automationRunbook.AutomationRunbookConfig = { ...
 | <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.content">content</a></code> | <code>string</code> | The desired content of the runbook. |
 | <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.description">description</a></code> | <code>string</code> | A description for the runbook. |
 | <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.draft">draft</a></code> | <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraft">AutomationRunbookDraft</a></code> | draft block. |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#id AutomationRunbook#id}. |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.jobSchedule">jobSchedule</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule">AutomationRunbookJobSchedule</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#job_schedule AutomationRunbook#job_schedule}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#id \| AutomationRunbook#id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.jobSchedule">jobSchedule</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule">AutomationRunbookJobSchedule</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#job_schedule \| AutomationRunbook#job_schedule}. |
 | <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.logActivityTraceLevel">logActivityTraceLevel</a></code> | <code>number</code> | The activity-level tracing options of the runbook, available only for Graphical runbooks. |
 | <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.publishContentLink">publishContentLink</a></code> | <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookPublishContentLink">AutomationRunbookPublishContentLink</a></code> | publish_content_link block. |
 | <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookConfig.property.runtimeEnvironmentName">runtimeEnvironmentName</a></code> | <code>string</code> | The runtime environment name for the runbook. |
@@ -1336,7 +1338,7 @@ public readonly automationAccountName: string;
 
 The name of the Automation Account in which the Runbook is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#automation_account_name AutomationRunbook#automation_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#automation_account_name | AutomationRunbook#automation_account_name}
 
 ---
 
@@ -1350,7 +1352,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#location AutomationRunbook#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#location | AutomationRunbook#location}
 
 ---
 
@@ -1364,7 +1366,7 @@ public readonly logProgress: boolean | IResolvable;
 
 Progress log option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#log_progress AutomationRunbook#log_progress}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#log_progress | AutomationRunbook#log_progress}
 
 ---
 
@@ -1378,7 +1380,7 @@ public readonly logVerbose: boolean | IResolvable;
 
 Verbose log option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#log_verbose AutomationRunbook#log_verbose}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#log_verbose | AutomationRunbook#log_verbose}
 
 ---
 
@@ -1392,7 +1394,7 @@ public readonly name: string;
 
 The name of the Runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#name AutomationRunbook#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#name | AutomationRunbook#name}
 
 ---
 
@@ -1406,7 +1408,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#resource_group_name AutomationRunbook#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#resource_group_name | AutomationRunbook#resource_group_name}
 
 ---
 
@@ -1420,7 +1422,7 @@ public readonly runbookType: string;
 
 The type of the runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#runbook_type AutomationRunbook#runbook_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#runbook_type | AutomationRunbook#runbook_type}
 
 ---
 
@@ -1434,7 +1436,7 @@ public readonly content: string;
 
 The desired content of the runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#content AutomationRunbook#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#content | AutomationRunbook#content}
 
 ---
 
@@ -1448,7 +1450,7 @@ public readonly description: string;
 
 A description for the runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#description AutomationRunbook#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#description | AutomationRunbook#description}
 
 ---
 
@@ -1462,7 +1464,7 @@ public readonly draft: AutomationRunbookDraft;
 
 draft block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#draft AutomationRunbook#draft}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#draft | AutomationRunbook#draft}
 
 ---
 
@@ -1474,7 +1476,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#id AutomationRunbook#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#id | AutomationRunbook#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1489,7 +1491,7 @@ public readonly jobSchedule: IResolvable | AutomationRunbookJobSchedule[];
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule">AutomationRunbookJobSchedule</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#job_schedule AutomationRunbook#job_schedule}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#job_schedule | AutomationRunbook#job_schedule}.
 
 ---
 
@@ -1505,7 +1507,7 @@ The activity-level tracing options of the runbook, available only for Graphical 
 
 Must turn on Verbose logging to see the tracing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#log_activity_trace_level AutomationRunbook#log_activity_trace_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#log_activity_trace_level | AutomationRunbook#log_activity_trace_level}
 
 ---
 
@@ -1519,7 +1521,7 @@ public readonly publishContentLink: AutomationRunbookPublishContentLink;
 
 publish_content_link block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#publish_content_link AutomationRunbook#publish_content_link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#publish_content_link | AutomationRunbook#publish_content_link}
 
 ---
 
@@ -1533,7 +1535,7 @@ public readonly runtimeEnvironmentName: string;
 
 The runtime environment name for the runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#runtime_environment_name AutomationRunbook#runtime_environment_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#runtime_environment_name | AutomationRunbook#runtime_environment_name}
 
 ---
 
@@ -1547,7 +1549,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#tags AutomationRunbook#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#tags | AutomationRunbook#tags}
 
 ---
 
@@ -1561,7 +1563,7 @@ public readonly timeouts: AutomationRunbookTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#timeouts AutomationRunbook#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#timeouts | AutomationRunbook#timeouts}
 
 ---
 
@@ -1596,7 +1598,7 @@ public readonly contentLink: AutomationRunbookDraftContentLink;
 
 content_link block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#content_link AutomationRunbook#content_link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#content_link | AutomationRunbook#content_link}
 
 ---
 
@@ -1610,7 +1612,7 @@ public readonly editModeEnabled: boolean | IResolvable;
 
 Whether the draft in edit mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#edit_mode_enabled AutomationRunbook#edit_mode_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#edit_mode_enabled | AutomationRunbook#edit_mode_enabled}
 
 ---
 
@@ -1624,7 +1626,7 @@ public readonly outputTypes: string[];
 
 The output types of the runbook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#output_types AutomationRunbook#output_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#output_types | AutomationRunbook#output_types}
 
 ---
 
@@ -1638,7 +1640,7 @@ public readonly parameters: IResolvable | AutomationRunbookDraftParameters[];
 
 parameters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#parameters AutomationRunbook#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#parameters | AutomationRunbook#parameters}
 
 ---
 
@@ -1672,7 +1674,7 @@ public readonly uri: string;
 
 The URI of the runbook content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#uri AutomationRunbook#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#uri | AutomationRunbook#uri}
 
 ---
 
@@ -1686,7 +1688,7 @@ public readonly hash: AutomationRunbookDraftContentLinkHash;
 
 hash block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#hash AutomationRunbook#hash}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#hash | AutomationRunbook#hash}
 
 ---
 
@@ -1700,7 +1702,7 @@ public readonly version: string;
 
 The version of the content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#version AutomationRunbook#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#version | AutomationRunbook#version}
 
 ---
 
@@ -1733,7 +1735,7 @@ public readonly algorithm: string;
 
 The hash algorithm used to hash the content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#algorithm AutomationRunbook#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#algorithm | AutomationRunbook#algorithm}
 
 ---
 
@@ -1747,7 +1749,7 @@ public readonly value: string;
 
 The expected hash value of the content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#value AutomationRunbook#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#value | AutomationRunbook#value}
 
 ---
 
@@ -1783,7 +1785,7 @@ public readonly key: string;
 
 The name of the parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#key AutomationRunbook#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#key | AutomationRunbook#key}
 
 ---
 
@@ -1797,7 +1799,7 @@ public readonly type: string;
 
 The type of this parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#type AutomationRunbook#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#type | AutomationRunbook#type}
 
 ---
 
@@ -1811,7 +1813,7 @@ public readonly defaultValue: string;
 
 The default value of the parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#default_value AutomationRunbook#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#default_value | AutomationRunbook#default_value}
 
 ---
 
@@ -1825,7 +1827,7 @@ public readonly mandatory: boolean | IResolvable;
 
 Whether this parameter is mandatory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#mandatory AutomationRunbook#mandatory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#mandatory | AutomationRunbook#mandatory}
 
 ---
 
@@ -1839,7 +1841,7 @@ public readonly position: number;
 
 The position of the parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#position AutomationRunbook#position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#position | AutomationRunbook#position}
 
 ---
 
@@ -1857,10 +1859,10 @@ const automationRunbookJobSchedule: automationRunbook.AutomationRunbookJobSchedu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule.property.jobScheduleId">jobScheduleId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#job_schedule_id AutomationRunbook#job_schedule_id}. |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule.property.parameters">parameters</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#parameters AutomationRunbook#parameters}. |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule.property.runOn">runOn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#run_on AutomationRunbook#run_on}. |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule.property.scheduleName">scheduleName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#schedule_name AutomationRunbook#schedule_name}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule.property.jobScheduleId">jobScheduleId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#job_schedule_id \| AutomationRunbook#job_schedule_id}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule.property.parameters">parameters</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#parameters \| AutomationRunbook#parameters}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule.property.runOn">runOn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#run_on \| AutomationRunbook#run_on}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobSchedule.property.scheduleName">scheduleName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#schedule_name \| AutomationRunbook#schedule_name}. |
 
 ---
 
@@ -1872,7 +1874,7 @@ public readonly jobScheduleId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#job_schedule_id AutomationRunbook#job_schedule_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#job_schedule_id | AutomationRunbook#job_schedule_id}.
 
 ---
 
@@ -1884,7 +1886,7 @@ public readonly parameters: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#parameters AutomationRunbook#parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#parameters | AutomationRunbook#parameters}.
 
 ---
 
@@ -1896,7 +1898,7 @@ public readonly runOn: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#run_on AutomationRunbook#run_on}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#run_on | AutomationRunbook#run_on}.
 
 ---
 
@@ -1908,7 +1910,7 @@ public readonly scheduleName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#schedule_name AutomationRunbook#schedule_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#schedule_name | AutomationRunbook#schedule_name}.
 
 ---
 
@@ -1942,7 +1944,7 @@ public readonly uri: string;
 
 The URI of the runbook content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#uri AutomationRunbook#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#uri | AutomationRunbook#uri}
 
 ---
 
@@ -1956,7 +1958,7 @@ public readonly hash: AutomationRunbookPublishContentLinkHash;
 
 hash block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#hash AutomationRunbook#hash}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#hash | AutomationRunbook#hash}
 
 ---
 
@@ -1970,7 +1972,7 @@ public readonly version: string;
 
 The version of the content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#version AutomationRunbook#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#version | AutomationRunbook#version}
 
 ---
 
@@ -2003,7 +2005,7 @@ public readonly algorithm: string;
 
 The hash algorithm used to hash the content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#algorithm AutomationRunbook#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#algorithm | AutomationRunbook#algorithm}
 
 ---
 
@@ -2017,7 +2019,7 @@ public readonly value: string;
 
 The expected hash value of the content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#value AutomationRunbook#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#value | AutomationRunbook#value}
 
 ---
 
@@ -2035,10 +2037,10 @@ const automationRunbookTimeouts: automationRunbook.AutomationRunbookTimeouts = {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#create AutomationRunbook#create}. |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#delete AutomationRunbook#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#read AutomationRunbook#read}. |
-| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#update AutomationRunbook#update}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#create \| AutomationRunbook#create}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#delete \| AutomationRunbook#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#read \| AutomationRunbook#read}. |
+| <code><a href="#@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#update \| AutomationRunbook#update}. |
 
 ---
 
@@ -2050,7 +2052,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#create AutomationRunbook#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#create | AutomationRunbook#create}.
 
 ---
 
@@ -2062,7 +2064,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#delete AutomationRunbook#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#delete | AutomationRunbook#delete}.
 
 ---
 
@@ -2074,7 +2076,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#read AutomationRunbook#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#read | AutomationRunbook#read}.
 
 ---
 
@@ -2086,13 +2088,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#update AutomationRunbook#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#update | AutomationRunbook#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AutomationRunbookDraftContentLinkHashOutputReference <a name="AutomationRunbookDraftContentLinkHashOutputReference" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftContentLinkHashOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftContentLinkHashOutputReference.Initializer"></a>
 
@@ -2386,6 +2390,8 @@ public readonly internalValue: AutomationRunbookDraftContentLinkHash;
 
 
 ### AutomationRunbookDraftContentLinkOutputReference <a name="AutomationRunbookDraftContentLinkOutputReference" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftContentLinkOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftContentLinkOutputReference.Initializer"></a>
 
@@ -2728,6 +2734,8 @@ public readonly internalValue: AutomationRunbookDraftContentLink;
 
 
 ### AutomationRunbookDraftOutputReference <a name="AutomationRunbookDraftOutputReference" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftOutputReference.Initializer"></a>
 
@@ -3142,6 +3150,8 @@ public readonly internalValue: AutomationRunbookDraft;
 
 ### AutomationRunbookDraftParametersList <a name="AutomationRunbookDraftParametersList" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftParametersList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftParametersList.Initializer"></a>
 
 ```typescript
@@ -3301,6 +3311,8 @@ public readonly internalValue: IResolvable | AutomationRunbookDraftParameters[];
 
 
 ### AutomationRunbookDraftParametersOutputReference <a name="AutomationRunbookDraftParametersOutputReference" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookDraftParametersOutputReference.Initializer"></a>
 
@@ -3700,6 +3712,8 @@ public readonly internalValue: IResolvable | AutomationRunbookDraftParameters;
 
 ### AutomationRunbookJobScheduleList <a name="AutomationRunbookJobScheduleList" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobScheduleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobScheduleList.Initializer"></a>
 
 ```typescript
@@ -3859,6 +3873,8 @@ public readonly internalValue: IResolvable | AutomationRunbookJobSchedule[];
 
 
 ### AutomationRunbookJobScheduleOutputReference <a name="AutomationRunbookJobScheduleOutputReference" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobScheduleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookJobScheduleOutputReference.Initializer"></a>
 
@@ -4243,6 +4259,8 @@ public readonly internalValue: IResolvable | AutomationRunbookJobSchedule;
 
 ### AutomationRunbookPublishContentLinkHashOutputReference <a name="AutomationRunbookPublishContentLinkHashOutputReference" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookPublishContentLinkHashOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookPublishContentLinkHashOutputReference.Initializer"></a>
 
 ```typescript
@@ -4535,6 +4553,8 @@ public readonly internalValue: AutomationRunbookPublishContentLinkHash;
 
 
 ### AutomationRunbookPublishContentLinkOutputReference <a name="AutomationRunbookPublishContentLinkOutputReference" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookPublishContentLinkOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookPublishContentLinkOutputReference.Initializer"></a>
 
@@ -4877,6 +4897,8 @@ public readonly internalValue: AutomationRunbookPublishContentLink;
 
 
 ### AutomationRunbookTimeoutsOutputReference <a name="AutomationRunbookTimeoutsOutputReference" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.automationRunbook.AutomationRunbookTimeoutsOutputReference.Initializer"></a>
 

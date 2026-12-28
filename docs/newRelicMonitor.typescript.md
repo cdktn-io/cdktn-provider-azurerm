@@ -4,7 +4,9 @@
 
 ### NewRelicMonitor <a name="NewRelicMonitor" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitor"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor azurerm_new_relic_monitor}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor | azurerm_new_relic_monitor}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitor.Initializer"></a>
 
@@ -639,7 +641,7 @@ The construct id used in the generated config for the NewRelicMonitor to import.
 
 The id of the existing NewRelicMonitor that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1170,7 +1172,7 @@ const newRelicMonitorConfig: newRelicMonitor.NewRelicMonitorConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorConfig.property.user">user</a></code> | <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorUser">NewRelicMonitorUser</a></code> | user block. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorConfig.property.accountCreationSource">accountCreationSource</a></code> | <code>string</code> | The source of account creation. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorConfig.property.accountId">accountId</a></code> | <code>string</code> | The account ID. |
-| <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#id NewRelicMonitor#id}. |
+| <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#id \| NewRelicMonitor#id}. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorConfig.property.identity">identity</a></code> | <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorIdentity">NewRelicMonitorIdentity</a></code> | identity block. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorConfig.property.ingestionKey">ingestionKey</a></code> | <code>string</code> | The ingestion key of account. |
 | <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorConfig.property.organizationId">organizationId</a></code> | <code>string</code> | The organization ID. |
@@ -1260,7 +1262,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#location NewRelicMonitor#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#location | NewRelicMonitor#location}
 
 ---
 
@@ -1274,7 +1276,7 @@ public readonly name: string;
 
 The name which should be used for this Azure Native New Relic Monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#name NewRelicMonitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#name | NewRelicMonitor#name}
 
 ---
 
@@ -1288,7 +1290,7 @@ public readonly plan: NewRelicMonitorPlan;
 
 plan block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#plan NewRelicMonitor#plan}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#plan | NewRelicMonitor#plan}
 
 ---
 
@@ -1302,7 +1304,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#resource_group_name NewRelicMonitor#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#resource_group_name | NewRelicMonitor#resource_group_name}
 
 ---
 
@@ -1316,7 +1318,7 @@ public readonly user: NewRelicMonitorUser;
 
 user block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#user NewRelicMonitor#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#user | NewRelicMonitor#user}
 
 ---
 
@@ -1330,7 +1332,7 @@ public readonly accountCreationSource: string;
 
 The source of account creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#account_creation_source NewRelicMonitor#account_creation_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#account_creation_source | NewRelicMonitor#account_creation_source}
 
 ---
 
@@ -1344,7 +1346,7 @@ public readonly accountId: string;
 
 The account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#account_id NewRelicMonitor#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#account_id | NewRelicMonitor#account_id}
 
 ---
 
@@ -1356,7 +1358,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#id NewRelicMonitor#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#id | NewRelicMonitor#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1373,7 +1375,7 @@ public readonly identity: NewRelicMonitorIdentity;
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#identity NewRelicMonitor#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#identity | NewRelicMonitor#identity}
 
 ---
 
@@ -1387,7 +1389,7 @@ public readonly ingestionKey: string;
 
 The ingestion key of account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#ingestion_key NewRelicMonitor#ingestion_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#ingestion_key | NewRelicMonitor#ingestion_key}
 
 ---
 
@@ -1401,7 +1403,7 @@ public readonly organizationId: string;
 
 The organization ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#organization_id NewRelicMonitor#organization_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#organization_id | NewRelicMonitor#organization_id}
 
 ---
 
@@ -1415,7 +1417,7 @@ public readonly orgCreationSource: string;
 
 The source of org creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#org_creation_source NewRelicMonitor#org_creation_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#org_creation_source | NewRelicMonitor#org_creation_source}
 
 ---
 
@@ -1429,7 +1431,7 @@ public readonly timeouts: NewRelicMonitorTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#timeouts NewRelicMonitor#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#timeouts | NewRelicMonitor#timeouts}
 
 ---
 
@@ -1443,7 +1445,7 @@ public readonly userId: string;
 
 The user ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#user_id NewRelicMonitor#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#user_id | NewRelicMonitor#user_id}
 
 ---
 
@@ -1475,7 +1477,7 @@ public readonly type: string;
 
 The type of Managed Service Identity to configure on this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#type NewRelicMonitor#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#type | NewRelicMonitor#type}
 
 ---
 
@@ -1510,7 +1512,7 @@ public readonly effectiveDate: string;
 
 The date when plan was applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#effective_date NewRelicMonitor#effective_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#effective_date | NewRelicMonitor#effective_date}
 
 ---
 
@@ -1524,7 +1526,7 @@ public readonly billingCycle: string;
 
 The billing cycles.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#billing_cycle NewRelicMonitor#billing_cycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#billing_cycle | NewRelicMonitor#billing_cycle}
 
 ---
 
@@ -1538,7 +1540,7 @@ public readonly planId: string;
 
 The plan ID published by NewRelic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#plan_id NewRelicMonitor#plan_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#plan_id | NewRelicMonitor#plan_id}
 
 ---
 
@@ -1552,7 +1554,7 @@ public readonly usageType: string;
 
 The usage type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#usage_type NewRelicMonitor#usage_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#usage_type | NewRelicMonitor#usage_type}
 
 ---
 
@@ -1570,9 +1572,9 @@ const newRelicMonitorTimeouts: newRelicMonitor.NewRelicMonitorTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#create NewRelicMonitor#create}. |
-| <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#delete NewRelicMonitor#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#read NewRelicMonitor#read}. |
+| <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#create \| NewRelicMonitor#create}. |
+| <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#delete \| NewRelicMonitor#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#read \| NewRelicMonitor#read}. |
 
 ---
 
@@ -1584,7 +1586,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#create NewRelicMonitor#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#create | NewRelicMonitor#create}.
 
 ---
 
@@ -1596,7 +1598,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#delete NewRelicMonitor#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#delete | NewRelicMonitor#delete}.
 
 ---
 
@@ -1608,7 +1610,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#read NewRelicMonitor#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#read | NewRelicMonitor#read}.
 
 ---
 
@@ -1643,7 +1645,7 @@ public readonly email: string;
 
 The user Email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#email NewRelicMonitor#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#email | NewRelicMonitor#email}
 
 ---
 
@@ -1657,7 +1659,7 @@ public readonly firstName: string;
 
 The first name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#first_name NewRelicMonitor#first_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#first_name | NewRelicMonitor#first_name}
 
 ---
 
@@ -1671,7 +1673,7 @@ public readonly lastName: string;
 
 The last name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#last_name NewRelicMonitor#last_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#last_name | NewRelicMonitor#last_name}
 
 ---
 
@@ -1685,13 +1687,15 @@ public readonly phoneNumber: string;
 
 The contact phone number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#phone_number NewRelicMonitor#phone_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#phone_number | NewRelicMonitor#phone_number}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NewRelicMonitorIdentityOutputReference <a name="NewRelicMonitorIdentityOutputReference" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorIdentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorIdentityOutputReference.Initializer"></a>
 
@@ -1985,6 +1989,8 @@ public readonly internalValue: NewRelicMonitorIdentity;
 
 
 ### NewRelicMonitorPlanOutputReference <a name="NewRelicMonitorPlanOutputReference" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorPlanOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorPlanOutputReference.Initializer"></a>
 
@@ -2344,6 +2350,8 @@ public readonly internalValue: NewRelicMonitorPlan;
 
 ### NewRelicMonitorTimeoutsOutputReference <a name="NewRelicMonitorTimeoutsOutputReference" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorTimeoutsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorTimeoutsOutputReference.Initializer"></a>
 
 ```typescript
@@ -2679,6 +2687,8 @@ public readonly internalValue: IResolvable | NewRelicMonitorTimeouts;
 
 
 ### NewRelicMonitorUserOutputReference <a name="NewRelicMonitorUserOutputReference" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorUserOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.newRelicMonitor.NewRelicMonitorUserOutputReference.Initializer"></a>
 

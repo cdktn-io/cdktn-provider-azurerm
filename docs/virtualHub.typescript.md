@@ -4,7 +4,9 @@
 
 ### VirtualHub <a name="VirtualHub" id="@cdktn/provider-azurerm.virtualHub.VirtualHub"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub azurerm_virtual_hub}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub | azurerm_virtual_hub}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualHub.VirtualHub.Initializer"></a>
 
@@ -620,7 +622,7 @@ The construct id used in the generated config for the VirtualHub to import.
 
 The id of the existing VirtualHub that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1161,7 +1163,7 @@ const virtualHubConfig: virtualHub.VirtualHubConfig = { ... }
 | <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubConfig.property.addressPrefix">addressPrefix</a></code> | <code>string</code> | The Address Prefix which should be used for this Virtual Hub. |
 | <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubConfig.property.branchToBranchTrafficEnabled">branchToBranchTrafficEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Boolean flag to specify whether branch to branch traffic is allowed. |
 | <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubConfig.property.hubRoutingPreference">hubRoutingPreference</a></code> | <code>string</code> | The hub routing preference. |
-| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#id VirtualHub#id}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#id \| VirtualHub#id}. |
 | <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubConfig.property.route">route</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubRoute">VirtualHubRoute</a>[]</code> | route block. |
 | <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubConfig.property.sku">sku</a></code> | <code>string</code> | The SKU of the Virtual Hub. |
 | <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | A mapping of tags which should be assigned to the resource. |
@@ -1251,7 +1253,7 @@ public readonly location: string;
 
 The Azure Region in which to provision the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#location VirtualHub#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#location | VirtualHub#location}
 
 ---
 
@@ -1265,7 +1267,7 @@ public readonly name: string;
 
 The name of the Virtual Hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#name VirtualHub#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#name | VirtualHub#name}
 
 ---
 
@@ -1279,7 +1281,7 @@ public readonly resourceGroupName: string;
 
 The name of the resource group in which to create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#resource_group_name VirtualHub#resource_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#resource_group_name | VirtualHub#resource_group_name}
 
 ---
 
@@ -1295,7 +1297,7 @@ The Address Prefix which should be used for this Virtual Hub.
 
 [The address prefix subnet cannot be smaller than a `/24`. Azure recommends using a `/23`](https://learn.microsoft.com/azure/virtual-wan/virtual-wan-faq#what-is-the-recommended-hub-address-space-during-hub-creation).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#address_prefix VirtualHub#address_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#address_prefix | VirtualHub#address_prefix}
 
 ---
 
@@ -1309,7 +1311,7 @@ public readonly branchToBranchTrafficEnabled: boolean | IResolvable;
 
 Boolean flag to specify whether branch to branch traffic is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#branch_to_branch_traffic_enabled VirtualHub#branch_to_branch_traffic_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#branch_to_branch_traffic_enabled | VirtualHub#branch_to_branch_traffic_enabled}
 
 ---
 
@@ -1323,7 +1325,7 @@ public readonly hubRoutingPreference: string;
 
 The hub routing preference.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#hub_routing_preference VirtualHub#hub_routing_preference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#hub_routing_preference | VirtualHub#hub_routing_preference}
 
 ---
 
@@ -1335,7 +1337,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#id VirtualHub#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#id | VirtualHub#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1352,7 +1354,7 @@ public readonly route: IResolvable | VirtualHubRoute[];
 
 route block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#route VirtualHub#route}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#route | VirtualHub#route}
 
 ---
 
@@ -1366,7 +1368,7 @@ public readonly sku: string;
 
 The SKU of the Virtual Hub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#sku VirtualHub#sku}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#sku | VirtualHub#sku}
 
 ---
 
@@ -1380,7 +1382,7 @@ public readonly tags: {[ key: string ]: string};
 
 A mapping of tags which should be assigned to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#tags VirtualHub#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#tags | VirtualHub#tags}
 
 ---
 
@@ -1394,7 +1396,7 @@ public readonly timeouts: VirtualHubTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#timeouts VirtualHub#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#timeouts | VirtualHub#timeouts}
 
 ---
 
@@ -1408,7 +1410,7 @@ public readonly virtualRouterAutoScaleMinCapacity: number;
 
 Minimum instance capacity for the scaling configuration of the Virtual Hub Router.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#virtual_router_auto_scale_min_capacity VirtualHub#virtual_router_auto_scale_min_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#virtual_router_auto_scale_min_capacity | VirtualHub#virtual_router_auto_scale_min_capacity}
 
 ---
 
@@ -1422,7 +1424,7 @@ public readonly virtualWanId: string;
 
 The ID of a Virtual WAN within which the Virtual Hub should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#virtual_wan_id VirtualHub#virtual_wan_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#virtual_wan_id | VirtualHub#virtual_wan_id}
 
 ---
 
@@ -1455,7 +1457,7 @@ public readonly addressPrefixes: string[];
 
 A list of Address Prefixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#address_prefixes VirtualHub#address_prefixes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#address_prefixes | VirtualHub#address_prefixes}
 
 ---
 
@@ -1469,7 +1471,7 @@ public readonly nextHopIpAddress: string;
 
 The IP Address that packets should be forwarded to as the Next Hop.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#next_hop_ip_address VirtualHub#next_hop_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#next_hop_ip_address | VirtualHub#next_hop_ip_address}
 
 ---
 
@@ -1487,10 +1489,10 @@ const virtualHubTimeouts: virtualHub.VirtualHubTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#create VirtualHub#create}. |
-| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#delete VirtualHub#delete}. |
-| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#read VirtualHub#read}. |
-| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#update VirtualHub#update}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#create \| VirtualHub#create}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#delete \| VirtualHub#delete}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#read \| VirtualHub#read}. |
+| <code><a href="#@cdktn/provider-azurerm.virtualHub.VirtualHubTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#update \| VirtualHub#update}. |
 
 ---
 
@@ -1502,7 +1504,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#create VirtualHub#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#create | VirtualHub#create}.
 
 ---
 
@@ -1514,7 +1516,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#delete VirtualHub#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#delete | VirtualHub#delete}.
 
 ---
 
@@ -1526,7 +1528,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#read VirtualHub#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#read | VirtualHub#read}.
 
 ---
 
@@ -1538,13 +1540,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#update VirtualHub#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#update | VirtualHub#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### VirtualHubRouteList <a name="VirtualHubRouteList" id="@cdktn/provider-azurerm.virtualHub.VirtualHubRouteList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualHub.VirtualHubRouteList.Initializer"></a>
 
@@ -1705,6 +1709,8 @@ public readonly internalValue: IResolvable | VirtualHubRoute[];
 
 
 ### VirtualHubRouteOutputReference <a name="VirtualHubRouteOutputReference" id="@cdktn/provider-azurerm.virtualHub.VirtualHubRouteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualHub.VirtualHubRouteOutputReference.Initializer"></a>
 
@@ -2016,6 +2022,8 @@ public readonly internalValue: IResolvable | VirtualHubRoute;
 
 
 ### VirtualHubTimeoutsOutputReference <a name="VirtualHubTimeoutsOutputReference" id="@cdktn/provider-azurerm.virtualHub.VirtualHubTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-azurerm.virtualHub.VirtualHubTimeoutsOutputReference.Initializer"></a>
 
